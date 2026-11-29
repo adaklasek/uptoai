@@ -47,7 +47,9 @@ Zaznamenané z opakujících se instrukcí Adama:
 - **Majitel:** Adam Klásek (adaklasek@gmail.com)
 - **Fáze:** budování, 0–3 klienti
 
-## Cíl: 240 000 CZK MRR (~$10k/měs.)
+## Cíl: co nejrychleji $10k měsíčně (~230 000 CZK MRR), pak škálovat na $50k měsíčně
+
+Hlavní nabídka od 29.11.2026: provozní automatizace na paušál pro firmy s 10 až 100 lidmi (profesní služby, prop trading a fintech). Weby pro živnostníky jsou vstupní produkt a brána k další spolupráci, web větev se dokončuje. Adam má většinu času na Uptoai (FORECOM a e8 jen pár hodin týdně).
 
 ### Denní COO režim (od 22.11.2026)
 - Každý pracovní den: zkontroluju Airtable podle Status (kolik leadů v jaké fázi, kolik konceptů čeká, kolik leadů nemá e-mail), vyřeším blokery sám a Adamovi napíšu nejvýš 3 návrhy na zlepšení s odhadem dopadu na MRR.

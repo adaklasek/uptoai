@@ -9,6 +9,7 @@ description: Tvorba případové studie Uptoai z reálného projektu automatizac
 Případová studie je hlavní prodejní nástroj nabídky "Provozní automatizace na paušál". Čte ji ředitel nebo majitel firmy s 10 až 100 lidmi. Musí za 60 sekund pochopit: měli stejný problém jako my, tohle udělali, tolik to ušetřilo.
 
 ## 1. Než začneš (stopky)
+- **Výchozí je anonymní studie** (rozhodnutí Adama 29.11.2026): klient popsaný oborem, zemí a velikostí ("přední česká marketingová agentura, 40 lidí"), důkazy jako anonymizované screenshoty a čísla. Detaily jen na vyžádání potenciálního klienta.
 - **Souhlas klienta.** Studie se jménem jen s písemným souhlasem. Bez souhlasu jen anonymní verze. U projektů, které Adam dělal jako zaměstnanec nebo dodavatel jiné firmy (např. FORECOM), musí být ověřené, že smlouva dovoluje použít práci jako referenci. Když to není jisté, studii připrav jako koncept a označ "nepublikovat do ověření smlouvy".
 - **Žádné vymyšlené číslo.** Každé číslo (hodiny, Kč, počty) má zdroj: Adam, klient, data z nástroje. Odhad smí být jen označený jako odhad a s výpočtem.
 - **Důvěrné údaje nikdy:** jména klientů klienta, interní ceny, obrat, osobní údaje zaměstnanců, screenshoty s daty.

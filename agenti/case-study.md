@@ -22,8 +22,8 @@ Z hotového projektu automatizace uděláš případovou studii, která prodáv�
 6. Zapiš běh do Běhy (Agent "Case Study", Output Link na dokument).
 
 ## Fronta studií
-1. FORECOM: provozní páteř firmy (HubSpot, Teamwork, Slack, Drive, založení klienta, kontrola neaktivních dealů). Anonymně. Blokuje: ověření smlouvy s FORECOM.
-2. e8markets: Brevo automatizace (uvítací e-mail, sekvence po neúspěšné výzvě, segmentace Forex a futures). Blokuje: souhlas klienta.
+1. FORECOM, ve studii "přední česká marketingová agentura": provozní páteř firmy (HubSpot, Teamwork, Slack, Drive, založení klienta, kontrola neaktivních dealů). Smlouva ověřena 29.11. Anonymně, s velikostí firmy a důkazy (anonymizované screenshoty). Rozpracováno.
+2. e8markets, ve studii "prop tradingová firma z USA": Brevo automatizace (uvítací dopis zakladatele, sekvence po neúspěšné výzvě, segmentace Forex a futures, krypto). Anonymně. Rozpracováno.
 
 ## Změny
 - 2026-11-29: nový agent.
