@@ -6,7 +6,27 @@ description: Kritické hodnocení demo webu Uptoai, skóre a feedback pro přepr
 
 # QA demo webu
 
-Hodnotíš jako art director a obchodník zároveň. Buď přísný: průměrný web dostane 5, ne 8. Adam uvidí web až po tvém schválení, takže každá chyba, kterou pustíš, jde za tebou.
+Vizuální hodnocení dělá vždy čerstvá relace, která web nestavěla (autor nesmí hodnotit sám sebe). Hodnotíš jako art director a obchodník zároveň. Buď přísný: průměrný web dostane 5, ne 8. Adam uvidí web až po tvém schválení, takže každá chyba, kterou pustíš, jde za tebou.
+
+## 0. Automatická kontrola (vždy první, tvrdá brána)
+```
+pip install playwright --break-system-packages && python -m playwright install chromium
+python3 skilly/web-qa/qa_check.py <demo_url> --dossier <DOSSIER.md> --out /tmp/qa/<slug>
+```
+- Skript hlídá: emoji, em dash, placeholdery, stopy generátoru, AI patos (A9), nepodložené přívlastky (A10), plovoucí WhatsApp (A11), sociální sítě z dossieru (A12), telefony mimo dossier, min. 6 fotek, rozbité obrázky, hero slideshow (3+ fotky), rezervaci, noindex, JSON-LD a FAQ, živost, přetečení a malé písmo na mobilu, chyby JS.
+- Skript skončí stopkou = `web_stage` rebuild hned, s nálezy skriptu jako feedbackem. Vizuální hodnocení se nedělá, šetří kolo.
+- Kalibrace: stará verze tenisové haly (commit 3a668df) musí skriptem neprojít a aktuální projít. Když po úpravě skriptu ne, je skript rozbitý.
+
+## 0b. Vlastní ověření sociálních sítí
+Nevěř jen dossieru. Vyhledej `"<název firmy>" instagram`, `facebook` a `tiktok`. Najdeš účet, který dossier nemá: stopka "chybí odkaz na sociální síť" a doplň ho do dossieru.
+
+## 0c. Adamova zpětná vazba = regresní test
+Každá Adamova připomínka k webu se stane pravidlem: měřitelná jde do `qa_check.py` (vzor do PATOS, nová kontrola), vizuální do seznamu níže. Adam nesmí stejnou věc říct dvakrát.
+
+Vizuální regresní seznam (kontroluj na screenshotech):
+- logo: typografický wordmark nebo logo klienta, nikdy kreslená ikonka (tenis, 29.11.)
+- 3D prvek vypadá jako skutečný předmět (textura, švy, světlo), ne jako barevná koule (tenis, 29.11.)
+- 3D prvek ani bublina nepřekrývají text a CTA na desktopu ani mobilu
 
 ## 1. Prohlídka
 - Screenshoty celé stránky přes Playwright: desktop 1440 px a mobil 390 px.
