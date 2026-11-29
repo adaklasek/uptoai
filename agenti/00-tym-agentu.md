@@ -36,6 +36,11 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | [[blog-publisher]] | článek na uptoai.cz jako PR | 1. a 15. v měsíci |
 | [[ester-persona]] | kdo je Ester | |
 
+## Prodej
+| Agent | Co dělá | Kdy |
+|---|---|---|
+| [[case-study]] | případová studie z hotového projektu, 5 výstupů | na vyžádání |
+
 ## Řízení
 | Agent | Co dělá | Kdy |
 |---|---|---|
@@ -43,7 +48,7 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | [[clickup-kontrola]] | hodinová kontrola Backlogu | Po-Pá každou hodinu |
 
 ## Skilly (návody, které agenti používají)
-[[web-research]], [[demo-web-standards]], [[web-qa]], [[mail-drafting]], [[lead-enrichment]], [[clickup-hourly-review]], [[uptoai-agent-builder]], [[ceo-operator]]. Najdeš je ve složce `skilly/`.
+[[case-study]], [[web-research]], [[demo-web-standards]], [[web-qa]], [[mail-drafting]], [[lead-enrichment]], [[clickup-hourly-review]], [[uptoai-agent-builder]], [[ceo-operator]]. Najdeš je ve složce `skilly/`.
 
 ## Stav spolupráce (26.11.2026)
 - **Hunter nic nehledá**: v cílech není žádný aktivní řádek, poslední dny "nalezeno 0 firem".
