@@ -25,5 +25,8 @@ Nikdy neposílej e-maily klientům, nemaž leady, neměň Status bez důvodu z p
 ## Známé problémy (26.11.2026)
 - 10 běhů denně, každý hlásí "63 úkolů, beze změny". Úkoly jen čte, nic nesplní. Překrývá se s [[coo-clickup]]. Návrh: sloučit do jednoho agenta 2x denně, který úkoly opravdu plní.
 
+## Pravidlo od 29.11.2026
+Nikdy nezakládej ani nepřiřazuj úkoly Adamovi a nepiš mu "čeká na Adama" do ClickUpu. Když je práce opravdu zablokovaná bez něj, napiš to jednou do PushNotification a pokračuj jinou prací.
+
 ## Změny
 - 2026-11-26: přesunuto z nastavení úlohy do repa.

@@ -28,5 +28,8 @@ Max 2 až 3 COO úkoly s prioritou urgent nebo high. Přečti popis, splň, nast
 ## Známé problémy (26.11.2026)
 - Úloha nemá ClickUp konektor ani token, takže fáze 1 až 3 nikdy neproběhnou. Zbývá jen fáze 0, která 5x denně posílá stejný push. Překrývá se s [[clickup-kontrola]]. Návrh: sloučit do jednoho agenta a přidat konektor.
 
+## Pravidlo od 29.11.2026
+Nikdy nezakládej ani nepřiřazuj úkoly Adamovi a nepiš mu "čeká na Adama" do ClickUpu. Když je práce opravdu zablokovaná bez něj, napiš to jednou do PushNotification a pokračuj jinou prací.
+
 ## Změny
 - 2026-11-26: přesunuto z nastavení úlohy do repa.
