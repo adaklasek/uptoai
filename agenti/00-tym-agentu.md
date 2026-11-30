@@ -29,6 +29,7 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 ## Marketing
 | Agent | Co dělá | Kdy |
 |---|---|---|
+| [[social-media]] | IG karusel + LinkedIn post jako draft v Bufferu, lead magnety PDF, sledování trendů | Po-Pá 6:47 |
 | [[instagram-outreach]] | 10 IG profilů + DM | Po-Pá 8:30 |
 | [[ester-linkedin]] | 2 příspěvky + 5 outreach | Po, Čt 8:00 |
 | [[ester-blog]] | článek o AI novinkách | St 10:00 |

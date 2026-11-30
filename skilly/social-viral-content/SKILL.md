@@ -1,0 +1,109 @@
+---
+aliases: [social-viral-content]
+name: social-viral-content
+description: Tvorba virálních postů pro Instagram a LinkedIn agentury Uptoai (cílovka CZ/SK freelanceři, téma automatizace a AI v jejich nástrojích), lead magnety PDF, render karuselů a zápis draftů do Bufferu. Použij při běhu Social Media agenta nebo když Adam chce post na sociální sítě.
+---
+
+# Virální obsah pro freelancery (Uptoai)
+
+## Pro koho píšeš
+Freelancer v ČR/SK, 25 až 45 let, dělá všechno sám: zakázky, fakturace, e-maily, sociální sítě, administrativa. Používá Google Workspace nebo Microsoft 365, Canvu, Notion nebo Trello, Fakturoid nebo iDoklad, ChatGPT (spíš jako chat, ne jako nástroj), občas Calendly. Není programátor. Bolí ho: nedostatek času, rutina, nestíhání odpovědí klientům, chaos v zakázkách, nepravidelný příjem.
+
+Co chce slyšet: "tohle si nastavíš za 15 minut a ušetří ti to X hodin týdně". Ne: teorii o AI, buzzwordy, "AI vás nahradí".
+
+## Obsahové pilíře (rotace)
+| Den | Pilíř | Příklad |
+|---|---|---|
+| Po | **Quick win**: jedna automatizace krok za krokem | Faktura z Fakturoidu sama po podpisu smlouvy |
+| Út | **AI v nástroji, který už máš** | 5 věcí, které Notion AI / Gemini v Gmailu umí a nikdo to nepoužívá |
+| St | **Mýtus nebo kontroverze** | "Nepotřebuješ asistentku. Potřebuješ 3 automatizace." |
+| Čt | **Prompt / šablona k uložení** | 7 promptů na odpovědi klientům, kopíruj |
+| Pá | **Před a po / systém** | Můj týden freelancera bez automatizací vs. s nimi (čísla s výpočtem) |
+
+Každý 3. post nese CTA na lead magnet. Ostatní CTA: uložit, sdílet, sledovat.
+
+## Háček (první věta / první slide)
+Rozhoduje o 80 % úspěchu. Max 10 slov na IG slidu, max 2 řádky na LinkedIn (před "zobrazit více"). Napiš 5 variant a vyber nejsilnější. Funkční vzorce:
+- Konkrétní zisk: "Tahle automatizace mi vrací 4 hodiny týdně."
+- Chyba: "Většina freelancerů používá ChatGPT úplně špatně."
+- Seznam s číslem: "7 nudných úkolů, které už nikdy nemusíš dělat ručně."
+- Kontrast: "Fakturuju za 0 minut. Tady je jak."
+- Tajemství nástroje: "Gmail má funkci, o které 90 % lidí neví." (jen když je pravda ověřená)
+- Výzva identity: "Jestli jsi freelancer a pořád přepisuješ e-maily, čti dál."
+
+Zakázáno: clickbait, který obsah nesplní; vymyšlená čísla; "V dnešní době…"; "Pojďme se podívat…".
+
+## Instagram karusel
+- 6 až 9 slidů, 1080×1350.
+- Slide 1: háček (velký text) + malý podtitul s příslibem.
+- Slide 2: problém, ve kterém se čtenář pozná.
+- Slidy 3 až n-2: kroky / body, **jeden nápad na slide**, max 30 slov, konkrétní názvy nástrojů a tlačítek.
+- Předposlední: výsledek (čas, peníze, klid), s výpočtem.
+- Poslední: CTA. Buď "Napiš do komentáře SLOVO a pošlu ti PDF" (lead magnet), nebo "Ulož si to a sleduj @… pro další automatizace".
+- Popisek: 1. řádek = jiná formulace háčku, pak 3 až 6 krátkých odstavců hodnoty, CTA, 3 až 5 hashtagů (#automatizace #freelancer #ai #produktivita #podnikani a tematický).
+
+## LinkedIn post
+- 900 až 1 500 znaků, krátké odstavce (1 až 2 věty), hodně bílého místa.
+- Háček na 1 až 2 řádky, pak osobní kontext ("Dlouho jsem…" jen když je to pravda o Adamovi, jinak obecně "Většina freelancerů…").
+- Jádro: číslovaný postup nebo 3 až 5 bodů.
+- Závěr: otázka do komentářů (podporuje dosah) + CTA na PDF nebo sledování.
+- Max 3 hashtagy na konci. Odkaz nikdy v textu postu (sníží dosah), dej ho do `firstComment`.
+
+## Lead magnety (PDF zdarma)
+- Jeden PDF = jeden konkrétní výsledek. Např. "10 automatizací pro freelancery do 15 minut", "50 promptů pro freelancery", "Šablona: týden freelancera v Notionu + AI".
+- 6 až 15 stran A4, design Uptoai (barvy níže), na každé straně konkrétní návod, žádná vata. Poslední strana: kdo je Adam, uptoai.cz, pozvánka sledovat.
+- Vyrob z HTML přes Playwright `page.pdf()` do `social/pdf/<slug>.pdf`.
+- Landing `zdarma/<slug>/index.html`: titulek, 3 odrážky co v PDF je, formulář e-mail + jméno na Formspree `https://formspree.io/f/xrpeldzv` (skryté pole `magnet=<slug>`), po odeslání přesměrování na PDF. `<meta name="robots" content="noindex">` není potřeba, stránka má být veřejná.
+- Do `social/lead-magnety.md` zapiš: slug, název, klíčové slovo pro komentáře (jedno slovo velkými písmeny, např. FAKTURA), URL landingu, datum.
+- Doručení přes komentář: když je nastavený ManyChat, odpoví DM automaticky. Bez něj CTA "odkaz v bio" (bio odkazuje na uptoai.cz/zdarma/).
+
+## Vizuál (brand Uptoai)
+- Pozadí `#F7F5F0` (světlé) nebo `#0D0F1F` (tmavé, pro kontroverze a háčky), text `#0E1116` / `#E9ECEF`, akcent `#2DBF4A`, sekundární `#0BCB91`, varování `#F2B544`.
+- Fonty: Fraunces (nadpisy), Inter (text), JetBrains Mono (prompty, kód).
+- Na každém slidu malý podpis "Adam | Uptoai" a číslo slidu. Žádné stock fotky lidí, žádné generické AI ilustrace. Když je potřeba vizuál, použij schéma (šipky mezi nástroji), mockup obrazovky z HTML nebo ikonu nástroje jako text.
+
+## Render karuselu
+`python3 skilly/social-viral-content/render_carousel.py slides.json social/ig/<datum>-<slug>/`
+
+`slides.json`:
+```json
+{"theme": "light", "handle": "Adam | Uptoai",
+ "slides": [
+  {"type": "hook", "title": "Fakturuju za 0 minut.", "subtitle": "Tady je přesný postup"},
+  {"type": "text", "title": "Problém", "body": "Každý měsíc 2 hodiny přepisování..."},
+  {"type": "steps", "title": "Krok 1", "body": "V Make klikni na ...", "code": "volitelný prompt"},
+  {"type": "result", "title": "4 h týdně", "body": "5 faktur × 6 min..."},
+  {"type": "cta", "title": "Chceš návod v PDF?", "body": "Napiš do komentáře FAKTURA"}
+ ]}
+```
+Výstup: `1.png` až `n.png` a `carousel.pdf` (pro LinkedIn dokument).
+
+## Buffer
+Přednostně konektor Buffer (`mcp__Buffer__create_post` atd.). Fallback GraphQL:
+```
+curl -s https://api.buffer.com -H "Authorization: Bearer $BUFFER_API_KEY" -H "Content-Type: application/json" -d @payload.json
+```
+- Kanály: `query { account { organizations { id name } } }`, pak `query { channels(input:{organizationId:"…"}) { id name service } }`. ID si ulož do `social/lead-magnety.md` sekce Buffer, ať se nehledají pokaždé.
+- Instagram draft:
+```graphql
+mutation { createPost(input:{
+  channelId:"IG_ID", text:"popisek", schedulingType: automatic, mode: addToQueue, saveToDraft: true,
+  assets:[{image:{url:"https://uptoai.cz/social/ig/…/1.png"}}, {image:{url:"…/2.png"}}],
+  metadata:{instagram:{type: post, shouldShareToFeed: true, firstComment:"…"}}
+}) { ... on PostActionSuccess { post { id } } ... on MutationError { message } } }
+```
+- LinkedIn draft: stejné, `channelId` LinkedIn, `assets` jen obrázek 1 (nebo bez assets), `metadata:{linkedin:{firstComment:"odkaz na PDF"}}`. `linkAttachment` a `assets` nejdou současně.
+- Vždy `saveToDraft: true`. Nikdy `shareNow`.
+- Když API vrátí chybu u enumu nebo karuselu, zkus jednu variantu (např. jen 1 obrázek) a chybu zapiš do Běhy.
+
+## Kontrola před odevzdáním
+- [ ] Háček do 10 slov, konkrétní, splněný obsahem
+- [ ] Jeden nápad na slide, čitelné na mobilu (min. 44 px text)
+- [ ] Každý nástroj a funkce ověřené, aktuální, česky správně pojmenované
+- [ ] Čísla s výpočtem nebo zdrojem, nic vymyšleného
+- [ ] Bez em dash, max 2 emoji, bez anglicismů tam, kde je běžné české slovo
+- [ ] CTA odpovídá cíli postu, klíčové slovo sedí na existující lead magnet
+- [ ] Téma ani háček se neopakuje s posledními 15 posty
+
+## Rubrika virality (1 až 10)
+Sečti: háček (0 až 3), uložitelnost / praktická hodnota (0 až 3), sdílitelnost (identita, "tohle musí vidět kolega") (0 až 2), originalita vůči posledním postům a konkurenci (0 až 2). Pod 7 přepiš.

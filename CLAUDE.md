@@ -293,6 +293,14 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 
 ### Obsah a outreach
 
+**Social Media Agent** (od 30.11.2026)
+- Účel: virální obsah pro CZ/SK freelancery (automatizace, AI v jejich nástrojích), sledující a lead magnety PDF. IG "Adam | Uptoai" + LinkedIn Uptoai.
+- Platforma: Claude úloha `trig_017W2soysbPxV726pUpVYvGH`, pracovní list `agenti/social-media.md`, skill `social-viral-content` (render karuselů `render_carousel.py`)
+- Spouštěč: Po-Pá 6:47, v pondělí navíc průzkum trendů a konkurence
+- Výstup: 1 IG karusel + 1 LinkedIn post denně jako DRAFT v Bufferu, média na uptoai.cz/social/, PDF na uptoai.cz/zdarma/<slug>/, log `social/posty.json`
+- Kontrola: Adam schvaluje drafty v Bufferu. Bez Bufferu ukládá koncept do `social/koncepty/`.
+- Stav: aktivní. Chybí: Buffer konektor nebo BUFFER_API_KEY, APIFY_TOKEN (volitelně), ManyChat (volitelně).
+
 **Instagram Outreach Agent**
 - Účel: najde 10 IG profilů dle oboru dne a připraví DM.
 - Platforma: Claude úloha `trig_01Tk9xZukqbL6rWCeASwBFmB`
