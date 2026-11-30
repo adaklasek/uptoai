@@ -6,4 +6,4 @@ Objednávky: `objednavky/`. Schválené šablony zapisuje Grafik sem.
 |---|---|---|
 | (zatím prázdné) | | |
 
-Složky v Canvě: [značka](https://www.canva.com/folder/FAHcaoJeY-4), [vstupy z ChatGPT](https://www.canva.com/folder/FAHcagtLUzg), [ke schválení](https://www.canva.com/folder/FAHcatGtmH4), [šablony](https://www.canva.com/folder/FAHcagru7ec).
+Složky v Canvě: [Uptoai](https://www.canva.com/folder/FAHcafqYZxI), [logo a značka](https://www.canva.com/folder/FAHcaoJeY-4), [Pdfka](https://www.canva.com/folder/FAHcaT8Lzmg), [posty ke schválení](https://www.canva.com/folder/FAHcaXHfoQc), [ostatní ke schválení](https://www.canva.com/folder/FAHcatGtmH4), [vstupy z ChatGPT](https://www.canva.com/folder/FAHcagtLUzg), [šablony](https://www.canva.com/folder/FAHcagru7ec), [Published](https://www.canva.com/folder/FAHcac_BMm8).

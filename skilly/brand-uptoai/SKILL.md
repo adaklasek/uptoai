@@ -6,11 +6,14 @@ description: Vizuální identita Uptoai (logo, barvy, fonty, styl obrázků, for
 # Značka Uptoai
 
 ## Podklady v Canvě
-Složka značky: https://www.canva.com/folder/FAHcaoJeY-4
-- `uptoai_logo.svg` a `uptoai_logo_bez_pozadí.png`: logo (šestiúhelník s přechodem zelená → tyrkys → fialová)
-- `uptoai_social_sites_backround.png`: pozadí pro profily a hlavičky
-- `Ouple - 1`: ukázkový vizuál
-Podsložky Grafika: `Grafik 1 - vstupy z ChatGPT` (FAHcagtLUzg), `Grafik 2 - ke schválení` (FAHcatGtmH4), `Grafik 3 - šablony` (FAHcagru7ec).
+Hlavní složka Uptoai: https://www.canva.com/folder/FAHcafqYZxI (má ji připojenou i ChatGPT)
+- `loga a další grafika` (FAHcaoJeY-4): logo SVG a PNG bez pozadí, pozadí pro sociální sítě, ukázkový vizuál
+- `Pdfka` (FAHcaT8Lzmg): PDF a tiskoviny ke schválení
+- `Posty ke schválení` (FAHcaXHfoQc): posty, karusely, stories, reels
+- `Grafik 2 - ke schválení` (FAHcatGtmH4): web, reklamy, prezentace, ostatní
+- `Grafik 1 - vstupy z ChatGPT` (FAHcagtLUzg): surové vygenerované podklady
+- `Grafik 3 - šablony` (FAHcagru7ec): schválené šablony k opakovanému použití
+- `Published` (FAHcac_BMm8): zveřejněné
 V repu: `logo.svg`, `favicon.png`, `favicon-180.png`.
 
 ## Logo
@@ -19,6 +22,8 @@ V repu: `logo.svg`, `favicon.png`, `favicon-180.png`.
 - Logo nikdy nedeformovat, nepřebarvovat, nedávat mu stín ani 3D efekt. Generátor obrázků logo nekreslí: do obrázku se vkládá až v Canvě.
 
 ## Barvy
+Výchozí paleta Uptoai. Není povinná: kampaň, obor nebo nálada může chtít jiné barvy a písma. Pro klienty vždy jejich značka.
+
 | Role | Hex |
 |---|---|
 | Hlavní zelená | #2DBF4A |
@@ -62,7 +67,7 @@ V Canvě jsou všechny tři dostupné. Max 2 písma na jednom vizuálu.
 
 ## Kontrola před odevzdáním
 1. Logo je nové, nedeformované, s volným místem.
-2. Jen barvy a písma z tohoto souboru.
+2. Barvy a písma odpovídají značce (Uptoai nebo klienta) nebo vědomému záměru objednávky.
 3. Žádný text vygenerovaný AI v obrázku, žádný překlep, žádný em dash.
 4. Čitelné na mobilu (nadpis min. 48 px u 1080 šířky).
 5. Odpovídá zakázanému seznamu výše.
