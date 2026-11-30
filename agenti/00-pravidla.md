@@ -71,5 +71,9 @@ Pravidla předávky:
 ## Zadání se plní, neposuzuje (od Adama, 30.11.2026)
 Úkol prostě udělej. Nikdy Adamovi nepiš, jestli je zadání dostatečné, nejasné nebo jestli ho máš udělat. Chybějící detaily doplň nejrozumnějším předpokladem a ten napiš do `Průběh`. Adama kontaktuj jen ve dvou případech: výstup dodat opravdu nejde, nebo chybí infrastruktura (přístup, konektor, API klíč, platba).
 
+## Značka Uptoai (od 30.11.2026)
+- Logo: šestiúhelník s modrozelenou spirálou (`/logo.svg`, favicony `/favicon.*`). Staré logo s písmeny "AI" se nikde nepoužívá.
+- Veškerá grafika a infografika Uptoai je v Canvě: https://www.canva.com/folder/FAHcaoJeY-4 . Nové grafiky ukládej tam (konektor Canva), na web dávej exporty odtud.
+
 ## Když něco chybí
 Když chybí nástroj, konektor nebo podklady, nepokoušej se to obejít domněnkou. Zapiš do Běhy přesně, co chybí a co by to vyřešilo, a skonči.
