@@ -14,7 +14,7 @@ Cíl: posty, karusely, reels a PDF na vysoké estetické úrovni, které předá
 3. **Hodnota se dá použít hned:** konkrétní postup, prompt, číslo, nástroj, šablona. Žádné obecné rady.
 4. **Pevné šablony, žádná improvizace.** Konzistence vypadá draze, náhoda vypadá jako AI.
 5. **Typografie a jednoduchý diagram nesou design.** Většina karuselů nemá žádný obrázek.
-6. **Fotky jen skutečné.** Matt ani Olli nepoužívají AI fotky: jsou to jejich reálné záběry (hory, pracovní stůl, přednášky). U nás: Adamovy fotky a videa (stůl s počítačem, kolo, příroda, schůzky). AI pozadí z ChatGPT jen jako záloha, rozmazané a tlumené, nikdy jako hlavní motiv.
+6. **Fotky jen skutečné.** Matt ani Olli nepoužívají AI fotky: jsou to jejich reálné záběry (hory, pracovní stůl, přednášky). U nás: Adamovy fotky a videa (stůl s počítačem, kolo, příroda, schůzky). AI pozadí smí doplnit reálnou fotku: rozmazané pozadí vygenerované tak, aby navazovalo na Adamovu skutečnou fotku (stejné světlo, barvy, prostředí), takže celek působí autenticky. Vždy rozmazané a tlumené, nikdy samostatný hlavní motiv a nikdy AI člověk.
 7. **Text vždy jako vrstva v Canvě**, nikdy vygenerovaný v obrázku.
 8. **Každý post má jednu akci:** napsat slovo do komentáře (PDF do zpráv), uložit, nebo sledovat.
 
@@ -52,7 +52,8 @@ Barvy: papír #F2F1ED, text #111, zvýrazňovač #DDF7A1, pointa tmavě zelená 
 | Po (5 min) | Adam | komentáře k plánu na Drive, mlčení = schváleno |
 | Út až Čt | Social Media + Grafik | text, kontrola, sazba v Canvě ze šablony, PDF |
 | průběžně (10 min) | Adam | schválení v Canvě (Posty ke schválení) a v Bufferu |
-| 1× měsíčně (20 min) | Adam | nafotit / natočit sadu vlastních záběrů (stůl, práce, venku) do Canvy, složka Grafik 1 - vstupy. Volitelně ChatGPT balík pozadí podle promptů od Grafika |
+| 1× měsíčně (20 min) | Adam | nafotit / natočit 15 až 30 vlastních záběrů (stůl, práce, venku, detaily) do Canvy, složka Grafik 1 - vstupy (úkol v ClickUpu) |
+| průběžně | Grafik | k Adamovým fotkám doplní rozmazaná AI pozadí ve stejném stylu (OpenAI s fotkou jako předlohou, nebo prompt pro ChatGPT), aby byla knihovna větší |
 | 1× za 14 dní (30 min) | Adam | natočit 3 až 4 reels najednou podle scénářů od agenta |
 
 ## Reels
