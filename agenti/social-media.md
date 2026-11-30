@@ -36,7 +36,8 @@ Celé řemeslo (háčky, formáty, struktura karuselu, CTA, lead magnety, kontro
    - Karusel (`carousel.pdf`) a Google Doc s texty postů (IG popisek + LinkedIn) nahraj do složky **Upto AI social koncepty (ke schválení)**, ID `15A9WW6knOW_71tXco99ARXol9a1UWRMn`. Název: `<datum> IG+LI karusel - <téma>` a `<datum> texty postů`.
    - Každý nový lead magnet PDF nahraj do **Upto AI free dokumenty, PDFka**, ID `1MtzuTsj_KEssk71Hty3U6C7d4DPqPAjR`.
    - Na začátku běhu přečti komentáře Adama u předchozích souborů v těchto složkách a zapracuj je (oprav soubor, Buffer draft i repo). Zapracovaný komentář vyřeš odpovědí.
-   - Až bude napojená Canva, vizuály se dělají a sdílí v Canvě (složka Uptoai social) místo PDF na Drive.
+   - Canva je napojená: každý karusel importuj (`import-design-from-url` z `https://uptoai.cz/social/ig/<složka>/carousel.pdf`, typ instagram_post) a přesuň do Canva složky **Uptoai social (ke schválení)**, ID `FAHcaXHfoQc`. Komentáře Adama v Canvě čti (`list-comments`) a zapracuj.
+   - CTA každého karuselu: sleduj + klíčové slovo do komentáře (viz skill).
 10. **Zápis.** Do `social/posty.json` přidej záznam (datum, pilíř, téma, háček IG, háček LI, lead magnet, Buffer ID, skóre). Commit a push. Zápis do Běhy (Output Link = URL prvního slidu).
 11. **Notifikace.** PushNotification jen jednou: "Social: 2 koncepty ke kontrole na Drive a v Bufferu. [téma]". Když něco selže, push s chybou.
 

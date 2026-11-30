@@ -45,7 +45,7 @@ Zakázáno: clickbait, který obsah nesplní; vymyšlená čísla; "V dnešní d
 - Slide 2: problém, ve kterém se čtenář pozná.
 - Slidy 3 až n-2: kroky / body, **jeden nápad na slide**, max 30 slov, konkrétní názvy nástrojů a tlačítek.
 - Předposlední: výsledek (čas, peníze, klid), s výpočtem.
-- Poslední: CTA. Buď "Napiš do komentáře SLOVO a pošlu ti PDF" (lead magnet), nebo "Ulož si to a sleduj @… pro další automatizace".
+- Poslední: CTA vždy s klíčovým slovem (pokyn Adama 30. 11. 2026): "1. Sleduj tenhle účet 2. Napiš do komentáře SLOVO. Odkaz ti pošlu do zpráv." Slovo jedno, velkými písmeny, a musí mít řádek v `social/lead-magnety.md` s URL (PDF zdarma nebo krátká stránka `zdarma/<slug>/` s obsahem ke zkopírování). Stejná výzva v popisku.
 - Popisek: 1. řádek = jiná formulace háčku, pak 3 až 6 krátkých odstavců hodnoty, CTA, 3 až 5 hashtagů (#automatizace #freelancer #ai #produktivita #podnikani a tematický).
 
 ## LinkedIn post
@@ -61,7 +61,7 @@ Zakázáno: clickbait, který obsah nesplní; vymyšlená čísla; "V dnešní d
 - Vyrob z HTML přes Playwright `page.pdf()` do `social/pdf/<slug>.pdf`.
 - Landing `zdarma/<slug>/index.html`: titulek, 3 odrážky co v PDF je, formulář e-mail + jméno na Formspree `https://formspree.io/f/xrpeldzv` (skryté pole `magnet=<slug>`), po odeslání přesměrování na PDF. `<meta name="robots" content="noindex">` není potřeba, stránka má být veřejná.
 - Do `social/lead-magnety.md` zapiš: slug, název, klíčové slovo pro komentáře (jedno slovo velkými písmeny, např. FAKTURA), URL landingu, datum.
-- Doručení přes komentář: když je nastavený ManyChat, odpoví DM automaticky. Bez něj CTA "odkaz v bio" (bio odkazuje na uptoai.cz/zdarma/).
+- Doručení přes komentář: IG automatizace (komentář se slovem → DM s URL z `social/lead-magnety.md`). Dokud neběží, odpovídá Adam ručně.
 
 ## Vizuál (brand Uptoai)
 - Pozadí `#F7F5F0` (světlé) nebo `#0D0F1F` (tmavé, pro kontroverze a háčky), text `#0E1116` / `#E9ECEF`, akcent `#2DBF4A`, sekundární `#0BCB91`, varování `#F2B544`.
