@@ -1,0 +1,18 @@
+Fakturuješ ve Fakturoidu? Tohle si nastav ještě tento týden.
+
+Fakturoid má vlastní MCP server. Česky: ChatGPT nebo Claude se připojí k tvému účtu a udělá práci za tebe.
+
+Co mu můžeš napsat:
+→ vystav fakturu pro klienta s DUZP 30. září
+→ které faktury jsou po splatnosti
+→ vytvoř z dokladu náklad a označ ho jako zaplacený
+
+Je to zdarma ve všech tarifech Fakturoidu, i v bezplatném. Bez API klíče, bez programování.
+
+Jedno pravidlo: každou fakturu od AI si zkontroluj. Na začátek doporučuju v ChatGPT oprávnění „Vždy se ptát“.
+
+Návod krok za krokem pro ChatGPT i Claude + 20 hotových dotazů máš v PDF zdarma. Odkaz v bio.
+
+Ulož si to na konec měsíce 💾
+
+#automatizace #freelancer #ai #fakturoid #podnikani

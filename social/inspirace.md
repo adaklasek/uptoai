@@ -10,6 +10,11 @@ Seznam účtů, které agent sleduje. Adam může kdykoli přidat nebo smazat ř
 ## Konkurence CZ/SK (AI a automatizace pro freelancery a malé firmy)
 | Účet | Síť | Proč sledovat |
 |---|---|---|
+| CzechGPT (czech-gpt.cz) | web, akademie | český AI nástroj a akademie pro marketing a sociální sítě, cílí na stejné publikum |
+| Konzultant LinkedIn & AI (konzultantlinkedin.cz) | LinkedIn | CZ konzultant na LinkedIn + AI, sledovat formáty postů |
+| Fakturoid (blog a sociální sítě) | IG, LinkedIn, blog | nejbližší nástroj cílovky, měsíční souhrny novinek = zdroj témat |
+
+_Pozn. 2026-11-30: IG/LinkedIn handly konkrétních tvůrců zatím neověřeny (bez APIFY_TOKEN). Adame, doplň účty, které sleduješ._
 
 ## Inspirace (formát a viralita, i zahraničí)
 | Účet | Síť | Proč sledovat |
@@ -17,9 +22,18 @@ Seznam účtů, které agent sleduje. Adam může kdykoli přidat nebo smazat ř
 
 ## Zdroje novinek o nástrojích
 - Oficiální blogy a changelogy: OpenAI, Anthropic, Google Workspace, Notion, Canva, Make, Zapier, Fakturoid
+- Fakturoid měsíční souhrny: https://www.fakturoid.cz/blog (MCP server od 04/2026, AI vytěžování dokladů)
+- Google Workspace Updates: https://workspaceupdates.googleblog.com (Gemini v Gmailu pro všechny Workspace uživatele od 10. 11. 2026, čeština zatím jen u části funkcí)
+- Notion releases: https://www.notion.com/releases
 
 ## Vzorce týdne
 (agent zapisuje v pondělí, starší než 4 týdny maže)
+
+### 2026-11-30
+- Česká novinka v nástroji, který cílovka už platí (Fakturoid MCP), je silnější háček než obecná AI novinka ze světa: lokální relevance, málo kdo o ní píše.
+- „Jedna věta místo X kliknutí“: kontrast ruční práce vs. jeden prompt, doložený skutečným příkladem z dokumentace.
+- Karusel návod s přesnými názvy tlačítek + slide „co AI neudělá“ (snižuje strach, zvyšuje uložení).
+- Gemini v Gmailu se rozšířilo na všechny Workspace uživatele (11/2026), ale čeština chybí u většiny funkcí: téma typu mýtus/realita na středu.
 
 ## Co funguje u nás
 (agent zapisuje z metrik Bufferu od 2. týdne)

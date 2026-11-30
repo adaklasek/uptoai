@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="cs"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fakturace z chatu: Fakturoid + ChatGPT / Claude | PDF zdarma | Uptoai</title>
+<meta name="description" content="Návod, jak propojit Fakturoid s ChatGPT nebo Claudem, a 20 hotových dotazů pro faktury, pohledávky a náklady. PDF zdarma.">
+<meta property="og:title" content="Fakturace z chatu: návod + 20 dotazů (PDF zdarma)">
+<meta property="og:image" content="https://uptoai.cz/social/ig/2026-12-01-fakturace-z-chatu/1.png">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QZL82EMB1N"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-QZL82EMB1N');</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;background:#F7F5F0;color:#0E1116;line-height:1.55}
+.w{max-width:1040px;margin:0 auto;padding:48px 20px;display:grid;gap:40px;grid-template-columns:1.1fr .9fr;align-items:start}
+@media(max-width:820px){.w{grid-template-columns:1fr}}
+.k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#2DBF4A;font-weight:600}
+h1{font-family:Fraunces,serif;font-size:clamp(34px,6vw,54px);line-height:1.05;letter-spacing:-.02em;margin:12px 0 16px}
+.sub{font-size:19px;color:#4B505A;margin-bottom:24px}
+ul{list-style:none;display:grid;gap:12px;margin-bottom:24px}
+li{padding-left:30px;position:relative}li:before{content:"✓";position:absolute;left:0;color:#2DBF4A;font-weight:700}
+img{width:100%;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+form{background:#fff;border:1px solid #DEDAD1;border-radius:16px;padding:28px;display:grid;gap:14px}
+label{font-size:14px;font-weight:600}
+input{width:100%;font:inherit;padding:12px 14px;border:1px solid #DEDAD1;border-radius:10px;margin-top:6px}
+button{font:inherit;font-weight:600;font-size:17px;background:#2DBF4A;color:#fff;border:0;border-radius:10px;padding:14px;cursor:pointer}
+.small{font-size:13px;color:#6B7079}
+a{color:#14812D}
+header{max-width:1040px;margin:0 auto;padding:20px 20px 0}header a{font-weight:600;color:#0E1116;text-decoration:none}
+</style></head><body>
+<header><a href="/">Uptoai</a></header>
+<main class="w">
+<div>
+<div class="k">PDF zdarma · 8 stran</div>
+<h1>Fakturace z chatu</h1>
+<p class="sub">Fakturoid se dá propojit s ChatGPT nebo Claudem. Pak fakturu vystavíš jednou větou. Tady je přesný postup.</p>
+<ul>
+<li>Napojení v ChatGPT a v Claudu krok za krokem, s názvy tlačítek</li>
+<li>20 hotových dotazů na faktury, pohledávky, náklady, kontakty a přehledy</li>
+<li>Co AI neumí a jak to mít bezpečně</li>
+</ul>
+<img src="/social/ig/2026-12-01-fakturace-z-chatu/1.png" alt="Fakturu teď vystavíš jednou větou v chatu" width="1080" height="1350" loading="lazy">
+</div>
+<form id="f" action="https://formspree.io/f/xrpeldzv" method="POST">
+<strong style="font-size:20px">Pošli mi PDF</strong>
+<label>Jméno<input name="name" required autocomplete="given-name"></label>
+<label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+<input type="hidden" name="magnet" value="fakturace-z-chatu">
+<input type="hidden" name="_subject" value="Lead magnet: fakturace-z-chatu">
+<button type="submit">Stáhnout PDF zdarma</button>
+<p class="small">Po odeslání se PDF hned otevře. Údaje zpracujeme podle zásad <a href="/ochrana-osobnich-udaju/">ochrany osobních údajů</a>.</p>
+<p class="small" id="msg" role="status"></p>
+</form>
+</main>
+<script>
+const PDF='/social/pdf/fakturace-z-chatu.pdf';
+document.getElementById('f').addEventListener('submit',async e=>{
+  e.preventDefault();const f=e.target,m=document.getElementById('msg');m.textContent='Odesílám…';
+  try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+    if(r.ok){gtag('event','generate_lead',{magnet:'fakturace-z-chatu'});m.innerHTML='Hotovo. Pokud se PDF neotevřelo, <a href="'+PDF+'">klikni sem</a>.';window.location.href=PDF;}
+    else m.textContent='Něco se nepovedlo, zkus to prosím znovu.';
+  }catch(_){m.textContent='Něco se nepovedlo, zkus to prosím znovu.';}
+});
+</script>
+</body></html>

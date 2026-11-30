@@ -1,0 +1,27 @@
+Faktura jednou větou. Bez otevírání Fakturoidu.
+
+Většina freelancerů používá ChatGPT jako chat. Napíše dotaz, zkopíruje odpověď, vloží ji jinam.
+
+Jenže AI se dá napojit přímo na nástroje, které už používáš. Fakturoid má od dubna vlastní MCP server.
+
+Jak to vypadá v praxi:
+
+1. V ChatGPT připojíš aplikaci Fakturoid. V Claudu přidáš konektor s adresou serveru.
+2. Povolíš přístup ke svému účtu.
+3. Napíšeš: „Vystav fakturu pro firmu Novák s DUZP 30. září.“
+
+Stejně tak: „Které faktury jsou po splatnosti?“ nebo „Vytvoř z dokladu náklad a označ ho jako zaplacený.“
+
+Zdarma, ve všech tarifech Fakturoidu. Bez API klíče.
+
+Co AI neudělá: nesmaže doklady, nezmění nastavení účtu, nespravuje uživatele. Přístup zrušíš v nastavení Fakturoidu.
+
+Moje pravidlo: AI navrhne, člověk zkontroluje. U faktur dvojnásob.
+
+Odhad úspory: 10 faktur měsíčně × 3 minuty klikání = 30 minut. Není to revoluce. Je to první krok k tomu, aby nástroje pracovaly za tebe.
+
+Napojil(a) jsi už AI na některý ze svých nástrojů? Napiš do komentářů, na který.
+
+Návod krok za krokem + 20 hotových dotazů v PDF najdeš v prvním komentáři.
+
+#automatizace #freelancing #ai

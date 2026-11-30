@@ -1,0 +1,12 @@
+{"theme": "light", "handle": "Adam | Uptoai",
+ "slides": [
+  {"type": "hook", "title": "Fakturu teď vystavíš jednou větou v chatu.", "subtitle": "Fakturoid + ChatGPT nebo Claude. Zdarma, bez programování."},
+  {"type": "text", "kicker": "Znáš to?", "title": "Konec měsíce.", "body": "Otevřít Fakturoid, najít klienta, vyplnit položky, pohlídat DUZP a splatnost.\n\nA pak ještě zjistit, **kdo ti nezaplatil**."},
+  {"type": "text", "kicker": "Co se změnilo", "title": "Fakturoid má vlastní MCP server", "body": "Je to „kabel“, kterým do svého účtu připojíš **ChatGPT** nebo **Claude**.\n\nZdarma, ve všech tarifech Fakturoidu, i v tom bezplatném. API klíč nepotřebuješ."},
+  {"type": "steps", "kicker": "Krok 1 · ChatGPT", "title": "Připoj aplikaci", "body": "V katalogu aplikací ChatGPT najdi **Fakturoid**.\n\n**Připojit** → **Přihlásit se přes Fakturoid** → **Ano, poskytnout přístup**. Hotovo."},
+  {"type": "steps", "kicker": "Krok 1 · Claude", "title": "Přidej konektor", "body": "**Customize** → **Connectors** → **+** → **Add custom connector**. Do pole pro URL vlož:", "code": "https://app.fakturoid.cz/mcp/v1/"},
+  {"type": "steps", "kicker": "Krok 2", "title": "Napiš, co potřebuješ", "body": "Třeba tohle:", "code": "Vystav fakturu pro firmu Novák\ns DUZP 30. září.\n\nKteré faktury jsou po splatnosti?\n\nVytvoř z dokladu náklad\na označ ho jako zaplacený."},
+  {"type": "text", "kicker": "Bezpečnost", "title": "Co AI neudělá", "body": "Nesmaže doklady, nezmění nastavení účtu, nespravuje uživatele.\n\nPřístup kdykoli zrušíš v nastavení Fakturoidu. Vystavenou fakturu si **vždycky zkontroluj**."},
+  {"type": "result", "title": "30 min", "body": "měsíčně zpátky. Odhad: **10 faktur × 3 min** ručního klikání. Z chatu je to jedna věta a kontrola."},
+  {"type": "cta", "title": "Chceš 20 hotových dotazů?", "body": "Návod + 20 dotazů pro Fakturoid v PDF zdarma.\nOdkaz v bio → uptoai.cz/zdarma"}
+ ]}

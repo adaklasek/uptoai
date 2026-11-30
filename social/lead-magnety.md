@@ -7,6 +7,7 @@ agent: "[[social-media]]"
 
 | Slug | Název | Klíčové slovo | Landing | Vytvořeno |
 |---|---|---|---|---|
+| fakturace-z-chatu | Fakturace z chatu: Fakturoid + ChatGPT / Claude, návod a 20 dotazů (8 stran) | FAKTURA | https://uptoai.cz/zdarma/fakturace-z-chatu/ | 2026-11-30 |
 
 ## Buffer
 - organizationId: 6b0d7144fbfef10b7a1d7d78 (My organization, Free plán: 3 kanály, max 10 naplánovaných postů, drafty se nepočítají)

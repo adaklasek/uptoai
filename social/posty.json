@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "datum": "2026-12-01",
+    "vytvoreno": "2026-11-30",
+    "pilir": "AI v nástroji, který už máš",
+    "tema": "Fakturoid MCP: fakturace z ChatGPT / Claude",
+    "hacek_ig": "Fakturu teď vystavíš jednou větou v chatu.",
+    "hacek_li": "Faktura jednou větou. Bez otevírání Fakturoidu.",
+    "lead_magnet": "fakturace-z-chatu",
+    "slidy": "https://uptoai.cz/social/ig/2026-12-01-fakturace-z-chatu/",
+    "buffer_ig": null,
+    "buffer_li": null,
+    "skore": 9,
+    "metriky": {}
+  }
+]

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8">
+<title>Fakturace z chatu: Fakturoid + ChatGPT / Claude</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap');
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;color:#0E1116;background:#F7F5F0;font-size:11.5pt;line-height:1.55}
+.p{width:210mm;height:297mm;padding:22mm 20mm 24mm;position:relative;page-break-after:always;overflow:hidden;background:#F7F5F0}
+.p.dark{background:#0D0F1F;color:#E9ECEF}
+.bar{position:absolute;top:0;left:0;right:0;height:5mm;background:linear-gradient(90deg,#2DBF4A,#0BCB91)}
+h1{font-family:Fraunces,serif;font-size:40pt;line-height:1.05;letter-spacing:-.02em;margin:30mm 0 8mm}
+h2{font-family:Fraunces,serif;font-size:24pt;line-height:1.1;margin-bottom:6mm}
+h3{font-size:12.5pt;margin:6mm 0 2mm;color:#2DBF4A}
+p{margin-bottom:3.5mm}
+.k{font-family:'JetBrains Mono',monospace;font-size:9pt;letter-spacing:.1em;text-transform:uppercase;color:#2DBF4A;margin-bottom:3mm}
+.sub{font-size:15pt;color:#9299AA;max-width:150mm}
+ol,ul{margin:0 0 4mm 6mm}li{margin-bottom:2mm}
+b{font-weight:600}
+.btn{display:inline-block;background:#E4F6E8;color:#14812D;border-radius:3px;padding:0 1.5mm;font-weight:600}
+.code{font-family:'JetBrains Mono',monospace;font-size:10pt;background:#fff;border:1px solid #DEDAD1;border-left:4px solid #2DBF4A;border-radius:6px;padding:3mm 4mm;margin:2mm 0 4mm;white-space:pre-wrap}
+.q{font-family:'JetBrains Mono',monospace;font-size:9.6pt;background:#fff;border:1px solid #DEDAD1;border-radius:6px;padding:2.4mm 4mm;margin-bottom:2.2mm}
+.q span{color:#2DBF4A;margin-right:2mm}
+.box{background:#fff;border:1px solid #DEDAD1;border-radius:8px;padding:5mm 6mm;margin:4mm 0}
+.warn{border-left:4px solid #F2B544}
+.foot{position:absolute;left:20mm;right:20mm;bottom:10mm;display:flex;justify-content:space-between;font-size:8.5pt;color:#6B7079}
+.dark .foot{color:#9299AA}
+.cta{background:#2DBF4A;color:#fff;border-radius:10px;padding:7mm 8mm;font-size:14pt;font-weight:600;margin-top:8mm}
+</style></head><body>
+
+<section class="p dark"><div class="bar"></div>
+<div class="k" style="margin-top:20mm">PDF zdarma · Uptoai</div>
+<h1>Fakturace z chatu</h1>
+<p class="sub">Jak propojit Fakturoid s ChatGPT nebo Claudem a 20 hotových dotazů, které můžeš rovnou zkopírovat.</p>
+<div class="box" style="background:#131628;border-color:#1E2340;color:#E9ECEF;margin-top:22mm">
+<b>Co v návodu najdeš</b>
+<ul style="margin-top:3mm"><li>Co je MCP server Fakturoidu a co stojí</li><li>Napojení v ChatGPT a v Claudu krok za krokem</li><li>20 dotazů na faktury, pohledávky, náklady, kontakty a přehledy</li><li>Co AI neumí a jak to mít bezpečně</li></ul></div>
+<div class="foot"><span>Adam | Uptoai</span><span>uptoai.cz</span></div></section>
+
+<section class="p"><div class="bar"></div>
+<div class="k">1 · Co to je</div>
+<h2>Fakturoid si teď povídá s AI</h2>
+<p>Fakturoid má od dubna 2026 vlastní <b>MCP server</b>. MCP (Model Context Protocol) je otevřený standard, přes který se AI nástroje připojují k jiným aplikacím. Fakturoid ho sám přirovnává k univerzálnímu kabelu.</p>
+<p>V praxi: místo klikání v aplikaci napíšeš do ChatGPT nebo Clauda, co potřebuješ, a AI to ve tvém Fakturoidu udělá. Vystaví fakturu, najde, kdo ti dluží, nahraje doklad jako náklad.</p>
+<h3>Co potřebuješ</h3>
+<ul>
+<li><b>Fakturoid v jakémkoli tarifu</b>, i v bezplatném. Propojení je zdarma a volání přes MCP jsou zatím bez omezení (do budoucna se mají počítat do limitu API požadavků tarifu).</li>
+<li><b>ChatGPT</b>: připojení jde ve všech plánech. Nahrávání souborů (dokladů) do Krabice jen v plánech Business, Enterprise a Edu.</li>
+<li><b>Claude</b>: nahrávání souborů do Krabice jen v placených plánech.</li>
+<li>Žádný API klíč, žádné programování.</li>
+</ul>
+<h3>S čím AI pracuje</h3>
+<p>Faktury, náklady, kontakty, bankovní účty a Krabice na náklady. U faktur i nákladů umí zadat DUZP.</p>
+<div class="foot"><span>Adam | Uptoai</span><span>2</span></div></section>
+
+<section class="p"><div class="bar"></div>
+<div class="k">2 · Napojení v ChatGPT</div>
+<h2>ChatGPT za 2 minuty</h2>
+<ol>
+<li>V katalogu aplikací ChatGPT najdi <b>Fakturoid</b>.</li>
+<li>Vpravo nahoře klikni na <span class="btn">Připojit</span>.</li>
+<li>V potvrzovacím okně vyber <span class="btn">Přihlásit se přes Fakturoid</span>.</li>
+<li>Přihlas se do Fakturoidu (pokud nejsi) a klikni na <span class="btn">Ano, poskytnout přístup</span>.</li>
+</ol>
+<h3>Oprávnění (doporučuji nastavit hned)</h3>
+<p><b>Nastavení → Pluginy → Oprávnění</b>. Vybíráš mezi:</p>
+<ul>
+<li><b>Vždy se ptát</b>: AI se před každou akcí zeptá. Nejbezpečnější na začátek.</li>
+<li><b>Dovolit použití nástrojů na čtení</b>: čtení dat bez ptaní, zápis s potvrzením.</li>
+<li><b>Dovolit nízkorizikové nástroje</b>.</li>
+</ul>
+<p>Pozor: nastavení platí pro všechny připojené aplikace najednou.</p>
+<h3>Odpojení</h3>
+<p><b>Nastavení → Aplikace → Fakturoid → tři tečky → Odstranit.</b></p>
+<div class="foot"><span>Adam | Uptoai</span><span>3</span></div></section>
+
+<section class="p"><div class="bar"></div>
+<div class="k">3 · Napojení v Claudu</div>
+<h2>Claude za 2 minuty</h2>
+<ol>
+<li>V levém panelu klikni na <span class="btn">Customize</span>.</li>
+<li>Vyber <span class="btn">Connectors</span>, pak <span class="btn">+</span> → <span class="btn">Add custom connector</span>.</li>
+<li>Do pole <i>Name</i> napiš Fakturoid, do pole <i>Remote MCP server URL</i> vlož:</li>
+</ol>
+<div class="code">https://app.fakturoid.cz/mcp/v1/</div>
+<ol start="4">
+<li>Potvrď <span class="btn">Add</span>, přihlas se do Fakturoidu a klikni na <span class="btn">Ano, poskytnout přístup</span>.</li>
+</ol>
+<h3>Nahrávání dokladů (placený Claude)</h3>
+<p><b>Settings → Capabilities → Create and Edit files</b> a do <i>Allowed websites</i> přidej <b>app.fakturoid.cz</b>. Na samotné připojení to vliv nemá.</p>
+<h3>Odpojení</h3>
+<p><b>Customize → Connectors → Fakturoid → Disconnect.</b></p>
+<div class="box"><b>Další nástroje:</b> Fakturoid popisuje i napojení v OpenAI Codex a Cursoru. Gemini (chat) připojit nejde.</div>
+<div class="foot"><span>Adam | Uptoai</span><span>4</span></div></section>
+
+<section class="p"><div class="bar"></div>
+<div class="k">4 · Dotazy ke zkopírování (1/2)</div>
+<h2>20 dotazů pro každý den</h2>
+<p>Jména klientů a částky si přepiš na svoje. Než AI fakturu vystaví, nech si ji nejdřív ukázat jako návrh.</p>
+<h3>Faktury</h3>
+<div class="q"><span>01</span>Vystav fakturu pro firmu Novák s DUZP 30. září.</div>
+<div class="q"><span>02</span>Připrav návrh faktury pro [klient] za [služba], [částka] Kč, splatnost 14 dní. Ukaž mi ho, ať ho zkontroluju.</div>
+<div class="q"><span>03</span>Vystav [klient] stejnou fakturu jako minulý měsíc, jen s dnešním datem.</div>
+<div class="q"><span>04</span>Označ fakturu číslo [číslo] jako zaplacenou.</div>
+<div class="q"><span>05</span>Kolik faktur jsem vystavil(a) tento měsíc a v jaké celkové hodnotě?</div>
+<h3>Pohledávky</h3>
+<div class="q"><span>06</span>Které faktury jsou po splatnosti? Seřaď je podle částky.</div>
+<div class="q"><span>07</span>Kdo mi dluží víc než [částka] Kč?</div>
+<div class="q"><span>08</span>Které faktury mají splatnost tento týden?</div>
+<div class="q"><span>09</span>Napiš mi slušnou upomínku pro [klient] k faktuře po splatnosti. Neposílej ji, jen text.</div>
+<h3>Náklady</h3>
+<div class="q"><span>10</span>Vytvoř z dokladu náklad a označ ho jako zaplacený s datem vystavení.</div>
+<div class="foot"><span>Adam | Uptoai</span><span>5</span></div></section>
+
+<section class="p"><div class="bar"></div>
+<div class="k">4 · Dotazy ke zkopírování (2/2)</div>
+<div class="q" style="margin-top:4mm"><span>11</span>Nahraj tenhle doklad do Krabice na náklady.</div>
+<div class="q"><span>12</span>Přidej tenhle soubor k nákladu od [dodavatel] z [měsíc].</div>
+<div class="q"><span>13</span>Které náklady za tento měsíc ještě nejsou zaplacené?</div>
+<h3>Kontakty</h3>
+<div class="q"><span>14</span>Najdi kontakt [firma] a ukaž mi IČO a e-mail.</div>
+<div class="q"><span>15</span>Přidej nového odběratele: [firma], IČO [číslo], e-mail [e-mail].</div>
+<div class="q"><span>16</span>Uprav u [firma] e-mail pro zasílání faktur na [e-mail].</div>
+<h3>Přehledy</h3>
+<div class="q"><span>17</span>Vypiš top 5 klientů podle obratu za letošní rok.</div>
+<div class="q"><span>18</span>Ukaž mi příjmy a výdaje za minulé čtvrtletí.</div>
+<div class="q"><span>19</span>Ukaž mi, kolik faktur jsme vystavili v roce 2025 a v jaké celkové hodnotě.</div>
+<div class="q"><span>20</span>Porovnej tento měsíc s minulým: kolik jsem vyfakturoval(a) a kolik je zaplaceno.</div>
+<div class="box"><b>Tip:</b> dotazy 01, 10 a 19 jsou přímo z návodů Fakturoidu. Ostatní jsou příklady postavené na tom, co MCP podle Fakturoidu umí (faktury, náklady, kontakty, bankovní účty, Krabice). Když AI něco neumí, řekne ti to.</div>
+<div class="foot"><span>Adam | Uptoai</span><span>6</span></div></section>
+
+<section class="p"><div class="bar"></div>
+<div class="k">5 · Bezpečnost a limity</div>
+<h2>Co AI neudělá a na co si dát pozor</h2>
+<h3>AI přes MCP neumí</h3>
+<ul><li>mazat doklady,</li><li>měnit nastavení účtu,</li><li>spravovat uživatele,</li><li>přepínat tarif,</li><li>přikládat přílohy k fakturám (jen do Krabice nebo k nákladům).</li></ul>
+<h3>Moje pravidla</h3>
+<ul>
+<li><b>Kontroluj každou vystavenou fakturu.</b> AI se může splést v klientovi, částce nebo datu.</li>
+<li><b>U hromadných akcí</b> (víc faktur, úpravy kontaktů) nech AI nejdřív navrhnout, co udělá, a teprve pak potvrď.</li>
+<li><b>Začni s oprávněním „Vždy se ptát“</b> a povol víc, až tomu budeš věřit.</li>
+<li>Historie událostí ve Fakturoidu zachycuje i akce AI, ale u faktury se nezobrazí, že ji vytvořil MCP.</li>
+</ul>
+<div class="box warn"><b>Zrušení přístupu:</b> AI dostává omezený přístupový token. Zrušíš ho ve Fakturoidu: <b>Nastavení → Uživatelský účet → Aplikace s přístupem k vašemu účtu → Zrušit přístup</b>.</div>
+<p style="font-size:9.5pt;color:#6B7079;margin-top:6mm">Zdroj: návody a blog Fakturoidu (fakturoid.cz, stav k 30. 11. 2026). Názvy tlačítek se můžou časem změnit.</p>
+<div class="foot"><span>Adam | Uptoai</span><span>7</span></div></section>
+
+<section class="p dark"><div class="bar"></div>
+<div class="k" style="margin-top:20mm">Kdo za tím je</div>
+<h2 style="font-size:30pt">Ahoj, jsem Adam.</h2>
+<p>V Uptoai stavím AI automatizace a agenty pro české firmy. Na Instagramu a LinkedInu ukazuju freelancerům, jak si napojit AI na nástroje, které už používají, a mít víc času na práci, která je baví.</p>
+<p>Každý týden přidávám nové návody: faktury, e-maily, klienti, sociální sítě.</p>
+<div class="cta">Sleduj Adam | Uptoai na Instagramu a Uptoai na LinkedInu.<br>Další návody zdarma: uptoai.cz/zdarma</div>
+<div class="foot"><span>Adam | Uptoai</span><span>uptoai.cz</span></div></section>
+</body></html>
