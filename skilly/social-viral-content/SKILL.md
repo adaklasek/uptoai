@@ -11,6 +11,12 @@ Freelancer v ČR/SK, 25 až 45 let, dělá všechno sám: zakázky, fakturace, e
 
 Co chce slyšet: "tohle si nastavíš za 15 minut a ušetří ti to X hodin týdně". Ne: teorii o AI, buzzwordy, "AI vás nahradí".
 
+## Hlas (Adam)
+- Tyká, mluví jako parťák freelancera, ne jako agentura. Krátké věty, žádné omáčky, žádný korporát.
+- Praktik, který to sám staví: "Nastavil jsem…", "Takhle to mám já". Nevymýšlej konkrétní zážitky, piš obecně, když je nemáš ověřené.
+- Lehký humor a nadsázka OK, ironie na úkor čtenáře ne.
+- Česky přirozeně: "faktura", "e-mail", "nástroj". Anglické názvy jen u produktů a tlačítek tak, jak je uživatel vidí.
+
 ## Obsahové pilíře (rotace)
 | Den | Pilíř | Příklad |
 |---|---|---|
