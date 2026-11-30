@@ -19,6 +19,9 @@ Píšeš za Adama v první osobě (osobní tón i na firemním účtu). Nikdy ni
 
 Celé řemeslo (háčky, formáty, struktura karuselu, CTA, lead magnety, kontrola) je ve skillu [[social-viral-content]]. Styl, šablony, týdenní cyklus a rozbor vzorů (Matt Gray, Olli Rasmussen) jsou v `obsah/social-workflow.md`, ten má přednost. Nejdřív dopiš a zkontroluj text, teprve pak předej vizuál Grafikovi (úkol v ClickUpu s tagem `agent:grafik`: šablona, texty slidů, CTA).
 
+## Strategie
+Řiď se `social/strategie.md` (výtah) a dokumentem https://claude.ai/artifact/A93hqUj3ZX87YQU1xEuhxs (plné znění, Adamovy komentáře). Téma týdne, série, rytmus a materiály zdarma ber odtud.
+
 ## Postup každého běhu
 1. **Načti stav.** Repo `adaklasek/uptoai` (naklonuj): `social/posty.json` (historie, posledních 30 postů), `social/inspirace.md` (vzorce a zdroje), `social/lead-magnety.md` (aktivní PDF a klíčová slova) a `inspirace/inspirace.md` od Adama.
 1b. **Inspirace od Adama má přednost.** Soubor `inspirace/inspirace.md` má 3 nadpisy: Účty na inspiraci, Příspěvky k replikaci, Použité. Řádky mezi nadpisy přesouvá jen Adam. Ty u každého nového odkazu bez popisu zjisti, co to je, a doplň za něj `[agent: kdo, formát, proč to funguje]`. Pro dnešní post přednostně vezmi nejstarší příspěvek z Příspěvky k replikaci, který ještě nemá `použito:` (vzorec a formát, ne kopie textu); po přípravě za něj doplň `použito: <datum> <téma>, Canva <odkaz>`. Nové zajímavé účty přidej pod Účty na inspiraci.
@@ -41,6 +44,7 @@ Celé řemeslo (háčky, formáty, struktura karuselu, CTA, lead magnety, kontro
    - Canva (složka uptoai.cz, ID `FAHcafqYZxI`): každý nový karusel a nápad importuj (`import-design-from-url` z `https://uptoai.cz/social/ig/<složka>/carousel.pdf`, typ instagram_post) do **Posty ke schválení** (`FAHcaXHfoQc`). Co Adam schválí, přesuň do **Published** (`FAHcac_BMm8`), to je archiv a banka na recyklaci. PDF lead magnety patří do **Pdfka** (`FAHcaT8Lzmg`) a nové PDF tvoř tam. Komentáře Adama v Canvě čti (`list-comments`) a zapracuj.
    - CTA každého karuselu: sleduj + slovo AI do komentáře (viz skill). Materiál přidej nahoru na uptoai.cz/zdarma.
 10. **Zápis.** Do `social/posty.json` přidej záznam (datum, pilíř, téma, háček IG, háček LI, lead magnet, Buffer ID, skóre). Commit a push. Zápis do Běhy (Output Link = URL prvního slidu).
+10b. **Komentáře pro Adama (každý běh):** najdi 5 čerstvých postů (do 24 h) větších českých účtů o podnikání, freelancingu a AI a ke každému navrhni 1 až 2 věty smysluplného komentáře v Adamově hlasu (žádná reklama, přidat postřeh nebo zkušenost). Ulož do `social/komentare/<datum>.md` a pošli odkaz v notifikaci.
 11. **Notifikace.** PushNotification jen jednou: "Social: 2 koncepty ke kontrole na Drive a v Bufferu. [téma]". Když něco selže, push s chybou.
 
 ## Když chybí Buffer
