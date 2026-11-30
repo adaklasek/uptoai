@@ -1,6 +1,6 @@
 # Šablony a grafika Uptoai
 
-Objednávky: `objednavky/`. Schválené šablony zapisuje Grafik sem.
+Objednávky: `objednavky/`. Co dostal OpenAI a co vrátil: [galerie promptů](https://n8n.uptoai.cz/webhook/uptoai-grafik-galerie). Schválené šablony zapisuje Grafik sem.
 
 | Typ | Odkaz v Canvě | K čemu |
 |---|---|---|
