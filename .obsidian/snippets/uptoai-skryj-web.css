@@ -1,0 +1,26 @@
+/* Uptoai: schová soubory webu uptoai.cz z levého panelu. Web zůstává v repu, jen ho tu nevidíš. */
+.nav-folder:has(> .nav-folder-title[data-path="blog"]) { display: none; }
+.nav-folder:has(> .nav-folder-title[data-path="demos"]) { display: none; }
+.nav-folder:has(> .nav-folder-title[data-path="en"]) { display: none; }
+.nav-folder:has(> .nav-folder-title[data-path="ochrana-osobnich-udaju"]) { display: none; }
+.nav-folder:has(> .nav-folder-title[data-path="portfolio"]) { display: none; }
+.nav-folder:has(> .nav-folder-title[data-path="reference"]) { display: none; }
+.nav-folder:has(> .nav-folder-title[data-path="reseni"]) { display: none; }
+.nav-folder:has(> .nav-folder-title[data-path="infra"]) { display: none; }
+.nav-folder:has(> .nav-folder-title[data-path=".claude"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="404.html"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="index.html"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="favicon-180.png"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="favicon.ico"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="favicon.png"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="favicon.svg"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="logo.svg"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="og-image.png"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="home.css"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="home.js"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="script.js"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="style.css"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="robots.txt"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="sitemap.xml"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="llms.txt"]) { display: none; }
+.nav-file:has(> .nav-file-title[data-path="CNAME"]) { display: none; }

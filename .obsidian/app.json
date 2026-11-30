@@ -1,12 +1,16 @@
 {
   "userIgnoreFilters": [
-    "demos/",
+    "agenti/archiv/",
     "blog/",
-    "portfolio/",
-    "reseni/",
+    "demos/",
+    "docs/archiv/",
     "en/",
+    "infra/",
     "ochrana-osobnich-udaju/",
-    "infra/"
+    "portfolio/",
+    "reference/",
+    "reseni/",
+    "social/pdf/"
   ],
   "alwaysUpdateLinks": true
 }

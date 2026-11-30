@@ -196,7 +196,7 @@ Pokud chybí info pro rozhodnutí, rovnou se zeptám.
 
 ### Správa kontextu (kompaktace)
 - Sleduji `<total_tokens>` v každé odpovědi systému
-- Když klesne pod 6 750 000 (= 55 % ze 15 000 000 použito) → PŘED kompaktací vytvořím session summary do souboru `docs/session-summary-YYYY-MM-DD.md`
+- Když klesne pod 6 750 000 (= 55 % ze 15 000 000 použito) → PŘED kompaktací vytvořím session summary do souboru `docs/archiv/session-summary-YYYY-MM-DD.md`
 - Summary obsahuje: aktivní úkoly, stav agentů, klíčová technická rozhodnutí, co je rozděláno, co Adam potřebuje udělat
 - Pak řeknu Adamovi: "Kontext na 55 %, kompaktuj prosím /compact"
 

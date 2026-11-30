@@ -23,7 +23,7 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | [[web-researcher]] | dossier o firmě, tier, build prompt (pilot) | každou hodinu |
 | [[web-builder]] | demo web jako vlastní kód, standard nebo premium (pilot) | každou hodinu |
 | [[web-qa]] | kritické hodnocení, feedback, schválení (pilot) | každou hodinu |
-| [[brand-design]] | vypnuto, sloučeno do Web Researchera | |
+| [[brand-design]] | vypnuto, v archivu, sloučeno do Web Researchera | |
 | [[mail-agent]] | koncept e-mailu v Zoho | Po-Pá 9 až 17 (n8n) |
 
 ## Marketing
@@ -49,7 +49,7 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | [[clickup-kontrola]] | hodinová kontrola Backlogu | Po-Pá každou hodinu |
 
 ## Skilly (návody, které agenti používají)
-[[case-study]], [[web-research]], [[demo-web-standards]], [[web-qa]], [[mail-drafting]], [[lead-enrichment]], [[clickup-hourly-review]], [[uptoai-agent-builder]], [[ceo-operator]]. Najdeš je ve složce `skilly/`.
+Přehled s popisem: [[00-skilly]]. Najdeš je ve složce `skilly/`.
 
 ## Stav spolupráce (26.11.2026)
 - **Hunter nic nehledá**: v cílech není žádný aktivní řádek, poslední dny "nalezeno 0 firem".
