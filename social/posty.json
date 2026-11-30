@@ -8,9 +8,10 @@
     "hacek_li": "Faktura jednou větou. Bez otevírání Fakturoidu.",
     "lead_magnet": "fakturace-z-chatu",
     "slidy": "https://uptoai.cz/social/ig/2026-12-01-fakturace-z-chatu/",
-    "buffer_ig": null,
-    "buffer_li": null,
+    "buffer_ig": "6b0d7a303788edeecc2d06cb",
+    "buffer_li": "6b0d7a30ea8d93e800da17ec",
     "skore": 9,
-    "metriky": {}
+    "metriky": {},
+    "poznamka": "Free plán Bufferu nepodporuje firstComment: odkaz na PDF do prvního komentáře na LinkedIn přidá Adam ručně; IG bio musí vést na uptoai.cz/zdarma."
   }
 ]

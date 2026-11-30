@@ -14,3 +14,5 @@ agent: "[[social-media]]"
 - Instagram channelId: 6b0d71bc8541f09ecbf57ae8 (uptoai.cz, business)
 - LinkedIn channelId: 6b0d720c8541f09ecbf57d45 (stránka uptoai.cz)
 - Časová zóna účtu Buffer: Europe/London (dueAt nepoužívat, jen drafty)
+- Free plán NEPODPORUJE `firstComment` (IG ani LinkedIn, API vrací 400). Neposílat ho; odkaz do komentáře přidá Adam ručně, nebo upgrade Bufferu.
+- LinkedIn: `assets:[{document:{url: carousel.pdf, title, thumbnailUrl: 1.png}}]` funguje (typ carousel).
