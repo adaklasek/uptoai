@@ -6,4 +6,3 @@ Jeden řádek = jeden požadavek. Napiš co nejkonkrétněji, kde a co (klidně 
 - [ ] 
 
 ## Hotové
-- [x] Test dispečera (hotovo, automatický test)

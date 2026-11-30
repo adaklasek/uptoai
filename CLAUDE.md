@@ -320,6 +320,8 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 
 **Předávky mezi agenty** (od 30.11.2026): agent po dokončení spustí dalšího přes `fire_trigger` (tabulka v `agenti/00-pravidla.md`). Web větev: Researcher `trig_01AParKJFjGHEj6JyNwJAVkH` → Builder `trig_01BPEj8rpYv7CfxjTi8Aunr8` → QA `trig_01DkL8tFCFW8e1W4cjsyqXwK` → zpět Builder (max 3 kola). Běhy mají pole Spustil, Průběh, Předáno, Úloha.
 
+**Dispečer + Vykonavatel** (od 30.11.2026): nový úkol v ClickUp Backlogu → n8n `Qo8NTrxXS4zNke1x` (tag `agent:<slug>`, komentář) → API fire Claude úlohy Vykonavatel `trig_01G8vJBTvyf5qArA2W77uKEK` (Code úloha s repem adaklasek/uptoai, token v n8n credentialu Header Auth account) → úkol hotový v roli agenta a zavřený. Úkoly `agent:coo` řeší COO.
+
 **Web Agent: Blog Publisher** (VYPNUTO 30.11.2026, nahrazen Web agentem)
 - Účel: článek na uptoai.cz jako PR k review.
 - Platforma: Claude úloha `trig_017CqyqxszHRPJoYUQony7p3`
