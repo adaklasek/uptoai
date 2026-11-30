@@ -1,0 +1,68 @@
+---
+name: brand-uptoai
+description: Vizuální identita Uptoai (logo, barvy, fonty, styl obrázků, formáty). Použij při tvorbě jakékoliv grafiky, šablony, PDF, karuselu, reelsu nebo obrázku pro web a při psaní promptu pro generátor obrázků.
+---
+
+# Značka Uptoai
+
+## Podklady v Canvě
+Složka značky: https://www.canva.com/folder/FAHcaoJeY-4
+- `uptoai_logo.svg` a `uptoai_logo_bez_pozadí.png`: logo (šestiúhelník s přechodem zelená → tyrkys → fialová)
+- `uptoai_social_sites_backround.png`: pozadí pro profily a hlavičky
+- `Ouple - 1`: ukázkový vizuál
+Podsložky Grafika: `Grafik 1 - vstupy z ChatGPT` (FAHcagtLUzg), `Grafik 2 - ke schválení` (FAHcatGtmH4), `Grafik 3 - šablony` (FAHcagru7ec).
+V repu: `logo.svg`, `favicon.png`, `favicon-180.png`.
+
+## Logo
+- Jen šestiúhelník Uptoai. Staré logo s písmeny „AI“ se nikdy nepoužívá.
+- Na tmavém pozadí verze bez pozadí, na světlém také. Kolem loga volné místo aspoň polovina jeho výšky.
+- Logo nikdy nedeformovat, nepřebarvovat, nedávat mu stín ani 3D efekt. Generátor obrázků logo nekreslí: do obrázku se vkládá až v Canvě.
+
+## Barvy
+| Role | Hex |
+|---|---|
+| Hlavní zelená | #2DBF4A |
+| Tyrkys (volt) | #0BCB91 |
+| Fialová (konec přechodu) | #3F2E7E |
+| Tmavé pozadí | #0D0F1F (druhá vrstva #131628) |
+| Světlé pozadí | #F7F5F0 (alt #EFEBE3) |
+| Text tmavý | #0E1116 |
+| Text na tmavém | #E9ECEF, tlumený #9299AA |
+| Upozornění | #F2B544 (jen výjimečně) |
+
+Přechod značky: `135°, #2DBF4A 0 %, #0BCB91 55 %, #3F2E7E 100 %`. Používat střídmě: akcent, linka, zvýraznění čísla. Ne celé plochy duhově.
+
+Poměr: 60 % pozadí (tmavé nebo krémové), 30 % text, 10 % zelená/tyrkys.
+
+## Písmo
+- Nadpisy: **Fraunces** (serif, výrazné, klidně kurzíva pro zvýraznění slova)
+- Text: **Inter**
+- Čísla, štítky, „kód“: **JetBrains Mono**
+V Canvě jsou všechny tři dostupné. Max 2 písma na jednom vizuálu.
+
+## Styl obrázků
+- Čistý, moderní, technický, ale lidský. Reálné pracovní prostředí, ruce u notebooku, abstraktní toky dat, uzly a linky.
+- Světlo měkké, hodně prázdného místa pro text, tmavé pozadí s jemnými zelenými a tyrkysovými světly.
+- ZAKÁZÁNO: roboti s lidskou tváří, mozky ze světel, modré „AI“ hologramy, stockové úsměvy do kamery, text vygenerovaný v obrázku (text se vždy sází v Canvě), emoji, em dash v textech.
+- Lidé jen jako realistická fotografie, nikdy plastové 3D postavičky.
+
+## Tón textu na grafice
+Česky, krátce, konkrétně, s číslem. Příklad: „Fakturace: z 6 hodin týdně na 20 minut.“ Žádné „revoluce“, „magie“, „AI za vás udělá vše“.
+
+## Formáty
+| Použití | Rozměr |
+|---|---|
+| IG karusel / post | 1080 × 1350 |
+| IG / FB story, reels obálka | 1080 × 1920 |
+| LinkedIn post | 1200 × 1500 nebo 1200 × 627 |
+| LinkedIn banner | 1584 × 396 |
+| Blog cover / OG obrázek | 1200 × 630 |
+| Hero na web | 1920 × 1080 (webp do 300 kB) |
+| PDF (nabídka, lead magnet, případovka) | A4 na výšku |
+
+## Kontrola před odevzdáním
+1. Logo je nové, nedeformované, s volným místem.
+2. Jen barvy a písma z tohoto souboru.
+3. Žádný text vygenerovaný AI v obrázku, žádný překlep, žádný em dash.
+4. Čitelné na mobilu (nadpis min. 48 px u 1080 šířky).
+5. Odpovídá zakázanému seznamu výše.

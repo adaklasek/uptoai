@@ -55,6 +55,7 @@ fire_trigger(trigger_id="<trig_id příjemce>", text='{"record_id":"<rec...>","o
 | web-builder | trig_01BPEj8rpYv7CfxjTi8Aunr8 |
 | web-qa | trig_01DkL8tFCFW8e1W4cjsyqXwK |
 | social-media | trig_017W2soysbPxV726pUpVYvGH |
+| grafik | žádná vlastní úloha: založ úkol s tagem `agent:grafik`, Dispečer ho hned spustí |
 | enrichment | trig_013Ltf8Bt8LqzBrKMFDcigFL |
 | analyst | trig_01FGdVNdjHPvRvpyTgsWftJJ |
 | ester-linkedin | trig_01Rcwm9ZYubks915ACQ9Sx6X |

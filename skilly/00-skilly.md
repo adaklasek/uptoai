@@ -11,6 +11,7 @@ Každý skill je složka se souborem `SKILL.md` (ten název vyžaduje Claude), p
 
 | Skill | K čemu je | Používá |
 |---|---|---|
+| [[skilly/brand-uptoai/SKILL\|Značka Uptoai]] | Logo, barvy, písma, styl obrázků, formáty a kontrola grafiky | [[grafik]], [[social-media]], [[web-agent]] |
 | [[skilly/case-study/SKILL\|Případová studie]] | Tvorba případové studie Uptoai z reálného projektu automatizace (rozhovor, anonymizace, čísla, výstupy pro web, nabídku a LinkedIn) | [[case-study]] |
 | [[skilly/ceo-operator/SKILL\|Pravidla COO od Adama]] | Osobní pravidla CEO agenta Uptoai od Adama | COO |
 | [[skilly/clickup-hourly-review/SKILL\|Kontrola ClickUpu]] | Hodinová kontrola ClickUp Backlogu agentury Uptoai | [[clickup-kontrola]] |
