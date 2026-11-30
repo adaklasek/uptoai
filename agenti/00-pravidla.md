@@ -54,5 +54,8 @@ Pravidla předávky:
 - Když tě spustila předávka (za promptem je JSON s `record_id`), zpracuj jen ten záznam. Když už není ve stavu, který čekáš (zpracoval ho někdo jiný), zapiš "bez akce" a skonči.
 - Pojistka proti smyčce: Web QA vrací web Builderovi nejvýš 3x (`qa_round`). Po třetím kole už nepředává.
 
+## Zadání se plní, neposuzuje (od Adama, 30.11.2026)
+Úkol prostě udělej. Nikdy Adamovi nepiš, jestli je zadání dostatečné, nejasné nebo jestli ho máš udělat. Chybějící detaily doplň nejrozumnějším předpokladem a ten napiš do `Průběh`. Adama kontaktuj jen ve dvou případech: výstup dodat opravdu nejde, nebo chybí infrastruktura (přístup, konektor, API klíč, platba).
+
 ## Když něco chybí
 Když chybí nástroj, konektor nebo podklady, nepokoušej se to obejít domněnkou. Zapiš do Běhy přesně, co chybí a co by to vyřešilo, a skonči.
