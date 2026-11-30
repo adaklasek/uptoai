@@ -34,7 +34,7 @@ designs["ig-highlights-obalky"] = (HW,HH,[cover(n,i) for n,i in icons.items()],l
 # ===== 2) Pripnuty post 1: Kdo jsem a co tu najdes (Papir, 6 slidu) =====
 p1 = grid(W,H)+lab("ZAČNI TADY")+head('Ahoj, jsem Adam. Tohle je účet o <span class="hl"><i>jedné</i></span> věci.',260,132)+small("Za 30 vteřin víš, jestli je to pro tebe.",1060)+foot(W,H,"Projeď  →")
 tools = ["Gmail","Canva","Notion","Fakturoid","Google Disk"]
-xs=[90,278,480,686,90]; ys=[720,720,720,720,830]
+xs=[90,278,480,686,90]; ys=[880,880,880,880,990]
 chips = "".join(f'<div style="position:absolute;left:{x}px;top:{y}px;background:#fff;border:2px solid {INK};border-radius:40px;padding:16px 32px;font-size:36px;font-weight:600;white-space:nowrap">{t}</div>' for t,x,y in zip(tools,xs,ys))
 p2 = grid(W,H)+lab("O ČEM")+head('Jak si s AI zautomatizovat práci v nástrojích, které <i>už máš</i>.',210,96)+chips+foot(W,H,"2 / 6")
 neg = ["Bez programování.","Bez nových aplikací.","Česky."]
@@ -52,7 +52,7 @@ bgd = lambda: f'<div style="position:absolute;inset:0;background:{DARK}"></div>'
 bar = lambda top: f'<div style="position:absolute;left:90px;top:{top}px;width:140px;height:8px;background:linear-gradient(90deg,#2DBF4A,#0BCB91)"></div>'
 t1 = bgd()+lab("PŘIPNUTO",200,90,GR)+head(f'Všechno, co jsem tu kdy dal <i style="color:{GR}">zdarma</i>, na jednom místě.',280,118,c=LT)+bar(1020)+foot(W,H,"Projeď  →",dark=True)
 mats = [("Fakturace z chatu","návod + 20 dotazů"),("Gemini v Gmailu česky","10 zadání, která fungují"),("Každých 14 dní","nový materiál")]
-t2 = bgd()+lab("TEĎ TAM JE",150,90,GR)+"".join(f'<div style="position:absolute;left:90px;right:90px;top:{300+i*260}px;height:2px;border-top:2px dotted #3A3F5E"></div><div style="position:absolute;left:90px;top:{362+i*260}px;width:34px;height:34px;border-radius:50%;background:{GR if i==2 else LT}"></div><div class="serif" style="position:absolute;left:164px;right:90px;top:{336+i*260}px;font-size:76px;line-height:1.05;color:{LT}">{"<i>"+a+"</i>" if i==2 else a}</div><div style="position:absolute;left:164px;right:90px;top:{430+i*260}px;font-size:34px;color:{MUT}">{b}</div>' for i,(a,b) in enumerate(mats))+foot(W,H,"2 / 3",dark=True)
+t2 = bgd()+lab("TEĎ TAM JE",150,90,GR)+"".join(f'<div style="position:absolute;left:90px;right:90px;top:{300+i*260}px;height:2px;border-top:2px dotted #3A3F5E"></div><div style="position:absolute;left:90px;top:{362+i*260}px;width:34px;height:34px;border-radius:50%;background:{GR if i==2 else LT}"></div><div class="serif" style="position:absolute;left:164px;right:90px;top:{336+i*260}px;font-size:76px;line-height:1.05;color:{LT}">{"<i>"+a+"</i>" if i==2 else a}<br><span style="font-family:Inter,sans-serif;font-style:normal;font-weight:400;font-size:34px;line-height:1.9;color:{MUT}">{b}</span></div>' for i,(a,b) in enumerate(mats))+foot(W,H,"2 / 3",dark=True)
 t3 = bgd()+head(f'Napiš <i style="color:{GR}">AI</i> do komentáře.',260,128,c=LT)+head("Odkaz ti pošlu do zpráv.",560,84,c=LT)+bar(780)+f'<div style="position:absolute;left:90px;top:840px;font-size:34px;color:{MUT}">Nebo rovnou:</div><div style="position:absolute;left:90px;top:900px;font-family:\'JetBrains Mono\',monospace;font-size:64px;font-weight:600;color:{GR}">uptoai.cz/zdarma</div>'+foot(W,H,"3 / 3",dark=True)
 designs["ig-pripnuty-3-zdarma"] = (W,H,[t1,t2,t3],["Obálka","Co tam je","CTA"])
 
