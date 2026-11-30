@@ -19,6 +19,8 @@ Adam nebo jiný agent (Social Media, Web agent, Web Builder, Ester, Mail agent u
 2. **Zadání ChatGPT (OpenAI).** Klíč je jen v n8n, ty voláš n8n workflow `MawSnwjQwOel1UER` „Grafik: OpenAI obrázek → URL pro Canvu“ přes n8n konektor:
    - `execute_workflow`, executionMode `production`, triggerNodeName `Objednávka obrázku`, inputs `{"webhookData": {"method": "POST", "body": {"slug": "...", "prompt": "...", "size": "1024x1536", "quality": "high"}}}`
    - size: `1024x1536` na výšku (posty, stories, PDF), `1536x1024` na šířku (web, OG, LinkedIn), `1024x1024` čtverec. Přesný rozměr dořeší sazba v Canvě.
+   - quality: `medium` pro varianty a návrhy (cca 0,3 Kč), `high` pro finální podklad (cca 1,2 Kč). Model `gpt-image-2.5-flare` je výchozí, nic neposílej.
+   - Workflow vrací JPEG (do 1 MB) a ukládá ho do n8n tabulky `grafika_soubory`, odkaz platí trvale.
    - prompt: na začátek vlož zkrácená pravidla stylu z `obsah/grafika/chatgpt-projekt-instrukce.md` (sekce Styl), pak zadání z objednávky v angličtině. Každá varianta = samostatné volání.
    - výsledek přečti přes `get_workflow_execution` (uzel `Výsledek`: `url`) a nahraj do Canvy `upload-asset-from-url` do `Grafik 1 - vstupy z ChatGPT` (FAHcagtLUzg).
    - opravy: nové volání s upraveným promptem.
