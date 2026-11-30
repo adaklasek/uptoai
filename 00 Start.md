@@ -28,7 +28,7 @@ Nechce se ti psát? Napiš mi do chatu „uprav agenta X, aby…“ a udělám t
 | `agenti/`        | pracovní listy agentů, index [[00-tym-agentu]], společná [[00-pravidla]] | ty a COO             |
 | `agenti/archiv/` | vypnutí agenti, jejichž úloha už neběží                                  | nikdo                |
 | `skilly/`        | návody, index [[00-skilly]]                                              | ty a COO             |
-| `inspirace/`     | inspirace pro sociální sítě: účty, posty k replikaci, banka použitých, index [[00-inspirace]] | ty, agent třídí |
+| `inspirace/inspirace.md` | inspirace na sociální sítě: účty, posty k replikaci, použité (jeden soubor) | ty přesouváš, agent doplňuje popisy |
 | `docs/`          | strategie, ceník, briefy                                                 | COO                  |
 | `docs/archiv/`   | předávky sezení a staré podklady                                         | nikdo                |
 | `social/`        | data Social Media agenta (posty, inspirace, lead magnety)                | agent                |

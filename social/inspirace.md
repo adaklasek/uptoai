@@ -5,7 +5,7 @@ agent: "[[social-media]]"
 
 # Inspirace a konkurence (Social Media agent)
 
-> Odkazy na účty a konkrétní posty od Adama jsou v [[00-inspirace]] (složka `inspirace/`). Tady zůstávají jen vzorce týdne, zdroje novinek a poznatky z metrik.
+> Odkazy na účty a konkrétní posty od Adama jsou v [[inspirace/inspirace|Inspirace na sociální sítě]]. Tady zůstávají jen vzorce týdne, zdroje novinek a poznatky z metrik.
 
 Seznam účtů, které agent sleduje. Adam může kdykoli přidat nebo smazat řádek v Obsidianu. Když je seznam prázdný, agent ho při nejbližším běhu naplní (bez ohledu na den) a Adam ho zkontroluje.
 
