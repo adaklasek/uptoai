@@ -23,7 +23,7 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | [[web-researcher]] | dossier o firmě, tier, build prompt (pilot) | každou hodinu |
 | [[web-builder]] | demo web jako vlastní kód, standard nebo premium (pilot) | každou hodinu |
 | [[web-qa]] | kritické hodnocení, feedback, schválení (pilot) | každou hodinu |
-| [[brand-design]] | vypnuto, v archivu, sloučeno do Web Researchera | |
+| [[brand-design]] | vypnuto, sloučeno do Web Researchera (soubor musí zůstat, čte ho běžící úloha) | |
 | [[mail-agent]] | koncept e-mailu v Zoho | Po-Pá 9 až 17 (n8n) |
 
 ## Marketing

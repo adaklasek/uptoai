@@ -26,7 +26,7 @@ Nechce se ti psát? Napiš mi do chatu „uprav agenta X, aby…“ a udělám t
 | `00 Start.md` | tahle stránka | COO |
 | `CLAUDE.md` | ústava agentury: pravidla, ID systémů, registr | COO, ty jen pravidla |
 | `agenti/` | pracovní listy agentů, index [[00-tym-agentu]], společná [[00-pravidla]] | ty a COO |
-| `agenti/archiv/` | vypnutí agenti, jen pro historii | nikdo |
+| `agenti/archiv/` | vypnutí agenti, jejichž úloha už neběží | nikdo |
 | `skilly/` | návody, index [[00-skilly]] | ty a COO |
 | `docs/` | strategie, ceník, briefy | COO |
 | `docs/archiv/` | předávky sezení a staré podklady | nikdo |
@@ -63,6 +63,7 @@ Web uptoai.cz (blog, demos, reference, en, …) je ve stejném repu, ale v Obsid
 | Krok | Stav | Kdo |
 |---|---|---|
 | Vault uklizený: web schovaný, indexy, archiv | hotovo 30. 11. | COO |
+| Vypnout úlohu Brand & Design (sloučená do Web Researchera), pak soubor do archivu | čeká na tebe, viz chat | Adam |
 | Spojit Analyst a Enrichment do Lead Analysta, staré vypnout | čeká | COO |
 | Sloučit dva ClickUp agenty do jednoho a dát mu přístup do ClickUpu | čeká | COO |
 | Web větev: rutiny Researcher a QA, pilot na beauty klientovi | čeká | COO |
