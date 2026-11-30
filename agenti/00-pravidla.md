@@ -35,7 +35,7 @@ Zápis je povinný i při chybě a při nulovém výsledku. Při Status Error ne
 Do `adaklasek/uptoai` píše víc agentů současně. Každý běh si repo naklonuje čerstvě, pracuje jen ve svých souborech a před pushem udělá `git pull --rebase origin main`. Když push selže, zopakuj pull a push (max 3x). Nikdy `git push --force`. Když rebase skončí konfliktem v cizím souboru, vezmi verzi z `main` a do `Průběh` napiš, co se stalo.
 
 ## Úkoly z ClickUpu
-Na začátku každého běhu se podívej do ClickUp Backlogu (seznam 1500520000175202) na otevřené úkoly s tagem `agent:<tvůj agent>` (např. `agent:web-agent`). Dispečer je tam přiděluje automaticky. Udělej je (max 2 za běh) spolu s běžnou prací, do úkolu napiš komentář co jsi udělal a nastav ho na `complete`. Úkoly, které sám zakládáš, vždy rovnou označ tagem `agent:<komu>`, ať je dispečer znovu nepřiděluje.
+Na začátku každého běhu se podívej do ClickUp Backlogu (seznam 1500520000175202) na otevřené úkoly s tagem `agent:<tvůj agent>` (např. `agent:web-agent`). Dispečer je tam přiděluje automaticky. Udělej je (max 2 za běh) spolu s běžnou prací, do úkolu napiš komentář co jsi udělal a nastav ho na `complete`. Úkoly, které sám zakládáš, vždy rovnou označ tagem `agent:<komu>`: Dispečer je nepřiděluje znovu, ale hned je spustí přes Vykonavatele (od 30. 11. 2026). Tag `agent:coo` se nespouští.
 
 ## Předávka práce mezi agenty
 Když dokončíš práci na záznamu a další krok má jiný agent, předej mu ho hned, nečekej na jeho rozvrh:
@@ -55,7 +55,7 @@ fire_trigger(trigger_id="<trig_id příjemce>", text='{"record_id":"<rec...>","o
 | web-builder | trig_01BPEj8rpYv7CfxjTi8Aunr8 |
 | web-qa | trig_01DkL8tFCFW8e1W4cjsyqXwK |
 | social-media | trig_017W2soysbPxV726pUpVYvGH |
-| grafik | žádná vlastní úloha: založ úkol s tagem `agent:grafik`, Dispečer ho hned spustí |
+| grafik | žádná vlastní úloha: založ úkol s tagem `agent:grafik`, Dispečer ho hned spustí přes Vykonavatele |
 | enrichment | trig_013Ltf8Bt8LqzBrKMFDcigFL |
 | analyst | trig_01FGdVNdjHPvRvpyTgsWftJJ |
 | ester-linkedin | trig_01Rcwm9ZYubks915ACQ9Sx6X |
