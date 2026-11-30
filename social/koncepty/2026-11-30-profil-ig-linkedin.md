@@ -21,20 +21,20 @@ Vše je koncept. Nastavuje Adam ručně. Obálky highlights a vizuály připnut�
 ```
 Ukážu ti, jak si s AI zautomatizovat práci v nástrojích, které už používáš.
 Česky, bez programování.
-👇 Návody a šablony zdarma
+↓ Návody a šablony zdarma
 ```
 
 Varianta B (osobnější):
 ```
 Stavím AI agenty pro firmy. Tady ukazuju, jak si s AI ušetříš práci v nástrojích, které už máš. Česky, bez kódu.
-👇 Materiály zdarma
+↓ Materiály zdarma
 ```
 
 Varianta C (výsledek):
 ```
 Méně klikání, víc času na práci, která tě živí.
 AI a automatizace v Gmailu, Canvě, Notionu a Fakturoidu. Česky.
-👇 Zdarma
+↓ Zdarma
 ```
 
 ### Odkaz v bio
