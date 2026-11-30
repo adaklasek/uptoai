@@ -10,8 +10,9 @@ agent: "[[social-media]]"
 | gemini-gmail-cesky | Gemini v Gmailu česky: 10 zadání (web stránka, bez formuláře) | GMAIL | https://uptoai.cz/zdarma/gemini-gmail-cesky/ | 2026-11-30 |
 | fakturace-z-chatu | Fakturace z chatu: Fakturoid + ChatGPT / Claude, návod a 20 dotazů (8 stran) | FAKTURA | https://uptoai.cz/zdarma/fakturace-z-chatu/ | 2026-11-30 |
 
-## Klíčová slova v komentářích (IG automatizace)
-Každý karusel končí slidem: 1. Sleduj tenhle účet, 2. Napiš do komentáře SLOVO, odkaz pošlu do zpráv. Automatizace (ManyChat nebo n8n) pošle do DM URL z tabulky výše podle klíčového slova. Nové slovo = nový řádek v tabulce + nastavit v automatizaci.
+## Klíčové slovo v komentářích (IG automatizace, ManyChat)
+Od 30. 11. 2026 jedno slovo pro všechny posty: **AI** (pokyn Adama). Výzva na posledním slidu i v popisku: "1. Sleduj tenhle účet 2. Napiš do komentáře AI. Odkaz ti pošlu do zpráv."
+ManyChat: pravidlo "jakýkoli post + slovo AI" pošle DM s odkazem na rozcestník https://uptoai.cz/zdarma/ . Nejnovější materiál vždy dej na rozcestníku nahoru. Sloupec Klíčové slovo níže je historický.
 
 ## Buffer
 - organizationId: 6b0d7144fbfef10b7a1d7d78 (My organization, Free plán: 3 kanály, max 10 naplánovaných postů, drafty se nepočítají)

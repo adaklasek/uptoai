@@ -45,7 +45,7 @@ Zakázáno: clickbait, který obsah nesplní; vymyšlená čísla; "V dnešní d
 - Slide 2: problém, ve kterém se čtenář pozná.
 - Slidy 3 až n-2: kroky / body, **jeden nápad na slide**, max 30 slov, konkrétní názvy nástrojů a tlačítek.
 - Předposlední: výsledek (čas, peníze, klid), s výpočtem.
-- Poslední: CTA vždy s klíčovým slovem (pokyn Adama 30. 11. 2026): "1. Sleduj tenhle účet 2. Napiš do komentáře SLOVO. Odkaz ti pošlu do zpráv." Slovo jedno, velkými písmeny, a musí mít řádek v `social/lead-magnety.md` s URL (PDF zdarma nebo krátká stránka `zdarma/<slug>/` s obsahem ke zkopírování). Stejná výzva v popisku.
+- Poslední: CTA vždy s klíčovým slovem (pokyn Adama 30. 11. 2026): "1. Sleduj tenhle účet 2. Napiš do komentáře SLOVO. Odkaz ti pošlu do zpráv." Slovo je vždy **AI** (jedno pro všechny posty, ManyChat pošle odkaz na rozcestník uptoai.cz/zdarma). Materiál k postu (PDF nebo stránka `zdarma/<slug>/`) přidej na rozcestník jako první položku. Stejná výzva v popisku.
 - Popisek: 1. řádek = jiná formulace háčku, pak 3 až 6 krátkých odstavců hodnoty, CTA, 3 až 5 hashtagů (#automatizace #freelancer #ai #produktivita #podnikani a tematický).
 
 ## LinkedIn post
