@@ -13,5 +13,21 @@
     "skore": 9,
     "metriky": {},
     "poznamka": "Free plán Bufferu nepodporuje firstComment: odkaz na PDF do prvního komentáře na LinkedIn přidá Adam ručně; IG bio musí vést na uptoai.cz/zdarma."
+  },
+  {
+    "datum": "2026-12-01",
+    "vytvoreno": "2026-11-30",
+    "pilir": "AI v nástroji, který už máš",
+    "tema": "Gemini v Gmailu česky: panel Ask Gemini místo Help me write",
+    "hacek_ig": "Gemini v Gmailu česky? Funguje jen jedno tlačítko.",
+    "hacek_li": "Gemini v Gmailu ti česky neodpoví? Klikáš na špatné tlačítko.",
+    "lead_magnet": null,
+    "cta": "uložit + sledovat",
+    "slidy": "https://uptoai.cz/social/ig/2026-12-01-gemini-gmail-cesky/",
+    "buffer_ig": null,
+    "buffer_li": null,
+    "skore": 8,
+    "metriky": {},
+    "poznamka": "Testovací běh na pokyn Adama; alternativa k Fakturoid postu na stejný den, Adam vybere."
   }
 ]

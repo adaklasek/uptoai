@@ -1,0 +1,16 @@
+Zkoušel(a) jsi Gemini v Gmailu česky a nic? Nejsi v tom sám(a).
+
+Tlačítko Help me write a shrnutí Summarize this email zatím podporují jen 8 jazyků. Čeština mezi nimi není.
+
+Jenže vpravo nahoře v Gmailu je Ask Gemini. Ten panel podle nápovědy Googlu umí 29 jazyků, včetně češtiny.
+
+Co mu napsat:
+→ shrň mi tohle vlákno do 3 bodů
+→ napiš krátkou odpověď a potvrď termín
+→ najdi všechny e-maily od klienta z listopadu
+
+Potřebuješ Google Workspace nebo Google AI plán. Slovenština zatím chybí, tak sorry, SK kamarádi.
+
+Ulož si to a pošli kolegovi, který Gemini vzdal po prvním pokusu.
+
+#automatizace #freelancer #ai #gmail #produktivita

@@ -1,0 +1,23 @@
+Gemini v Gmailu ti česky neodpoví? Klikáš na špatné tlačítko.
+
+Spousta lidí s Google Workspace zkusí Help me write, napíše zadání česky a vzdá to.
+
+Důvod je jednoduchý. Help me write i shrnutí Summarize this email podporují podle nápovědy Googlu 8 jazyků. Čeština mezi nimi zatím není.
+
+Ale Gmail má ještě panel Ask Gemini (vpravo nahoře). A ten umí 29 jazyků, včetně češtiny.
+
+Tři věci, které mu můžeš zadat hned teď:
+
+1. „Shrň mi tohle vlákno do 3 bodů. Co po mně klient chce a do kdy?“
+2. „Napiš krátkou přátelskou odpověď. Potvrď termín v pátek, cenu nech beze změny.“
+3. „Najdi všechny e-maily od klienta z listopadu a shrň, co jsme domluvili.“
+
+Podmínka: Google Workspace nebo Google AI plán. Na běžném osobním Gmailu zatím ne. Slovenština v seznamu jazyků zatím chybí.
+
+Odhad: 10 dlouhých vláken týdně × 3 minuty čtení = 2 hodiny měsíčně, které můžeš dát práci pro klienty.
+
+Jedno pravidlo platí pořád: odpověď od AI si přečti, než ji odešleš.
+
+Používáš Gemini v Gmailu, nebo jsi ho po prvním pokusu vypnul(a)?
+
+#ai #produktivita #freelancing
