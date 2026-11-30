@@ -314,7 +314,13 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Blog: článek o AI novinkách do Google Docu `1SToxqwXYHjjlSiw6Nlu0SxYu_m2KwCf5Sz_t_QiS53k`, St 10:00, `trig_01PnT6VfKD7ztEuScNs1chpT` ([otevřít](https://claude.ai/code/routines/trig_01PnT6VfKD7ztEuScNs1chpT))
 - E-maily: koncepty odpovědí pro ester@uptoai.cz, Po-Pá 9:00, `trig_01DcVALHMpBTBCgQKgYxyDuf` ([otevřít](https://claude.ai/code/routines/trig_01DcVALHMpBTBCgQKgYxyDuf)). Běží naprázdno, schránka není napojená.
 
-**Web Agent: Blog Publisher**
+**Web agent (uptoai.cz)** (od 30.11.2026)
+- Účel: úpravy webu podle `obsah/web-pozadavky.md`, publikace článků se `stav: schvaleno` z `obsah/blog/`, ukázky práce z `obsah/portfolio.md` (jen `souhlas: ano`), v úterý nový koncept článku ke kontrole.
+- Platforma: Claude úloha `trig_01WW2oGq5LkCiAqKPdsVCQjg`, pracovní list `agenti/web-agent.md`, Po-Pá 9:41 a 15:41. Push přímo do main po kontrole v Playwright.
+
+**Předávky mezi agenty** (od 30.11.2026): agent po dokončení spustí dalšího přes `fire_trigger` (tabulka v `agenti/00-pravidla.md`). Web větev: Researcher `trig_01AParKJFjGHEj6JyNwJAVkH` → Builder `trig_01BPEj8rpYv7CfxjTi8Aunr8` → QA `trig_01DkL8tFCFW8e1W4cjsyqXwK` → zpět Builder (max 3 kola). Běhy mají pole Spustil, Průběh, Předáno, Úloha.
+
+**Web Agent: Blog Publisher** (VYPNUTO 30.11.2026, nahrazen Web agentem)
 - Účel: článek na uptoai.cz jako PR k review.
 - Platforma: Claude úloha `trig_017CqyqxszHRPJoYUQony7p3`
 - Spouštěč: 1. a 15. v měsíci 9:23
