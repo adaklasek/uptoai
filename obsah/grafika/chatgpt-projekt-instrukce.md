@@ -1,6 +1,6 @@
 # ChatGPT „Uptoai Grafik“: instrukce
 
-Platí stejně pro ChatGPT projekt i pro volání přes OpenAI API (agent Grafik je posílá jako systémové instrukce). Podklady: brand skill `skilly/brand-uptoai/SKILL.md` a Canva složka https://www.canva.com/folder/FAHcafqYZxI.
+Platí pro ChatGPT projekt i pro automatické volání přes OpenAI API (Grafik volá n8n workflow MawSnwjQwOel1UER, klíč je jen v n8n). Podklady: brand skill `skilly/brand-uptoai/SKILL.md` a Canva složka https://www.canva.com/folder/FAHcafqYZxI.
 
 ---
 

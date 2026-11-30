@@ -16,14 +16,13 @@ Adam nebo jiný agent (Social Media, Web agent, Web Builder, Ester, Mail agent u
 
 ## Postup
 1. **Objednávka.** Založ `obsah/grafika/objednavky/RRRR-MM-DD-<slug>.md` ve formátu z `obsah/grafika/chatgpt-projekt-instrukce.md` (slug, typ, pro, účel, formát, texty, styl, varianty). Barvy a styl volíš podle účelu: výchozí je značka Uptoai, u klienta jeho značka, u kampaně klidně jiná paleta.
-2. **Zadání ChatGPT.** Přes OpenAI API (`OPENAI_API_KEY` v prostředí):
-   - systémové instrukce = obsah `obsah/grafika/chatgpt-projekt-instrukce.md` od řádku `---`
-   - zpráva = objednávka
-   - obrázky: Images API (`gpt-image-1` nebo novější), rozměr podle formátu
-   - layouty, SVG, texty a návrhy kompozice: Responses API (nejnovější GPT model), výstup podle „Formát odpovědi“
-   - opravy: zpráva `uprav <slug>: <poznámka>`
-   Soubory ulož do `assets/grafika/<slug>/`, pushni a nahraj do Canvy (`upload-asset-from-url` z `https://uptoai.cz/assets/grafika/...`) do `Grafik 1 - vstupy z ChatGPT` (FAHcagtLUzg).
-   Bez `OPENAI_API_KEY`: napiš to do komentáře úkolu jednou větou a vyrob podklad přes Canva `generate-image` / `generate-design`. Úkol tím nestojí.
+2. **Zadání ChatGPT (OpenAI).** Klíč je jen v n8n, ty voláš n8n workflow `MawSnwjQwOel1UER` „Grafik: OpenAI obrázek → URL pro Canvu“ přes n8n konektor:
+   - `execute_workflow`, executionMode `production`, triggerNodeName `Objednávka obrázku`, inputs `{"webhookData": {"method": "POST", "body": {"slug": "...", "prompt": "...", "size": "1024x1536", "quality": "high"}}}`
+   - size: `1024x1536` na výšku (posty, stories, PDF), `1536x1024` na šířku (web, OG, LinkedIn), `1024x1024` čtverec. Přesný rozměr dořeší sazba v Canvě.
+   - prompt: na začátek vlož zkrácená pravidla stylu z `obsah/grafika/chatgpt-projekt-instrukce.md` (sekce Styl), pak zadání z objednávky v angličtině. Každá varianta = samostatné volání.
+   - výsledek přečti přes `get_workflow_execution` (uzel `Výsledek`: `url`) a nahraj do Canvy `upload-asset-from-url` do `Grafik 1 - vstupy z ChatGPT` (FAHcagtLUzg).
+   - opravy: nové volání s upraveným promptem.
+   Když workflow selže (chybí kredit nebo credential), napiš do komentáře úkolu přesnou chybu jednou větou a vyrob podklad přes Canva `generate-image` / `generate-design`. Úkol tím nestojí.
 3. **Sazba v Canvě.** Z podkladů postav editovatelný design (textové vrstvy, ne text v obrázku), vlož originální logo z `loga a další grafika` (FAHcaoJeY-4). Ulož podle typu:
    - PDF a tiskoviny → `Pdfka` (FAHcaT8Lzmg)
    - posty, karusely, stories, reels → `Posty ke schválení` (FAHcaXHfoQc)
