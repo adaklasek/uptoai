@@ -21,16 +21,16 @@ Nechce se ti psát? Napiš mi do chatu „uprav agenta X, aby…“ a udělám t
 
 ## Mapa vaultu
 
-| Kde | Co tam je | Kdo to mění |
-|---|---|---|
-| `00 Start.md` | tahle stránka | COO |
-| `CLAUDE.md` | ústava agentury: pravidla, ID systémů, registr | COO, ty jen pravidla |
-| `agenti/` | pracovní listy agentů, index [[00-tym-agentu]], společná [[00-pravidla]] | ty a COO |
-| `agenti/archiv/` | vypnutí agenti, jejichž úloha už neběží | nikdo |
-| `skilly/` | návody, index [[00-skilly]] | ty a COO |
-| `docs/` | strategie, ceník, briefy | COO |
-| `docs/archiv/` | předávky sezení a staré podklady | nikdo |
-| `social/` | data Social Media agenta (posty, inspirace, lead magnety) | agent |
+| Kde              | Co tam je                                                                | Kdo to mění          |
+| ---------------- | ------------------------------------------------------------------------ | -------------------- |
+| `00 Start.md`    | tahle stránka                                                            | COO                  |
+| `CLAUDE.md`      | ústava agentury: pravidla, ID systémů, registr                           | COO, ty jen pravidla |
+| `agenti/`        | pracovní listy agentů, index [[00-tym-agentu]], společná [[00-pravidla]] | ty a COO             |
+| `agenti/archiv/` | vypnutí agenti, jejichž úloha už neběží                                  | nikdo                |
+| `skilly/`        | návody, index [[00-skilly]]                                              | ty a COO             |
+| `docs/`          | strategie, ceník, briefy                                                 | COO                  |
+| `docs/archiv/`   | předávky sezení a staré podklady                                         | nikdo                |
+| `social/`        | data Social Media agenta (posty, inspirace, lead magnety)                | agent                |
 
 Web uptoai.cz (blog, demos, reference, en, …) je ve stejném repu, ale v Obsidianu je schovaný. Nepotřebuješ ho tu vidět a nesmí se přesouvat, jinak by spadl web.
 
