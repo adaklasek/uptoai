@@ -32,8 +32,13 @@ Celé řemeslo (háčky, formáty, struktura karuselu, CTA, lead magnety, kontro
 7. **Kontrola** podle checklistu ve skillu (fakta, CZ pravopis, žádný em dash, žádné emoji spam, CTA, sedí k lead magnetu). Skóre virality 1 až 10 podle rubriky. Pod 7 přepiš, max 2 kola.
 8. **Publikace médií.** Commit a push do `main` (GitHub Pages). Počkej, až `https://uptoai.cz/social/ig/<datum>-<slug>/1.png` vrátí 200 (max 5 minut).
 9. **Buffer draft.** Pro každý kanál `createPost` se `saveToDraft: true` (postup ve skillu, sekce Buffer). Přednostně Buffer konektor (nástroje `mcp__Buffer__*`), jinak GraphQL API s `BUFFER_API_KEY`.
+9b. **Google Drive ke kontrole (povinné, od 30. 11. 2026).** Adam musí každý výstup vidět a komentovat dřív, než je hotový:
+   - Karusel (`carousel.pdf`) a Google Doc s texty postů (IG popisek + LinkedIn) nahraj do složky **Upto AI social koncepty (ke schválení)**, ID `15A9WW6knOW_71tXco99ARXol9a1UWRMn`. Název: `<datum> IG+LI karusel - <téma>` a `<datum> texty postů`.
+   - Každý nový lead magnet PDF nahraj do **Upto AI free dokumenty, PDFka**, ID `1MtzuTsj_KEssk71Hty3U6C7d4DPqPAjR`.
+   - Na začátku běhu přečti komentáře Adama u předchozích souborů v těchto složkách a zapracuj je (oprav soubor, Buffer draft i repo). Zapracovaný komentář vyřeš odpovědí.
+   - Až bude napojená Canva, vizuály se dělají a sdílí v Canvě (složka Uptoai social) místo PDF na Drive.
 10. **Zápis.** Do `social/posty.json` přidej záznam (datum, pilíř, téma, háček IG, háček LI, lead magnet, Buffer ID, skóre). Commit a push. Zápis do Běhy (Output Link = URL prvního slidu).
-11. **Notifikace.** PushNotification jen jednou: "Social: 2 koncepty v Bufferu ke schválení. [téma]". Když něco selže, push s chybou.
+11. **Notifikace.** PushNotification jen jednou: "Social: 2 koncepty ke kontrole na Drive a v Bufferu. [téma]". Když něco selže, push s chybou.
 
 ## Když chybí Buffer
 Když není konektor ani `BUFFER_API_KEY`: koncept ulož do `social/koncepty/<datum>.md` (IG popisek, LI text, odkazy na slidy), pushni a do Běhy zapiš Status Warning "chybí Buffer, koncept v repu". Push Adamovi s odkazem na soubor na GitHubu.
@@ -50,4 +55,5 @@ Když není konektor ani `BUFFER_API_KEY`: koncept ulož do `social/koncepty/<da
 V pondělí si přes Buffer (`get_aggregated_post_metrics` / analytics) stáhni metriky postů z minulého týdne, doplň je do `social/posty.json` (dosah, uložení, sdílení, komentáře, nová stažení PDF) a zapiš do `## Co funguje u nás` v `social/inspirace.md` 1 až 3 poznatky. Pilíře a háčky, které fungují, používej častěji.
 
 ## Změny
+- 2026-11-30: Adam chce vše ke kontrole a komentářům na Google Drive (složky výše), vizuály ideálně v Canvě.
 - 2026-11-30: vytvořeno. Firemní IG "Adam | Uptoai" + LinkedIn Uptoai, CZ/SK freelanceři, schvalování přes Buffer drafty.
