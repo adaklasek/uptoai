@@ -7,20 +7,6 @@ agent: "[[social-media]]"
 
 > Odkazy na účty a konkrétní posty od Adama jsou v [[inspirace/inspirace|Inspirace na sociální sítě]]. Tady zůstávají jen vzorce týdne, zdroje novinek a poznatky z metrik.
 
-Seznam účtů, které agent sleduje. Adam může kdykoli přidat nebo smazat řádek v Obsidianu. Když je seznam prázdný, agent ho při nejbližším běhu naplní (bez ohledu na den) a Adam ho zkontroluje.
-
-## Konkurence CZ/SK (AI a automatizace pro freelancery a malé firmy)
-| Účet | Síť | Proč sledovat |
-|---|---|---|
-| CzechGPT (czech-gpt.cz) | web, akademie | český AI nástroj a akademie pro marketing a sociální sítě, cílí na stejné publikum |
-| Konzultant LinkedIn & AI (konzultantlinkedin.cz) | LinkedIn | CZ konzultant na LinkedIn + AI, sledovat formáty postů |
-| Fakturoid (blog a sociální sítě) | IG, LinkedIn, blog | nejbližší nástroj cílovky, měsíční souhrny novinek = zdroj témat |
-
-_Pozn. 2026-11-30: IG/LinkedIn handly konkrétních tvůrců zatím neověřeny (bez APIFY_TOKEN). Adame, doplň účty, které sleduješ._
-
-## Inspirace (formát a viralita, i zahraničí)
-| Účet | Síť | Proč sledovat |
-|---|---|---|
 
 ## Zdroje novinek o nástrojích
 - Oficiální blogy a changelogy: OpenAI, Anthropic, Google Workspace, Notion, Canva, Make, Zapier, Fakturoid
