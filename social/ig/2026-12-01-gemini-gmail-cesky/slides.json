@@ -1,12 +1,60 @@
-{"theme": "dark", "handle": "Adam | Uptoai",
+{
+ "theme": "dark",
+ "handle": "Adam | Uptoai",
  "slides": [
-  {"type": "hook", "title": "Gemini v Gmailu česky? Funguje jen jedno tlačítko.", "subtitle": "Kde ho najdeš a co mu napsat."},
-  {"type": "text", "kicker": "Proč ti to nejde", "title": "Help me write česky neumí", "body": "Tlačítko **Help me write** i shrnutí **Summarize this email** podporují podle nápovědy Googlu 8 jazyků.\n\nČeština mezi nimi zatím není."},
-  {"type": "text", "kicker": "Řešení", "title": "Panel Ask Gemini", "body": "Vpravo nahoře v Gmailu klikni na **Ask Gemini**. Otevře se panel s polem pro zadání.\n\nTenhle panel umí 29 jazyků. **Včetně češtiny.** (Slovenštinu zatím ne.)"},
-  {"type": "steps", "kicker": "Zkus 1", "title": "Shrň vlákno", "body": "Otevři dlouhé vlákno a napiš:", "code": "Shrň mi tohle vlákno do 3 bodů.\nCo po mně klient chce a do kdy?"},
-  {"type": "steps", "kicker": "Zkus 2", "title": "Napiš odpověď", "body": "Pak rovnou:", "code": "Napiš krátkou přátelskou odpověď.\nPotvrď termín v pátek,\ncenu nech beze změny."},
-  {"type": "steps", "kicker": "Zkus 3", "title": "Najdi a ukliď", "body": "Panel podle Googlu umí i hledat a třídit poštu (štítky, archiv).", "code": "Najdi všechny e-maily od [klient]\nz listopadu a shrň, co jsme domluvili."},
-  {"type": "text", "kicker": "Kdo to má", "title": "Jen s placeným plánem", "body": "Potřebuješ **Google Workspace** nebo **Google AI** plán. Na běžném osobním Gmailu zatím ne.\n\nFunguje na webu i v mobilní aplikaci."},
-  {"type": "result", "title": "2 h", "body": "měsíčně zpátky. Odhad: **10 dlouhých vláken týdně × 3 min** čtení × 4 týdny. Shrnutí máš za pár vteřin."},
-  {"type": "cta", "title": "Ulož si to.", "body": "Každý týden jedna AI funkce v nástroji, který už platíš.\nSleduj Adam | Uptoai"}
- ]}
+  {
+   "type": "hook",
+   "title": "Gemini v Gmailu česky? Funguje jen jedno tlačítko.",
+   "subtitle": "Kde ho najdeš a co mu napsat."
+  },
+  {
+   "type": "text",
+   "kicker": "Proč ti to nejde",
+   "title": "Help me write česky neumí",
+   "body": "Tlačítko **Help me write** i shrnutí **Summarize this email** podporují podle nápovědy Googlu 8 jazyků.\n\nČeština mezi nimi zatím není."
+  },
+  {
+   "type": "text",
+   "kicker": "Řešení",
+   "title": "Panel Ask Gemini",
+   "body": "Vpravo nahoře v Gmailu klikni na **Ask Gemini**. Otevře se panel s polem pro zadání.\n\nTenhle panel umí 29 jazyků. **Včetně češtiny.** (Slovenštinu zatím ne.)"
+  },
+  {
+   "type": "steps",
+   "kicker": "Zkus 1",
+   "title": "Shrň vlákno",
+   "body": "Otevři dlouhé vlákno a napiš:",
+   "code": "Shrň mi tohle vlákno do 3 bodů.\nCo po mně klient chce a do kdy?"
+  },
+  {
+   "type": "steps",
+   "kicker": "Zkus 2",
+   "title": "Napiš odpověď",
+   "body": "Pak rovnou:",
+   "code": "Napiš krátkou přátelskou odpověď.\nPotvrď termín v pátek,\ncenu nech beze změny."
+  },
+  {
+   "type": "steps",
+   "kicker": "Zkus 3",
+   "title": "Najdi a ukliď",
+   "body": "Panel podle Googlu umí i hledat a třídit poštu (štítky, archiv).",
+   "code": "Najdi všechny e-maily od [klient]\nz listopadu a shrň, co jsme domluvili."
+  },
+  {
+   "type": "text",
+   "kicker": "Kdo to má",
+   "title": "Jen s placeným plánem",
+   "body": "Potřebuješ **Google Workspace** nebo **Google AI** plán. Na běžném osobním Gmailu zatím ne.\n\nFunguje na webu i v mobilní aplikaci."
+  },
+  {
+   "type": "result",
+   "title": "2 h",
+   "body": "měsíčně zpátky. Odhad: **10 dlouhých vláken týdně × 3 min** čtení × 4 týdny. Shrnutí máš za pár vteřin."
+  },
+  {
+   "type": "cta",
+   "title": "Chceš 10 českých zadání pro Ask Gemini?",
+   "body": "1. Sleduj tenhle účet\n2. Napiš do komentáře **GMAIL**\nOdkaz ti pošlu do zpráv."
+  }
+ ]
+}
