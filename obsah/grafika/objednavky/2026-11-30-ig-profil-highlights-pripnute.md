@@ -26,4 +26,15 @@ Přesně ze souboru konceptu. Úpravy: obálka post 1 má podtitul „Za 30 vte�
 `social/ig/profil/render_profil.py` (bere CSS a logo z `social/sablony/render_sablony.py`), PNG a PDF v `social/ig/profil/`.
 
 ## Výsledek
-Viz tabulka níže (doplněno po importu do Canvy).
+| Design | Canva (složka Posty ke schválení) |
+|---|---|
+| Obálky highlights (3 strany: Začni tady, Zdarma, Automatizace) | https://www.canva.com/d/8I18IehTagt6jFb |
+| Připnutý 1: Kdo jsem a co tu najdeš (6 slidů, Papír) FINÁL | https://www.canva.com/d/7jC9LNEGuJaP_Vq |
+| Připnutý 3: Materiál zdarma (3 slidy, Tma) FINÁL | https://www.canva.com/d/V3tfSOYIJovCVcQ |
+
+Ve složce jsou i starší importy bez „FINÁL“ (v1, v2) s chybami importu, smazat je (konektor mazání neumí).
+
+## Známé drobnosti po importu do Canvy
+- Canva bere EB Garamond v nižší váze než náhled v repu (nadpisy jsou tenčí). Kdo chce tučnější, v Canvě dát nadpisům Semi Bold.
+- Připnutý 1, slide 5: mezi „sám“ a tečkou je mezera, v Canvě smazat.
+- Ponaučení pro import: text, který leží pod jiným textem se stejným levým okrajem, Canva slučuje nebo zahodí. Podtitulek dávat do stejného bloku přes `<br>`, štítky dávat s odstupem aspoň 150 px od nadpisu.
