@@ -34,6 +34,9 @@ Zápis je povinný i při chybě a při nulovém výsledku. Při Status Error ne
 ## Práce s repem (víc agentů najednou)
 Do `adaklasek/uptoai` píše víc agentů současně. Každý běh si repo naklonuje čerstvě, pracuje jen ve svých souborech a před pushem udělá `git pull --rebase origin main`. Když push selže, zopakuj pull a push (max 3x). Nikdy `git push --force`. Když rebase skončí konfliktem v cizím souboru, vezmi verzi z `main` a do `Průběh` napiš, co se stalo.
 
+## Úkoly z ClickUpu
+Na začátku každého běhu se podívej do ClickUp Backlogu (seznam 1500520000175202) na otevřené úkoly s tagem `agent:<tvůj agent>` (např. `agent:web-agent`). Dispečer je tam přiděluje automaticky. Udělej je (max 2 za běh) spolu s běžnou prací, do úkolu napiš komentář co jsi udělal a nastav ho na `complete`. Úkoly, které sám zakládáš, vždy rovnou označ tagem `agent:<komu>`, ať je dispečer znovu nepřiděluje.
+
 ## Předávka práce mezi agenty
 Když dokončíš práci na záznamu a další krok má jiný agent, předej mu ho hned, nečekej na jeho rozvrh:
 ```
