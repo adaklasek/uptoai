@@ -31,6 +31,9 @@ Pole: `Běh` (název agenta + datum a čas), `Spustil` ("rozvrh" nebo název age
 
 Zápis je povinný i při chybě a při nulovém výsledku. Při Status Error nebo QA Score pod 7 pošli Adamovi PushNotification.
 
+## Práce s repem (víc agentů najednou)
+Do `adaklasek/uptoai` píše víc agentů současně. Každý běh si repo naklonuje čerstvě, pracuje jen ve svých souborech a před pushem udělá `git pull --rebase origin main`. Když push selže, zopakuj pull a push (max 3x). Nikdy `git push --force`. Když rebase skončí konfliktem v cizím souboru, vezmi verzi z `main` a do `Průběh` napiš, co se stalo.
+
 ## Předávka práce mezi agenty
 Když dokončíš práci na záznamu a další krok má jiný agent, předej mu ho hned, nečekej na jeho rozvrh:
 ```
