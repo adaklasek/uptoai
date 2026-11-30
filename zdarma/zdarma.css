@@ -1,0 +1,10 @@
+/* Společné prvky stránek uptoai.cz/zdarma (hlavička s logem, patička) */
+.zh{max-width:1040px;margin:0 auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.zh-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#0E1116;font-family:'Public Sans',Inter,sans-serif;font-size:22px;font-weight:700;letter-spacing:-.01em}
+.zh-logo img{width:34px;height:34px;display:block;transition:transform .5s ease-out}
+.zh-logo:hover img{transform:rotate(180deg) scale(1.1)}
+.zh-logo span span{background:linear-gradient(135deg,#2DBF4A,#0BCB91);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.zh-all{font:600 14px Inter,sans-serif;color:#14812D;text-decoration:none;white-space:nowrap}
+.zh-all:hover{text-decoration:underline}
+.zf{max-width:1040px;margin:0 auto;padding:28px 20px 40px;border-top:1px solid #DEDAD1;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font:14px Inter,sans-serif;color:#6B7079}
+.zf a{color:#14812D}
