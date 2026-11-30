@@ -27,9 +27,29 @@ Každý agent si na začátku běhu načte tento soubor a pak svůj pracovní li
 curl -s -X POST -H "Authorization: Bearer $AIRTABLE_TOKEN" -H "Content-Type: application/json" \
   "https://api.airtable.com/v0/app2by9c8PSO1bKyi/tbll4p5WBThKWQhaU" -d '{"typecast":true,"fields":{...}}'
 ```
-Pole: `Běh` (název agenta + datum a čas), `Agent` (název z pracovního listu), `Spuštěno` (ISO čas, Europe/Prague), `Výsledek` (úspěch, částečně, chyba, bez akce), `Co udělal` (1 až 2 věty), `Chyba` (text nebo prázdné), `Zpracováno záznamů` (počet), `Status` (OK, Warning, Error, Needs Approval), `QA Score` (1 až 10 nebo prázdné), `Output Link` (URL nebo prázdné).
+Pole: `Běh` (název agenta + datum a čas), `Spustil` ("rozvrh" nebo název agenta, který ti práci předal), `Průběh` (3 až 8 řádků: co jsi krok za krokem dělal, co jsi našel, co jsi rozhodl a proč), `Předáno` (komu a proč, nebo prázdné), `Úloha` (odkaz `https://claude.ai/code/routines/<trig_id>` tvé úlohy), `Agent` (název z pracovního listu), `Spuštěno` (ISO čas, Europe/Prague), `Výsledek` (úspěch, částečně, chyba, bez akce), `Co udělal` (1 až 2 věty), `Chyba` (text nebo prázdné), `Zpracováno záznamů` (počet), `Status` (OK, Warning, Error, Needs Approval), `QA Score` (1 až 10 nebo prázdné), `Output Link` (URL nebo prázdné).
 
 Zápis je povinný i při chybě a při nulovém výsledku. Při Status Error nebo QA Score pod 7 pošli Adamovi PushNotification.
+
+## Předávka práce mezi agenty
+Když dokončíš práci na záznamu a další krok má jiný agent, předej mu ho hned, nečekej na jeho rozvrh:
+```
+fire_trigger(trigger_id="<trig_id příjemce>", text='{"record_id":"<rec...>","od":"<tvůj agent>","duvod":"<1 věta>"}')
+```
+(nástroj `fire_trigger` z konektoru Claude_Code_Remote). Nejdřív zapiš výsledek do Airtable, teprve pak předávej, ať příjemce vidí aktuální data.
+
+| Agent | trig_id |
+|---|---|
+| Web Researcher | trig_01AParKJFjGHEj6JyNwJAVkH |
+| Web Builder | trig_01BPEj8rpYv7CfxjTi8Aunr8 |
+| Web QA | trig_01DkL8tFCFW8e1W4cjsyqXwK |
+| Web agent (uptoai.cz) | trig_01WW2oGq5LkCiAqKPdsVCQjg |
+
+Pravidla předávky:
+- Předávej jen to, co říká sekce **Předání** v tvém pracovním listu. Nikdy nespouštěj sám sebe.
+- Jedna předávka na záznam a běh. Když `fire_trigger` selže, nevadí: příjemce si záznam najde při svém dalším běhu podle rozvrhu. Zapiš to do `Průběh`.
+- Když tě spustila předávka (za promptem je JSON s `record_id`), zpracuj jen ten záznam. Když už není ve stavu, který čekáš (zpracoval ho někdo jiný), zapiš "bez akce" a skonči.
+- Pojistka proti smyčce: Web QA vrací web Builderovi nejvýš 3x (`qa_round`). Po třetím kole už nepředává.
 
 ## Když něco chybí
 Když chybí nástroj, konektor nebo podklady, nepokoušej se to obejít domněnkou. Zapiš do Běhy přesně, co chybí a co by to vyřešilo, a skonči.

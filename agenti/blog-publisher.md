@@ -1,7 +1,7 @@
 ---
 agent: blog-publisher
 nazev_v_behy: Blog Publisher
-stav: aktivni
+stav: vypnuto (nahrazen [[web-agent]] 30.11.2026)
 platforma: Claude úloha trig_017CqyqxszHRPJoYUQony7p3
 spousti: 1. a 15. v měsíci 9:23
 vystup: PR do adaklasek/uptoai, merge dělá Adam

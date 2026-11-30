@@ -34,7 +34,8 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | [[ester-linkedin]] | 2 příspěvky + 5 outreach | Po, Čt 8:00 |
 | [[ester-blog]] | článek o AI novinkách | St 10:00 |
 | [[ester-email]] | odpovědi z ester@uptoai.cz | Po-Pá 9:00 |
-| [[blog-publisher]] | článek na uptoai.cz jako PR | 1. a 15. v měsíci |
+| [[web-agent]] | úpravy uptoai.cz, schválené články, ukázky práce (řídíš v `obsah/`) | Po-Pá 9:41, 15:41 |
+| [[blog-publisher]] | vypnuto, nahrazen Web agentem | |
 | [[ester-persona]] | kdo je Ester | |
 
 ## Prodej

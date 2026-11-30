@@ -2,8 +2,8 @@
 agent: web-researcher
 nazev_v_behy: Web Researcher
 stav: vypnuto (pilot, zapne COO po schválení Adamem)
-platforma: Claude úloha (nová, viz CLAUDE.md)
-spousti: Po-Pá každou hodinu 9:15 až 17:15
+platforma: Claude úloha trig_01AParKJFjGHEj6JyNwJAVkH
+spousti: Po-Pá 10:07, 13:07, 16:07
 vstup: Status draft_web a web_stage prázdné
 vystup: web_dossier (markdown), web_tier, web_stage = build
 limit: 2 leady za běh
@@ -24,8 +24,13 @@ Jsi první krok web větve. Builder bez tebe nesmí začít. Tvým úkolem je sh
 5. **Dossier** do pole `web_dossier` přesně podle šablony ve skillu. Obsahuje i hotový **build prompt** pro Web Buildera.
 6. **Zápis.** `web_dossier`, `web_tier`, `web_stage` = "build". Status neměň.
 
+## Předání
+- Hotový dossier (`web_stage` = "build"): předej **Web Builderovi** (důvod "dossier hotový, tier X").
+- `blokovano`: nepředávej nikomu.
+
 ## Když je málo dat
 Když nenajdeš ani telefon, ani adresu, ani jediný zdroj kromě názvu, nastav `web_stage` = "blokovano", do `web_dossier` napiš, co chybí, a lead přeskoč. Web z ničeho nestavíme.
 
 ## Změny
+- 2026-11-30: předávka dalšímu agentovi hned po dokončení (fire_trigger), Průběh do Běhy.
 - 2026-11-27: nový agent, nahrazuje Brand & Design. Důvod: weby z Lovable byly generické a s nepřesnými údaji, protože neměly podklady.

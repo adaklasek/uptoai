@@ -2,8 +2,8 @@
 agent: web-qa
 nazev_v_behy: Web QA
 stav: vypnuto (pilot, zapne COO po schválení Adamem)
-platforma: Claude úloha (nová, viz CLAUDE.md)
-spousti: Po-Pá každou hodinu 10:20 až 18:20
+platforma: Claude úloha trig_01DkL8tFCFW8e1W4cjsyqXwK
+spousti: předávka od Web Buildera, záloha Po-Pá každou hodinu 10:23 až 17:23
 vstup: Status draft_web a web_stage qa
 vystup: qa_score, qa_feedback, qa_round; web_stage rebuild nebo ready
 limit: 2 weby za běh
@@ -28,6 +28,11 @@ Jsi přísný art director a obchodník v jednom. Nehodnotíš, jestli web "fung
    - Jinak (3 kola bez úspěchu): `web_stage` = "ready", do Běhy Status Needs Approval a PushNotification Adamovi "Web [firma] neprošel QA ani po 3 kolech, skóre X. Rozhodni."
 7. Zapiš `qa_score` (celkové skóre) a běh do Běhy (QA Score = celkové skóre, Output Link = demo_url).
 
+## Předání
+- `rebuild`: předej **Web Builderovi** (důvod "kolo N, skóre X, M bodů k opravě").
+- `ready`: nepředávej. Web si vezme Mail agent (n8n, každých 15 minut).
+
 ## Změny
+- 2026-11-30: předávka dalšímu agentovi hned po dokončení (fire_trigger), Průběh do Běhy.
 - 2026-11-29: automatická brána qa_check.py, vlastní ověření sociálních sítí, regresní seznam z Adamovy zpětné vazby. Kalibrováno na tenisové hale: stará verze 10 stopek, aktuální 0.
 - 2026-11-27: nový agent.

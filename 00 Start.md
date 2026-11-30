@@ -50,12 +50,17 @@ Web uptoai.cz (blog, demos, reference, en, …) je ve stejném repu, ale v Obsid
 | Akvizice | nové leady s daty a Status | Hunter, [[lead-analyst]], [[analyst]], [[enrichment]] | nic, běží samo |
 | Web | demo web, který nemusíš opravovat | [[web-researcher]], [[web-builder]], [[web-qa]] | web se skóre 8+ |
 | Oslovení | koncept e-mailu v Zoho | [[mail-agent]] | lead v `prepared`, ty odešleš |
-| Marketing | dosah a důvěra | [[social-media]], [[instagram-outreach]], [[ester-linkedin]], [[ester-blog]], [[blog-publisher]] | drafty k publikaci |
+| Marketing | dosah a důvěra | [[social-media]], [[instagram-outreach]], [[ester-linkedin]], [[ester-blog]] | drafty k publikaci |
+| Web uptoai.cz | web, blog a ukázky práce | [[web-agent]] | články ke schválení v `obsah/blog/` |
 | Prodej | podklady pro obchod | [[case-study]] | hotové reference na webu |
 | Řízení | úkoly a kontrola | [[coo-clickup]], [[clickup-kontrola]] | nic |
 
+**Jak vidíš práci agentů:** Airtable, tabulka **Běhy**. Každý běh tam zapíše, kdo ho spustil, co krok za krokem dělal (`Průběh`), komu práci předal (`Předáno`) a odkaz na úlohu s celým přepisem (`Úloha`).
+
+**Jak si agenti předávají práci:** hotový krok rovnou spustí dalšího agenta (Researcher → Builder → QA → zpět Builder, max 3 kola). Rozvrh zůstává jako záloha. Seznam předávek je v [[00-pravidla]].
+
 **Tvůj rytmus**
-- Denně (10 minut): odeslat koncepty ve stavu `prepared`, zavolat leadům `zavolat`, mrknout na hotové weby.
+- Denně (10 minut): odeslat koncepty ve stavu `prepared`, zavolat leadům `zavolat`, mrknout na hotové weby, schválit články v `obsah/blog/`.
 - Týdně (30 minut): jedna připomínka k agentovi, který tě štval nejvíc. Zapíšeš ji do jeho souboru nebo mi ji řekneš.
 
 ## Plán zavedení

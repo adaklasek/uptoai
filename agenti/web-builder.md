@@ -3,7 +3,7 @@ agent: web-builder
 nazev_v_behy: Web Builder
 stav: vypnuto (pilot, zapne COO po schválení Adamem)
 platforma: Claude úloha trig_01BPEj8rpYv7CfxjTi8Aunr8
-spousti: Po-Pá každou hodinu 9:45 až 17:45
+spousti: předávka od Researchera nebo QA, záloha Po-Pá 11:45, 14:45, 17:45
 vstup: Status draft_web a web_stage build nebo rebuild
 vystup: web v repu demos/klienti/<slug>/, demo_url, web_stage = qa
 limit: 1 lead za běh (kvalita před množstvím)
@@ -29,12 +29,16 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
 6. **Publikace.** Commit a push do `main` (GitHub Pages). Počkej, až `https://uptoai.cz/demos/klienti/<slug>/` vrátí 200 (max 5 minut).
 7. **Zápis.** `demo_url` = ta URL, `web_stage` = "qa". Status neměň. Adamovi nic neposílej, web ještě neprošel kontrolou.
 
+## Předání
+- Po publikaci a zápisu `web_stage` = "qa" předej **Web QA** (důvod "web hotový, kolo N, URL").
+
 ## Pravidla
 - Nikdy Lovable, Wix ani šablony. Nikdy emoji v obsahu webu.
 - Rezervace: když ji měl starý web, nebo když ji dossier uvádí v nabídce, nový web ji musí mít funkční (viz skill).
 - Demo má `<meta name="robots" content="noindex">`, dokud ho klient nekoupí.
 
 ## Změny
+- 2026-11-30: předávka dalšímu agentovi hned po dokončení (fire_trigger), Průběh do Běhy.
 - 2026-11-27: kompletní přestavba. Místo Lovable vlastní kód, vstup jen z dossieru, výstup jde do QA, ne k Adamovi.
 - 2026-11-26: přesunuto z nastavení úlohy do repa.
 - 2026-11-27: pilot Tenisová hala Jindřichův Hradec (2 kola QA, skóre 8). Zjištění: Unsplash je z úlohy blokovaný (potřeba API klíč nebo Runware pro doplňkové fotky), Google Maps iframe nahradit fotkou s odkazem.
