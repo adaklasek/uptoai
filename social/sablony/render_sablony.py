@@ -1,7 +1,16 @@
 import base64, pathlib, sys
 from playwright.sync_api import sync_playwright
 OUT = pathlib.Path(sys.argv[1]); OUT.mkdir(exist_ok=True)
-logo = "data:image/svg+xml;base64," + base64.b64encode(open('str(pathlib.Path(__file__).resolve().parents[2]/"logo.svg")','rb').read()).decode()
+CHROME="/opt/pw-browsers/chromium-1243/chrome-linux64/chrome"
+LOGO_SVG = pathlib.Path(__file__).resolve().parents[2]/"logo.svg"
+def _logo_png():
+    with sync_playwright() as p:
+        b=p.chromium.launch(executable_path=CHROME); pg=b.new_page(viewport={"width":400,"height":400})
+        pg.set_content('<body style="margin:0;background:transparent"><img src="data:image/svg+xml;base64,'+base64.b64encode(LOGO_SVG.read_bytes()).decode()+'" style="width:400px;height:400px"></body>')
+        pg.wait_for_timeout(300)
+        png=pg.screenshot(omit_background=True); b.close()
+    return "data:image/png;base64,"+base64.b64encode(png).decode()
+logo = _logo_png()
 FONTS = "@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=Caveat:wght@500;700&display=swap');"
 PAPER, INK, HL, PT, DARK = "#F2F1ED", "#111111", "#DDF7A1", "#1F6B3A", "#0D0F1F"
 CSS = FONTS + f"""
@@ -11,7 +20,7 @@ body{{background:#ccc}}
 .grid{{position:absolute;inset:0}}
 .serif{{font-family:'EB Garamond',serif;font-variant-numeric:lining-nums;font-weight:600;letter-spacing:-0.01em}}
 .serif i{{font-style:italic;font-weight:500}}
-.hl{{background:linear-gradient(transparent 52%, {HL} 52%, {HL} 92%, transparent 92%);padding:0 .08em}}
+.hl{{background:{HL};padding:0 .1em}}
 .small{{font-size:30px;line-height:1.4;color:#3a3a3a}}
 .corner{{position:absolute;display:flex;align-items:center;gap:14px;font-size:24px;font-weight:500;color:#555}}
 .logo{{width:54px;height:54px}}
@@ -44,9 +53,10 @@ def diagram():
         col = PT if i==2 else INK
         r = 26 if i==2 else 18
         s+=f'<circle cx="{x}" cy="170" r="{r}" fill="{col}"/>'
-        s+=f'<text x="{x}" y="250" text-anchor="middle" font-family="Inter" font-size="30" font-weight="500" fill="{INK}">{t}</text>'
-    s+=f'<text x="910" y="100" text-anchor="middle" font-family="EB Garamond" font-style="italic" font-size="38" fill="{PT}">0 minut ručně</text>'
     s+='</svg>'
+    for x,t in pts:
+        s+=f'<div style="position:absolute;left:{x-150}px;top:{520+220}px;width:300px;text-align:center;font-size:30px;font-weight:500">{t}</div>'
+    s+=f'<div class="serif" style="position:absolute;left:{910-200}px;top:{520+55}px;width:400px;text-align:center;font-size:38px;color:{PT}"><i>0 minut ručně</i></div>'
     return s
 designs={}
 # 1 Papir karusel
@@ -82,7 +92,7 @@ a2 = grid(AW,AH,40)+f'<div style="position:absolute;left:64px;top:70px;font-size
 designs["sablona-pdf-lead-magnet"]=(AW,AH,[a1,a2],["Titulní strana","Obsahová strana"])
 
 with sync_playwright() as p:
-    b=p.chromium.launch(executable_path="/opt/pw-browsers/chromium-1243/chrome-linux64/chrome")
+    b=p.chromium.launch(executable_path=CHROME)
     for name,(w,h,pages,labels) in designs.items():
         html=f'<!doctype html><html lang="cs"><head><meta charset="utf-8"><title>{name}</title><style>{CSS}@page{{size:{w}px {h}px;margin:0}}</style></head><body>'+"".join(page(w,h,pg,label=l) for pg,l in zip(pages,labels))+'</body></html>'
         (OUT/f"{name}.html").write_text(html)
