@@ -35,6 +35,9 @@ Cíl: posty, karusely, reels a PDF na vysoké estetické úrovni, které předá
 - Seznamy nástrojů s logy (Start, Build, Sell, Run), „Hype vs Reality“ sloupce, žebříčky.
 - Tučný bílý text s kurzívou, maskot (pixelová postavička) jako poznávací znak, v rohu „save for later“.
 
+## Schválený směr (Adam, 30. 11. 2026)
+První sada šablon (`social/sablony/`, náhledy `sablona-*.png`) je podle Adama „přesně ten směr“. Je to závazný vzor pro všechny další posty, karusely, reels i PDF. Neodchylovat se od něj bez Adamova pokynu: krémový papír s mřížkou, EB Garamond s jedním slovem v kurzívě, limetkový zvýrazňovač pod klíčovým číslem, tečkové diagramy s jednou tmavě zelenou tečkou, krátký text v Inter, malé logo a „Uložit na později“ dole.
+
 ## Hlavní šablony Uptoai
 | Šablona | Kdy | Vzhled |
 |---|---|---|
