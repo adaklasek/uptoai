@@ -40,8 +40,8 @@ Rozhoduje o 80 % úspěchu. Max 10 slov na IG slidu, max 2 řádky na LinkedIn (
 Zakázáno: clickbait, který obsah nesplní; vymyšlená čísla; "V dnešní době…"; "Pojďme se podívat…".
 
 ## Instagram karusel
-- 6 až 9 slidů, 1080×1350.
-- Slide 1: háček (velký text) + malý podtitul s příslibem.
+- 6 až 10 slidů, 1080×1350. Jedna myšlenka na slide, každý slide musí obstát sám (sdílení do stories).
+- Slide 1: háček s číslem (vzor: „15 let zkušeností … v *10 slidech*“), malý podtitul s příslibem.
 - Slide 2: problém, ve kterém se čtenář pozná.
 - Slidy 3 až n-2: kroky / body, **jeden nápad na slide**, max 30 slov, konkrétní názvy nástrojů a tlačítek.
 - Předposlední: výsledek (čas, peníze, klid), s výpočtem.
@@ -64,10 +64,14 @@ Zakázáno: clickbait, který obsah nesplní; vymyšlená čísla; "V dnešní d
 - Do `social/lead-magnety.md` zapiš: slug, název, klíčové slovo pro komentáře (jedno slovo velkými písmeny, např. FAKTURA), URL landingu, datum.
 - Doručení přes komentář: IG automatizace (komentář se slovem → DM s URL z `social/lead-magnety.md`). Dokud neběží, odpovídá Adam ručně.
 
-## Vizuál (brand Uptoai)
-- Pozadí `#F7F5F0` (světlé) nebo `#0D0F1F` (tmavé, pro kontroverze a háčky), text `#0E1116` / `#E9ECEF`, akcent `#2DBF4A`, sekundární `#0BCB91`, varování `#F2B544`.
-- Fonty: Fraunces (nadpisy), Inter (text), JetBrains Mono (prompty, kód).
-- Na každém slidu malý podpis "Adam | Uptoai" a číslo slidu. Žádné stock fotky lidí, žádné generické AI ilustrace. Když je potřeba vizuál, použij schéma (šipky mezi nástroji), mockup obrazovky z HTML nebo ikonu nástroje jako text.
+## Vizuál (od 30. 11. 2026 podle obsah/social-workflow.md)
+Celý styl, šablony a rozbor vzorů (Matt Gray, Olli Rasmussen) jsou v `obsah/social-workflow.md`. Drž se ho, má přednost před vším níže.
+- Výchozí šablona **Papír**: pozadí #F2F1ED s jemnou mřížkou, serif nadpis (EB Garamond / Cormorant Garamond) s klíčovým slovem v kurzívě, limetkový zvýrazňovač #DDF7A1 pod číslem nebo slovem, tečkové diagramy s jednou barevnou tečkou jako pointou (#1F6B3A), 1 až 2 věty dole v Inter. Černobílé, žádné barevné plochy.
+- Série a nástroje: šablona **Stůl** (Adamova reálná fotka, rozmazaná, přes ni světlé karty a loga nástrojů).
+- **Tma** (#0D0F1F, zelený akcent) max 1 z 5 postů. **Rukopis**: jedna věta fixou na papíře.
+- Nenápadně v rohu „Adam | Uptoai“ a „ulož si na později“, číslo slidu.
+- Žádné AI fotky lidí, žádné generické AI ilustrace, žádný text zapečený v obrázku. Fotky jen Adamovy reálné (Canva složka Grafik 1 - vstupy, FAHcagtLUzg), AI pozadí jen výjimečně a tlumené.
+- Vizuál dělá Grafik v Canvě ze schválených šablon (úkol `agent:grafik`). `render_carousel.py` je jen záloha, když Canva nejde.
 
 ## Render karuselu
 `python3 skilly/social-viral-content/render_carousel.py slides.json social/ig/<datum>-<slug>/`

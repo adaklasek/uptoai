@@ -16,6 +16,9 @@ Hlavní složka Uptoai: https://www.canva.com/folder/FAHcafqYZxI (má ji připoj
 - `Published` (FAHcac_BMm8): zveřejněné
 V repu: `logo.svg`, `favicon.png`, `favicon-180.png`.
 
+## Sociální sítě
+Pro posty, karusely, reels a lead magnety platí vlastní styl v `obsah/social-workflow.md` (papír, serif s kurzívou, limetkový zvýrazňovač, tečkové diagramy, reálné fotky). Má přednost před barvami níže.
+
 ## Logo
 - Jen šestiúhelník Uptoai. Staré logo s písmeny „AI“ se nikdy nepoužívá.
 - Na tmavém pozadí verze bez pozadí, na světlém také. Kolem loga volné místo aspoň polovina jeho výšky.
