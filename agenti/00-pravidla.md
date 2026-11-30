@@ -50,10 +50,21 @@ fire_trigger(trigger_id="<trig_id příjemce>", text='{"record_id":"<rec...>","o
 | Web Builder | trig_01BPEj8rpYv7CfxjTi8Aunr8 |
 | Web QA | trig_01DkL8tFCFW8e1W4cjsyqXwK |
 | Web agent (uptoai.cz) | trig_01WW2oGq5LkCiAqKPdsVCQjg |
+| web-agent | trig_01WW2oGq5LkCiAqKPdsVCQjg |
+| web-researcher | trig_01AParKJFjGHEj6JyNwJAVkH |
+| web-builder | trig_01BPEj8rpYv7CfxjTi8Aunr8 |
+| web-qa | trig_01DkL8tFCFW8e1W4cjsyqXwK |
+| social-media | trig_017W2soysbPxV726pUpVYvGH |
+| enrichment | trig_013Ltf8Bt8LqzBrKMFDcigFL |
+| analyst | trig_01FGdVNdjHPvRvpyTgsWftJJ |
+| ester-linkedin | trig_01Rcwm9ZYubks915ACQ9Sx6X |
+| ester-blog | trig_01Xzt3DkZ3bQDTHMPmfBtcLZ |
+| instagram-outreach | trig_01Tk9xZukqbL6rWCeASwBFmB |
 
 Pravidla předávky:
 - Předávej jen to, co říká sekce **Předání** v tvém pracovním listu. Nikdy nespouštěj sám sebe.
 - Jedna předávka na záznam a běh. Když `fire_trigger` selže, nevadí: příjemce si záznam najde při svém dalším běhu podle rozvrhu. Zapiš to do `Průběh`.
+- Když tě spustil Dispečer (JSON s `clickup_task_id`), udělej ten úkol z ClickUpu jako první (viz Úkoly z ClickUpu).
 - Když tě spustila předávka (za promptem je JSON s `record_id`), zpracuj jen ten záznam. Když už není ve stavu, který čekáš (zpracoval ho někdo jiný), zapiš "bez akce" a skonči.
 - Pojistka proti smyčce: Web QA vrací web Builderovi nejvýš 3x (`qa_round`). Po třetím kole už nepředává.
 
