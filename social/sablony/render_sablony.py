@@ -15,7 +15,7 @@ FONTS = "@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,
 PAPER, INK, HL, PT, DARK = "#F2F1ED", "#111111", "#DDF7A1", "#1F6B3A", "#0D0F1F"
 CSS = FONTS + f"""
 *{{box-sizing:border-box;margin:0;padding:0}}
-body{{background:#ccc}}
+body{{background:#ccc;font-variant-ligatures:none}}
 .page{{position:relative;overflow:hidden;background:{PAPER};color:{INK};font-family:Inter,sans-serif;page-break-after:always}}
 .grid{{position:absolute;inset:0}}
 .serif{{font-family:'EB Garamond',serif;font-variant-numeric:lining-nums;font-weight:600;letter-spacing:-0.01em}}
@@ -67,7 +67,7 @@ designs["sablona-papir-karusel"]=(W,H,[p1,p2,p3],["Obálka","Obsah","CTA"])
 # 2 Stul karusel: placeholder fotka = rozmazane teple pozadi (vymeni Adam)
 photo = f'<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 25% 30%, #E9D9BF 0%, transparent 55%),radial-gradient(ellipse at 75% 70%, #8C7357 0%, transparent 60%),radial-gradient(ellipse at 60% 20%, #F4E7D0 0%, transparent 50%),#5E4B3A"></div><div style="position:absolute;inset:0;background:rgba(20,16,12,.28)"></div>'
 card="background:rgba(255,255,255,.86);border-radius:28px;padding:44px 52px;position:absolute;left:80px;right:80px"
-s1 = photo+f'<div style="{card};top:300px"><div style="font-size:26px;font-weight:600;color:{PT};letter-spacing:.1em">SÉRIE · DÍL 1</div><div class="serif" style="font-size:100px;line-height:1.04;margin-top:20px">7 nástrojů, se kterými <i>stavím automatizace</i></div><div class="small" style="margin-top:28px">Co používám každý den a k čemu.</div></div>'+foot(W,H,"Uložit na později  →",dark=True).replace('color:#9299AA','color:#F2F1ED')
+s1 = photo+f'<div style="{card};top:280px;height:720px"></div><div style="position:absolute;left:132px;top:330px;font-size:26px;font-weight:600;color:{PT};letter-spacing:.1em">SÉRIE · DÍL 1</div><div class="serif" style="position:absolute;left:132px;right:132px;top:390px;font-size:96px;line-height:1.08">7 nástrojů, se kterými <i>stavím automatizace</i></div><div class="small" style="position:absolute;left:132px;top:900px">Co používám každý den a k čemu.</div>'+foot(W,H,"Uložit na později  →",dark=True).replace('color:#9299AA','color:#F2F1ED')
 rows=[("Make","propojí aplikace a spouští scénáře"),("n8n","složitější toky na vlastním serveru"),("Airtable","databáze klientů a zakázek"),("Claude","čte, třídí a píše texty"),("Zoho Mail","firemní e-mail s API")]
 items="".join(f'<div style="display:flex;gap:28px;align-items:baseline;padding:22px 0;border-top:1px solid #DDD"><div style="width:44px;font-size:26px;font-weight:600;color:{PT}">0{i+1}</div><div><div style="font-size:40px;font-weight:600">{a}</div><div style="font-size:28px;color:#555;margin-top:6px">{b}</div></div></div>' for i,(a,b) in enumerate(rows))
 s2 = photo+f'<div style="{card};top:170px"><div class="serif" style="font-size:72px;line-height:1.05;margin-bottom:24px">Základní <i>sada</i></div>{items}</div>'+foot(W,H,"2 / 4",dark=True).replace('color:#9299AA','color:#F2F1ED')
