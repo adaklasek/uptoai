@@ -66,3 +66,14 @@ Barvy: papír #F2F1ED, text #111, zvýrazňovač #DDF7A1, pointa tmavě zelená 
 
 ## PDF lead magnety
 Stejný styl jako Papír (A4), věc, ke které se lidi vrací: checklist, sada promptů, šablona, postup krok za krokem. Ke každému stránka na uptoai.cz/zdarma a klíčové slovo pro komentář.
+
+## Zpětná vazba k postům (od 1. 12. 2026)
+
+Adam dává feedback ke každému postu zvlášť, jako komentáře přímo v Canvě u daného designu (složka Posty ke schválení). Jedna věc na komentář. Feedback k textu začíná "Text:".
+
+Postup, když Adam řekne "zpracuj feedback":
+1. Přečti komentáře ve složce Posty ke schválení (Canva list-comments), jen nevyřešené.
+2. U každého postu oprav, co komentář říká.
+3. Opakující se nebo obecně platné věci zapiš jako pravidlo do skillu `social-viral-content` (sekce Vizuál a Text) a podle potřeby do `brand-uptoai`. Každé pravidlo krátce, s příkladem, co bylo špatně.
+4. Ke každému komentáři odpověz (co jsi změnil, které pravidlo vzniklo) a označ ho jako vyřešený.
+5. Další posty tvoř už podle aktualizovaných pravidel. Pravidla se nikdy nemažou bez Adamova souhlasu.
