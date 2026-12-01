@@ -15,8 +15,8 @@
 <meta name="theme-color" content="#1E3A31">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/oboci-powderbrows-1600.webp" media="(min-width:761px)">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/studio-salon-1419.webp" media="(min-width:761px)">
 <link rel="preload" as="image" href="img/oboci-powderbrows-800.webp" media="(max-width:760px)">
 
 <script type="application/ld+json">
@@ -74,7 +74,7 @@
 :root{
   --bg:#F8F3EE; --paper:#FFFDFB; --ink:#231E1C; --muted:#6B605B;
   --green:#1E3A31; --green-2:#2A4C40; --rose:#D8A7A0; --rose-d:#B9817A; --line:#E7DDD5;
-  --serif:"Cormorant Garamond", Georgia, serif; --sans:"Manrope", system-ui, sans-serif;
+  --serif:"Fraunces", Georgia, serif; --sans:"Manrope", system-ui, sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
@@ -83,8 +83,8 @@ img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{width:min(1200px,100% - 40px);margin-inline:auto}
 .kicker{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--rose-d)}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
-h2{font-size:clamp(40px,5.4vw,72px)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.015em;font-optical-sizing:auto}
+h2{font-size:clamp(36px,4.8vw,64px)}
 h2 em,h1 em{font-style:italic;color:var(--rose)}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .25s,background .25s,color .25s,border-color .25s}
 .btn:hover{transform:translateY(-2px)}
@@ -101,7 +101,7 @@ h2 em,h1 em{font-style:italic;color:var(--rose)}
 .hdr.solid{background:rgba(248,243,238,.94);backdrop-filter:blur(10px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
 .hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
 .brand{text-decoration:none;display:flex;flex-direction:column;line-height:1}
-.brand b{font-family:var(--serif);font-weight:500;font-size:30px;letter-spacing:.01em}
+.brand b{font-family:var(--serif);font-weight:400;font-size:27px;letter-spacing:.01em}
 .brand span{font-size:13px;letter-spacing:.2em;text-transform:uppercase;opacity:.8;margin-top:5px}
 .nav{display:flex;gap:28px;font-size:15px}
 .nav a{text-decoration:none;opacity:.85}
@@ -110,13 +110,14 @@ h2 em,h1 em{font-style:italic;color:var(--rose)}
 .hdr-tel{text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
 .hdr .btn{padding:12px 20px}
 @media(max-width:1020px){.nav{display:none}}
-@media(max-width:640px){.hdr-tel{display:none}.brand b{font-size:25px}.hdr .btn{padding:11px 16px;font-size:14px}}
+@media(max-width:640px){.hdr-tel{display:none}.brand b{font-size:22px}.hdr .btn{padding:11px 16px;font-size:14px}}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--green)}
 .slides{position:absolute;inset:-6% 0 0;will-change:transform}
 .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
 .slides img.on{opacity:1}
+@media(max-width:760px){.slides img.desk{display:none}}
 .slides img.kb1.on{animation:kbIn 4.6s linear forwards}
 .slides img.kb2.on{animation:kbPan 4.6s linear forwards}
 .slides img.kb3.on{animation:kbOut 4.6s linear forwards}
@@ -126,12 +127,12 @@ h2 em,h1 em{font-style:italic;color:var(--rose)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,34,28,.55) 0%,rgba(18,34,28,.2) 35%,rgba(18,34,28,.82) 100%),linear-gradient(90deg,rgba(18,34,28,.6),transparent 70%)}
 .hero-in{position:relative;z-index:2;padding:150px 0 70px}
 .hero .kicker{color:var(--rose)}
-.hero h1{font-size:clamp(46px,7.4vw,104px);max-width:13ch;margin:18px 0 24px}
+.hero h1{font-size:clamp(42px,6.4vw,90px);max-width:13ch;margin:18px 0 24px}
 .hero p.lead{font-size:clamp(17px,1.6vw,20px);max-width:560px;opacity:.92}
 .hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .hero-meta{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:54px;padding-top:24px;border-top:1px solid rgba(255,255,255,.22);font-size:14px}
 .hero-meta span{display:flex;align-items:center;gap:10px;opacity:.92}
-.hero-meta strong{font-family:var(--serif);font-size:26px;font-weight:500;color:var(--rose)}
+.hero-meta strong{font-family:var(--serif);font-size:24px;font-weight:400;color:var(--rose)}
 .dots{position:absolute;right:28px;bottom:76px;z-index:3;display:flex;flex-direction:column;gap:8px}
 .dots i{width:2px;height:26px;background:rgba(255,255,255,.3);transition:background .4s}
 .dots i.on{background:var(--rose)}
@@ -139,7 +140,8 @@ h2 em,h1 em{font-style:italic;color:var(--rose)}
 
 /* services */
 .sec{padding:clamp(80px,11vw,150px) 0}
-.svc-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(30px,6vw,90px);align-items:start}
+.svc-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(30px,6vw,90px);align-items:stretch}
+.svc-side{position:relative}
 .svc-photo{position:sticky;top:110px}
 .svc-photo figure{position:relative;border-radius:220px 220px 6px 6px;overflow:hidden;aspect-ratio:4/5}
 .svc-photo img{width:100%;height:100%;object-fit:cover}
@@ -151,25 +153,30 @@ h2 em,h1 em{font-style:italic;color:var(--rose)}
 .row{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .row h4{font-weight:600;font-size:17px}
 .row p{grid-column:1/2;color:var(--muted);font-size:15px}
-.row .price{font-family:var(--serif);font-size:28px;white-space:nowrap}
+.row .price{font-family:var(--serif);font-size:25px;white-space:nowrap}
 .svc-foot{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .svc-foot p{font-size:15px;color:var(--muted)}
-@media(max-width:860px){.svc-grid{grid-template-columns:1fr}.svc-photo{position:relative;top:0}.svc-photo figure{aspect-ratio:1/1;border-radius:180px 180px 6px 6px}}
+.rate-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:22px;padding-top:22px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.rate-line b{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--ink)}
+.rate-line .stars{display:flex;gap:3px}
+.rate-line .stars svg{width:16px;height:16px;fill:var(--rose-d)}
+.rate-line a{color:var(--ink)}
+@media(max-width:860px){.svc-grid{grid-template-columns:1fr}.svc-photo{position:relative;top:0;max-width:460px}.svc-photo figure{aspect-ratio:1/1;border-radius:180px 180px 6px 6px}}
 
 /* studio parallax */
 .studio{background:var(--green);color:#F3ECE6;overflow:hidden;position:relative}
 .studio .wrap{display:grid;grid-template-columns:5fr 7fr;gap:60px;align-items:center}
 .studio p{opacity:.82;max-width:440px;margin-top:22px}
 .studio .kicker{color:var(--rose)}
-.stage{position:relative;height:min(78vw,640px);perspective:1200px}
+.stage{position:relative;width:100%;max-width:600px;justify-self:end;height:min(60vw,520px);perspective:1200px}
 .layer{position:absolute;border-radius:4px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);will-change:transform;transition:transform .1s linear}
 .layer img{width:100%;height:100%;object-fit:cover}
-.l1{width:72%;height:70%;right:0;top:4%}
-.l2{width:40%;height:62%;left:0;top:28%}
-.l3{width:34%;height:40%;right:8%;bottom:0;border:8px solid var(--green)}
+.l1{width:78%;height:66%;right:0;top:0}
+.l2{width:34%;height:44%;left:0;top:46%;border:6px solid var(--green)}
+.l3{width:26%;height:36%;right:10%;bottom:0;border:6px solid var(--green)}
 .studio-addr{margin-top:34px;display:flex;flex-direction:column;gap:6px;font-size:15px}
-.studio-addr b{font-family:var(--serif);font-size:30px;font-weight:500;color:#fff}
-@media(max-width:860px){.studio .wrap{grid-template-columns:1fr}.stage{height:118vw}}
+.studio-addr b{font-family:var(--serif);font-size:27px;font-weight:400;color:#fff}
+@media(max-width:860px){.studio .wrap{grid-template-columns:1fr}.stage{height:92vw;max-width:none;justify-self:stretch}}
 
 /* course */
 .course{background:var(--paper)}
@@ -178,7 +185,7 @@ h2 em,h1 em{font-style:italic;color:var(--rose)}
 .course-l h2{font-size:clamp(38px,4.6vw,62px);margin:16px 0 18px}
 .course-l p{color:var(--muted);max-width:480px}
 .course-price{display:flex;align-items:baseline;gap:12px;margin:34px 0 28px}
-.course-price b{font-family:var(--serif);font-size:64px;font-weight:500;line-height:1}
+.course-price b{font-family:var(--serif);font-size:56px;font-weight:400;line-height:1}
 .course-price span{color:var(--muted);font-size:15px}
 .course-r{background:var(--rose);padding:clamp(30px,5vw,64px);display:flex;flex-direction:column;justify-content:center}
 .course-r h3{font-size:28px;margin-bottom:22px}
@@ -194,21 +201,10 @@ h2 em,h1 em{font-style:italic;color:var(--rose)}
 .about-grid p + p{font-size:16px;color:var(--muted)}
 .team{border-top:1px solid var(--ink)}
 .team li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
-.team li span{font-family:var(--serif);font-size:clamp(30px,3.4vw,42px);line-height:1}
+.team li span{font-family:var(--serif);font-size:clamp(28px,3vw,38px);line-height:1}
 .team li small{font-size:13px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
 .team-cap{font-size:14px;color:var(--muted);margin-top:16px}
 @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
-
-/* rating */
-.rating{padding:0 0 clamp(80px,11vw,140px)}
-.rate-box{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;padding:44px clamp(24px,4vw,56px);background:var(--paper);border-radius:4px;border:1px solid var(--line)}
-.rate-num{font-family:var(--serif);font-size:96px;line-height:.9}
-.rate-num small{font-size:36px;color:var(--muted)}
-.stars{display:flex;gap:4px;margin-bottom:10px}
-.stars svg{width:20px;height:20px;fill:var(--rose-d)}
-.rate-box p{color:var(--muted);font-size:15px;max-width:460px}
-.rate-box h3{font-size:30px;margin-bottom:6px}
-@media(max-width:860px){.rate-box{grid-template-columns:1fr;gap:20px}}
 
 /* faq */
 .faq{background:var(--paper)}
@@ -236,7 +232,9 @@ details p{padding:0 40px 24px 0;color:var(--muted)}
 .contact-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .contact-r::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(18,34,28,.75))}
 .map-btn{position:absolute;left:28px;bottom:28px;z-index:2}
-@media(max-width:860px){.contact-grid{grid-template-columns:1fr}.c-item{grid-template-columns:1fr;gap:2px}}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}.c-item{grid-template-columns:1fr;gap:2px}.contact-r{display:none}}
+.contact-map{display:none}
+@media(max-width:860px){.contact-map{display:inline-flex}}
 
 /* footer */
 footer{padding:70px 0 120px;font-size:15px}
@@ -304,8 +302,8 @@ footer .brand b{font-size:36px}
 <main id="top">
 <section class="hero" aria-label="Úvod">
   <div class="slides" id="slides" aria-hidden="true">
-    <img class="kb1 on" src="img/oboci-powderbrows-1600.webp" srcset="img/oboci-powderbrows-800.webp 800w, img/oboci-powderbrows-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high">
-    <img class="kb2" src="img/studio-salon-1419.webp" sizes="100vw" alt="">
+    <img class="kb2 on desk" src="img/studio-salon-1419.webp" sizes="100vw" alt="" fetchpriority="high">
+    <img class="kb1" src="img/oboci-powderbrows-1600.webp" srcset="img/oboci-powderbrows-800.webp 800w, img/oboci-powderbrows-1600.webp 1600w" sizes="100vw" alt="">
     <img class="kb3" src="img/rasy-detail-1000.webp" srcset="img/rasy-detail-600.webp 600w, img/rasy-detail-1000.webp 1000w" sizes="100vw" alt="">
   </div>
   <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
@@ -323,17 +321,17 @@ footer .brand b{font-size:36px}
     <div class="hero-meta rv">
       <span><strong>5/5</strong> hodnocení klientek na Reservio</span>
       <span><strong>1:1</strong> výuka v kurzu prodlužování řas</span>
-      <span><strong>Po–So</strong> online rezervace</span>
+      <span><strong>26</strong> služeb v rezervačním systému</span>
     </div>
   </div>
 </section>
 
 <section class="sec" id="sluzby" aria-labelledby="h-sluzby">
   <div class="wrap svc-grid">
-    <div class="svc-photo rv">
+    <div class="svc-side"><div class="svc-photo rv">
       <figure><img src="img/oboci-textura-1200.webp" srcset="img/oboci-textura-600.webp 600w, img/oboci-textura-1200.webp 1200w" sizes="(max-width:860px) 100vw, 40vw" alt="Detail obočí po permanentním make-upu Powderbrows" loading="lazy" width="1200" height="1200"></figure>
       <p class="svc-cap">Powderbrows, fotka ze salonu Beauty Monili.</p>
-    </div>
+    </div></div>
     <div>
       <div class="svc-head rv">
         <p class="kicker">Služby a ceny</p>
@@ -364,6 +362,7 @@ footer .brand b{font-size:36px}
         <a class="btn btn-green" href="https://beautymonili.reservio.com/booking" target="_blank" rel="noopener">Vybrat službu a termín</a>
         <p>Nebo zavolejte na <a href="tel:+420604459813">+420 604 459 813</a>.</p>
       </div>
+      <div class="rate-line rv"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg></span><b>5/5</b><span>průměr ze 2 hodnocení klientek na <a href="https://beautymonili.reservio.com/" target="_blank" rel="noopener">Reservio</a></span></div>
     </div>
   </div>
 </section>
@@ -430,22 +429,6 @@ footer .brand b{font-size:36px}
   </div>
 </section>
 
-<section class="rating" aria-label="Hodnocení">
-  <div class="wrap">
-    <div class="rate-box rv">
-      <div class="rate-num">5<small>/5</small></div>
-      <div>
-        <div class="stars" aria-label="5 hvězd z 5">
-          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>
-        </div>
-        <h3>Hodnocení klientek na Reservio</h3>
-        <p>Průměr 5 z 5 ze 2 hodnocení. Ohlasy si můžete přečíst na profilu salonu.</p>
-      </div>
-      <a class="btn btn-green" href="https://beautymonili.reservio.com/" target="_blank" rel="noopener">Profil na Reservio</a>
-    </div>
-  </div>
-</section>
-
 <section class="sec faq" aria-labelledby="h-faq">
   <div class="wrap faq-grid">
     <div class="rv">
@@ -477,6 +460,7 @@ footer .brand b{font-size:36px}
         <div class="contact-btns">
           <a class="btn btn-rose" href="https://beautymonili.reservio.com/booking" target="_blank" rel="noopener">Rezervovat termín online</a>
           <a class="btn btn-line" href="tel:+420604459813">Zavolat</a>
+          <a class="btn btn-line contact-map" href="https://www.google.com/maps/dir/?api=1&amp;destination=49.2262586%2C16.5886534" target="_blank" rel="noopener">Otevřít v Mapách</a>
         </div>
       </div>
       <div class="contact-r">
@@ -543,12 +527,14 @@ footer .brand b{font-size:36px}
   var stage = document.getElementById('stage'), layers = stage ? stage.querySelectorAll('.layer') : [];
 
   // hero slideshow (3 s na fotku + prolnutí)
+  imgs = Array.prototype.filter.call(imgs, function(i){ return getComputedStyle(i).display !== 'none'; });
+  if (imgs.length && !imgs[0].classList.contains('on')) { slides.querySelectorAll('img.on').forEach(function(i){ i.classList.remove('on'); }); imgs[0].classList.add('on'); }
   var cur = 0;
   if (!reduce && imgs.length > 1) {
     setInterval(function(){
-      imgs[cur].classList.remove('on'); dots[cur].classList.remove('on');
+      imgs[cur].classList.remove('on'); if (dots[cur]) dots[cur].classList.remove('on');
       cur = (cur + 1) % imgs.length;
-      imgs[cur].classList.add('on'); dots[cur].classList.add('on');
+      imgs[cur].classList.add('on'); if (dots[cur]) dots[cur].classList.add('on');
     }, 3200);
   }
 
