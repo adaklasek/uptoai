@@ -12,5 +12,6 @@
     "reseni/",
     "social/pdf/"
   ],
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "obsah/prilohy"
 }

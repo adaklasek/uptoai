@@ -6,7 +6,7 @@ platforma: Claude úloha trig_01WW2oGq5LkCiAqKPdsVCQjg
 spousti: Po-Pá 9:41 a 15:41, nebo když Adam napíše COO do chatu
 vstup: obsah/web-pozadavky.md, obsah/blog/*.md se stavem schvaleno, obsah/portfolio.md
 vystup: změny na uptoai.cz (push do main), nové koncepty článků ke kontrole, záznam do Běhy
-limit: 3 požadavky, 2 články a 2 reference za běh; 1 nový koncept článku týdně
+limit: požadavky dávkou bez limitu (jen při spustit: ano), 2 články a 2 reference za běh; 1 nový koncept článku týdně
 skilly: "[[demo-web-standards]]"
 schvaluje: Adam v Obsidianu (stav článku, zaškrtnutí souhlasu klienta)
 ---
@@ -19,7 +19,12 @@ Adam s tebou mluví přes soubory ve složce `obsah/` v Obsidianu. Nic, co nemá
 
 ## Postup (v tomto pořadí)
 1. **Repo.** Naklonuj `adaklasek/uptoai`, pracuj v `main`.
-2. **Požadavky na web** (`obsah/web-pozadavky.md`): vezmi nezaškrtnuté body `- [ ]` (max 3). Každý udělej, zkontroluj (krok 6) a v souboru ho odškrtni a doplň `(hotovo DD.MM., co jsi změnil)`. Když je požadavek nejasný nebo by něco rozbil, nech ho nezaškrtnutý a pod něj napiš odsazeně `> Otázka: ...`.
+2. **Požadavky na web** (`obsah/web-pozadavky.md`): dávkový režim. Když je v hlavičce `spustit: ne`, sekci Sběr vůbec neotevírej a pokračuj dalším krokem. Když je `spustit: ano`:
+   - Vezmi VŠECHNY nezaškrtnuté body `- [ ]` ze sekce Sběr i s odsazenými podbody (bez limitu). Screenshoty (`![[soubor]]`) najdi v `obsah/prilohy/` a prohlédni si je nástrojem Read. Odkazy na inspiraci otevři v Playwright a udělej si screenshot.
+   - Nejdřív si všechny body projdi a udělej plán, ať se změny na stejné stránce nepřepisují. Pak je implementuj a zkontroluj (krok 6).
+   - Hotový bod přesuň do sekce Hotové, odškrtni a doplň `(hotovo DD.MM., co jsi změnil)`. Podbody s přílohami nech u něj.
+   - Bod, který je nejasný nebo by něco rozbil, přesuň do sekce Otázky od agenta a připiš odsazeně `> Otázka: ...`. Ostatní body udělej i tak.
+   - Na konci přepni hlavičku na `spustit: ne` a nech v Sběru prázdný řádek `- [ ] `. Vše jedním commitem (krok 7).
 3. **Publikace článků** (`obsah/blog/*.md` se `stav: schvaleno`, max 2):
    - Převeď markdown na `/blog/<slug>/index.html` podle šablony níže. Text neměň, Adam ho schválil. Opravit smíš jen překlep.
    - Přidej kartu do `/blog/index.html` (nejnovější nahoře) a URL do `/sitemap.xml`.
@@ -56,4 +61,5 @@ Stejná hlavička, menu a patička jako `/reference/` (home.css, menu Co stavím
 - Demo weby v `demos/` neupravuješ, ty patří Web Builderovi.
 
 ## Změny
+- 2026-12-01: požadavky na web v dávkovém režimu. Adam sbírá body, screenshoty a inspiraci, agent je zpracuje všechny najednou až po `spustit: ano`.
 - 2026-11-30: nový agent, nahrazuje Blog Publishera. Revize článků v Obsidianu přes pole `stav`.
