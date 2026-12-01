@@ -134,7 +134,9 @@ h2{font-size:clamp(2.3rem,5vw,3.9rem)}
 .badge{display:inline-flex;align-items:center;gap:.7rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);padding:.45rem .9rem;border-radius:var(--r);font-family:var(--display);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.98rem;margin-bottom:1.4rem}
 .badge .stars{display:inline-flex;gap:2px;color:var(--yel)}
 .badge .stars svg{width:15px;height:15px}
-.hero h1{font-size:clamp(3rem,8.4vw,6.6rem);max-width:12ch}
+.hero h1{font-size:clamp(2.9rem,8vw,6.4rem);max-width:13ch}
+.hero-kick{display:flex;align-items:center;gap:.7rem;margin:0 0 .9rem;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:clamp(1rem,1.6vw,1.2rem);color:var(--grey)}
+.hero-kick::before{content:"";width:34px;height:4px;background:var(--yel);flex:none}
 .hero h1 em{font-style:normal;color:var(--yel)}
 .hero p.lead{font-size:clamp(1.1rem,1.8vw,1.3rem);max-width:40rem;color:#E7E8EA;margin:1.4rem 0 2rem}
 .cta{display:flex;flex-wrap:wrap;gap:.8rem}
@@ -180,6 +182,23 @@ section{padding:clamp(4.5rem,9vw,7.5rem) 0}
 .price-note{margin-top:2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.45rem;letter-spacing:.02em}
 .price-note a{color:var(--graf);text-decoration:none;background:var(--yel);padding:.2rem .6rem;border-radius:var(--r)}
 
+/* process */
+.steps-sec{background:#fff;border-top:1px solid var(--line);position:relative;overflow:hidden}
+.steps-sec::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(-55deg,var(--yel) 0 14px,var(--graf) 14px 28px)}
+.steps-head{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:end;margin-bottom:3rem}
+.steps-head p{margin:0;color:var(--muted);max-width:32rem}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:st}
+.step{position:relative;background:var(--paper);border-radius:var(--r);padding:2rem 1.6rem 1.8rem;border-top:5px solid var(--graf)}
+.step:nth-child(2){border-top-color:var(--yel);background:var(--graf);color:#fff}
+.step .n{font-family:var(--display);font-weight:800;font-size:4.2rem;line-height:.8;color:var(--yel);display:block;margin-bottom:1rem}
+.step:nth-child(2) .n{color:var(--yel)}
+.step h3{font-size:1.75rem;margin-bottom:.6rem}
+.step p{margin:0;color:var(--muted);font-size:1rem}
+.step:nth-child(2) p{color:#D2D5D9}
+.step a{font-weight:600}
+.step:nth-child(2) a{color:var(--yel)}
+.step:not(:last-child)::after{content:"";position:absolute;top:50%;right:-11px;width:16px;height:16px;border-top:3px solid var(--yel);border-right:3px solid var(--yel);transform:translateY(-50%) rotate(45deg);z-index:2}
+
 /* why */
 .why{background:var(--graf);color:#fff;position:relative;overflow:hidden}
 .why .bg{position:absolute;inset:0;z-index:0}
@@ -213,8 +232,6 @@ section{padding:clamp(4.5rem,9vw,7.5rem) 0}
 .rv p{margin:0;font-size:1.12rem}
 .rv:first-child p{font-size:clamp(1.3rem,2.2vw,1.7rem);line-height:1.4}
 .rv cite{display:block;margin-top:1.2rem;font-style:normal;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.1em}
-.rv .stars{display:flex;gap:2px;color:var(--yel);margin-top:.4rem}
-.rv .stars svg{width:15px;height:15px}
 .rv-sum{margin-top:1.6rem;color:var(--muted)}
 .rv-sum b{color:var(--ink)}
 
@@ -264,10 +281,11 @@ form.sent .thanks{display:block}
 .open-now{display:flex;align-items:center;gap:.5rem;font-size:.95rem;color:#C9CDD2;margin-top:.3rem}
 .open-now i{width:9px;height:9px;border-radius:50%;background:#8A9099}
 .open-now.yes i{background:#3BC46A;box-shadow:0 0 0 4px rgba(59,196,106,.2)}
-.mapcard{position:relative;border-radius:var(--r);overflow:hidden;margin-top:.4rem}
-.mapcard img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 35%;filter:grayscale(.35) brightness(.7)}
-.mapcard .mbtns{position:absolute;left:14px;right:14px;bottom:14px;display:flex;gap:.5rem;flex-wrap:wrap}
-.mapcard .btn{padding:.65rem 1rem;font-size:1.05rem}
+.mapcard{margin-top:.4rem}
+.mapcard .map{position:relative;border-radius:var(--r);overflow:hidden;background:var(--steel);height:420px;max-height:420px}
+.mapcard iframe{display:block;width:100%;height:100%;border:0;filter:grayscale(.6)}
+.mapcard .mbtns{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.mapcard .btn{padding:.65rem 1rem;font-size:1.05rem;flex:1 1 160px}
 
 /* footer */
 footer{background:#15181B;color:#B9BEC4;padding:3.5rem 0 6rem;font-size:.98rem}
@@ -301,6 +319,8 @@ footer p{margin:0 0 .4rem}
   .rv:first-child{grid-row:auto}
   .mini{grid-template-columns:1fr}
   .reasons{grid-template-columns:1fr}
+  .steps,.steps-head{grid-template-columns:1fr}
+  .step:not(:last-child)::after{top:auto;bottom:-12px;right:50%;transform:translateX(50%) rotate(135deg)}
   .reason,.reason+.reason{padding:1.6rem 0;border-right:0;border-bottom:1px solid rgba(255,255,255,.18)}
   footer .wrap{grid-template-columns:1fr 1fr}
 }
@@ -317,8 +337,15 @@ footer p{margin:0 0 .4rem}
   .row{grid-template-columns:1fr}
   .facts{grid-template-columns:1fr}
   footer .wrap{grid-template-columns:1fr}
+  body{padding-bottom:140px}
+  footer{padding-bottom:2.5rem}
+  .fab{right:14px;bottom:14px;gap:10px}
+  .fab a.round{width:52px;height:52px}
+  .fab .wa svg{width:26px;height:26px}
+  .fab .tel svg{width:22px;height:22px}
   .fab a.tel{display:grid}
   .bubble{display:none}
+  .mapcard .map{height:300px}
   .about .ph .tag{right:10px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -343,6 +370,7 @@ footer p{margin:0 0 .4rem}
     <a class="logo" href="#">Autoservis <span>Pneuservis</span><small>Poruba · Ostrava-Martinov</small></a>
     <nav aria-label="Hlavní menu">
       <a href="#sluzby">Služby</a>
+      <a href="#postup">Postup</a>
       <a href="#recenze">Recenze</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
@@ -359,7 +387,8 @@ footer p{margin:0 0 .4rem}
   </div>
   <div class="wrap">
     <div class="badge"><span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>4,8 / 5 Google · Zlatá firma</div>
-    <h1>Autoservis a pneuservis v Ostravě-<em>Martinově</em></h1>
+    <p class="hero-kick">Autoservis a pneuservis v Ostravě-Martinově</p>
+    <h1>Poctivý servis a pneu za <em>férovou cenu</em></h1>
     <p class="lead">Najdete nás na ulici Na Svobodě, kousek od Poruby. Řidiči nás na Google hodnotí 4,8 z 5 ve 112 recenzích a nejčastěji zmiňují nižší ceny než ve značkových servisech.</p>
     <div class="cta">
       <a class="btn btn-yel" href="tel:+420603446105"><svg><use href="#i-phone"/></svg>Zavolat a domluvit termín</a>
@@ -411,6 +440,20 @@ footer p{margin:0 0 .4rem}
   </div>
 </section>
 
+<section class="steps-sec" id="postup" aria-labelledby="h-postup">
+  <div class="wrap">
+    <div class="steps-head">
+      <div><span class="kicker">Postup</span><h2 id="h-postup">Jak to u nás probíhá</h2></div>
+      <p>Cenu znáte dřív, než auto přivezete. Po opravě vám řekneme, co jsme měnili a proč.</p>
+    </div>
+    <ol class="steps">
+      <li class="step rev"><span class="n">01</span><h3>Zavoláte</h3><p>Popíšete, co auto dělá nebo co potřebuje. Volejte na <a href="tel:+420603446105">603 446 105</a> v pracovní dny 8:00-16:00, nebo pošlete poptávku přes formulář.</p></li>
+      <li class="step rev"><span class="n">02</span><h3>Cenu řekneme předem</h3><p>Cenu vám řekneme předem do telefonu a domluvíme termín, kdy auto přivezete.</p></li>
+      <li class="step rev"><span class="n">03</span><h3>Opravíme a vysvětlíme</h3><p>Auto opravíme a při předání vám srozumitelně vysvětlíme, co jsme dělali a proč.</p></li>
+    </ol>
+  </div>
+</section>
+
 <section class="why on-dark" aria-labelledby="h-proc">
   <div class="bg" aria-hidden="true"><img src="img/tablet-1400.webp" srcset="img/tablet-800.webp 800w, img/tablet-1400.webp 1400w" sizes="100vw" alt="" loading="lazy"></div>
   <div class="wrap">
@@ -450,7 +493,7 @@ footer p{margin:0 0 .4rem}
     <span class="kicker">Recenze</span>
     <h2 id="h-recenze">Co o nás píšou řidiči</h2>
     <div class="rv-grid">
-      <figure class="rv rev"><p>Velmi dobrý, ochotný majitel. Oprava super, ceny nesrovnatelně nižší než ve značkových servisech. Skvělá oprava.</p><cite>D. C.</cite><div class="stars" aria-label="5 hvězdiček"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div></figure>
+      <figure class="rv rev"><p>Velmi dobrý, ochotný majitel. Oprava super, ceny nesrovnatelně nižší než ve značkových servisech. Skvělá oprava.</p><cite>D. C.</cite></figure>
       <figure class="rv rev"><p>Dlouhodobě využívám služeb tohoto autoservisu. Ochota domluvy na vyřešení problému s daným úkonem na autě, rychlý servis a hlavně nízké ceny.</p><cite>Jiří D.</cite></figure>
       <figure class="rv rev"><p>Servisu věřím a proto tam vozím auto, děkuji. A ať se daří.</p><cite>Eliška H.</cite></figure>
     </div>
@@ -496,8 +539,8 @@ footer p{margin:0 0 .4rem}
             </div>
           </div>
           <div class="row">
-            <div class="f"><label for="den">Kdy by se vám hodilo</label><input id="den" name="den" type="date"></div>
-            <div class="f"><label for="cas">Část dne</label><select id="cas" name="cas"><option value="">Je mi to jedno</option><option>Dopoledne</option><option>Odpoledne</option></select></div>
+            <div class="f"><label for="den">Kdy by se vám hodilo</label><select id="den" name="den"><option value="">Je mi to jedno</option><option>Tento týden</option><option>Příští týden</option></select></div>
+            <div class="f"><label for="cas">Část dne</label><select id="cas" name="cas"><option value="">Kdykoliv</option><option>Dopoledne</option><option>Odpoledne</option></select></div>
           </div>
           <div class="f"><label for="pozn">Poznámka</label><textarea id="pozn" name="poznamka"></textarea></div>
           <p class="err" id="err">Vyplňte prosím jméno a telefon.</p>
@@ -520,7 +563,7 @@ footer p{margin:0 0 .4rem}
       <div class="item"><small>Telefon</small><b><a href="tel:+420603446105">603 446 105</a></b></div>
       <div class="item"><small>Otevírací doba</small><b>Po-Pá 8:00-16:00</b><div class="open-now" id="open"><i></i><span>Po-Pá 8:00-16:00</span></div></div>
       <div class="mapcard">
-        <img src="img/motor-dilna-800.webp" alt="Mechanik u otevřené kapoty auta" width="800" height="1421">
+        <div class="map"><iframe src="https://www.google.com/maps?q=Na+Svobod%C4%9B+3152%2F80,+723+00+Ostrava-Martinov&amp;output=embed" title="Mapa: Na Svobodě 3152/80, Ostrava-Martinov" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
         <div class="mbtns">
           <a class="btn btn-yel" href="https://www.google.com/maps/dir/?api=1&amp;destination=Na+Svobod%C4%9B+3152%2F80%2C+723+00+Ostrava-Martinov" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>Navigovat</a>
           <a class="btn btn-line" href="https://mapy.cz/zakladni?q=Na%20Svobod%C4%9B%203152%2F80%20Ostrava-Martinov" target="_blank" rel="noopener">Otevřít v Mapách</a>
@@ -625,7 +668,7 @@ footer p{margin:0 0 .4rem}
     if (!jm || !tel) { err.style.display = 'block'; (jm ? form.telefon : form.jmeno).focus(); return; }
     err.style.display = 'none';
     var co = [].map.call(form.querySelectorAll('.chips input:checked'), function(c){ return c.value; }).join(', ');
-    var den = form.den.value ? form.den.value.split('-').reverse().join('. ') : '';
+    var den = form.den.value;
     var lines = ['Dobrý den, posílám poptávku z webu.', 'Jméno: ' + jm, 'Telefon: ' + tel];
     if (form.auto.value.trim()) lines.push('Auto: ' + form.auto.value.trim());
     if (co) lines.push('Potřebuji: ' + co);
