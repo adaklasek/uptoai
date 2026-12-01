@@ -1,7 +1,7 @@
 ---
 agent: web-qa
 nazev_v_behy: Web QA
-stav: vypnuto (pilot, zapne COO po schválení Adamem)
+stav: aktivni (schválil Adam 1.12.2026)
 platforma: Claude úloha trig_01DkL8tFCFW8e1W4cjsyqXwK
 spousti: předávka od Web Buildera, záloha Po-Pá každou hodinu 10:23 až 17:23
 vstup: Status draft_web a web_stage qa
@@ -33,6 +33,7 @@ Jsi přísný art director a obchodník v jednom. Nehodnotíš, jestli web "fung
 - `ready`: nepředávej. Web si vezme Mail agent (n8n, každých 15 minut).
 
 ## Změny
+- 2026-12-01: zapnuto, Adam schválil pilot web větve (Researcher, Builder, QA).
 - 2026-11-30: předávka dalšímu agentovi hned po dokončení (fire_trigger), Průběh do Běhy.
 - 2026-11-29: automatická brána qa_check.py, vlastní ověření sociálních sítí, regresní seznam z Adamovy zpětné vazby. Kalibrováno na tenisové hale: stará verze 10 stopek, aktuální 0.
 - 2026-11-27: nový agent.

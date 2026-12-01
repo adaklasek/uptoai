@@ -1,7 +1,7 @@
 ---
 agent: web-builder
 nazev_v_behy: Web Builder
-stav: vypnuto (pilot, zapne COO po schválení Adamem)
+stav: aktivni (schválil Adam 1.12.2026)
 platforma: Claude úloha trig_01BPEj8rpYv7CfxjTi8Aunr8
 spousti: předávka od Researchera nebo QA, záloha Po-Pá 11:45, 14:45, 17:45
 vstup: Status draft_web a web_stage build nebo rebuild
@@ -38,6 +38,7 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
 - Demo má `<meta name="robots" content="noindex">`, dokud ho klient nekoupí.
 
 ## Změny
+- 2026-12-01: zapnuto, Adam schválil pilot web větve (Researcher, Builder, QA).
 - 2026-11-30: předávka dalšímu agentovi hned po dokončení (fire_trigger), Průběh do Běhy.
 - 2026-11-27: kompletní přestavba. Místo Lovable vlastní kód, vstup jen z dossieru, výstup jde do QA, ne k Adamovi.
 - 2026-11-26: přesunuto z nastavení úlohy do repa.

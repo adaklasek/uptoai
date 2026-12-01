@@ -20,9 +20,9 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | [[lead-analyst]] | nový lead: doplní data, nastaví Status | každých 15 min (n8n) |
 | [[enrichment]] | doplní prázdná pole u starších leadů | Po-Pá 10:37, 14:37 |
 | [[analyst]] | Pain u draft_automation | Po-Pá 11:37, 14:37, 17:37 |
-| [[web-researcher]] | dossier o firmě, tier, build prompt (pilot) | každou hodinu |
-| [[web-builder]] | demo web jako vlastní kód, standard nebo premium (pilot) | každou hodinu |
-| [[web-qa]] | kritické hodnocení, feedback, schválení (pilot) | každou hodinu |
+| [[web-researcher]] | dossier o firmě, tier, build prompt | Po-Pá 10:07, 13:07, 16:07 + předávky |
+| [[web-builder]] | demo web jako vlastní kód, standard nebo premium | předávka od Researchera/QA, záloha Po-Pá :45 |
+| [[web-qa]] | kritické hodnocení, feedback, schválení | předávka od Buildera, záloha Po-Pá 10:23 až 17:23 |
 | [[brand-design]] | vypnuto, sloučeno do Web Researchera (soubor musí zůstat, čte ho běžící úloha) | |
 | [[mail-agent]] | koncept e-mailu v Zoho | Po-Pá 9 až 17 (n8n) |
 

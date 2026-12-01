@@ -1,7 +1,7 @@
 ---
 agent: web-researcher
 nazev_v_behy: Web Researcher
-stav: vypnuto (pilot, zapne COO po schválení Adamem)
+stav: aktivni (schválil Adam 1.12.2026)
 platforma: Claude úloha trig_01AParKJFjGHEj6JyNwJAVkH
 spousti: Po-Pá 10:07, 13:07, 16:07
 vstup: Status draft_web a web_stage prázdné
@@ -32,5 +32,6 @@ Jsi první krok web větve. Builder bez tebe nesmí začít. Tvým úkolem je sh
 Když nenajdeš ani telefon, ani adresu, ani jediný zdroj kromě názvu, nastav `web_stage` = "blokovano", do `web_dossier` napiš, co chybí, a lead přeskoč. Web z ničeho nestavíme.
 
 ## Změny
+- 2026-12-01: zapnuto, Adam schválil pilot web větve (Researcher, Builder, QA).
 - 2026-11-30: předávka dalšímu agentovi hned po dokončení (fire_trigger), Průběh do Běhy.
 - 2026-11-27: nový agent, nahrazuje Brand & Design. Důvod: weby z Lovable byly generické a s nepřesnými údaji, protože neměly podklady.
