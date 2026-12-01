@@ -29,5 +29,25 @@
     "skore": 8,
     "metriky": {},
     "poznamka": "Testovací běh na pokyn Adama; alternativa k Fakturoid postu na stejný den, Adam vybere."
+  },
+  {
+    "datum": "2026-12-03",
+    "vytvoreno": "2026-12-01",
+    "pilir": "AI v nástroji, který už máš",
+    "serie": "Nástroj za minutu",
+    "tema": "ChatGPT Custom instructions + Memory",
+    "hacek_ig": "Přestaň ChatGPT pořád vysvětlovat, kdo jsi.",
+    "hacek_li": "ChatGPT ti odpovídá obecně? Protože neví, s kým mluví.",
+    "lead_magnet": "chatgpt-instrukce",
+    "cta": "sleduj + AI do komentáře",
+    "slidy": "https://uptoai.cz/social/ig/2026-12-03-chatgpt-vlastni-instrukce/",
+    "buffer_ig": "6b0e606d48bc0a8b6ee44eda",
+    "buffer_li": "6b0e606dcf30ce2bf044b51f",
+    "canva": "https://www.canva.com/d/3UpnFER3IfmS_IZ",
+    "drive_pdf": "https://drive.google.com/file/d/1x08XisuJ1Vw7VI2OLVC_NtO7N31um2Jt/view",
+    "grafik_ukol": "https://app.clickup.com/t/1ampw4ucc38",
+    "skore": 8,
+    "metriky": {},
+    "poznamka": "Záložní render, finální vizuál Stůl dělá Grafik. Středa 2. 12. = Gemini v Gmailu (draft z 30. 11.)."
   }
 ]
