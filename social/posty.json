@@ -12,7 +12,8 @@
     "buffer_li": "6b0d7a30ea8d93e800da17ec",
     "skore": 9,
     "metriky": {},
-    "poznamka": "Free plán Bufferu nepodporuje firstComment: odkaz na PDF do prvního komentáře na LinkedIn přidá Adam ručně; IG bio musí vést na uptoai.cz/zdarma."
+    "poznamka": "Free plán Bufferu nepodporuje firstComment: odkaz na PDF do prvního komentáře na LinkedIn přidá Adam ručně; IG bio musí vést na uptoai.cz/zdarma. | 2. 12. 2026: karusel přerenderován podle feedbacku Adama (nový renderer, ikony, CTA uložit+sledovat+AI). Buffer draft má staré obrázky: při schvalování nahradit novými z uptoai.cz/social/ig/<složka>/.",
+    "podklad": "obsah/social/podklady/2026-12-01-fakturace-z-chatu.md"
   },
   {
     "datum": "2026-12-02",
@@ -28,7 +29,8 @@
     "buffer_li": "6b0d7b473c659e6be2aa1464",
     "skore": 8,
     "metriky": {},
-    "poznamka": "Plán týdne 1 řadí na středu 2. 12. (Mýtus vs. realita, Tma). Buffer drafty IG+LI jsou připravené. Slidy zůstávají ve složce 2026-12-01-gemini-gmail-cesky. Alternativa k Fakturoid postu: Adam vybere. Pozor: Fakturoid drafty ve stavu sent v Bufferu (sentAt 2026-11-30 18:01 UTC), ověřit."
+    "poznamka": "Plán týdne 1 řadí na středu 2. 12. (Mýtus vs. realita, Tma). Buffer drafty IG+LI jsou připravené. Slidy zůstávají ve složce 2026-12-01-gemini-gmail-cesky. Alternativa k Fakturoid postu: Adam vybere. Pozor: Fakturoid drafty ve stavu sent v Bufferu (sentAt 2026-11-30 18:01 UTC), ověřit. | 2. 12. 2026: karusel přerenderován podle feedbacku Adama (nový renderer, ikony, CTA uložit+sledovat+AI). Buffer draft má staré obrázky: při schvalování nahradit novými z uptoai.cz/social/ig/<složka>/.",
+    "podklad": "obsah/social/podklady/2026-12-01-gemini-gmail-cesky.md"
   },
   {
     "datum": "2026-12-03",
@@ -48,6 +50,23 @@
     "grafik_ukol": "https://app.clickup.com/t/1ampw4ucc38",
     "skore": 8,
     "metriky": {},
-    "poznamka": "Záložní render, finální vizuál Stůl dělá Grafik. Středa 2. 12. = Gemini v Gmailu (draft z 30. 11.)."
+    "poznamka": "Záložní render, finální vizuál Stůl dělá Grafik. Středa 2. 12. = Gemini v Gmailu (draft z 30. 11.). | 2. 12. 2026: karusel přerenderován podle feedbacku Adama (nový renderer, ikony, CTA uložit+sledovat+AI). Buffer draft má staré obrázky: při schvalování nahradit novými z uptoai.cz/social/ig/<složka>/.",
+    "podklad": "obsah/social/podklady/2026-12-03-chatgpt-vlastni-instrukce.md"
+  },
+  {
+    "datum": null,
+    "vytvoreno": "2026-12-02",
+    "pilir": "Quick win",
+    "tema": "5 automatizací pro freelancera (4 hodiny týdně)",
+    "hacek_ig": "Jsi freelancer? Tady je 5 automatizací, které ti ušetří 4 hodiny týdně!",
+    "lead_magnet": "pet-automatizaci (PDF, ještě nevzniklo)",
+    "cta": "uložit + sledovat + AI",
+    "slidy": "https://uptoai.cz/social/ig/pet-automatizaci-pro-freelancera/",
+    "podklad": "obsah/social/podklady/pet-automatizaci-pro-freelancera.md",
+    "buffer_ig": null,
+    "buffer_li": null,
+    "skore": null,
+    "metriky": {},
+    "poznamka": "Ke schválení v Canvě (Posty ke schválení). Nenaplánováno."
   }
 ]

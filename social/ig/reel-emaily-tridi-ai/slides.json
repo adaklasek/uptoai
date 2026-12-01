@@ -1,0 +1,17 @@
+{
+ "sablona": "papir",
+ "format": "reel",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Jak mi e-maily *třídí AI* za ==0 Kč==",
+   "size": 150,
+   "subtitle": "Ulož si to a sleduj mě pro další tipy s AI.",
+   "chips": [
+    "gmail",
+    "claude"
+   ],
+   "next": false
+  }
+ ]
+}

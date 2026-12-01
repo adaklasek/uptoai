@@ -36,7 +36,7 @@ Cíl: posty, karusely, reels a PDF na vysoké estetické úrovni, které předá
 - Tučný bílý text s kurzívou, maskot (pixelová postavička) jako poznávací znak, v rohu „save for later“.
 
 ## Schválený směr (Adam, 30. 11. 2026)
-První sada šablon (`social/sablony/`, náhledy `sablona-*.png`) je podle Adama „přesně ten směr“. Je to závazný vzor pro všechny další posty, karusely, reels i PDF. Neodchylovat se od něj bez Adamova pokynu: krémový papír s mřížkou, EB Garamond s jedním slovem v kurzívě, limetkový zvýrazňovač pod klíčovým číslem, tečkové diagramy s jednou tmavě zelenou tečkou, krátký text v Inter, malé logo a „Uložit na později“ dole.
+První sada šablon (`social/sablony/`, náhledy `sablona-*.png`) je podle Adama „přesně ten směr“. Je to závazný vzor pro všechny další posty, karusely, reels i PDF. Neodchylovat se od něj bez Adamova pokynu: krémový papír s mřížkou, EB Garamond s jedním slovem v kurzívě, limetkový zvýrazňovač pod klíčovým číslem, tečkové diagramy s jednou tmavě zelenou tečkou, krátký text v Inter, malé logo „Uptoai“ a výrazné „Posuň dál →“ dole (ne „Uložit na později“, to není akce v postu).
 
 ## Hlavní šablony Uptoai
 | Šablona | Kdy | Vzhled |
@@ -77,3 +77,8 @@ Postup, když Adam řekne "zpracuj feedback":
 3. Opakující se nebo obecně platné věci zapiš jako pravidlo do skillu `social-viral-content` (sekce Vizuál a Text) a podle potřeby do `brand-uptoai`. Každé pravidlo krátce, s příkladem, co bylo špatně.
 4. Ke každému komentáři odpověz (co jsi změnil, které pravidlo vzniklo) a označ ho jako vyřešený.
 5. Další posty tvoř už podle aktualizovaných pravidel. Pravidla se nikdy nemažou bez Adamova souhlasu.
+
+
+## Pravidla pro obsah a grafiku postů (od 2. 12. 2026)
+Zapsáno z Adamových komentářů ke všem postům. Plné znění je ve skillu `skilly/social-viral-content/SKILL.md`, sekce „Pravidla z Adamova feedbacku“. Zkratka: hlava (hook s oslovením), hodnota (vše, co hook slíbí, je celé v postu), pata (uložit, sledovat, napsat AI), vše vystředěné, reálné ikony nástrojů, výrazné „Posuň dál →“, žádné neexistující IG akce, odkaz do postu ne (sbíráme leady přes AI), pravopis.
+Pořadí práce: podklad (`obsah/social/podklady/<slug>.md`) → render (`social/sablony/render_post.py`) → Canva ke schválení → komentáře Adama → zapracování a nová pravidla do skillu.

@@ -1,15 +1,84 @@
 {
- "theme": "light",
- "handle": "Adam | Uptoai",
+ "sablona": "papir",
+ "format": "karusel",
  "slides": [
-  {"type": "hook", "title": "Přestaň ChatGPT pořád vysvětlovat, kdo jsi.", "subtitle": "Jedno nastavení na 5 minut. Nástroj za minutu."},
-  {"type": "text", "kicker": "Problém", "title": "Každý chat od nuly", "body": "„Jsem grafička, tykej mi, piš stručně, bez omáčky…“\n\nPíšeš to pořád dokola. Nebo to nepíšeš a dostaneš **obecnou odpověď pro nikoho**."},
-  {"type": "text", "kicker": "Kde to je", "title": "Custom instructions", "body": "Na chatgpt.com otevři nabídku **Personalization**.\n\nCo tam napíšeš, platí pro **všechny nové konverzace**, dokud to nezměníš nebo nevypneš."},
-  {"type": "steps", "kicker": "Napiš 1", "title": "Kdo jsi a pro koho", "body": "Konkrétně. Obor, klienti, co děláš.", "code": "Jsem freelance grafička z Brna.\nDělám loga a sociální sítě\npro kavárny, salony a e-shopy."},
-  {"type": "steps", "kicker": "Napiš 2", "title": "Jak má odpovídat", "body": "Tón a formát, který chceš pokaždé.", "code": "Piš česky a tykej. Stručně, v bodech.\nŽádné úvody typu „Skvělá otázka“.\nKdyž něco nevíš, řekni to."},
-  {"type": "steps", "kicker": "Napiš 3", "title": "Hranice", "body": "Co nemá dělat. Tady se šetří nejvíc oprav.", "code": "Než napíšeš text pro klienta,\nzeptej se na cíl a tón.\nCeny ani termíny nevymýšlej."},
-  {"type": "text", "kicker": "Bonus", "title": "Memory", "body": "Napiš **„Pamatuj si, že…“** a uloží si detail.\n\n**„Co si o mně pamatuješ?“** ukáže, co o tobě ví. Smazat jde v Personalization, část Memory."},
-  {"type": "result", "title": "40 min", "body": "měsíčně zpátky. Odhad: **10 chatů týdně × 1 minuta** vysvětlování × 4 týdny. Plus lepší první odpověď."},
-  {"type": "cta", "title": "Chceš moje hotové instrukce ke zkopírování?", "body": "1. Sleduj tenhle účet\n2. Napiš do komentáře **AI**\nOdkaz ti pošlu do zpráv."}
+  {
+   "type": "hook",
+   "eyebrow": "Nástroj za minutu: jedno nastavení, které ti zjednoduší práci",
+   "title": "Nauč *ChatGPT*, kdo jsi. Už nebudeš pořád ==opravovat== jeho odpovědi.",
+   "size": 96,
+   "subtitle": "Ukážu ti jak. Zabere to 5 minut.",
+   "chips": [
+    "chatgpt"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Znáš to?",
+   "title": "Každý chat začínáš *od nuly*",
+   "body": "Napíšeš zadání a ChatGPT netuší, kdo jsi ani pro koho píšeš. Dostaneš obecnou odpověď pro nikoho a půlku času ji přepisuješ."
+  },
+  {
+   "type": "text",
+   "kicker": "Řešení",
+   "title": "Vlastní *instrukce*",
+   "body": "Jednou je napíšeš a ChatGPT je použije v každém novém chatu. Najdeš je v nastavení, v části **Personalization**.",
+   "chips": [
+    "chatgpt"
+   ]
+  },
+  {
+   "type": "steps",
+   "n": 1,
+   "title": "Kdo jsi *a pro koho*",
+   "body": "Konkrétně: obor, klienti, co děláš.",
+   "code": "Jsem freelance grafička z Brna.\nDělám loga a sociální sítě\npro kavárny, salony a e-shopy."
+  },
+  {
+   "type": "steps",
+   "n": 2,
+   "title": "Jak má *odpovídat*",
+   "body": "Tón a formát, který chceš pokaždé.",
+   "code": "Piš česky a tykej. Stručně, v bodech.\nŽádné úvody typu „Skvělá otázka“.\nKdyž něco nevíš, řekni to."
+  },
+  {
+   "type": "steps",
+   "n": 3,
+   "title": "Co *nesmí* dělat",
+   "body": "Tady se ušetří nejvíc oprav.",
+   "code": "Než napíšeš text pro klienta,\nzeptej se na cíl a tón.\nCeny ani termíny nevymýšlej."
+  },
+  {
+   "type": "text",
+   "kicker": "Bonus",
+   "title": "*Paměť* na detaily",
+   "body": "Napiš **„Pamatuj si, že…“** a ChatGPT si detail uloží. Otázkou **„Co si o mně pamatuješ?“** zjistíš, co ví. Smazat to jde v Personalization, část Memory."
+  },
+  {
+   "type": "result",
+   "big": "40 min",
+   "title": "měsíčně zpátky",
+   "size": 230,
+   "body": "Odhad: 10 chatů týdně × 1 minuta vysvětlování × 4 týdny. Plus lepší první odpověď."
+  },
+  {
+   "type": "cta",
+   "title": "Chceš moje hotové instrukce *k vyzkoušení*?",
+   "size": 84,
+   "lines": [
+    {
+     "icon": "save",
+     "text": "Ulož si tenhle příspěvek, ať se ti neztratí"
+    },
+    {
+     "icon": "follow",
+     "text": "Tenhle profil už možná nikdy neuvidíš. Sleduj mě, ať ti další tipy s AI neuniknou"
+    },
+    {
+     "icon": "comment",
+     "text": "Napiš *AI* do komentáře a pošlu ti je do zpráv"
+    }
+   ]
+  }
  ]
 }

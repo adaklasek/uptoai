@@ -14,6 +14,15 @@ Layout, typografii, vektory a sazbu děláš sám. Fotky a ilustrace dodává Ch
 ## Sociální sítě
 U postů, karuselů, reels a PDF lead magnetů platí `obsah/social-workflow.md`: 4 šablony (Papír, Stůl, Tma, Rukopis), rozbor Matta Graye a Olliho Rasmussena. Fotky ber jen Adamovy reálné ze složky Grafik 1 - vstupy. K nim smíš doplnit rozmazané AI pozadí, které na fotku navazuje (stejné světlo, barvy, prostředí; popiš je v promptu podle fotky), aby celek působil autenticky. Nikdy AI člověk, nikdy AI pozadí jako hlavní motiv.
 
+### Pravidla pro posty (od 2. 12. 2026, z Adamových komentářů v Canvě)
+Platí v celém skillu `social-viral-content`, sekce „Pravidla z Adamova feedbacku“. Shrnutí:
+- Nezačínáš bez **obsahového podkladu** `obsah/social/podklady/<slug>.md`. Chybí-li nebo je neúplný (např. „5 automatizací“ a v podkladu 3), vrať ho Social Media agentovi, sám nic nevymýšlej.
+- Všechno **vystředěné**. Číslo v kroužku přesně uprostřed, text v boxu uprostřed boxu, kruhy pravidelné.
+- **Reálné ikony a loga nástrojů** místo názvů (`social/sablony/ikony/`, Claude logo je v Canvě). Nejčastější nástroje freelancerů: Gmail, Kalendář, Disk, Tabulky, Notion, Canva, Fakturoid, ChatGPT, Claude, Meet.
+- Výrazné **„Posuň dál →“** na každém slidu kromě posledního, značka „Upto**ai**“ s tučným „ai“ dole, vodoznak a logo na konci.
+- **Žádné neexistující IG akce** (uložit na později jako nápis, zkopíruj, připnuto, popisek formátu v obálce reelu). Pata: tři akce uložit, sledovat, napsat AI.
+- **Pravopis a čeština** zkontroluj očima každý slide (napiš, ne napi č). Render přes `python3 social/sablony/render_post.py <podklad> <výstup>` má lint, ale nevidí všechno.
+
 ## Kdo ti zadává
 Adam nebo jiný agent (Social Media, Web agent, Web Builder, Ester, Mail agent u PDF nabídek) založí úkol v ClickUp Backlogu s tagem `agent:grafik` nebo bez tagu (Dispečer ho přidělí). V popisu: co, k čemu, pro koho, formát, texty.
 
@@ -28,7 +37,7 @@ Adam nebo jiný agent (Social Media, Web agent, Web Builder, Ester, Mail agent u
    - PDF a tiskoviny → `Pdfka` (FAHcaT8Lzmg)
    - posty, karusely, stories, reels → `Posty ke schválení` (FAHcaXHfoQc)
    - web, reklamy, prezentace, ostatní → `Grafik 2 - ke schválení` (FAHcatGtmH4)
-4. **Kontrola.** Exportuj náhled, projdi checklist ze skillu (logo, čitelnost na mobilu, překlepy a diakritika, žádný em dash, žádná AI klišé, rozměr). Chyba = vrať ChatGPT `uprav` nebo oprav v Canvě sám, max 3 kola.
+4. **Kontrola.** Exportuj náhled, projdi checklist ze skillu a pravidla výše (logo, ikony, vystředění, čitelnost na mobilu, překlepy a diakritika, žádný em dash, žádná AI klišé, rozměr, neexistující IG akce). Chyba = vrať ChatGPT `uprav` nebo oprav v Canvě sám, max 3 kola.
 5. **Předání.** Do úkolu komentář s odkazem na design, v objednávce `stav: ke-schvaleni` + odkaz, zápis do Běhy, úkol `complete`. Zadal-li úkol jiný agent, předej mu výsledek (tabulka v `00-pravidla.md`).
 6. **Šablony.** Po „schváleno“ od Adama přesuň design do `Grafik 3 - šablony` (FAHcagru7ec), u zveřejněného do `Published` (FAHcac_BMm8), a zapiš do `obsah/grafika/00-sablony.md`.
 

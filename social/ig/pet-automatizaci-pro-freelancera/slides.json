@@ -1,0 +1,142 @@
+{
+ "sablona": "papir",
+ "format": "karusel",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Jsi *freelancer*? Tady je ==5 automatizací==, které ti ušetří 4 hodiny týdně!",
+   "size": 100,
+   "subtitle": "Nastavíš si je za jedno odpoledne a vrátí ti hodiny každý týden."
+  },
+  {
+   "type": "point",
+   "n": 1,
+   "title": "Faktury samy *do účetnictví*",
+   "chain": [
+    {
+     "icon": "gmail",
+     "label": "Faktura v e-mailu"
+    },
+    {
+     "icon": "make",
+     "label": "Automatizace"
+    },
+    {
+     "icon": "fakturoid",
+     "label": "Účetnictví"
+    }
+   ],
+   "saves": "Ušetří *50 min* týdně",
+   "body": "10 faktur týdně × 5 min přepisování. Make najde přílohu, Claude přečte částku a splatnost, doklad se založí sám."
+  },
+  {
+   "type": "point",
+   "n": 2,
+   "title": "Poptávky s odpovědí *do 5 minut*",
+   "chain": [
+    {
+     "icon": "gmail",
+     "label": "Poptávka"
+    },
+    {
+     "icon": "claude",
+     "label": "Návrh odpovědi"
+    },
+    {
+     "icon": "airtable",
+     "label": "Zápis klienta"
+    }
+   ],
+   "saves": "Ušetří *40 min* týdně",
+   "body": "8 poptávek týdně × 5 min. Odpověď ti čeká v konceptech, ty ji jen zkontroluješ a odešleš."
+  },
+  {
+   "type": "point",
+   "n": 3,
+   "title": "Upomínky *po splatnosti*",
+   "chain": [
+    {
+     "icon": "gsheets",
+     "label": "Tabulka faktur"
+    },
+    {
+     "icon": "make",
+     "label": "Hlídá termíny"
+    },
+    {
+     "icon": "gmail",
+     "label": "Upomínka"
+    }
+   ],
+   "saves": "Ušetří *40 min* týdně",
+   "body": "4 upomínky týdně × 10 min. Každé ráno se projde tabulka a po splatnosti vznikne koncept zdvořilé upomínky."
+  },
+  {
+   "type": "point",
+   "n": 4,
+   "title": "Schůzka *rovnou do úkolů*",
+   "chain": [
+    {
+     "icon": "gmeet",
+     "label": "Přepis schůzky"
+    },
+    {
+     "icon": "claude",
+     "label": "Shrnutí"
+    },
+    {
+     "icon": "notion",
+     "label": "Úkoly"
+    }
+   ],
+   "saves": "Ušetří *45 min* týdně",
+   "body": "3 schůzky týdně × 15 min psaní zápisu. Claude vytáhne úkoly i termíny a Notion je založí."
+  },
+  {
+   "type": "point",
+   "n": 5,
+   "title": "Týdenní report *klientům*",
+   "chain": [
+    {
+     "icon": "gsheets",
+     "label": "Data"
+    },
+    {
+     "icon": "claude",
+     "label": "Shrnutí"
+    },
+    {
+     "icon": "gmail",
+     "label": "Pátek 16:00"
+    }
+   ],
+   "saves": "Ušetří *60 min* týdně",
+   "body": "3 klienti × 20 min. V pátek se načtou čísla, Claude napíše shrnutí a ty ho odešleš."
+  },
+  {
+   "type": "result",
+   "big": "4 h",
+   "title": "týdně zpátky",
+   "body": "50 + 40 + 40 + 45 + 60 = 235 min týdně. Za rok zhruba 200 hodin. Je to odhad, u tebe vyjde trochu jinak."
+  },
+  {
+   "type": "cta",
+   "title": "Chceš návod *krok za krokem* na všech 5?",
+   "size": 84,
+   "lines": [
+    {
+     "icon": "save",
+     "text": "Ulož si tenhle příspěvek, ať se ti neztratí"
+    },
+    {
+     "icon": "follow",
+     "text": "Tenhle profil už možná nikdy neuvidíš. Sleduj mě, ať ti další tipy s AI neuniknou"
+    },
+    {
+     "icon": "comment",
+     "text": "Napiš *AI* do komentáře a pošlu ti návod"
+    }
+   ]
+  }
+ ]
+}

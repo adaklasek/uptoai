@@ -1,59 +1,88 @@
 {
- "theme": "light",
- "handle": "Adam | Uptoai",
+ "sablona": "papir",
+ "format": "karusel",
  "slides": [
   {
    "type": "hook",
-   "title": "Fakturu teď vystavíš jednou větou v chatu.",
-   "subtitle": "Fakturoid + ChatGPT nebo Claude. Zdarma, bez programování."
+   "title": "Fakturu vystavíš jednou *větou* v ==chatu==.",
+   "size": 112,
+   "subtitle": "Fakturoid propojíš s ChatGPT nebo Claude. Zdarma, bez programování. Ukážu ti jak.",
+   "chips": [
+    "fakturoid",
+    "chatgpt",
+    "claude"
+   ]
   },
   {
    "type": "text",
    "kicker": "Znáš to?",
-   "title": "Konec měsíce.",
-   "body": "Otevřít Fakturoid, najít klienta, vyplnit položky, pohlídat DUZP a splatnost.\n\nA pak ještě zjistit, **kdo ti nezaplatil**."
+   "title": "Konec *měsíce*",
+   "body": "Otevřít Fakturoid, najít klienta, vyplnit položky, pohlídat DUZP a splatnost. A pak ještě zjistit, **kdo ti nezaplatil**."
   },
   {
    "type": "text",
    "kicker": "Co se změnilo",
-   "title": "Fakturoid má vlastní MCP server",
-   "body": "Je to „kabel“, kterým do svého účtu připojíš **ChatGPT** nebo **Claude**.\n\nZdarma, ve všech tarifech Fakturoidu, i v tom bezplatném. API klíč nepotřebuješ."
+   "title": "Fakturoid má vlastní *MCP server*",
+   "size": 88,
+   "body": "Je to „kabel“, kterým do svého účtu připojíš **ChatGPT** nebo **Claude**. Zdarma, ve všech tarifech. API klíč nepotřebuješ.",
+   "chips": [
+    "fakturoid"
+   ]
   },
   {
    "type": "steps",
-   "kicker": "Krok 1 · ChatGPT",
-   "title": "Připoj aplikaci",
-   "body": "V katalogu aplikací ChatGPT najdi **Fakturoid**.\n\n**Připojit** → **Přihlásit se přes Fakturoid** → **Ano, poskytnout přístup**. Hotovo."
+   "n": 1,
+   "title": "Připoj ve *ChatGPT*",
+   "body": "V katalogu aplikací najdi **Fakturoid**. Klikni na **Připojit**, přihlas se přes Fakturoid a potvrď přístup.",
+   "chips": [
+    "chatgpt"
+   ]
   },
   {
    "type": "steps",
-   "kicker": "Krok 1 · Claude",
-   "title": "Přidej konektor",
+   "n": 1,
+   "title": "Nebo v *Claude*",
    "body": "**Customize** → **Connectors** → **+** → **Add custom connector**. Do pole pro URL vlož:",
    "code": "https://app.fakturoid.cz/mcp/v1/"
   },
   {
    "type": "steps",
-   "kicker": "Krok 2",
-   "title": "Napiš, co potřebuješ",
+   "n": 2,
+   "title": "Napiš, co *potřebuješ*",
    "body": "Třeba tohle:",
-   "code": "Vystav fakturu pro firmu Novák\ns DUZP 30. září.\n\nKteré faktury jsou po splatnosti?\n\nVytvoř z dokladu náklad\na označ ho jako zaplacený."
+   "code": "Vystav fakturu pro firmu Novák\ns DUZP 30. září.\n\nKteré faktury jsou po splatnosti?"
   },
   {
    "type": "text",
    "kicker": "Bezpečnost",
-   "title": "Co AI neudělá",
-   "body": "Nesmaže doklady, nezmění nastavení účtu, nespravuje uživatele.\n\nPřístup kdykoli zrušíš v nastavení Fakturoidu. Vystavenou fakturu si **vždycky zkontroluj**."
+   "title": "Co AI *neudělá*",
+   "body": "Nesmaže doklady, nezmění nastavení účtu, nespravuje uživatele. Přístup kdykoli zrušíš ve Fakturoidu a vystavenou fakturu si **vždycky zkontroluj**."
   },
   {
    "type": "result",
-   "title": "30 min",
-   "body": "měsíčně zpátky. Odhad: **10 faktur × 3 min** ručního klikání. Z chatu je to jedna věta a kontrola."
+   "big": "30 min",
+   "title": "měsíčně zpátky",
+   "size": 230,
+   "body": "Odhad: 10 faktur × 3 min ručního klikání. Z chatu je to jedna věta a kontrola."
   },
   {
    "type": "cta",
-   "title": "Chceš návod + 20 dotazů v PDF?",
-   "body": "1. Sleduj tenhle účet\n2. Napiš do komentáře **AI**\nOdkaz ti pošlu do zpráv."
+   "title": "Chceš návod + 20 dotazů *v PDF*?",
+   "size": 84,
+   "lines": [
+    {
+     "icon": "save",
+     "text": "Ulož si tenhle příspěvek, ať se ti neztratí"
+    },
+    {
+     "icon": "follow",
+     "text": "Tenhle profil už možná nikdy neuvidíš. Sleduj mě, ať ti další tipy s AI neuniknou"
+    },
+    {
+     "icon": "comment",
+     "text": "Napiš *AI* do komentáře a pošlu ti je do zpráv"
+    }
+   ]
   }
  ]
 }

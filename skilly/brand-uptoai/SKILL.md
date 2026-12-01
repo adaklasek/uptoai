@@ -74,3 +74,10 @@ V Canvě jsou všechny tři dostupné. Max 2 písma na jednom vizuálu.
 3. Žádný text vygenerovaný AI v obrázku, žádný překlep, žádný em dash.
 4. Čitelné na mobilu (nadpis min. 48 px u 1080 šířky).
 5. Odpovídá zakázanému seznamu výše.
+
+## Doplnění z Adamova feedbacku (1. 12. 2026)
+- Značka v postech: logo + „Upto**ai**“ (tučné „ai“, bez mezery před „ai“), dostatečně velké, vždy dole vlevo a na posledním slidu.
+- Nástroje se zobrazují reálnými ikonami (soubory v `social/sablony/ikony/`), ne textovými odznaky. Chybějící originál (Canva, Fakturoid) doplní Grafik z Canvy. Logo Claude nahrál Adam do Canvy, používat ho.
+- Layout je vystředěný. Čísla v kroužcích přesně uprostřed, text v boxech uprostřed boxu. Tlačítko „Posuň dál →“ výrazné, s šipkou.
+- Na Instagramu neexistující akce nezobrazovat jako tlačítka (uložit na později, zkopíruj). Pata slidu: logo vlevo, „Posuň dál →“ vpravo.
+- Odkaz na web v postu u materiálů zdarma nedávat, sbíráme leady přes komentář AI.

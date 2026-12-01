@@ -17,6 +17,31 @@ Co chce slyšet: "tohle si nastavíš za 15 minut a ušetří ti to X hodin týd
 - Lehký humor a nadsázka OK, ironie na úkor čtenáře ne.
 - Česky přirozeně: "faktura", "e-mail", "nástroj". Anglické názvy jen u produktů a tlačítek tak, jak je uživatel vidí.
 
+## Pravidla z Adamova feedbacku (1. 12. 2026), PLATÍ PRO KAŽDÝ POST
+Platí pro karusel, reel i jeden obrázek. Zdroj: komentáře Adama v Canvě. Přednost před vším níže. Než post odevzdáš, projdi je jedno po druhém.
+
+**Obsah (hlava a pata)**
+1. **Hlava:** první slide je silný hook, který oslovuje čtenáře („Jsi freelancer? Tady je 5 automatizací, které ti ušetří 4 hodiny týdně!“). Ne popisek do bia („Ahoj, jsem Adam…“), ne název série bez vysvětlení („Nástroj za minutu“ vždy s příslibem, co čtenář dostane).
+2. **Hodnota:** karusel něco doručí, vzbudí zájem nebo předá. Každý slide něco čtenáři dává, nic není vata. Co je v hooku, musí být v postu celé: „5 automatizací“ znamená 5 plně rozepsaných slidů, ne 3.
+3. **Pata (CTA):** poslední slide má vždy tři akce, které na Instagramu existují: **Ulož si příspěvek** (ať se ti neztratí), **Sleduj profil** („tenhle profil už možná nikdy neuvidíš, sleduj mě, ať ti další tipy s AI neuniknou“) a **Napiš AI do komentáře**. Reel a obálka reelu: aspoň uložit a sledovat. U jednoho obrázku na LinkedInu je celý obsah v obrázku a CTA v popisku (LinkedIn řešíme později).
+4. **Oslovuj konkrétního člověka** („nastavíš si“, „ušetří ti“), ne neosobně. Výsledek vždy s výpočtem a slovem „odhad“.
+5. **Po ruce jsou obsahové podklady:** post se nikdy nevymýšlí při sazbě. Nejdřív vznikne podklad `obsah/social/podklady/<slug>.md` (šablona `00-sablona-podkladu.md`) se všemi texty doslova, potom render. Grafik z podkladu jen sází.
+
+**Co na Instagramu není (nesmí být v postu)**
+- „Uložit na později“ jako tlačítko nebo pata slidu, „Zkopíruj“ a podobné tlačítka, „Připnuto“ (jen jako samostatné slovo, v postu nemá smysl), popisky formátu v obálce („REELS · 30 SEKUND“), věty o tom, že se obsah mění.
+- Odkaz na web v postu u materiálu zdarma: leady sbíráme přes komentář AI, odkaz posíláme do zpráv.
+- Anglické popisky tam, kde je česká věta. Celý karusel česky, pokud není důvod pro angličtinu (názvy tlačítek tak, jak je vidí uživatel).
+
+**Grafika**
+- Všechno vystředěné: nadpisy, texty, boxy. Číslo v kroužku je přesně uprostřed kroužku, text v boxu uprostřed boxu (vodorovně i svisle). Kroužky pravidelné kruhy.
+- **Místo názvů nástrojů reálné ikony a loga** (Gmail, Notion, Canva, ChatGPT, Claude…), u nástrojů navíc krátký popisek. Ikony jsou v `social/sablony/ikony/<klic>.svg`. Chybí-li logo (Canva, Fakturoid), odznak je jen náhrada a Grafik doplní originál z Canvy (Adam nahrál Claude logo, používat ho).
+- Tlačítko „Posuň dál →“ musí být výrazné, s šipkou, na každém slidu kromě posledního (ve stories „Klepni dál“).
+- Značka dole: logo + „Upto**ai**“ s tučným „ai“, bez mezery, dost velké. Vodoznak a logo na konci každého postu.
+- Text v boxech i kódu bez zbytečného fontového mixu. Box na vzorová zadání odděluje zadání od zbytku.
+
+**Pravopis a kontrola**
+- Pozor na překlepy a diakritiku („napiš“, ne „napi č“). `render_post.py` má lint zakázaných výrazů, spouští se vždy před renderem. Po renderu prohlédni každý slide očima.
+
 ## Obsahové pilíře (rotace)
 | Den | Pilíř | Příklad |
 |---|---|---|
@@ -41,11 +66,11 @@ Zakázáno: clickbait, který obsah nesplní; vymyšlená čísla; "V dnešní d
 
 ## Instagram karusel
 - 6 až 10 slidů, 1080×1350. Jedna myšlenka na slide, každý slide musí obstát sám (sdílení do stories).
-- Slide 1: háček s číslem (vzor: „15 let zkušeností … v *10 slidech*“), malý podtitul s příslibem.
+- Slide 1: háček s číslem a oslovením čtenáře (vzor: „Jsi freelancer? Tady je 5 automatizací, které ti ušetří 4 hodiny týdně!“), podtitul s příslibem.
 - Slide 2: problém, ve kterém se čtenář pozná.
 - Slidy 3 až n-2: kroky / body, **jeden nápad na slide**, max 30 slov, konkrétní názvy nástrojů a tlačítek.
 - Předposlední: výsledek (čas, peníze, klid), s výpočtem.
-- Poslední: CTA vždy s klíčovým slovem (pokyn Adama 30. 11. 2026): "1. Sleduj tenhle účet 2. Napiš do komentáře SLOVO. Odkaz ti pošlu do zpráv." Slovo je vždy **AI** (jedno pro všechny posty, ManyChat pošle odkaz na rozcestník uptoai.cz/zdarma). Materiál k postu (PDF nebo stránka `zdarma/<slug>/`) přidej na rozcestník jako první položku. Stejná výzva v popisku.
+- Poslední: CTA se třemi akcemi (viz pravidla výše): uložit, sledovat, napsat do komentáře slovo. Odkaz posíláme do zpráv. Slovo je vždy **AI** (jedno pro všechny posty, ManyChat pošle odkaz na rozcestník uptoai.cz/zdarma). Materiál k postu (PDF nebo stránka `zdarma/<slug>/`) přidej na rozcestník jako první položku. Stejná výzva v popisku.
 - Popisek: 1. řádek = jiná formulace háčku, pak 3 až 6 krátkých odstavců hodnoty, CTA, 3 až 5 hashtagů (#automatizace #freelancer #ai #produktivita #podnikani a tematický).
 
 ## LinkedIn post
@@ -69,12 +94,14 @@ Celý styl, šablony a rozbor vzorů (Matt Gray, Olli Rasmussen) jsou v `obsah/s
 - Výchozí šablona **Papír**: pozadí #F2F1ED s jemnou mřížkou, serif nadpis (EB Garamond / Cormorant Garamond) s klíčovým slovem v kurzívě, limetkový zvýrazňovač #DDF7A1 pod číslem nebo slovem, tečkové diagramy s jednou barevnou tečkou jako pointou (#1F6B3A), 1 až 2 věty dole v Inter. Černobílé, žádné barevné plochy.
 - Série a nástroje: šablona **Stůl** (Adamova reálná fotka, rozmazaná, přes ni světlé karty a loga nástrojů).
 - **Tma** (#0D0F1F, zelený akcent) max 1 z 5 postů. **Rukopis**: jedna věta fixou na papíře.
-- Nenápadně v rohu „Adam | Uptoai“ a „ulož si na později“, číslo slidu.
+- Dole logo a „Upto**ai**“ a výrazné „Posuň dál →“ (nikdy „ulož si na později“ jako nápis, to je akce v CTA slidu).
 - Žádné AI fotky lidí, žádné generické AI ilustrace, žádný text zapečený v obrázku. Fotky jen Adamovy reálné (Canva složka Grafik 1 - vstupy, FAHcagtLUzg), AI pozadí jen výjimečně a tlumené.
 - Vizuál dělá Grafik v Canvě ze schválených šablon (úkol `agent:grafik`). `render_carousel.py` je jen záloha, když Canva nejde.
 
 ## Render karuselu
-`python3 skilly/social-viral-content/render_carousel.py slides.json social/ig/<datum>-<slug>/`
+Hlavní cesta (od 1. 12. 2026): `python3 social/sablony/render_post.py obsah/social/podklady/<slug>.md social/ig/<slug>` (čte blok ```json z podkladu, má lint a reálné ikony; typy slidů hook, point, tools, list, text, steps, result, cta, cover; šablony papir a tma; formáty karusel, reel, story).
+Starý `render_carousel.py` je jen záloha bez ikon a bez nových pravidel, nepoužívat pro nové posty.
+Staré schéma `slides.json` níže platí jen pro něj:
 
 `slides.json`:
 ```json
@@ -108,6 +135,10 @@ mutation { createPost(input:{
 - Když API vrátí chybu u enumu nebo karuselu, zkus jednu variantu (např. jen 1 obrázek) a chybu zapiš do Běhy.
 
 ## Kontrola před odevzdáním
+- [ ] Existuje obsahový podklad a post z něj vychází, všechny položky seznamů jsou rozepsané a jejich počet sedí s hookem
+- [ ] Hook oslovuje čtenáře, poslední slide má tři akce (uložit, sledovat, napsat AI), žádná neexistující akce
+- [ ] Vše vystředěné, čísla v kroužcích a texty v boxech uprostřed, nástroje s reálnými ikonami
+- [ ] Pravopis očima (napiš, ne napi č), celé česky, výrazné „Posuň dál →“
 - [ ] Háček do 10 slov, konkrétní, splněný obsahem
 - [ ] Jeden nápad na slide, čitelné na mobilu (min. 44 px text)
 - [ ] Každý nástroj a funkce ověřené, aktuální, česky správně pojmenované
