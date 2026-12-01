@@ -254,7 +254,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Vstup: Status `draft_web` a prázdný `design_brief`
 - Výstup: `design_brief`, `hero_image_url`, Status nemění, push Adamovi
 - Limit: 2 leady za běh
-- Stav: aktivní (bez `RUNWARE_API_KEY` ukládá brief bez obrázku)
+- Stav: VYPNUTO 1.12.2026 (sloučeno do Web Researchera 27.11.2026). Úlohy `trig_01P54dVch6hPe4Bt2pocCnSM` i `trig_011ZQc9EsYHtnWEvS7pBkSyN` vypnuty.
 
 **5. Web Builder Agent**
 - Účel: postaví demo web v Lovable podle briefu.
@@ -408,7 +408,7 @@ Každý demo web musí splňovat:
 | Reply Watcher | Make.com | 10050828 | Aktivni | Kazdych 15min: sleduje Gmail odpovedi → Claude klasifikace → Telegram notif |
 | Web-Offer-Drafter | Make.com | 10054653 | ROZBITY (isinvalid) | Puvodni drafter pro web_offer - email connection nefunguje |
 | Web-Demo-Builder | Claude Code scheduled task | trig_01HE5UQk9vppsj7re9ATDgRd | Aktivni (on-demand) | Airtable leady (status=new, demo_url empty) → research notes → Claude custom Lovable prompt (industry-specific design) → Lovable projekt → preview_url do Airtable fldF1Oz4RY4W6mrGz → Telegram notif; max 2/run; testovano 28.10.2026 (Nikol Jahnova) |
-| Brand & Design Agent | Claude Code scheduled task | trig_011ZQc9EsYHtnWEvS7pBkSyN | Aktivni | 11:00, 14:00, 17:00 CET Po-Pa: draft_web leady (bez design_brief) → hloubkovy vyzkum businessu (web, recenze, konkurence, standardy oboru) → kompletni Design Brief JSON (barvy, fonty, hero copy, sekce, trust signals) → hero image pres Runware.ai Flux Schnell (~$0.0013/img, model runware:100@1) → ulozi design_brief (fldkyaesztwucNVnB) + hero_image_url (fldgm8DspBr4IwWKq) do Airtable → Telegram notif; max 2/run; vyzaduje RUNWARE_API_KEY; migrovano na Runware 11.11.2026 (byl Replicate $0.003/img) |
+| Brand & Design Agent | Claude Code scheduled task | trig_011ZQc9EsYHtnWEvS7pBkSyN | VYPNUTO (1.12.2026, sloučeno do Web Researchera) | 11:00, 14:00, 17:00 CET Po-Pa: draft_web leady (bez design_brief) → hloubkovy vyzkum businessu (web, recenze, konkurence, standardy oboru) → kompletni Design Brief JSON (barvy, fonty, hero copy, sekce, trust signals) → hero image pres Runware.ai Flux Schnell (~$0.0013/img, model runware:100@1) → ulozi design_brief (fldkyaesztwucNVnB) + hero_image_url (fldgm8DspBr4IwWKq) do Airtable → Telegram notif; max 2/run; vyzaduje RUNWARE_API_KEY; migrovano na Runware 11.11.2026 (byl Replicate $0.003/img) |
 | Web Builder Agent | Claude Code scheduled task | trig_01XTBuM6e9ot3WyPCZW8tDfy | Aktivni | 11:45, 14:45, 17:45 CET Po-Pa: draft_web leady (s design_brief z Brand Agenta, bez demo_url) → cte design_brief z Airtable → stavi Lovable projekt presne dle brand briefu (barvy, fonty, copy, sekce) → demo_url do Airtable → status=prepared → Telegram notif; max 2/run; vlastni session session_01UaE9WFnRVm7YvW4ZffPacH; TODO: aktualizovat prompt na cteni design_brief (zatim generuje vlastni) |
 | Web Agent - Blog Publisher | Claude Code scheduled task | trig_017CqyqxszHRPJoYUQony7p3 | Aktivni | 1. a 15. kazdy mesic 9:23 CET: fronta článků z CLAUDE.md → web research → HTML článek → /blog/[slug]/ → aktualizace blog/index.html + sitemap → git push → Telegram notif Adamovi; vytvoren 1.11.2026 |
 | Email Warmup – gmail→uptoai | Claude Code scheduled task | trig_01C2j2MuHdND3WAJUVucivXo | Aktivni | Po-Pa 10:17 CET: (1) najde unread warmup emaily z adam@uptoai.cz a odpovi na ne; (2) odesle novy warmup email adaklasek@gmail.com → adam@uptoai.cz; zahrivani domeny; aktualizovano 11.11.2026 |
