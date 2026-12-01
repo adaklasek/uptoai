@@ -11,3 +11,10 @@
 ## Kolo 1 (Web Builder 1. 12. 2026, podle QA kola 1, skóre 4)
 - STOPKA 1: lightbox už nemá v HTML prázdný `<img>` bez src. Obrázek vytvoří JavaScript (document.createElement) až při prvním otevření fotky.
 - Úprava 2: mobil bez textů pod 13 px. Popisky fotek v galerii a tlačítka galerie 14 px (dřív 12,8 a 13,3 px), štítky v kontaktní kartě (Telefon, E-mail, Oblast...) 13 px (dřív 12,8 px), podtitul loga 13 px (dřív 11,8 px).
+
+## Kolo 2 (Web Builder 1. 12. 2026, podle QA kola 2, skóre 7)
+- Úprava 1: galerie bez děr ve filtru Vše. Teplovzdušná jednotka je široká (w), hala s montážní jámou normální dlaždice. Ověřeno měřením mřížky v Playwright na 1440, 1024, 800 a 390 px: 0 prázdných buněk (4, 3 i 2 sloupce).
+- Úprava 2 a 3: plovoucí WhatsApp je na mobilu v hero skrytý, objeví se až spolu se spodní lištou Zavolat / Poptávka a sedí nad ní (bottom 84 px, mezera 22 px od lišty, ověřeno na 390 px).
+- Úprava 4: věta pod tlačítky v hero je "Termín podle domluvy, i mimo běžnou pracovní dobu."
+- Úprava 5: pod pás tří oborů přidán řádek důvěry "Od roku 2016 · Plátce DPH, fakturujeme i firmám · Plzeň a okolí" (ARES a dossier). Na mobilu tři krátké řádky s oranžovou linkou.
+- Zachováno: animovaná červená linka trubky v hero a galerie s filtrem.

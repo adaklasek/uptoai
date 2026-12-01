@@ -143,6 +143,8 @@ h2{font-size:clamp(2.3rem,5vw,3.9rem)}
 .pillar svg{width:34px;height:34px;color:var(--orange);flex:none;margin-top:.1rem}
 .pillar b{display:block;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:1.55rem;letter-spacing:.02em;line-height:1}
 .pillar span{color:#B9BCC0;font-size:.98rem}
+.trust{width:var(--wrap);margin:0 auto;padding:.9rem 0 1rem;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:.3rem 0;font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.95rem;color:#B9BCC0}
+.trust span+span::before{content:"\00B7";margin:0 .7rem;color:var(--orange)}
 
 section{padding:clamp(4.5rem,9vw,7.5rem) 0}
 
@@ -308,7 +310,10 @@ footer p{margin:0 0 .4rem}
   .row,.facts{grid-template-columns:1fr}
   footer .wrap{grid-template-columns:1fr}
   .bubble{display:none}
-  .fab{bottom:82px}
+  .trust{flex-direction:column;gap:.35rem}
+  .trust span::before,.trust span+span::before{content:"";display:inline-block;width:14px;height:2px;background:var(--orange);vertical-align:middle;margin:0 .6rem 0 0}
+  .fab{bottom:84px;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+  body.bar-on .fab{opacity:1;transform:none;pointer-events:auto}
   .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:59;gap:0;transform:translateY(100%);transition:transform .3s}
   .callbar.show{transform:none}
   .callbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:1.15rem;text-decoration:none;color:#fff;background:var(--red)}
@@ -366,7 +371,7 @@ footer p{margin:0 0 .4rem}
       <a class="btn btn-red" href="tel:+420605381209"><svg><use href="#i-phone"/></svg>Zavolat 605 381 209</a>
       <a class="btn btn-line" href="#kontakt">Poslat poptávku</a>
     </div>
-    <p class="note">Termín domlouváme individuálně, provozní doba je podle domluvy.</p>
+    <p class="note">Termín podle domluvy, i mimo běžnou pracovní dobu.</p>
   </div>
 </section>
 
@@ -376,6 +381,7 @@ footer p{margin:0 0 .4rem}
     <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M7 5v14M11 5v14M15 5v14M19 5v14"/></svg><div><b>Topení</b><span>Kotle, radiátory, podlahové vytápění</span></div></div>
     <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h6M16 12h6"/><circle cx="12" cy="12" r="4"/><path d="M12 8V4M10 4h4"/></svg><div><b>Plyn</b><span>Plynové rozvody a montáž plynových kotlů</span></div></div>
   </div>
+  <p class="trust"><span>Od roku 2016</span><span>Plátce DPH, fakturujeme i firmám</span><span>Plzeň a okolí</span></p>
 </div>
 
 <section id="sluzby" aria-labelledby="h-sluzby">
@@ -414,7 +420,7 @@ footer p{margin:0 0 .4rem}
       <button type="button" class="t" data-c="kotle" data-full="img/kotel-bojler-1400.webp"><img src="img/kotel-bojler-600.webp" alt="Plynový kotel s expanzní nádobou a zásobníkem teplé vody" loading="lazy"><span class="cap">Plynový kotel, expanzní nádoba a zásobník teplé vody</span></button>
       <button type="button" class="t" data-c="novostavby" data-full="img/odpady-rozvetveni-1400.webp"><img src="img/odpady-rozvetveni-600.webp" alt="Rozvětvení odpadů v základech novostavby" loading="lazy"><span class="cap">Rozvětvení odpadů v základech novostavby</span></button>
       <button type="button" data-c="podlahove" data-full="img/podlahovka-mistnost-1400.webp"><img src="img/podlahovka-mistnost-600.webp" alt="Podlahové topení ve velké místnosti při rekonstrukci" loading="lazy"><span class="cap">Podlahové topení ve velké místnosti</span></button>
-      <button type="button" class="t" data-c="provozovny" data-full="img/hala-jednotka-1400.webp"><img src="img/hala-jednotka-600.webp" alt="Teplovzdušná jednotka s rozvody v hale" loading="lazy"><span class="cap">Teplovzdušná jednotka s rozvody</span></button>
+      <button type="button" class="w" data-c="provozovny" data-full="img/hala-jednotka-1400.webp"><img src="img/hala-jednotka-600.webp" alt="Teplovzdušná jednotka s rozvody v hale" loading="lazy"><span class="cap">Teplovzdušná jednotka s rozvody</span></button>
       <button type="button" class="w" data-c="podlahove" data-full="img/podlahovka-kamen-1400.webp"><img src="img/podlahovka-kamen-600.webp" alt="Podlahové topení u kamenné zdi" loading="lazy"><span class="cap">Podlahové topení při rekonstrukci starého domu</span></button>
       <button type="button" class="t" data-c="novostavby" data-full="img/odpady-zaklady-1400.webp"><img src="img/odpady-zaklady-600.webp" alt="KG odpady v základech novostavby" loading="lazy"><span class="cap">KG odpady v základech novostavby</span></button>
       <button type="button" class="t" data-c="provozovny" data-full="img/hala-vrata-1400.webp"><img src="img/hala-vrata-600.webp" alt="Hala se sekčními vraty a teplovzdušnou jednotkou" loading="lazy"><span class="cap">Hala se sekčními vraty</span></button>
@@ -423,7 +429,7 @@ footer p{margin:0 0 .4rem}
       <button type="button" class="t" data-c="provozovny" data-full="img/hala-mycka-1400.webp"><img src="img/hala-mycka-600.webp" alt="Rozvody v hale myčky" loading="lazy"><span class="cap">Rozvody v hale myčky</span></button>
       <button type="button" class="t" data-c="novostavby" data-full="img/odpady-bedneni-1400.webp"><img src="img/odpady-bedneni-600.webp" alt="Odpady podél bednění základů" loading="lazy"><span class="cap">Odpady podél bednění</span></button>
       <button type="button" class="w" data-c="podlahove" data-full="img/podlahovka-dvere-1400.webp"><img src="img/podlahovka-dvere-600.webp" alt="Podlahové topení u balkonových dveří" loading="lazy"><span class="cap">Podlahové topení v rekonstrukci</span></button>
-      <button type="button" class="t" data-c="provozovny" data-full="img/hala-jama-1400.webp"><img src="img/hala-jama-600.webp" alt="Hala s montážní jámou a rozvody" loading="lazy"><span class="cap">Hala s montážní jámou</span></button>
+      <button type="button" data-c="provozovny" data-full="img/hala-jama-1400.webp"><img src="img/hala-jama-600.webp" alt="Hala s montážní jámou a rozvody" loading="lazy"><span class="cap">Hala s montážní jámou</span></button>
     </div>
   </div>
 </section>
@@ -580,7 +586,7 @@ footer p{margin:0 0 .4rem}
 (function(){
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var top = document.getElementById('top'), bar = document.getElementById('callbar');
-  function onScroll(){ var y = window.scrollY; top.classList.toggle('solid', y > 40); bar.classList.toggle('show', y > window.innerHeight * .6); }
+  function onScroll(){ var y = window.scrollY; top.classList.toggle('solid', y > 40); var on = y > window.innerHeight * .6; bar.classList.toggle('show', on); document.body.classList.toggle('bar-on', on); }
   onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
 
   // pipe length
