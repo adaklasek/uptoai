@@ -1,0 +1,25 @@
+ChatGPT ti odpovídá obecně? Protože neví, s kým mluví.
+
+Většina lidí začíná každý chat znovu. Kdo jsem, co dělám, ať mi tyká, ať je stručný. Nebo to vynechá a pak ručně přepisuje odpověď, která sedí na každého a na nikoho.
+
+Přitom stačí jedno nastavení na 5 minut.
+
+Na chatgpt.com otevři nabídku Personalization, část Custom instructions. Co tam napíšeš, platí pro všechny nové konverzace, dokud to nezměníš.
+
+Já bych tam dal tři věci:
+
+1. Kdo jsi a pro koho pracuješ. „Jsem freelance grafička, dělám loga a sociální sítě pro kavárny a e-shopy.“
+
+2. Jak má odpovídat. „Piš česky, tykej, stručně v bodech, bez úvodů typu Skvělá otázka.“
+
+3. Co nemá dělat. „Ceny ani termíny nevymýšlej. Než napíšeš text pro klienta, zeptej se na cíl.“
+
+Třetí bod je nejpodceňovanější. Ušetří nejvíc oprav.
+
+Bonus: větou „Pamatuj si, že…“ si ChatGPT uloží detail do Memory. Dotaz „Co si o mně pamatuješ?“ ukáže, co o tobě ví.
+
+Odhad: 10 chatů týdně × 1 minuta vysvětlování = 40 minut měsíčně. Hlavně ale dostaneš použitelnou odpověď napoprvé.
+
+Máš custom instructions nastavené? Co tam máš jako první větu?
+
+#ai #chatgpt #produktivita

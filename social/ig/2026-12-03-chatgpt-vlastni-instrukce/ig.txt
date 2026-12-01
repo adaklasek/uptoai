@@ -1,0 +1,21 @@
+ChatGPT neví, kdo jsi. Dokud mu to jednou neřekneš.
+
+Většina lidí začíná každý chat znovu: kdo jsem, co dělám, ať tyká, ať je stručný. Nebo to vynechá a pak přepisuje obecnou odpověď.
+
+Řešení je v nabídce Personalization, část Custom instructions. Napíšeš to jednou a platí to pro všechny nové konverzace.
+
+Co tam dát:
+1. Kdo jsi a pro koho pracuješ
+2. Jak má odpovídat (tón, délka, formát)
+3. Co nemá dělat (vymýšlet ceny, termíny, fakta)
+
+Bonus: větou „Pamatuj si, že…“ si ChatGPT uloží detail do Memory. „Co si o mně pamatuješ?“ ti ukáže, co ví.
+
+Odhad: 10 chatů týdně × 1 minuta vysvětlování = 40 minut měsíčně. A hlavně lepší první odpověď.
+
+Chceš moje hotové instrukce ke zkopírování?
+1. Sleduj tenhle účet
+2. Napiš do komentáře AI
+Odkaz ti pošlu do zpráv.
+
+#chatgpt #freelancer #automatizace #produktivita #ai
