@@ -7,3 +7,7 @@
 - Nadpis hero přepsán na "Instalatér a topenář v Plzni a okolí" (dossierový "Voda, topení, plyn. V Plzni a okolí." porušuje pravidlo A9).
 - Poptávka: e-mail (mailto s předvyplněnou zprávou) nebo WhatsApp, potvrzovací obrazovka. Na mobilu spodní lišta Zavolat / Poptávka a plovoucí WhatsApp.
 - Bez recenzí, cen a ulice (dossier). Bez sociálních sítí (nenalezeny). Bez 3D prvku (standard tier).
+
+## Kolo 1 (Web Builder 1. 12. 2026, podle QA kola 1, skóre 4)
+- STOPKA 1: lightbox už nemá v HTML prázdný `<img>` bez src. Obrázek vytvoří JavaScript (document.createElement) až při prvním otevření fotky.
+- Úprava 2: mobil bez textů pod 13 px. Popisky fotek v galerii a tlačítka galerie 14 px (dřív 12,8 a 13,3 px), štítky v kontaktní kartě (Telefon, E-mail, Oblast...) 13 px (dřív 12,8 px), podtitul loga 13 px (dřív 11,8 px).
