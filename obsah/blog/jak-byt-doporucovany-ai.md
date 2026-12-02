@@ -3,9 +3,9 @@ titulek: Jak být doporučovaný AI vyhledávači (GEO pro firmy)
 slug: jak-byt-doporucovany-ai
 perex: Lidé se čím dál častěji ptají ChatGPT a Perplexity, koho si najmout. Co udělat, aby AI doporučila právě vaši firmu, a co je zbytečné.
 autor: Adam Klásek
-stav: ke-kontrole
-datum_publikace:
-url:
+stav: publikovano
+datum_publikace: 2026-12-02
+url: https://uptoai.cz/blog/jak-byt-doporucovany-ai/
 ---
 
 Zkuste si to sami. Otevřete ChatGPT, Perplexity nebo Google s AI přehledem a napište: "Doporuč mi dobrý autoservis v Brně" (dosaďte svůj obor a město). Objevila se vaše firma? Pokud ne, nejste sami. Většina malých a středních firem v Česku v těchto odpovědích chybí, i když mají slušný web a dobré recenze.
