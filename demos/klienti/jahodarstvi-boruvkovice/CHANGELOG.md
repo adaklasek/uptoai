@@ -14,3 +14,11 @@
 - Kontakt: přidán formulář "Napište nám, kdy se k nám hodíte" (jméno, telefon, služba, preferovaný termín, zpráva). Odesílání přes mailto na qeds2012@email.cz, bez online objednávky a rezervace.
 - Mobil: nejmenší text 14 px (štítky, eyebrow a poznámky zvětšeny z 12,8 až 13,1 px). Kontrola v Playwright: horizontální přetečení 0 px na 390 px i 1440 px.
 - Beze změny: fakta, ceny (nejsou v dossieru), recenze (nejsou), sociální sítě (nejsou), noindex, bez Lovable a emoji.
+
+## Kolo 3 (2026-12-02), Web Builder (rebuild z QA kola 2)
+- Desktop: nadpis a podnadpis sekce "Jahody rostou na poli" zarovnané do stejného kontejneru jako ostatní sekce (x = 160 px na 1440 px). Pozadí sekce je teď zelený gradient bez fotky, takže se nepřekrývá s text.
+- Fotky: každá fotka je na stránce jen jednou, kromě hero slideshow (3 snímky). Plovoucí karta v O farmě a fotka v mapě odstraněny, dolní galerie odstraněna. O farmě používá fotku samosběru.
+- Mobil: sezónní karty ve dvou sloupcích, fotky 132 px vysoké. Výška stránky na 390 px zkrácena z více než 15 000 px na 6 726 px. Horizontální přetečení 0 px.
+- Hero: tlačítko Zavolat je bílý text na červeném podkladu (kontrast přes 6:1), ponecháno.
+- Beze změny: Fraunces a Manrope, teplá červená CTA, sezónní nabídka, formulář, fakta, bez Lovable a emoji, noindex.
+- Omezení: vyhledávání Unsplash přes veřejnou stránku je přesměrováno (307), nové fotky nelze stáhnout. Pro nové fotky je potřeba UNSPLASH_ACCESS_KEY.
