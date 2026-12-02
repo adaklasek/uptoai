@@ -33,7 +33,7 @@ Zaznamenané z opakujících se instrukcí Adama:
 10. **Proaktivní přístup** – nepasivně nečekám na zadání. Každý den přicházím s novými nápady na zlepšení agentury, identifikuji problémy v pipeline a deleguju práci agentům BEZ čekání na pokyn Adama. Adam je CEO a chce pouze schvalovat – já mu připravuji návrhy a realizuji je.
 11. **Odesílání (od 2.12.2026, nahrazuje pravidlo z 24.11.):** Mail se odešle jen po Adamově schválení. Mail agent napíše koncept do pole `email_draft` (první řádek `Předmět: ...`, pak text, na konci podpis) a nastaví `prepared`. Adam koncept v Airtable buď nechá, nebo upraví přímo v `email_draft`, a lead přepne na `schvaleno`. Sender agent (n8n `yRA3kCuQauHtzRME`, každých 15 min Po-Pá 9-18) vezme text z `email_draft`, předmět z prvního řádku, adresu z pole `Email`, připojí Adamův podpis a odešle z adam@uptoai.cz přes Zoho. Pak nastaví `sent`, `sent_at`, `thread_id`. Pokud je s webem nebo nabídkou něco špatně, Adam napíše text do `feedback` a přepne na `feedback` (web) nebo `revize` (text e-mailu). Bez `schvaleno` se nikdy nic neodešle. Odesílat smí jen Sender agent.
 12. **Tvorba agentů bez schválení:** nový agent nebo úprava workflow se staví sám podle předem daných kritérií (vstup, výstup, limit počtu, notifikace). Zapisuje se do registru agentů a do ClickUp jako hotový úkol.
-13. **Pipeline řídí pouze pole `Status`** (dříve `pipeline_status`, ID `fldtkzslvFZs1ln9H`). Žádný jiný sloupec neurčuje, kde je lead v procesu. Prázdný `Status` = nový lead, který musí dostat status a spustit akci. Stavy jsou: `draft_web`, `draft_automation`, `prepared`, `feedback`, `revize`, `schvaleno`, `sent`, `remind`, `reminded`, `zavolat`, `replied`, `active`, `lost`, `finished` (všechny existují v Airtable od 2.12.2026). Tok: `draft_*` → (agenti) → `prepared` → Adam: `schvaleno` (odešle Sender → `sent`) nebo `feedback` / `revize` (agent přepracuje → znovu `prepared`). `reminded` bez odpovědi 3 dny → `zavolat` (Adam volá); `lost` nastavuje jen Adam ručně po hovoru. Status `new`, `ignored` a `odeslano` neexistují.
+13. **Pipeline řídí pouze pole `Status`** (dříve `pipeline_status`, ID `fldtkzslvFZs1ln9H`). Žádný jiný sloupec neurčuje, kde je lead v procesu. Prázdný `Status` = nový lead, který musí dostat status a spustit akci. Stavy jsou: `draft_web`, `draft_automation`, `prepared`, `feedback`, `revize`, `schvaleno`, `sent`, `reminded`, `zavolat`, `replied`, `active`, `lost`, `finished` (všechny existují v Airtable od 2.12.2026). Tok: `draft_*` → (agenti) → `prepared` → Adam: `schvaleno` (odešle Sender → `sent`) nebo `feedback` / `revize` (agent přepracuje → znovu `prepared`). `sent` bez odpovědi 7 dní → připomínka ve vlákně → `reminded`; `reminded` bez odpovědi 2 dny → `zavolat` (Adam volá); odpověď leadu kdykoli → `replied` (Reply watcher); po hovoru nastaví Adam `lost`, `replied` nebo `active`. Status `remind` se nepoužívá. Status `new`, `ignored` a `odeslano` neexistují.
 16. **Agenti se spouštějí událostmi** (cíl od 24.11.2026): na čase běží jen Hunter a Sent watcher. Ostatní agenty spouští změna záznamu v Airtable (nový lead, změna `Status`) přes Airtable automatizaci → n8n webhook nebo API trigger Claude rutiny.
 17. **Každý výstup pro klienta projde QA kontrolorem** (cíl): kontrolor podle skillu dá feedback, autor opraví, max 3 kola, teprve schválený výstup jde k Adamovi.
 18. **Badge Lovable nikdy.** Demo web nesmí obsahovat žádný odkaz ani text o Lovable (patička, plovoucí tlačítko, meta tagy). Web Builder to ověří na preview URL před zápisem `demo_url`.
@@ -139,9 +139,9 @@ Optimální mix: **8 retainerů × 20 000 CZK + 2 implementace × 45 000 CZK / m
 - **Pole ve formulářích a dotazech se jmenují: `Name`, `Status`, `Email`, `Web`, `City`, `Industry`, `Notes`, `Pain`, `feedback`, `demo_url`, `design_brief`, `email_draft`, `thread_id`, `sent_at`, `reminded_at`.** Starý název `pipeline_status` a ID `fldOr6PMZa8xaw2mP` už v tabulce NEEXISTUJÍ. Nikdy na ně neodkazuj.
 - ID polí: Status `fldtkzslvFZs1ln9H`, Pain `fldUAiYGyfSfX2nTK`, feedback `fldGupep08ctJzoGU`, demo_url `fldF1Oz4RY4W6mrGz`, email_draft `fldd1c84gFDy6F9H6`, Email `fldQhf7Jj0J9nu4vZ`, sent_at `fldYgKUbzQY1h6N3X`, reminded_at `fldcH3s73amLJ6Xkd`, thread_id `flddkiv2gPZy8HQNl`, re_contact_at `fld2HNnDcJWPIMw54`, service_type `fld6yBj6QQnV3Wfj2`, core_business `fldLZEKygBio5ATXw`, enriched_at `fldWOzgPEHgNV9KBv`.
 - Stav leadu je určen pouze polem Status. Prázdný Status = nový lead, který musí dostat status a spustit akci.
-- Choices pole Status (úplné od 2.12.2026): draft_web, draft_automation, prepared, feedback, revize, schvaleno, sent, remind, reminded, zavolat, replied, active, finished, lost. Nové volby jde přidat zápisem přes API s `typecast: true` (MCP update_field to neumí).
+- Choices pole Status (úplné od 2.12.2026): draft_web, draft_automation, prepared, feedback, revize, schvaleno, sent, reminded, zavolat, replied, active, finished, lost. Nové volby jde přidat zápisem přes API s `typecast: true` (MCP update_field to neumí).
 - Odesílání: Sender Agent posílá jen leady se Status `schvaleno`, přes Zoho Mail API (ne SMTP), z adam@uptoai.cz, s Adamovým podpisem. Po odeslání nastaví `sent`, uloží `thread_id` (ID zprávy v Zoho) a `sent_at`. Připomínky jdou jako odpověď na `thread_id`.
-- Lead follow-up (hodinově): `sent` starší 7 dní nebo `remind` → připomínka ve vlákně → `reminded`. `reminded` starší 3 dny → `ignored`.
+- Lead follow-up (denně 9:00): `sent` starší 7 dní → připomínka ve vlákně → `reminded`. `reminded` starší 2 dny → `zavolat`.
 - Mail agent (každých 15 min v pracovní době): bere `draft_automation`, `revize` a `draft_web` s demo webem bez konceptu, píše koncept v Zoho a nastaví `prepared`. Neodesílá.
 - 47 leadů importováno z Google Sheets (30.10.2026)
 
@@ -288,8 +288,16 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Účel: připomínka ve stejném vlákně, pak uzavření neodpovídajících leadů.
 - Platforma: n8n `LKY5YoIqVPjoWM6x`
 - Spouštěč: každou hodinu
-- Vstup: `sent` starší 7 dní nebo `remind`; `reminded` starší 3 dny
-- Výstup: Status `reminded`, resp. `ignored`
+- Vstup: `sent` starší 7 dní; `reminded` starší 2 dny
+- Výstup: Status `reminded`, resp. `zavolat`
+- Stav: aktivní
+
+**9. Reply watcher** (od 2.12.2026)
+- Účel: pozná odpověď leadu v Inboxu adam@uptoai.cz a přepne lead na `replied`.
+- Platforma: Claude úloha `trig_01P1r8CSW3dYFpS3nggAMEws`, pracovní list `agenti/reply-watcher.md`, konektor Zoho_Mail. (n8n verze `xCtfLFh8VBUI7JQX` nefunguje, credential nemá oprávnění číst poštu, nepublikovat.)
+- Spouštěč: Po-Pá každou hodinu 8:17 až 18:17
+- Vstup: Status `sent` nebo `reminded`, odesílatel e-mailu = Email leadu a došlo po `sent_at`; automatické odpovědi ignoruje
+- Výstup: Status `replied`, komentář u záznamu v Airtable
 - Stav: aktivní
 
 ### Obsah a outreach
