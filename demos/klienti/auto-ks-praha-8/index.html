@@ -89,6 +89,21 @@ section{padding:96px 0;border-bottom:1px solid var(--line)}
 .contact .map{background:var(--white);border:1px solid var(--line);padding:36px;display:flex;flex-direction:column;justify-content:space-between;min-height:240px}
 .contact .map p{color:var(--muted);margin-bottom:24px}
 
+.form-wrap{margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
+.form-wrap h3{font-size:clamp(30px,4vw,42px);margin-bottom:12px}
+.form-wrap .lead{color:var(--ink-2);margin-bottom:28px;max-width:640px}
+.qform{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;background:var(--white);border:1px solid var(--line);padding:36px}
+.qform label{display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:500;color:var(--ink-2)}
+.qform .full{grid-column:1 / -1}
+.qform input,.qform textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:13px 14px;border-radius:2px;width:100%}
+.qform textarea{min-height:120px;resize:vertical}
+.qform button{justify-self:start;cursor:pointer}
+.qform .ok{display:none;grid-column:1 / -1;font-size:18px;font-weight:600;color:var(--ink)}
+.faq{margin-top:72px}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;font-size:22px;letter-spacing:.02em;cursor:pointer}
+.faq details p{margin-top:12px;color:var(--ink-2)}
+@media (max-width:520px){.qform{grid-template-columns:1fr;padding:24px}}
 footer{padding:48px 0 110px;font-size:15px;color:var(--muted)}
 footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
 footer strong{color:var(--ink);font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:20px;display:block;margin-bottom:8px}
@@ -222,6 +237,53 @@ footer a:hover{text-decoration:underline}
         <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Klihařská+214%2F2+Praha+8" target="_blank" rel="noopener">Otevřít v Mapách</a>
       </div>
     </div>
+    <div class="wrap">
+      <div class="form-wrap rv">
+        <p class="eyebrow">Poptávka</p>
+        <h3>Napište, co auto dělá. Ozveme se a domluvíme termín.</h3>
+        <p class="lead">Vyplňte formulář a domluvíme s vámi termín. Online objednávku s výběrem termínu zatím nenabízíme, potvrzení termínu proběhne telefonicky.</p>
+        <form class="qform" id="poptavka" novalidate>
+          <label>Jméno
+            <input type="text" name="jmeno" autocomplete="name" required>
+          </label>
+          <label>Telefon
+            <input type="tel" name="telefon" autocomplete="tel" required>
+          </label>
+          <label>Značka a model auta
+            <input type="text" name="auto" required>
+          </label>
+          <label>Služba
+            <select name="sluzba" style="font:inherit;font-size:16px;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:13px 14px;border-radius:2px;width:100%">
+              <option>Oprava osobního vozidla</option>
+              <option>Pneuservis</option>
+              <option>Diagnostika závady</option>
+            </select>
+          </label>
+          <label class="full">Popis závady
+            <textarea name="popis" placeholder="Co auto dělá, kdy se závada objevuje"></textarea>
+          </label>
+          <button class="btn" type="submit">Odeslat poptávku</button>
+          <p class="ok" role="status">Díky, máme vaši poptávku. Ozveme se a domluvíme termín.</p>
+        </form>
+      </div>
+
+      <div class="faq">
+        <p class="eyebrow">Časté dotazy</p>
+        <h2>Otázky a odpovědi</h2>
+        <details open>
+          <summary>Kde jste?</summary>
+          <p>Klihařská 214/2, 180 00 Praha 8, Libeň. Vjezd z ulice Na Labuťce.</p>
+        </details>
+        <details>
+          <summary>Jak se objednat?</summary>
+          <p>Zavolejte na +420 773 776 138 nebo napište poptávku ve formuláři výše. Termín domluvíme telefonicky.</p>
+        </details>
+        <details>
+          <summary>Jaký je ceník?</summary>
+          <p>Ceník na dotaz telefonicky. Cenu opravy nebo pneuservisu řekneme po popsání závady.</p>
+        </details>
+      </div>
+    </div>
   </section>
 </main>
 
@@ -257,6 +319,17 @@ footer a:hover{text-decoration:underline}
   },{threshold:.15});
   els.forEach(function(e){io.observe(e)});
 })();
+// Demo formulář: data se nikam neodesílají, jen ukáže potvrzení.
+(function(){
+  var f=document.getElementById('poptavka');
+  if(!f) return;
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var ok=f.querySelector('.ok');
+    if(ok){ ok.style.display='block'; }
+    f.querySelectorAll('input,textarea,select,button').forEach(function(el){ el.disabled=true; });
+  });
+})();
 </script>
 
 <script type="application/ld+json">
@@ -275,6 +348,18 @@ footer a:hover{text-decoration:underline}
   "telephone": "+420 773 776 138",
   "url": "https://uptoai.cz/demos/klienti/auto-ks-praha-8/",
   "sameAs": ["https://www.facebook.com/autokscz/"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Kde jste?", "acceptedAnswer": {"@type": "Answer", "text": "Klihařská 214/2, 180 00 Praha 8, Libeň. Vjezd z ulice Na Labuťce."}},
+    {"@type": "Question", "name": "Jak se objednat?", "acceptedAnswer": {"@type": "Answer", "text": "Zavolejte na +420 773 776 138 nebo napište poptávku ve formuláři na webu. Termín domluvíme telefonicky."}},
+    {"@type": "Question", "name": "Jaký je ceník?", "acceptedAnswer": {"@type": "Answer", "text": "Ceník na dotaz telefonicky. Cenu opravy nebo pneuservisu řekneme po popsání závady."}}
+  ]
 }
 </script>
 </body>
