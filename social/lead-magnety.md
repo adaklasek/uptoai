@@ -13,7 +13,7 @@ agent: "[[social-media]]"
 
 ## Klíčové slovo v komentářích (IG automatizace, ManyChat)
 Od 30. 11. 2026 jedno slovo pro všechny posty: **AI** (pokyn Adama). Výzva na posledním slidu i v popisku: "1. Sleduj tenhle účet 2. Napiš do komentáře AI. Odkaz ti pošlu do zpráv."
-ManyChat: pravidlo "jakýkoli post + slovo AI" pošle DM s odkazem na rozcestník https://uptoai.cz/zdarma/ . Nejnovější materiál vždy dej na rozcestníku nahoru. Sloupec Klíčové slovo níže je historický.
+ManyChat: zprovozněn (Adam, 2. 12. 2026). Pravidlo "jakýkoli post + slovo AI" pošle DM s odkazem na rozcestník https://uptoai.cz/zdarma/ . Nejnovější materiál vždy dej na rozcestníku nahoru. Sloupec Klíčové slovo níže je historický.
 
 ## Buffer
 - organizationId: 6b0d7144fbfef10b7a1d7d78 (My organization, Free plán: 3 kanály, max 10 naplánovaných postů, drafty se nepočítají)
