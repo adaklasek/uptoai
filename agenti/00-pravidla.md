@@ -16,19 +16,22 @@ Každý agent si na začátku běhu načte tento soubor a pak svůj pracovní li
 - Tokeny a klíče nikdy nevypisuj.
 
 ## Airtable
-- Base `app2by9c8PSO1bKyi`, Leads `tblSLScVF1xL0gILR`, Běhy `tbll4p5WBThKWQhaU`.
+- Base `app2by9c8PSO1bKyi`, Leads `tblSLScVF1xL0gILR`. Běhy už v Airtable nejsou (viz Zápis do Běhy).
 - Pipeline řídí jen pole `Status`. Stavy: draft_web, draft_automation, prepared, feedback, revize, schvaleno, sent, remind, reminded, zavolat, replied, active, lost, finished. `feedback` = Adam napsal zpětnou vazbu k webu do pole `feedback` a přepnul Status: web větev ji převezme (Researcher bez dossieru, Builder s dossierem).
 - singleSelect zapisuj jako prostý text, ne objekt.
 - REST přes Bash: `curl -s -H "Authorization: Bearer $AIRTABLE_TOKEN" "https://api.airtable.com/v0/app2by9c8PSO1bKyi/<tabulka>?filterByFormula=..."`, ošetři stránkování přes `offset`.
 
 ## Zápis do Běhy (povinné na konci každého běhu)
-```
-curl -s -X POST -H "Authorization: Bearer $AIRTABLE_TOKEN" -H "Content-Type: application/json" \
-  "https://api.airtable.com/v0/app2by9c8PSO1bKyi/tbll4p5WBThKWQhaU" -d '{"typecast":true,"fields":{...}}'
-```
-Pole: `Běh` (název agenta + datum a čas), `Spustil` ("rozvrh" nebo název agenta, který ti práci předal), `Průběh` (3 až 8 řádků: co jsi krok za krokem dělal, co jsi našel, co jsi rozhodl a proč), `Předáno` (komu a proč, nebo prázdné), `Úloha` (odkaz `https://claude.ai/code/routines/<trig_id>` tvé úlohy), `Agent` (název z pracovního listu), `Spuštěno` (ISO čas, Europe/Prague), `Výsledek` (úspěch, částečně, chyba, bez akce), `Co udělal` (1 až 2 věty), `Chyba` (text nebo prázdné), `Zpracováno záznamů` (počet), `Status` (OK, Warning, Error, Needs Approval), `QA Score` (1 až 10 nebo prázdné), `Output Link` (URL nebo prázdné).
+Od 2.12.2026 se Běhy NEZAPISUJÍ do Airtable (limit 1000 záznamů na free plánu). Zapisuj je do Google Sheets: spreadsheet `1qS0Ei6yWnXFchSrfPabpHKJdICUGZ4ZCoM6y9rD-q0o`, list `behy`. Použij konektor Google_Sheets, nástroj `append_values`, range `behy!A1`, jeden řádek se sloupci v tomto pořadí:
 
-Zápis je povinný i při chybě a při nulovém výsledku. Při Status Error nebo QA Score pod 7 pošli Adamovi PushNotification.
+`Běh` (název agenta + datum a čas) | `Agent` (název z pracovního listu) | `Spuštěno` (ISO čas, Europe/Prague) | `Výsledek` (úspěch, částečně, chyba, bez akce) | `Status` (OK, Warning, Error, Needs Approval) | `Co udělal` (1 až 2 věty) | `Chyba` (text nebo prázdné) | `Spustil` ("rozvrh" nebo název agenta, který ti práci předal) | `Předáno` (komu a proč, nebo prázdné) | `Zpracováno záznamů` (číslo) | `Úloha` (`https://claude.ai/code/routines/<trig_id>` tvé úlohy) | `Průběh` (3 až 6 řádků: co jsi dělal, našel, rozhodl; max 800 znaků)
+
+QA Score a Output Link dopiš do `Co udělal` ("QA 8/10, https://...").
+
+Úsporné zápisy: agent, který nic nezpracoval (prázdná fronta, bez akce), běh NEZAPISUJE. Zapiš jen běh, kde se něco stalo, nebo chybu. Sloupce nevymýšlej a pořadí neměň.
+
+Zápis je povinný při chybě a když jsi něco zpracoval. Při Status Error nebo QA pod 7 pošli Adamovi PushNotification.
+Nikdy nezapisuj Běhy do Airtable tabulky Běhy (je prázdná a nepoužívá se).
 
 ## Práce s repem (víc agentů najednou)
 Do `adaklasek/uptoai` píše víc agentů současně. Každý běh si repo naklonuje čerstvě, pracuje jen ve svých souborech a před pushem udělá `git pull --rebase origin main`. Když push selže, zopakuj pull a push (max 3x). Nikdy `git push --force`. Když rebase skončí konfliktem v cizím souboru, vezmi verzi z `main` a do `Průběh` napiš, co se stalo.
