@@ -90,7 +90,7 @@
   h1 { font-size: clamp(3.2rem, 9vw, 7rem); font-weight: 400; letter-spacing: -0.015em; }
   h2 { font-size: clamp(2.2rem, 4.8vw, 3.6rem); }
   h3 { font-size: 1.65rem; }
-  .eyebrow { font-size: .82rem; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin: 0 0 18px; }
+  .eyebrow { font-size: .85rem; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin: 0 0 18px; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; padding: 15px 30px;
     border: 1px solid var(--ink); text-decoration: none; font-size: .92rem; letter-spacing: .06em;
@@ -121,6 +121,7 @@
   .hero-note strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 1.7rem; font-weight: 500; color: var(--ink); margin-bottom: 8px; font-style: italic; }
 
   section { padding: 110px 0; }
+  #kontakt { padding-top: 72px; }
   .sec-head { display: flex; justify-content: space-between; align-items: end; gap: 32px; flex-wrap: wrap; margin-bottom: 56px; }
   .sec-head p { max-width: 28em; color: var(--muted); margin: 0; }
 
@@ -156,7 +157,7 @@
   .visit .ct a { text-decoration: none; border-bottom: 1px solid var(--line); width: fit-content; }
   .visit p { color: var(--muted); }
   .map-card { background: var(--sand); padding: 48px 40px; min-height: 300px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
-  .map-card .k { font-size: .82rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+  .map-card .k { font-size: .85rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
   .map-card .big { font-family: "Cormorant Garamond", serif; font-size: 2.2rem; line-height: 1.15; }
   .map-card span.t { color: var(--muted); }
 
@@ -203,15 +204,17 @@
   .hero.slides p.lead { color: rgba(255,255,255,.9); }
   .hero.slides .btn.ghost { border-color: #fff; color: #fff; }
   .hero.slides .btn.ghost:hover { background: #fff; color: var(--ink); }
-  .gal { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 16px; }
+  .gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .gal figure { margin: 0; overflow: hidden; }
-  .gal img { width: 100%; height: 460px; object-fit: cover; display: block; }
-  .gal figure:first-child img { height: 560px; }
+  .gal img { width: 100%; height: 360px; object-fit: cover; display: block; }
+  .card-img { width: 100%; height: 240px; object-fit: cover; display: block; margin: 0 0 24px; }
+  .wordmark { font-family: "Cormorant Garamond", serif; font-size: 1.9rem; font-weight: 500; letter-spacing: .02em; line-height: 1; }
+  .card .note { color: #6B4E1C; }
+  :root[data-theme="dark"] .card .note, :root:not([data-theme="light"]) .card .note { color: #D7AF6A; }
   @media (max-width: 640px) {
     .gal { grid-template-columns: 1fr 1fr; gap: 10px; }
-    .gal img, .gal figure:first-child img { height: 240px; }
-    .gal figure:first-child { grid-column: 1 / -1; }
-    .gal figure:first-child img { height: 300px; }
+    .gal img { height: 200px; }
+    .card-img { height: 200px; }
     .hero.slides { min-height: 84vh; padding: 96px 0 64px; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -237,7 +240,7 @@
     .card { padding: 32px 26px; }
     .team { grid-template-columns: 1fr; }
     .person, .person:nth-child(2n) { padding: 26px 0; border-left: 0; }
-    .head-cta { padding: 9px 12px; font-size: .82rem; }
+    .head-cta { padding: 9px 12px; font-size: .85rem; }
     .map-card { padding: 34px 26px; }
   }
 </style>
@@ -246,7 +249,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Ma Vie, kosmetické studio, začátek stránky"><img class="brand-img" src="img/logo.webp" alt="Ma Vie" width="46" height="46"></a>
+    <a class="brand wordmark" href="#top" aria-label="Ma Vie, kosmetické studio, začátek stránky">Ma Vie</a>
     <nav class="menu" aria-label="Hlavní menu">
       <a href="#sluzby">Služby</a>
       <a href="#tym">Tým</a>
@@ -274,7 +277,6 @@
           <div class="hero-cta">
             <a class="btn solid" href="https://studio-ma-vie.myfox.cz/" target="_blank" rel="noopener">Objednat</a>
             <a class="btn ghost" href="tel:+420737157006">Zavolat +420 737 157 006</a>
-            <a class="btn wa-cta" href="https://wa.me/420737157006?text=Dobr%C3%BD%20den%2C%20r%C3%A1d%20bych%20se%20objednal%2Fa" target="_blank" rel="noopener">WhatsApp</a>
           </div>
         </div>
       </div>
@@ -306,6 +308,7 @@
         <article class="card reveal">
           <span class="idx">02</span>
           <h3>Kosmetika Janssen</h3>
+          <img class="card-img" src="img/foto-2.webp" alt="" loading="lazy">
           <ul>
             <li>Hydratační ošetření s kyselinou hyaluronovou</li>
             <li>Ošetření s anti-aging komplexy</li>
@@ -326,6 +329,7 @@
         <article class="card reveal">
           <span class="idx">04</span>
           <h3>Účesy a líčení</h3>
+          <img class="card-img" src="img/foto-5.webp" alt="" loading="lazy">
           <ul>
             <li>Společenské a kanekalonové účesy</li>
             <li>Dětské účesy a copánky</li>
@@ -341,9 +345,12 @@
   <section class="gallery" style="padding-top:0">
     <div class="wrap">
       <div class="gal reveal">
-        <figure><img src="img/foto-1.webp" alt="Prodlužování řas a úprava obočí v Ma Vie" loading="lazy" width="660" height="740"></figure>
-        <figure><img src="img/foto-3.webp" alt="Kosmetické ošetření pleti v Ma Vie" loading="lazy" width="555" height="740"></figure>
+        <figure><img src="img/hero-bg.webp" alt="Interiér studia Ma Vie" loading="lazy"></figure>
+        <figure><img src="img/foto-1.webp" alt="Péče v studiu Ma Vie" loading="lazy" width="660" height="740"></figure>
+        <figure><img src="img/foto-2.webp" alt="Péče v studiu Ma Vie" loading="lazy"></figure>
+        <figure><img src="img/foto-3.webp" alt="Péče v studiu Ma Vie" loading="lazy" width="555" height="740"></figure>
         <figure><img src="img/foto-4.webp" alt="Pleťová maska při ošetření v Ma Vie" loading="lazy" width="611" height="740"></figure>
+        <figure><img src="img/foto-5.webp" alt="Studio Ma Vie" loading="lazy"></figure>
       </div>
     </div>
   </section>
@@ -418,7 +425,7 @@
     </div>
   </section>
 
-  <section id="faq">
+  <section id="faq" style="padding-bottom:0">
     <div class="wrap" style="display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start">
       <div class="reveal">
         <p class="eyebrow">Časté otázky</p>
@@ -449,7 +456,7 @@
           <a class="btn wa-cta" href="https://wa.me/420737157006" target="_blank" rel="noopener">WhatsApp</a>
         </div>
       </div>
-      <div class="map-card reveal">
+      <div class="map-card">
         <span class="k">Jak se k nám dostat</span>
         <span class="big">Palackého třída 105</span>
         <span class="t">Královo Pole, Brno. Parkování pro klientky je v parkovacím dvoře.</span>
@@ -462,7 +469,7 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <a class="brand" href="#top" style="text-decoration:none"><img class="brand-img" src="img/logo.webp" alt="Ma Vie" width="46" height="46"></a>
+        <a class="brand wordmark" href="#top" style="text-decoration:none">Ma Vie</a>
         <p style="margin-top:14px;max-width:24em">Kosmetické studio v Brně, Královo Pole.</p>
       </div>
       <div>

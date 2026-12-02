@@ -30,3 +30,13 @@
 ## Kolo 3b, 2026-12-02 (Web Builder, oprava po automatické bráně)
 - Brána qa_check.py zastavila slovo "luxusní" (pravidlo A10, nepodložený přívlastek). Upraveno na "Ošetření s anti-aging komplexy" (text z dossieru bez přívlastku).
 - Web_stage nastaven na qa, předáno Web QA ke kolu 3.
+
+## Kolo 4, 2026-12-02 (Web Builder, oprava bodů QA kola 3, navazuje na 3b)
+- Galerie: 6 fotek klienta (hero-bg, foto-1 až foto-5) v mřížce 3 sloupce, na mobilu 2 sloupce. Dříve 3 fotky a prázdný sloupec.
+- Pás pod FAQ: odstraněno spodní odsazení sekce FAQ, mapová karta bez závislosti na scrollovém efektu (obsah se zobrazí i bez JS).
+- Logo: textový wordmark "Ma Vie" v Cormorant Garamond v hlavičce i patičce místo kreslené ikonky.
+- WhatsApp: v hero zůstávají jen Objednat a Zavolat, plovoucí WhatsApp tlačítko vpravo dole je jediné.
+- Mobil: drobné popisky min. 13,6 px (dříve 13,1 px).
+- Kontrast: popisky "Ceník na dotaz, zavolejte" ztmaveny (#6B4E1C, ve tmavém režimu světlé).
+- Originalita: fotky klienta v kartách Kosmetika Janssen a Účesy a líčení (dekorativní, bez alt textu). Přiřazení fotek ke kartám nebylo vizuálně ověřeno.
+- Stále otevřené: ceny (čekají na klientku), provozní doba (neověřena), recenze (nedohledány), 3D prvek (premium) nebyl doplněn.
