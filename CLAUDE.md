@@ -227,7 +227,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Spouštěč: Po-Pá 9:00
 - Vstup: Google Sheet `hunter_targets` (řádky s enabled=yes)
 - Výstup: nový záznam v Airtable Leads
-- Stav: aktivní. Pozor: cíle ještě bere z Google Sheets, přepnout na Airtable.
+- Stav: POZASTAVEN od 2.12.2026 (Airtable free plan má limit 1000 záznamů na base). Znovu zapne jednorázová úloha `trig_01N6ooCK99dGN5hpFu2sbee2` dne 9.12.2026 v 9:00, jen pokud je volných aspoň 50 záznamů. Cíle bere ještě z Google Sheets, přepnout na Airtable.
 
 **2. Enrichment Agent**
 - Účel: doplní chybějící Email, Phone, City, Web, Industry, core_business z webu firmy.
@@ -354,11 +354,11 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Spouštěč: Po-Pá 9:07 až 18:07 každou hodinu
 - Stav: aktivní. Překrývá se s COO ClickUp Orchestrací, sloučit.
 
-**Ranní souhrn běhů agentů**
-- Účel: souhrn včerejších běhů z tabulky Běhy (`tbll4p5WBThKWQhaU`) jako push.
-- Platforma: Claude úloha `trig_01TR3AhfB2uNJe7ygDPKvob7`
-- Spouštěč: denně 8:00
-- Stav: aktivní (od 24.11.2026)
+**Běhy agentů (od 2.12.2026 v Google Sheets)**
+- Kde: spreadsheet `1qS0Ei6yWnXFchSrfPabpHKJdICUGZ4ZCoM6y9rD-q0o`, list `behy`. Airtable tabulka Běhy je prázdná a nepoužívá se (šetří limit 1000 záznamů). Pravidla zápisu v `agenti/00-pravidla.md`.
+- Ranní souhrn: Claude úloha `trig_01289Lt6nwL7grnfn7KTdTTK`, denně 8:03, čte list `behy`. Stará `trig_01TR3AhfB2uNJe7ygDPKvob7` vypnuta.
+- Kontrola chyb: Claude úloha `trig_01WTAMGkadMTivzNWQU8cW1F`, Po-Pá 12:05 a 17:05. Stará `trig_01SF9seLGuqEBAtsuXjHnamc` vypnuta.
+- Historie před 2.12.2026 se nekopírovala (jen 6 řádků ARCHIV se vzory chyb).
 
 ### Warmup domény uptoai.cz
 UKONČEN 2.12.2026. Warmup řeší Adamův placený nástroj mimo repo. Vypnuté: n8n `AUP95izGefnZRev8`, `7IojZRRDcCSn3I97`, Claude úlohy `trig_01C2j2MuHdND3WAJUVucivXo`, `trig_014mZY6qcFaDhSvdzmzR5VDC`.

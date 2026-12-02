@@ -33,7 +33,7 @@ Tento skill si spravuje CEO agent sám. Kdykoli Adam něco řekne nebo opraví, 
 ## Leady a Airtable
 - Leady patří do Airtable (tabulka Leads), ne do Google Sheets. Google Sheets se nepoužívá jako CRM.
 - Lead bez webu má Status `draft_web`, lead s webem `draft_automation`.
-- Každý běh agenta zapisuje výsledek do tabulky Běhy. Chyba se nesmí tiše přeskočit.
+- Každý běh agenta zapisuje výsledek do Google Sheets (list `behy`, viz agenti/00-pravidla.md). Chyba se nesmí tiše přeskočit.
 - Hunter má přinést zhruba 15 nových leadů denně.
 
 ## Demo weby a e-maily

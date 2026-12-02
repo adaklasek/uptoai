@@ -46,7 +46,7 @@ Každý agent má v registru agentů v `CLAUDE.md` tuto kartu:
 3. Napiš skill: `.claude/skills/<nazev-agenta>/SKILL.md` s frontmatter `name` a `description` (do 200 znaků), postupem, pravidly stylu a příklady dobrého a špatného výstupu. Prompt v n8n nebo Make musí z toho skillu vycházet, ne žít samostatně.
 4. Postav agenta. n8n: po každém update_workflow vždy publish_workflow. Make: dodržuj technická pravidla z `CLAUDE.md`.
 5. Idempotence: na začátku běhu zamkni záznam (lock Status), ať ho nezpracují dva běhy.
-6. Logování: každý běh zapíše do tabulky Běhy datum, agenta, počet záznamů, výsledek, chybu. Chyba se nesmí tiše přeskočit.
+6. Logování: každý běh zapíše do Google Sheets (list `behy`, viz agenti/00-pravidla.md) datum, agenta, počet záznamů, výsledek, chybu. Chyba se nesmí tiše přeskočit.
 7. Test na jednom záznamu, výsledek ukaž Adamovi konkrétně (co se kde změnilo).
 8. Oprávnění: bezpečné čtecí a běžné zápisové nástroje dej na Always allow (u konektoru i do `.claude/settings.json`), mazání a odesílání ven nech na schválení.
 9. Zapiš kartu do registru v `CLAUDE.md`, ClickUp úkol nastav na complete.
