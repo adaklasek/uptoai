@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Auto-K.S., autoservis Praha 8 Libeň | opravy a pneuservis</title>
-<meta name="description" content="Autoservis a pneuservis Auto-K.S. v Praze 8 (Libeň), Klihařská 214/2. Opravy běžných osobních vozidel a pneuservis. Ceník na dotaz.">
+<meta name="description" content="Autoservis a pneuservis Auto-K.S. v Praze 8 (Libeň), Klihařská 214/2. Opravy běžných osobních vozidel a pneuservis. Ceník na dotaz telefonicky.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://uptoai.cz/demos/klienti/auto-ks-praha/">
 <meta property="og:type" content="website">
@@ -18,256 +18,441 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "AutoRepair",
-  "name": "Auto-K.S.",
-  "url": "https://uptoai.cz/demos/klienti/auto-ks-praha/",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Klihařská 214/2",
-    "addressLocality": "Praha 8",
-    "postalCode": "180 00",
-    "addressCountry": "CZ"
-  },
-  "areaServed": ["Praha 8", "Libeň"],
-  "description": "Opravy běžných osobních vozidel a pneuservis. Ceník na dotaz."
+  "@graph": [
+    {
+      "@type": "AutoRepair",
+      "name": "Auto-K.S.",
+      "url": "https://uptoai.cz/demos/klienti/auto-ks-praha/",
+      "telephone": "+420773776138",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Klihařská 214/2",
+        "addressLocality": "Praha 8",
+        "postalCode": "180 00",
+        "addressCountry": "CZ"
+      },
+      "areaServed": ["Praha 8", "Libeň"],
+      "sameAs": ["https://www.facebook.com/autokscz/"],
+      "makesOffer": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Opravy osobních vozidel"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pneuservis"}}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kde jste?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Jsme v Praze 8, Libeň, Klihařská 214/2, 180 00. Vjezd z ulice Na Labuťce."}
+        },
+        {
+          "@type": "Question",
+          "name": "Jak se objednat?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Zavolejte na +420 773 776 138 nebo napište přes formulář na webu. Termín domluvíme telefonicky."}
+        },
+        {
+          "@type": "Question",
+          "name": "Kolik stojí oprava?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Ceník je na dotaz telefonicky. Cenu opravy vám řekneme předem, než cokoli začneme dělat."}
+        }
+      ]
+    }
+  ]
 }
 </script>
 <style>
-:root{
-  --bg:#f3f2ee;
-  --ink:#14171a;
-  --ink-2:#4a5057;
-  --steel:#1d242b;
-  --line:#d9d7d0;
-  --accent:#e07b1a;
-  --accent-ink:#14171a;
-  --max:1120px;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#101316;
-    --ink:#eceae4;
-    --ink-2:#a7adb3;
-    --steel:#1a2027;
-    --line:#2b323a;
-    --accent:#f08e2e;
-    --accent-ink:#14171a;
+  :root {
+    --ink: #14171a;
+    --ink-2: #1e2328;
+    --paper: #f4f2ee;
+    --muted: #5d646c;
+    --line: #d9d5cd;
+    --accent: #e0a526;
+    --accent-ink: #14171a;
+    --wa: #25d366;
   }
-}
-:root[data-theme="dark"]{
-  --bg:#101316;
-  --ink:#eceae4;
-  --ink-2:#a7adb3;
-  --steel:#1a2027;
-  --line:#2b323a;
-  --accent:#f08e2e;
-  --accent-ink:#14171a;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.display{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:800;letter-spacing:.01em;line-height:1.02;margin:0}
-a{color:inherit}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-header.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;text-decoration:none;letter-spacing:.02em}
-.brand span{color:var(--accent)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:2px;font-weight:600;text-decoration:none;font-size:15px;border:2px solid var(--ink);transition:transform .2s,background .2s,color .2s}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn.ghost{background:transparent;color:var(--ink)}
-.btn:hover{transform:translateY(-2px)}
-.btn svg{width:18px;height:18px;flex:none}
-.hero{position:relative;padding:96px 0 88px;background:var(--steel);color:#f3f2ee;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 120px),repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 120px);pointer-events:none}
-.hero .kicker{position:relative;display:inline-block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
-.hero h1{position:relative;font-size:clamp(56px,11vw,132px);max-width:12ch}
-.hero p.lead{position:relative;font-size:20px;max-width:46ch;color:#c9ced4;margin:24px 0 36px}
-.hero .actions{position:relative;display:flex;flex-wrap:wrap;gap:12px}
-.hero .btn.ghost{color:#f3f2ee;border-color:#f3f2ee}
-.hero .stripe{position:relative;margin-top:64px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #2f3942}
-.hero .stripe div{padding:20px 20px 0 0}
-.hero .stripe b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:34px;font-weight:700;color:#f3f2ee}
-.hero .stripe span{font-size:14px;color:#9aa3ab}
-section{padding:96px 0}
-.eyebrow{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-h2{font-size:clamp(40px,6vw,64px);max-width:18ch}
-.sub{color:var(--ink-2);max-width:60ch;margin:18px 0 0}
-.services{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:56px;border-top:2px solid var(--ink)}
-.service{padding:40px 36px 40px 0;border-bottom:1px solid var(--line)}
-.service + .service{padding-left:36px;padding-right:0;border-left:1px solid var(--line)}
-.service .ico{width:44px;height:44px;color:var(--accent);margin-bottom:22px}
-.service h3{font-size:34px;margin-bottom:12px}
-.service p{margin:0 0 18px;color:var(--ink-2)}
-.service ul{margin:0;padding:0;list-style:none;color:var(--ink-2)}
-.service li{padding:8px 0;border-top:1px solid var(--line)}
-.service li:last-child{border-bottom:1px solid var(--line)}
-.quote{background:var(--ink);color:var(--bg);padding:96px 0}
-.quote .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
-.quote .eyebrow{color:var(--accent)}
-.quote h2{color:var(--bg)}
-.facts{display:grid;gap:0}
-.fact{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:26px 0;border-top:1px solid #33393f}
-.fact:last-child{border-bottom:1px solid #33393f}
-.fact .n{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:44px;color:var(--accent);line-height:1}
-.fact h3{font-size:26px;margin-bottom:6px;color:var(--bg)}
-.fact p{margin:0;color:#b5bcc3;font-size:16px}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.contact .card{border:2px solid var(--ink);padding:36px}
-.contact dl{margin:0;display:grid;gap:22px}
-.contact dt{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
-.contact dd{margin:4px 0 0;font-size:20px;font-weight:500}
-.contact dd small{display:block;font-size:15px;color:var(--ink-2);font-weight:400;margin-top:4px}
-.contact .actions{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
-.note{color:var(--ink-2);font-size:15px}
-footer{background:var(--steel);color:#aab2b9;padding:48px 0 40px;font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
-footer .brand{color:#f3f2ee}
-footer p{margin:0}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media (max-width:760px){
-  body{font-size:16px}
-  .hero{padding:64px 0 56px}
-  .hero .stripe{grid-template-columns:1fr;margin-top:44px}
-  .hero .stripe div{padding:16px 0}
-  section{padding:68px 0}
-  .services{grid-template-columns:1fr}
-  .service,.service + .service{padding:32px 0;border-left:0}
-  .quote .wrap,.contact{grid-template-columns:1fr;gap:36px}
-  .quote{padding:68px 0}
-  .contact .card{padding:26px}
-  .btn{width:100%;justify-content:center}
-  .hero .actions{flex-direction:column}
-  header.top .btn{padding:10px 14px;font-size:14px;width:auto}
-}
-@media (prefers-reduced-motion: reduce){
-  .reveal{opacity:1;transform:none;transition:none}
-  html{scroll-behavior:auto}
-  .btn{transition:none}
-}
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #101315;
+      --muted: #a2aab3;
+      --line: #2a3036;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #101315;
+    --muted: #a2aab3;
+    --line: #2a3036;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) body { color: #eceae5; }
+  }
+  :root[data-theme="dark"] body { color: #eceae5; }
+  h1, h2, h3, .display {
+    font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    margin: 0;
+  }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+  .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+
+  /* header */
+  .top {
+    position: sticky; top: 0; z-index: 20;
+    background: var(--ink); color: #f4f2ee;
+  }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+  .brand { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 26px; letter-spacing: 0.04em; text-decoration: none; text-transform: uppercase; }
+  .brand span { color: var(--accent); }
+  .top nav { display: none; gap: 24px; font-size: 15px; }
+  .top nav a { text-decoration: none; opacity: 0.85; }
+  .top nav a:hover { opacity: 1; color: var(--accent); }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 14px 22px; border-radius: 4px; font-weight: 600; text-decoration: none;
+    border: 2px solid var(--accent); background: var(--accent); color: var(--accent-ink);
+    font-size: 16px; cursor: pointer; transition: transform .2s ease, background .2s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn.ghost { background: transparent; color: inherit; border-color: currentColor; }
+  .top .btn { padding: 10px 16px; font-size: 15px; }
+  .phone-link { color: #f4f2ee; font-weight: 600; text-decoration: none; white-space: nowrap; }
+
+  /* hero */
+  .hero {
+    position: relative; overflow: hidden; background: var(--ink); color: #f4f2ee;
+    padding: 88px 0 96px;
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0;
+    background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 1px, transparent 1px 96px),
+      linear-gradient(120deg, transparent 55%, rgba(224,165,38,.14) 55%, rgba(224,165,38,.14) 56%, transparent 56%);
+    pointer-events: none;
+  }
+  .hero .wrap { position: relative; }
+  .eyebrow { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 18px; }
+  .hero h1 { font-size: clamp(56px, 11vw, 136px); max-width: 11ch; }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .lede { font-size: clamp(18px, 2.2vw, 21px); max-width: 36ch; margin: 24px 0 36px; color: #d6d3cc; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-meta { margin-top: 48px; display: grid; gap: 4px 28px; grid-template-columns: 1fr; font-size: 15px; color: #c9c6bf; }
+  .hero-meta strong { color: #f4f2ee; font-weight: 600; }
+
+  /* sections */
+  section { padding: 88px 0; }
+  .sec-head { display: grid; gap: 12px; margin-bottom: 40px; }
+  .sec-head h2 { font-size: clamp(40px, 6vw, 68px); }
+  .sec-head p { margin: 0; color: var(--muted); max-width: 60ch; }
+  .kicker { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+
+  .services { display: grid; gap: 20px; grid-template-columns: 1fr; }
+  .card {
+    border: 1px solid var(--line); background: var(--ink-2, #fff); padding: 36px 32px;
+    opacity: 0; transform: translateY(18px);
+    transition: opacity .6s ease, transform .6s ease, border-color .2s ease;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .card { background: #171b1f; }
+  }
+  .card.in { opacity: 1; transform: none; }
+  .card:hover { border-color: var(--accent); }
+  .card .num { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 18px; color: var(--accent); letter-spacing: .08em; }
+  .card h3 { font-size: 36px; margin: 10px 0 14px; }
+  .card p { margin: 0 0 18px; color: var(--muted); }
+  .card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+  .card li { padding-left: 26px; position: relative; }
+  .card li::before {
+    content: ""; position: absolute; left: 0; top: .6em; width: 12px; height: 2px; background: var(--accent);
+  }
+  .price-note { margin-top: 20px; font-size: 15px; color: var(--muted); }
+
+  .about { background: var(--ink); color: #eceae5; }
+  .about .kicker { color: var(--accent); }
+  .about .sec-head p { color: #b7b3ab; }
+  .facts { display: grid; gap: 0; grid-template-columns: 1fr; border-top: 1px solid #2c3339; }
+  .fact { padding: 26px 0; border-bottom: 1px solid #2c3339; display: grid; gap: 6px; }
+  .fact b { font-family: "Barlow Condensed", sans-serif; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  .fact span { font-size: 19px; }
+
+  .faq details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+  .faq summary { cursor: pointer; font-weight: 600; font-size: 19px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-family: "Barlow Condensed", sans-serif; font-size: 28px; color: var(--accent); line-height: 1; }
+  .faq details[open] summary::after { content: "-"; }
+  .faq details p { margin: 14px 0 0; color: var(--muted); max-width: 70ch; }
+
+  .contact { background: var(--ink-2, #fff); border-top: 1px solid var(--line); }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .contact { background: #171b1f; }
+  }
+  .contact-grid { display: grid; gap: 48px; grid-template-columns: 1fr; }
+  form { display: grid; gap: 16px; }
+  .row { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+  input, textarea {
+    font: inherit; font-size: 16px; color: inherit; background: transparent;
+    border: 1px solid var(--line); border-radius: 4px; padding: 13px 14px; width: 100%;
+  }
+  input:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  textarea { min-height: 120px; resize: vertical; }
+  .form-note { font-size: 14px; color: var(--muted); margin: 0; }
+  .sent { display: none; border: 1px solid var(--accent); padding: 18px; font-weight: 600; }
+  .sent.show { display: block; }
+
+  footer { background: var(--ink); color: #c9c6bf; padding: 56px 0 120px; font-size: 15px; }
+  .foot { display: grid; gap: 28px; grid-template-columns: 1fr; }
+  footer .brand { color: #f4f2ee; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  .foot-links { display: flex; flex-wrap: wrap; gap: 14px 22px; }
+  .foot small { color: #8b9199; }
+
+  /* floating whatsapp */
+  .wa {
+    position: fixed; right: 18px; bottom: 18px; z-index: 30;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .wa-btn {
+    width: 60px; height: 60px; border-radius: 50%; background: var(--wa); display: grid; place-items: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,.25); position: relative; text-decoration: none;
+  }
+  .wa-btn::after {
+    content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--wa);
+    animation: pulse 2.4s ease-out infinite;
+  }
+  @keyframes pulse { 0% { transform: scale(.9); opacity: .8; } 100% { transform: scale(1.35); opacity: 0; } }
+  .wa-bubble {
+    background: #fff; color: #14171a; font-size: 14px; padding: 10px 14px; border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.2); max-width: 220px; display: none; position: relative;
+  }
+  .wa-bubble.show { display: block; }
+  .wa-bubble button { position: absolute; top: 2px; right: 4px; background: none; border: 0; cursor: pointer; font-size: 16px; color: #5d646c; }
+  .wa-bubble span { display: block; padding-right: 16px; }
+
+  @media (min-width: 760px) {
+    .top nav { display: flex; }
+    .hero-meta { grid-template-columns: repeat(3, auto); justify-content: start; }
+    .services { grid-template-columns: 1fr 1fr; }
+    .contact-grid { grid-template-columns: 1fr 1.1fr; align-items: start; }
+    .row { grid-template-columns: 1fr 1fr; }
+    .facts { grid-template-columns: repeat(2, 1fr); }
+    .fact { padding-right: 32px; }
+    .foot { grid-template-columns: 1.2fr 1fr 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .card { opacity: 1; transform: none; }
+  }
 </style>
 </head>
 <body>
+
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">AUTO<span>-K.S.</span></a>
-    <a class="btn primary" href="#kontakt">Kontakt a trasa</a>
+    <a class="brand" href="#top">Auto<span>-K.S.</span></a>
+    <nav aria-label="Hlavní navigace">
+      <a href="#sluzby">Služby</a>
+      <a href="#firma">Firma</a>
+      <a href="#dotazy">Dotazy</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn" href="tel:+420773776138" aria-label="Zavolat na +420 773 776 138">Zavolat</a>
   </div>
 </header>
 
 <main id="top">
-  <section class="hero">
+  <section class="hero" style="padding:88px 0 96px">
     <div class="wrap">
-      <span class="kicker">Autoservis a pneuservis, Praha 8 Libeň</span>
-      <h1>Auto-K.S.</h1>
-      <p class="lead">Opravy běžných osobních vozidel a pneuservis v Praze 8, Libni. Ceník na dotaz.</p>
-      <div class="actions">
-        <a class="btn primary" href="#sluzby">Co opravujeme</a>
-        <a class="btn ghost" href="#kontakt">Jak se k nám dostanete</a>
+      <p class="eyebrow">Autoservis a pneuservis, Praha 8 Libeň</p>
+      <h1>Auto-K.S.<em>.</em></h1>
+      <p class="lede">Opravy běžných osobních vozidel a pneuservis v Libni. Zavolejte nebo napište, co auto dělá, a domluvíme termín.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+420773776138">Zavolat +420 773 776 138</a>
+        <a class="btn ghost" href="#kontakt" style="color:#f4f2ee">Napsat, co auto dělá</a>
       </div>
-      <div class="stripe">
-        <div><b>Praha 8</b><span>Libeň, vjezd z ulice Na Labuťce</span></div>
-        <div><b>Osobní vozy</b><span>Opravy běžných osobních vozidel</span></div>
-        <div><b>Pneuservis</b><span>Výměna a servis pneumatik</span></div>
+      <div class="hero-meta">
+        <div><strong>Klihařská 214/2</strong>, 180 00 Praha 8, Libeň</div>
+        <div>Vjezd z ulice Na Labuťce</div>
+        <div>Ceník na dotaz telefonicky</div>
       </div>
     </div>
   </section>
 
   <section id="sluzby">
     <div class="wrap">
-      <div class="eyebrow reveal">Služby</div>
-      <h2 class="reveal">Co v servisu děláme</h2>
-      <p class="sub reveal">Opravy a pneuservis pro běžná osobní vozidla. Konkrétní cenu vám řekneme po telefonu nebo na místě, ceník je na dotaz.</p>
+      <div class="sec-head">
+        <p class="kicker">Služby</p>
+        <h2>Co u nás opravíme</h2>
+        <p>Pracujeme na běžných osobních vozidlech. Při každé zakázce nejdřív zjistíme, co je potřeba, a cenu řekneme předem.</p>
+      </div>
       <div class="services">
-        <article class="service reveal">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.6-.6-2.5z"/></svg>
-          <h3>Opravy vozidel</h3>
-          <p>Opravy běžných osobních vozidel v našem servisu v Libni.</p>
+        <article class="card reveal">
+          <p class="num">01</p>
+          <h3>Opravy osobních vozidel</h3>
+          <p>Diagnostika závady, oprava a údržba běžných osobních aut. Závadu popíšete telefonicky nebo přes formulář.</p>
           <ul>
-            <li>Opravy běžných osobních vozidel</li>
-            <li>Ceník na dotaz</li>
+            <li>Diagnostika a hledání závady</li>
+            <li>Běžná údržba a servis</li>
+            <li>Oprava po domluvě s cenou předem</li>
           </ul>
         </article>
-        <article class="service reveal">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/></svg>
+        <article class="card reveal">
+          <p class="num">02</p>
           <h3>Pneuservis</h3>
-          <p>Přezutí a servis pneumatik pro osobní vozy.</p>
+          <p>Výměna a přezouvání pneumatik na osobních vozidlech.</p>
           <ul>
-            <li>Výměna pneumatik</li>
-            <li>Ceník na dotaz</li>
+            <li>Výměna letních a zimních pneumatik</li>
+            <li>Přezutí na místě</li>
           </ul>
         </article>
       </div>
+      <p class="price-note">Ceník je na dotaz telefonicky: <a href="tel:+420773776138">+420 773 776 138</a>.</p>
     </div>
   </section>
 
-  <section class="quote">
+  <section class="about" id="firma">
     <div class="wrap">
-      <div>
-        <div class="eyebrow reveal">Proč za námi</div>
-        <h2 class="reveal">Servis v Praze 8, Libni</h2>
+      <div class="sec-head">
+        <p class="kicker">Firma</p>
+        <h2>Autoservis v Libni</h2>
+        <p>Auto-K.S. je autoservis v Praze 8, Libeň, v ulici Klihařská. Vjíždí se z ulice Na Labuťce.</p>
       </div>
-      <div class="facts reveal">
-        <div class="fact">
-          <div class="n">01</div>
-          <div><h3>Praha 8, Libeň</h3><p>Servis sídlí na Klihařské 214/2, vjezd z ulice Na Labuťce.</p></div>
-        </div>
-        <div class="fact">
-          <div class="n">02</div>
-          <div><h3>Jedno místo</h3><p>Opravy a pneuservis na jednom místě, bez přesunu k dalšímu dodavateli.</p></div>
-        </div>
-        <div class="fact">
-          <div class="n">03</div>
-          <div><h3>Ceník na dotaz</h3><p>Cenu opravy nebo výměny pneumatik vám sdělíme na dotaz.</p></div>
-        </div>
+      <div class="facts">
+        <div class="fact"><b>Adresa</b><span>Klihařská 214/2, 180 00 Praha 8, Libeň</span></div>
+        <div class="fact"><b>Vjezd</b><span>Z ulice Na Labuťce</span></div>
+        <div class="fact"><b>Telefon</b><span><a href="tel:+420773776138">+420 773 776 138</a></span></div>
+        <div class="fact"><b>Služby</b><span>Opravy osobních vozidel, pneuservis</span></div>
       </div>
     </div>
   </section>
 
-  <section id="kontakt">
-    <div class="wrap contact">
-      <div>
-        <div class="eyebrow reveal">Kontakt</div>
-        <h2 class="reveal">Přijeďte k nám</h2>
-        <p class="sub reveal">Najdete nás v Praze 8 v Libni. Vjezd do areálu je z ulice Na Labuťce.</p>
+  <section class="faq" id="dotazy">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Časté dotazy</p>
+        <h2>Co se nejčastěji ptáte</h2>
       </div>
-      <div class="card reveal">
-        <dl>
-          <div>
-            <dt>Adresa</dt>
-            <dd>Klihařská 214/2<small>180 00 Praha 8, Libeň. Vjezd z ulice Na Labuťce.</small></dd>
-          </div>
-          <div>
-            <dt>Služby</dt>
-            <dd>Opravy osobních vozidel, pneuservis<small>Ceník na dotaz</small></dd>
-          </div>
-        </dl>
-        <div class="actions">
-          <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=Klihařská+214%2F2+Praha+8" target="_blank" rel="noopener">Otevřít v Mapách</a>
+      <details open>
+        <summary>Kde jste?</summary>
+        <p>Jsme v Praze 8, Libeň, na adrese Klihařská 214/2, 180 00. Vjezd je z ulice Na Labuťce.</p>
+      </details>
+      <details>
+        <summary>Jak se objednat?</summary>
+        <p>Zavolejte na +420 773 776 138, nebo napište, co auto dělá, přes formulář níže. Termín domluvíme telefonicky.</p>
+      </details>
+      <details>
+        <summary>Kolik stojí oprava?</summary>
+        <p>Ceník máme na dotaz telefonicky. Cenu opravy řekneme předem, než začneme pracovat.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="sec-head" style="margin-bottom:20px">
+          <p class="kicker">Kontakt</p>
+          <h2>Napište, co auto dělá. Ozveme se a domluvíme termín.</h2>
+          <p>Formulář neslouží k online rezervaci. Ozveme se vám telefonicky a domluvíme konkrétní termín.</p>
         </div>
+        <p style="margin:0 0 8px"><strong>Auto-K.S.</strong><br>Klihařská 214/2, 180 00 Praha 8, Libeň<br>Vjezd z ulice Na Labuťce</p>
+        <p style="margin:0"><a href="tel:+420773776138">+420 773 776 138</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Klihařská+214%2F2+Praha+8" target="_blank" rel="noopener">Otevřít v Mapách</a></p>
+      </div>
+      <div>
+        <form id="contact-form" novalidate>
+          <div class="row">
+            <label>Jméno
+              <input name="jmeno" type="text" autocomplete="name" required>
+            </label>
+            <label>Telefon
+              <input name="telefon" type="tel" autocomplete="tel" required>
+            </label>
+          </div>
+          <label>Značka a model auta
+            <input name="auto" type="text" placeholder="například Škoda Octavia" required>
+          </label>
+          <label>Popis závady
+            <textarea name="zavada" placeholder="Co auto dělá, kdy se to projevuje" required></textarea>
+          </label>
+          <button class="btn" type="submit">Odeslat</button>
+          <p class="form-note">Odesláním se nic nezarezervuje. Ozveme se vám k domluvě termínu.</p>
+          <div class="sent" id="sent" role="status">Děkujeme, zpráva je odeslána. Ozveme se vám telefonicky.</div>
+        </form>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <a class="brand" href="#top">AUTO<span>-K.S.</span></a>
-    <p>Klihařská 214/2, 180 00 Praha 8, Libeň</p>
-    <p>&copy; 2026 Auto-K.S.</p>
+  <div class="wrap foot">
+    <div>
+      <div class="brand">Auto<span>-K.S.</span></div>
+      <p style="margin:12px 0 0">Autoservis a pneuservis<br>Klihařská 214/2, 180 00 Praha 8, Libeň</p>
+    </div>
+    <div class="foot-links">
+      <a href="tel:+420773776138">+420 773 776 138</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Klihařská+214%2F2+Praha+8" target="_blank" rel="noopener">Otevřít v Mapách</a>
+      <a href="https://www.facebook.com/autokscz/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <small>&copy; 2026 Auto-K.S.</small>
   </div>
 </footer>
 
+<div class="wa" id="wa">
+  <div class="wa-bubble" id="wa-bubble" role="dialog" aria-label="Zpráva na WhatsApp">
+    <button type="button" id="wa-close" aria-label="Zavřít">&times;</button>
+    <span>Napište nám na WhatsApp, co auto dělá.</span>
+  </div>
+  <a class="wa-btn" href="https://wa.me/420773776138?text=Dobr%C3%BD%20den%2C%20pot%C5%99ebuji%20objednat%20opravu%20nebo%20pneuservis." target="_blank" rel="noopener" aria-label="Napsat na WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.15c-.25.7-1.44 1.34-1.98 1.38-.5.04-1.14.06-1.84-.12-.42-.11-.97-.25-1.67-.56-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.6.84 2.06.91 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.66-.15.27.1 1.7.8 2 .95.3.15.49.22.56.35.07.12.07.72-.18 1.42z"/></svg>
+  </a>
+</div>
+
 <script>
-(function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
-  },{threshold:.12});
-  els.forEach(function(e){io.observe(e);});
-})();
+  (function () {
+    // Reveal karet služeb při scrollu. Bez JS nebo při reduced-motion zůstanou karty viditelné.
+    var cards = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      cards.forEach(function (c) { io.observe(c); });
+    } else {
+      cards.forEach(function (c) { c.classList.add('in'); });
+    }
+
+    // WhatsApp bublina: po 6 s, zavře se tlačítkem.
+    var bubble = document.getElementById('wa-bubble');
+    var timer = setTimeout(function () { bubble.classList.add('show'); }, 6000);
+    document.getElementById('wa-close').addEventListener('click', function () {
+      bubble.classList.remove('show');
+      clearTimeout(timer);
+    });
+
+    // Formulář je jen demo: nic se neodesílá, jen potvrzení.
+    var form = document.getElementById('contact-form');
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      document.getElementById('sent').classList.add('show');
+      form.reset();
+    });
+  })();
 </script>
 </body>
 </html>
