@@ -50,7 +50,7 @@
     "grafik_ukol": "https://app.clickup.com/t/1ampw4ucc38",
     "skore": 8,
     "metriky": {},
-    "poznamka": "Záložní render, finální vizuál Stůl dělá Grafik. Středa 2. 12. = Gemini v Gmailu (draft z 30. 11.). | 2. 12. 2026: karusel přerenderován podle feedbacku Adama (nový renderer, ikony, CTA uložit+sledovat+AI). Buffer draft má staré obrázky: při schvalování nahradit novými z uptoai.cz/social/ig/<složka>/.",
+    "poznamka": "Záložní render, finální vizuál Stůl dělá Grafik. Středa 2. 12. = Gemini v Gmailu (draft z 30. 11.). | 2. 12. 2026: karusel přerenderován podle feedbacku Adama (nový renderer, ikony, CTA uložit+sledovat+AI). Buffer draft má staré obrázky: při schvalování nahradit novými z uptoai.cz/social/ig/<složka>/. | 2. 12. 2026 (run 06:48): Canva komentáře Adama (1. 12. 17:43 až 17:51) ověřeny proti rendru: logo AI tučně bez mezery, hook, Ulož si tenhle příspěvek, kruhy zarovnané. Odpovězeno v Canvě. Buffer drafty ukazují na stejné URL (uptoai.cz/social/ig/...), při schvalování zkontrolovat, že obrázky jsou nové.",
     "podklad": "obsah/social/podklady/2026-12-03-chatgpt-vlastni-instrukce.md"
   },
   {
