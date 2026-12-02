@@ -406,6 +406,7 @@
       </a>
       <a class="btn btn-ghost" href="#navsteva">Jak se k nám dostat</a>
     </div>
+    <p class="hero-lead" style="margin-top:1rem;font-size:.98rem">V sezóně denně 8:00 až 18:00, Jahodová 12, Borůvkovice</p>
   </div>
 </section>
 
@@ -486,6 +487,8 @@
     <div class="band-text reveal">
       <h2>Jahody rostou na poli</h2>
       <p>V sezóně od května do srpna přijďte na pole a natrhejte si jahody sami.</p>
+      <p style="margin-top:1.4rem"><strong>Přijeďte si natrhat.</strong></p>
+      <a class="btn btn-primary" href="tel:+420777000111" style="margin-top:.8rem">Zavolat +420 777 000 111</a>
     </div>
   </div>
 </section>
@@ -646,6 +649,18 @@
   </a>
 </div>
 
+<script>
+/* Reveal on scroll: runs without the three.js module, so content shows even if the CDN fails */
+(function () {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0, rootMargin: '0px 0px -4% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  /* Safety: nothing stays hidden if the observer misses an element */
+  setTimeout(() => document.querySelectorAll('.reveal:not(.in)').forEach(el => { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('in'); }), 1500);
+  setTimeout(() => document.querySelectorAll('.reveal:not(.in)').forEach(el => el.classList.add('in')), 4000);
+})();
+</script>
 <script type="importmap">
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
 </script>
@@ -664,14 +679,6 @@
   nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
     nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false');
   }));
-
-  /* Reveal on scroll */
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0, rootMargin: '0px 0px -4% 0px' });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-  /* Safety: nothing stays hidden if the observer misses an element */
-  setTimeout(() => document.querySelectorAll('.reveal:not(.in)').forEach(el => { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('in'); }), 1500);
 
   /* WhatsApp bubble after 6 s, closable */
   const bubble = document.getElementById('waBubble');

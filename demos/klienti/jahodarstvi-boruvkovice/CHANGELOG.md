@@ -29,3 +29,9 @@
 - Pás "Jahody rostou na poli": pozadí z fotky pole (img/pole-dalka.webp) s tmavým přechodem.
 - Pill-boxy: přepsány na údaje z dossieru (denně 8:00 až 18:00, bez chemických postřiků, samosběr a prodej na Jahodové 12).
 - Neudělano: nic z QA kola nebylo přeskočeno kromě toho, že Pexels nebyl použit (fotky jsou z již dodaných img/).
+
+## Kolo rebuild 2, 2026-12-02 (Web Builder, doplněk k QA kolu 2)
+- Hero: pod CTA řádek z dossieru "V sezóně denně 8:00 až 18:00, Jahodová 12, Borůvkovice" (bod 4 QA).
+- Pás "Jahody rostou na poli": výzva "Přijeďte si natrhat" a tlačítko Zavolat +420 777 000 111 (bod 3 QA).
+- Reveal skripty přesunuty z modulu three.js do samostatného skriptu. Když se CDN nenačte, obsah se i tak zobrazí (oprava rizika z bodu 1 QA). Ověřeno v Playwrightu na 390 px a 1440 px: 0 skrytých prvků, horizontální přetečení 0 px, žádná zmínka o Lovable.
+- Beze změny: fakta, ceny (nejsou v dossieru), recenze (nejsou), noindex, WhatsApp tlačítko vede na číslo z dossieru.
