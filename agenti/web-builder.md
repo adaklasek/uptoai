@@ -4,7 +4,7 @@ nazev_v_behy: Web Builder
 stav: aktivni (schválil Adam 1.12.2026)
 platforma: Claude úloha trig_01BPEj8rpYv7CfxjTi8Aunr8
 spousti: předávka od Researchera nebo QA, záloha Po-Pá 11:45, 14:45, 17:45
-vstup: Status draft_web a web_stage build nebo rebuild
+vstup: Status draft_web a web_stage build nebo rebuild; Status feedback s hotovým web_dossier (Adamova zpětná vazba)
 vystup: web v repu demos/klienti/<slug>/, demo_url, web_stage = qa
 limit: 1 lead za běh (kvalita před množstvím)
 skilly: "[[demo-web-standards]], [[web-qa]]"
@@ -17,7 +17,7 @@ dalsi: "[[web-qa]]"
 Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-web-standards]]. Web píšeš sám jako kód (HTML, CSS, JS), **ne v Lovable**. Výsledek musí vypadat jako práce zkušeného webového studia, ne jako AI šablona.
 
 ## Postup
-1. **Lead.** Airtable Leads: `AND({Status}='draft_web', OR({web_stage}='build', {web_stage}='rebuild'))`, nejstarší 1. Načti `web_dossier`, `web_tier`, `qa_feedback`, `qa_round`.
+1. **Lead.** Airtable Leads: `OR(AND({Status}='draft_web', OR({web_stage}='build', {web_stage}='rebuild')), AND({Status}='feedback', {web_dossier}!=''))`, nejstarší 1. U leadu se Status `feedback` nejdřív nastav Status = `draft_web`, `web_stage` = `rebuild`, `qa_round` = 0 a do `qa_feedback` zapiš "FEEDBACK OD ADAMA (priorita, splň každý bod): " + text z pole `feedback`. Pole `feedback` nemaž. Načti `web_dossier`, `web_tier`, `qa_feedback`, `qa_round`.
 2. **Repo.** Naklonuj `adaklasek/uptoai`. Slug je název firmy a město bez diakritiky (např. `salon-goldenhair-brno`). Web patří do `demos/klienti/<slug>/`.
 3. **Přepracování.** Když je `web_stage` = "rebuild", oprav **každý** bod z `qa_feedback`. Nic z feedbacku nepřeskakuj. Na konec souboru `demos/klienti/<slug>/CHANGELOG.md` zapiš kolo a co jsi změnil.
 4. **Stavba** podle dossieru a skillu:
@@ -38,6 +38,7 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
 - Demo má `<meta name="robots" content="noindex">`, dokud ho klient nekoupí.
 
 ## Změny
+- 2026-12-02: bere i Status `feedback` s dossierem (dřív na něj nereagoval nikdo, leady visely).
 - 2026-12-01: zapnuto, Adam schválil pilot web větve (Researcher, Builder, QA).
 - 2026-11-30: předávka dalšímu agentovi hned po dokončení (fire_trigger), Průběh do Běhy.
 - 2026-11-27: kompletní přestavba. Místo Lovable vlastní kód, vstup jen z dossieru, výstup jde do QA, ne k Adamovi.

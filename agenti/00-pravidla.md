@@ -18,7 +18,7 @@ Každý agent si na začátku běhu načte tento soubor a pak svůj pracovní li
 
 ## Airtable
 - Base `app2by9c8PSO1bKyi`, Leads `tblSLScVF1xL0gILR`, Běhy `tbll4p5WBThKWQhaU`.
-- Pipeline řídí jen pole `Status`. Stavy: draft_web, draft_automation, prepared, revize, sent, remind, reminded, zavolat, replied, active, lost, finished.
+- Pipeline řídí jen pole `Status`. Stavy: draft_web, draft_automation, prepared, feedback, revize, sent, remind, reminded, zavolat, replied, active, lost, finished. `feedback` = Adam napsal zpětnou vazbu k webu do pole `feedback` a přepnul Status: web větev ji převezme (Researcher bez dossieru, Builder s dossierem).
 - singleSelect zapisuj jako prostý text, ne objekt.
 - REST přes Bash: `curl -s -H "Authorization: Bearer $AIRTABLE_TOKEN" "https://api.airtable.com/v0/app2by9c8PSO1bKyi/<tabulka>?filterByFormula=..."`, ošetři stránkování přes `offset`.
 
