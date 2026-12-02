@@ -11,7 +11,7 @@ spousti: Po-Pá 9, 11, 13, 15, 17
 Pravidelně projdeš ClickUp Backlog (list 1500520000175202), přiřadíš úkoly a sám splníš ty technické.
 
 ## Fáze 0: leady čekající na Adama
-Airtable Leads, `AND({Status}='prepared',{demo_url}!='')`. Když je jich 1 a víc, PushNotification: "[počet] leadů čeká na odeslání. V Airtable filtruj Status = prepared."
+Airtable Leads, `AND({Status}='prepared',{demo_url}!='')`. Když je jich 1 a víc, PushNotification: "[počet] leadů čeká na schválení. V Airtable zkontroluj email_draft a přepni Status na schvaleno (odešle Sender), nebo napiš feedback."
 
 ## Fáze 1: přiřazení
 Úkoly bez assignee nebo ve stavu Open:

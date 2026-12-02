@@ -17,7 +17,7 @@ dalsi: "[[web-qa]]"
 Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-web-standards]]. Web píšeš sám jako kód (HTML, CSS, JS), **ne v Lovable**. Výsledek musí vypadat jako práce zkušeného webového studia, ne jako AI šablona.
 
 ## Postup
-1. **Lead.** Airtable Leads: `OR(AND({Status}='draft_web', OR({web_stage}='build', {web_stage}='rebuild')), AND({Status}='feedback', {web_dossier}!=''))`, nejstarší 1. U leadu se Status `feedback` nejdřív nastav Status = `draft_web`, `web_stage` = `rebuild`, `qa_round` = 0 a do `qa_feedback` zapiš "FEEDBACK OD ADAMA (priorita, splň každý bod): " + text z pole `feedback`. Pole `feedback` nemaž. Načti `web_dossier`, `web_tier`, `qa_feedback`, `qa_round`.
+1. **Lead.** Airtable Leads: `OR(AND({Status}='draft_web', OR({web_stage}='build', {web_stage}='rebuild')), AND({Status}='feedback', {web_dossier}!=''))`, nejstarší 1. U leadu se Status `feedback` nejdřív nastav Status = `draft_web`, `web_stage` = `rebuild`, `qa_round` = 0 a do `qa_feedback` zapiš "FEEDBACK OD ADAMA (priorita, splň každý bod): " + text z pole `feedback`. Pole `feedback` nemaž. Pokud se text týká jen e-mailu (předmět, znění), ne webu, nastav Status = `revize` a lead přeskoč. Načti `web_dossier`, `web_tier`, `qa_feedback`, `qa_round`.
 2. **Repo.** Naklonuj `adaklasek/uptoai`. Slug je název firmy a město bez diakritiky (např. `salon-goldenhair-brno`). Web patří do `demos/klienti/<slug>/`.
 3. **Přepracování.** Když je `web_stage` = "rebuild", oprav **každý** bod z `qa_feedback`. Nic z feedbacku nepřeskakuj. Na konec souboru `demos/klienti/<slug>/CHANGELOG.md` zapiš kolo a co jsi změnil.
 4. **Stavba** podle dossieru a skillu:

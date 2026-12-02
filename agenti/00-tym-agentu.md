@@ -56,7 +56,7 @@ Přehled s popisem: [[00-skilly]]. Najdeš je ve složce `skilly/`.
 ## Stav spolupráce (26.11.2026)
 - **Hunter nic nehledá**: v cílech není žádný aktivní řádek, poslední dny "nalezeno 0 firem".
 - **Web větev stojí**: 39 leadů `draft_web` nemá web ani podklady, Brand & Design brief nenapíše, Web Builder nemá z čeho stavět.
-- **46 leadů čeká v `prepared`** na Adamovo odeslání.
+- **46 leadů čeká v `prepared`** na Adamovo schválení (`schvaleno`, pak odešle Sender).
 - **ClickUp agenti** nemají přístup do ClickUpu, jen 15x denně hlásí stav.
 - **Warmup Reply** padá každé 2 hodiny, chybí Gmail konektor v úloze.
 

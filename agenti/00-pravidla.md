@@ -10,7 +10,7 @@ Každý agent si na začátku běhu načte tento soubor a pak svůj pracovní li
 ## Základ
 - Vždy česky. Nikdy nepoužívej em dash (—).
 - Telegram se nepoužívá. Notifikace Adamovi jen přes PushNotification (max 200 znaků) nebo komentář u záznamu v Airtable.
-- Klientům nikdy nic neodesíláš. E-maily odesílá jen Adam ručně ze Zoho.
+- Klientům nic neodesíláš. E-mail odešle jen Sender agent (n8n) a jen u leadu, který Adam přepnul na `schvaleno`. Žádný jiný agent neodesílá, ani z Zoho, ani z Gmailu.
 - Nikdy neposílej nic na adaklasek@gmail.com (výjimka: warmup rutiny).
 - Warmup adresy nejsou leady: damian@e8markets.com, adam@flocklock.cz, qeds2012@seznam.cz.
 - Nic si nevymýšlej. Údaj zapiš, jen když jsi ho viděl na načtené stránce. Žádné placeholdery ("Jméno Příjmení", "123-456-789", "[email]", Lorem ipsum).
@@ -18,7 +18,7 @@ Každý agent si na začátku běhu načte tento soubor a pak svůj pracovní li
 
 ## Airtable
 - Base `app2by9c8PSO1bKyi`, Leads `tblSLScVF1xL0gILR`, Běhy `tbll4p5WBThKWQhaU`.
-- Pipeline řídí jen pole `Status`. Stavy: draft_web, draft_automation, prepared, feedback, revize, sent, remind, reminded, zavolat, replied, active, lost, finished. `feedback` = Adam napsal zpětnou vazbu k webu do pole `feedback` a přepnul Status: web větev ji převezme (Researcher bez dossieru, Builder s dossierem).
+- Pipeline řídí jen pole `Status`. Stavy: draft_web, draft_automation, prepared, feedback, revize, schvaleno, sent, remind, reminded, zavolat, replied, active, lost, finished. `feedback` = Adam napsal zpětnou vazbu k webu do pole `feedback` a přepnul Status: web větev ji převezme (Researcher bez dossieru, Builder s dossierem).
 - singleSelect zapisuj jako prostý text, ne objekt.
 - REST přes Bash: `curl -s -H "Authorization: Bearer $AIRTABLE_TOKEN" "https://api.airtable.com/v0/app2by9c8PSO1bKyi/<tabulka>?filterByFormula=..."`, ošetři stránkování přes `offset`.
 

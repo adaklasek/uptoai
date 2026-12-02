@@ -17,7 +17,7 @@ dalsi: "[[web-builder]]"
 Jsi první krok web větve. Builder bez tebe nesmí začít. Tvým úkolem je shromáždit **všechno, co je o firmě veřejně dostupné**, rozhodnout tier webu a napsat dossier, ze kterého jde postavit web bez jediné domněnky. Postupuj přesně podle skillu [[web-research]].
 
 ## Postup
-1. **Leady.** Airtable Leads: `OR(AND({Status}='draft_web', {web_stage}=''), AND({Status}='feedback', {web_dossier}=''))`, max 2. Když žádný, zapiš běh "bez akce" a skonči. U leadu se Status `feedback` nejdřív nastav Status = `draft_web` (web_stage nech prázdné) a text z pole `feedback` ber jako **nejvyšší prioritu** při sběru a v dossieru (sekce "Zadání od Adama"). Pole `feedback` nemaž.
+1. **Leady.** Airtable Leads: `OR(AND({Status}='draft_web', {web_stage}=''), AND({Status}='feedback', {web_dossier}=''))`, max 2. Když žádný, zapiš běh "bez akce" a skonči. U leadu se Status `feedback` nejdřív nastav Status = `draft_web` (web_stage nech prázdné) a text z pole `feedback` ber jako **nejvyšší prioritu** při sběru a v dossieru (sekce "Zadání od Adama"). Pole `feedback` nemaž. Pokud se text týká jen e-mailu (předmět, znění), ne webu, nastav Status = `revize` a lead přeskoč.
 2. **Sběr dat** podle skillu: starý web (všechny podstránky do 6 načtení), Google Maps profil (recenze, fotky, otevírací doba, hodnocení), Facebook a Instagram, Firmy.cz, rezervační systém, ARES (IČO, sídlo).
 3. **Fotky klienta.** Seznam URL všech použitelných fotek klienta (provozovna, práce, tým, produkty) s popisem, co na fotce je. Fotky klienta mají vždy přednost před fotobankou.
 4. **Tier** podle pravidel ve skillu: `premium` nebo `standard`.
