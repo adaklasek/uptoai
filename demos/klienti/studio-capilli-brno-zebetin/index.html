@@ -33,6 +33,29 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kde najdu salon?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Salon Studio Capilli sídlí na adrese Bartolomějská 845/31, 641 00 Brno-Žebětín, v polyfunkčním domě."}
+    },
+    {
+      "@type": "Question",
+      "name": "Jak se objednat?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Objednávky přijímáme telefonicky dle domluvy na čísle +420 722 082 332."}
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik stojí služby?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Ceník nemáme na webu. Ceny jednotlivých úkonů sdělíme telefonicky na čísle +420 722 082 332."}
+    }
+  ]
+}
+</script>
 <style>
   :root {
     --cream: #F5EFE6;
@@ -80,7 +103,7 @@
   h1 { font-size: clamp(3rem, 8vw, 6.2rem); letter-spacing: -0.01em; }
   h2 { font-size: clamp(2.1rem, 4.5vw, 3.4rem); }
   h3 { font-size: 1.6rem; }
-  .eyebrow { font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin: 0 0 14px; }
+  .eyebrow { font-size: 0.85rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin: 0 0 14px; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     padding: 14px 26px; border: 1px solid var(--ink); text-decoration: none;
@@ -117,21 +140,42 @@
   }
   .hero-panel h3 { font-size: 2rem; font-style: italic; margin-bottom: 14px; }
   .hero-panel p { margin: 0 0 14px; opacity: .85; }
-  .hero-panel .mini { font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+  .hero-panel .mini { font-size: .85rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
   .hero-panel ul { list-style: none; padding: 0; margin: 18px 0 0; }
   .hero-panel li { padding: 10px 0; border-top: 1px solid color-mix(in srgb, var(--cream) 18%, transparent); }
+
+  .slides { position: relative; margin-top: 64px; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); background: var(--paper); }
+  .slides img {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0;
+    animation: slide 12s infinite;
+  }
+  .slides img:nth-child(1) { animation-delay: 0s; }
+  .slides img:nth-child(2) { animation-delay: -4s; }
+  .slides img:nth-child(3) { animation-delay: -8s; }
+  @keyframes slide {
+    0% { opacity: 0; }
+    8% { opacity: 1; }
+    30% { opacity: 1; }
+    38% { opacity: 0; }
+    100% { opacity: 0; }
+  }
 
   section { padding: 96px 0; }
   .sec-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 48px; }
   .sec-head p { max-width: 30em; color: var(--muted); margin: 0; }
+  .sec-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-top: 28px; border: 1px solid var(--line); }
+  .banner { width: 100%; height: 320px; object-fit: cover; object-position: center 40%; margin-bottom: 56px; border: 1px solid var(--line); }
 
   .services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; border-top: 1px solid var(--line); }
   .svc { padding: 38px 36px 40px 0; border-bottom: 1px solid var(--line); }
   .svc:nth-child(even) { padding-left: 36px; padding-right: 0; border-left: 1px solid var(--line); }
+  .svc-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 24px; border: 1px solid var(--line); }
   .svc .num { font-family: "Cormorant Garamond", serif; font-size: 1rem; color: var(--gold); font-style: italic; }
   .svc h3 { margin: 6px 0 12px; }
   .svc p { margin: 0 0 14px; color: var(--muted); }
   .svc .price { font-size: .85rem; letter-spacing: .06em; color: var(--ink); }
+  .kosmetika { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-top: 48px; }
+  .kosmetika img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid var(--line); }
 
   .band { background: var(--paper); }
   .about { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
@@ -141,6 +185,14 @@
   .facts div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
   .facts dt { color: var(--gold); font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; padding-top: 2px; }
   .facts dd { margin: 0; }
+
+  .faq { max-width: 860px; border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+  .faq summary { cursor: pointer; font-family: "Cormorant Garamond", serif; font-size: 1.6rem; line-height: 1.2; list-style: none; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; float: right; color: var(--gold); font-family: "Jost", sans-serif; font-weight: 300; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { color: var(--muted); margin: 12px 0 0; max-width: 40em; }
 
   .team { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
   .person { border-top: 2px solid var(--ink); padding-top: 18px; }
@@ -156,7 +208,7 @@
     border: 1px solid var(--line); padding: 36px; background: var(--paper);
     display: flex; flex-direction: column; gap: 14px; min-height: 280px; justify-content: center;
   }
-  .map-card .k { font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+  .map-card .k { font-size: .85rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
   .map-card .big { font-family: "Cormorant Garamond", serif; font-size: 2.2rem; line-height: 1.15; }
 
   footer.foot { background: var(--ink); color: var(--cream); padding: 64px 0 40px; }
@@ -192,19 +244,23 @@
     html { scroll-behavior: auto; }
     .reveal { opacity: 1; transform: none; transition: none; }
     .wa { animation: none; }
+    .slides img { animation: none; opacity: 0; }
+    .slides img:first-child { opacity: 1; }
   }
 
   @media (max-width: 900px) {
     nav.menu { display: none; }
-    .hero-grid, .about, .visit { grid-template-columns: 1fr; gap: 36px; }
+    .hero-grid, .about, .visit, .kosmetika { grid-template-columns: 1fr; gap: 36px; }
     .team { grid-template-columns: repeat(2, 1fr); }
     footer.foot .cols { grid-template-columns: 1fr; }
+    .banner { height: 220px; }
   }
   @media (max-width: 640px) {
     body { font-size: 16px; }
     .wrap { width: calc(100% - 32px); }
     .hero { padding: 48px 0 64px; }
     section { padding: 64px 0; }
+    .slides { margin-top: 40px; aspect-ratio: 4 / 3; }
     .services { grid-template-columns: 1fr; }
     .svc, .svc:nth-child(even) { padding: 28px 0; border-left: 0; }
     .facts div { grid-template-columns: 1fr; gap: 4px; }
@@ -223,6 +279,7 @@
       <a href="#sluzby">Služby</a>
       <a href="#o-nas">O salonu</a>
       <a href="#tym">Tým</a>
+      <a href="#faq">Dotazy</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
     <a class="btn solid head-call" href="tel:+420722082332">Zavolat 722 082 332</a>
@@ -231,27 +288,34 @@
 
 <main id="top">
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Brno-Žebětín, Bartolomějská</p>
-        <h1>Kadeřnictví a kosmetika v Žebětíně</h1>
-        <p class="lead">Barvení, melír, svatební a společenské účesy, prodlužování a zahušťování vlasů. Kosmetika pod jednou střechou. Objednávky telefonicky dle domluvy.</p>
-        <div class="hero-cta">
-          <a class="btn solid" href="tel:+420722082332">Zavolat a objednat</a>
-          <a class="btn ghost" href="#sluzby">Služby salonu</a>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Brno-Žebětín, Bartolomějská</p>
+          <h1>Kadeřnictví a kosmetika v Žebětíně</h1>
+          <p class="lead">Barvení, melír, svatební a společenské účesy, prodlužování a zahušťování vlasů. Kosmetika pod jednou střechou. Objednávky telefonicky dle domluvy.</p>
+          <div class="hero-cta">
+            <a class="btn solid" href="tel:+420722082332">Zavolat a objednat</a>
+            <a class="btn ghost" href="#sluzby">Služby salonu</a>
+          </div>
         </div>
+        <aside class="hero-panel" aria-label="Přehled">
+          <p class="mini">Salon Capilli</p>
+          <h3>Tři kadeřnice a kosmetička</h3>
+          <p>Kadeřnické služby a kosmetiku zajišťují Martina Juračková, Hana Veldamonová, Simona Vlasáková a Pavla Bastlová.</p>
+          <ul>
+            <li>Kreativní barvení a melírování</li>
+            <li>Svatební a společenské účesy</li>
+            <li>Prodlužování a zahušťování vlasů</li>
+            <li>Kosmetika</li>
+          </ul>
+        </aside>
       </div>
-      <aside class="hero-panel" aria-label="Přehled">
-        <p class="mini">Salon Capilli</p>
-        <h3>Tři kadeřnice a kosmetička</h3>
-        <p>Kadeřnické služby a kosmetiku zajišťují Martina Juračková, Hana Veldamonová, Simona Vlasáková a Pavla Bastlová.</p>
-        <ul>
-          <li>Kreativní barvení a melírování</li>
-          <li>Svatební a společenské účesy</li>
-          <li>Prodlužování a zahušťování vlasů</li>
-          <li>Kosmetika</li>
-        </ul>
-      </aside>
+      <div class="slides" role="img" aria-label="Ilustrační fotky kadeřnického salonu">
+        <img src="img/hero-1.webp" alt="Ilustrační fotka: kadeřnický salon">
+        <img src="img/hero-2.webp" alt="Ilustrační fotka: kadeřnický salon s křesly a zrcadly">
+        <img src="img/hero-3.webp" alt="Ilustrační fotka: kadeřnický salon">
+      </div>
     </div>
   </section>
 
@@ -262,37 +326,44 @@
           <p class="eyebrow">Služby</p>
           <h2>Co u nás najdete</h2>
         </div>
-        <p>Ceny jednotlivých úkonů nám nemáme uvedené na webu. Rádi vám je sdělíme telefonicky nebo při prvním objednání.</p>
+        <p>Ceny jednotlivých úkonů nemáme uvedené na webu. Rádi vám je sdělíme telefonicky nebo při prvním objednání.</p>
       </div>
       <div class="services">
         <article class="svc reveal">
+          <img class="svc-img" src="img/sluzby-barveni.webp" alt="Ilustrační fotka: barvení vlasů" loading="lazy">
           <span class="num">01</span>
           <h3>Kreativní barvení a melírování</h3>
           <p>Barvení a melírování vlasů v salonu. Konkrétní postup a barvu vám doporučíme při objednání.</p>
           <span class="price">Cena na dotaz, telefonicky</span>
         </article>
         <article class="svc reveal">
+          <img class="svc-img" src="img/sluzby-svatba.webp" alt="Ilustrační fotka: společenský účes" loading="lazy">
           <span class="num">02</span>
           <h3>Svatební a společenské účesy</h3>
           <p>Účesy pro svatby a společenské akce. Termín a účes domluvíte telefonicky.</p>
           <span class="price">Cena na dotaz, telefonicky</span>
         </article>
         <article class="svc reveal">
+          <img class="svc-img" src="img/sluzby-prodlouzeni.webp" alt="Ilustrační fotka: prodlužování vlasů" loading="lazy">
           <span class="num">03</span>
           <h3>Prodlužování a zahušťování vlasů</h3>
           <p>Prodlužování a zahušťování vlasů pro větší délku a objem. Postup probereme při objednání.</p>
           <span class="price">Cena na dotaz, telefonicky</span>
         </article>
         <article class="svc reveal">
+          <img class="svc-img" src="img/sluzby-poradenstvi.webp" alt="Ilustrační fotka: péče o vlasy" loading="lazy">
           <span class="num">04</span>
           <h3>Poradenství v péči o vlasy</h3>
           <p>Poradenství v péči o vlasy a o jejich používání doma.</p>
           <span class="price">Cena na dotaz, telefonicky</span>
         </article>
       </div>
-      <div class="reveal" style="margin-top:36px">
-        <h3 style="font-size:1.9rem">Kosmetika</h3>
-        <p style="color:var(--muted);max-width:40em;margin:10px 0 0">Kosmetická péče v salonu, kterou vede Pavla Bastlová. Ošetření a objednávku domluvíte telefonicky na čísle +420 776 285 083.</p>
+      <div class="kosmetika reveal">
+        <div>
+          <h3 style="font-size:1.9rem">Kosmetika</h3>
+          <p style="color:var(--muted);max-width:40em;margin:10px 0 0">Kosmetická péče v salonu, kterou vede Pavla Bastlová. Ošetření a objednávku domluvíte telefonicky na čísle +420 776 285 083.</p>
+        </div>
+        <img src="img/sluzby-kosmetika.webp" alt="Ilustrační fotka: kosmetické ošetření" loading="lazy">
       </div>
     </div>
   </section>
@@ -302,6 +373,7 @@
       <div class="reveal">
         <p class="eyebrow">O salonu</p>
         <h2>Kadeřnictví a kosmetika v jednom místě</h2>
+        <img class="sec-img" src="img/hero-2.webp" alt="Ilustrační fotka: interiér salonu" loading="lazy" style="aspect-ratio:3/2">
       </div>
       <div class="reveal">
         <p>Studio Capilli sídlí v polyfunkčním domě na Bartolomějské ulici v Brně-Žebětíně. Salon nabízí kadeřnické služby a kosmetiku pod jednou značkou, takže se nemusíte rozhodovat mezi dvěma místy.</p>
@@ -317,6 +389,7 @@
 
   <section id="tym">
     <div class="wrap">
+      <img class="banner reveal" src="img/hero-3.webp" alt="Ilustrační fotka: kadeřnický salon" loading="lazy">
       <div class="sec-head reveal">
         <div>
           <p class="eyebrow">Tým</p>
@@ -344,6 +417,31 @@
     </div>
   </section>
 
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Časté dotazy</p>
+          <h2>Na co se nás ptáte</h2>
+        </div>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Kde najdu salon?</summary>
+          <p>Salon Studio Capilli sídlí na adrese Bartolomějská 845/31, 641 00 Brno-Žebětín, v polyfunkčním domě.</p>
+        </details>
+        <details>
+          <summary>Jak se objednat?</summary>
+          <p>Objednávky přijímáme telefonicky dle domluvy na čísle <a href="tel:+420722082332">+420 722 082 332</a>.</p>
+        </details>
+        <details>
+          <summary>Kolik stojí služby?</summary>
+          <p>Ceník nemáme na webu. Ceny jednotlivých úkonů sdělíme telefonicky na čísle <a href="tel:+420722082332">+420 722 082 332</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section id="kontakt" class="band">
     <div class="wrap visit">
       <div class="reveal">
@@ -358,6 +456,7 @@
           <a class="btn solid" href="tel:+420722082332">Zavolat</a>
           <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Bartolom%C3%A1jsk%C3%A1+845%2F31+Brno-%C5%BDeb%C4%9Btín" target="_blank" rel="noopener">Otevřít v Mapách</a>
         </div>
+        <img class="sec-img" src="img/hero-1.webp" alt="Ilustrační fotka: kadeřnický salon" loading="lazy" style="aspect-ratio:3/2">
       </div>
       <div class="map-card reveal">
         <span class="k">Jak se k nám dostat</span>
@@ -386,6 +485,7 @@
     </div>
     <div class="small">
       <span>&copy; 2026 Studio Capilli</span>
+      <span>Ilustrační fotky: Unsplash</span>
       <span>Brno-Žebětín</span>
     </div>
   </div>
