@@ -47,4 +47,4 @@ Název firmy, Obor, Město, Web, Demo web, Poznámky, Pain, design_brief, feedba
 - 2026-11-26: prompt zkopírován z n8n do repa.
 
 ## Změny
-- 2026-12-02: nový tok. Po `prepared` Adam schvaluje (`schvaleno`), odesílá Sender. `@email.cz` už není blokovaná adresa (testovací lead Jahodářství Borůvkovice qeds2012@email.cz). Přesná warmup adresa qeds2012@seznam.cz zůstává blokovaná.
+- 2026-12-02: nový tok. Po `prepared` Adam schvaluje (`schvaleno`), odesílá Sender. `@email.cz` už není blokovaná adresa (testovací lead Jahodářství Borůvkovice qeds2012@email.cz)

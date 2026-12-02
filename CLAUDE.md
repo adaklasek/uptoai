@@ -21,7 +21,7 @@ Vždy mluvím česky. Jsem praktický, konkrétní, neztrácím čas přehnanou 
 Zaznamenané z opakujících se instrukcí Adama:
 
 1. **NIKDY neposílat nic na adaklasek@gmail.com** – jedinou výjimkou jsou naplánované warmup emaily (trig_01C2j2MuHdND3WAJUVucivXo). Veškerá komunikace s Adamem = Claude Code nebo Airtable komentáře. **Email drafty pro klienty VŽDY z adam@uptoai.cz (Zoho) – NIKDY nevytvářet Gmail draft v adaklasek@gmail.com.** Pro draft: prezentovat text v chatu (Adam zkopíruje do Zoho), nebo odeslat přes Sender Agent (Airtable pipeline: email_draft + status=schvaleno).
-2. **Warmup příjemci nejsou leady:** damian@e8markets.com, adam@flocklock.cz, qeds2012@seznam.cz jsou POUZE warmup adresy. Jejich odpovědi ignorovat, nikdy nepovažovat za reálné klienty.
+2. **Warmup příjemci nejsou leady:** damian@e8markets.com, adam@flocklock.cz jsou POUZE warmup adresy. Jejich odpovědi ignorovat, nikdy nepovažovat za reálné klienty.
 3. **NIKDY commitovat API tokeny, klíče nebo hesla do git** – patří výhradně do environment secrets nebo Make.com/n8n credentials.
 4. **TELEGRAM JE VYPNUT (19.11.2026)** – neposlat nic na Telegram webhook ani přes Make COO-Telegram-Sender. Notifikace Adamovi = Claude Code chat nebo Airtable komentář u záznamu.
 5. **Problémy řeším systémově** – když se něco opakuje, opravím root cause, neopravuji symptom znovu a znovu.
@@ -353,7 +353,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Stav: aktivní (od 24.11.2026)
 
 ### Warmup domény uptoai.cz
-- n8n `AUP95izGefnZRev8`: adam@uptoai.cz na 3 externí adresy, Po/St/Pá 12:17
+- n8n `AUP95izGefnZRev8`: adam@uptoai.cz na 2 externí adresy, Po/St/Pá 12:17
 - n8n `7IojZRRDcCSn3I97`: adam@uptoai.cz na Gmail
 - Claude úloha `trig_01C2j2MuHdND3WAJUVucivXo`: Gmail na adam@uptoai.cz, Po-Pá 10:17
 - Claude úloha `trig_014mZY6qcFaDhSvdzmzR5VDC`: odpovědi na warmup maily v Gmailu, Po-Pá každé 2 h
@@ -414,7 +414,7 @@ Každý demo web musí splňovat:
 | Web Agent - Blog Publisher | Claude Code scheduled task | trig_017CqyqxszHRPJoYUQony7p3 | Aktivni | 1. a 15. kazdy mesic 9:23 CET: fronta článků z CLAUDE.md → web research → HTML článek → /blog/[slug]/ → aktualizace blog/index.html + sitemap → git push → Telegram notif Adamovi; vytvoren 1.11.2026 |
 | Email Warmup – gmail→uptoai | Claude Code scheduled task | trig_01C2j2MuHdND3WAJUVucivXo | Aktivni | Po-Pa 10:17 CET: (1) najde unread warmup emaily z adam@uptoai.cz a odpovi na ne; (2) odesle novy warmup email adaklasek@gmail.com → adam@uptoai.cz; zahrivani domeny; aktualizovano 11.11.2026 |
 | Email Warmup – uptoai→gmail | n8n | 7IojZRRDcCSn3I97 | Aktivni | Po-Pa 11:23 CET: SMTP z adam@uptoai.cz → adaklasek@gmail.com (rotating 5 templates); zahrivani domeny; vytvoren 2.11.2026 |
-| Email Warmup – uptoai→externi | n8n | AUP95izGefnZRev8 | Aktivni | Po/St/Pa 12:17 CET: SMTP z adam@uptoai.cz → damian@e8markets.com + adam@flocklock.cz + qeds2012@seznam.cz (rotating 3 templates/kontakt); externi zahrivani domeny; vytvoren 2.11.2026 |
+| Email Warmup – uptoai→externi | n8n | AUP95izGefnZRev8 | Aktivni | Po/St/Pa 12:17 CET: SMTP z adam@uptoai.cz → damian@e8markets.com + adam@flocklock.cz (rotating 3 templates/kontakt); externi zahrivani domeny; vytvoren 2.11.2026 |
 | COO Telegram Agent | n8n | wrEFWuIA79kQwqck | DEAKTIVOVAN (19.11.2026) | Telegram kanal vypnut |
 | Telegram Queue Processor | Claude Code scheduled task | trig_01LzABvJUH4bHgLhHbHEer1w | DEAKTIVOVAN (19.11.2026) | Telegram kanal vypnut |
 | Drafter Agent (stary) | n8n | yPYTLTAgY0icGK8N | DEAKTIVOVAN (5.11.2026) | Duplicit Drafter Agent v2; mel "Send Draft to Adam" node ktery posilal SMTP emaily na adaklasek@gmail.com; email node disablovano 5.11 |

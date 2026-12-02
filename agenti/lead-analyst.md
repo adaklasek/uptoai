@@ -23,7 +23,7 @@ Dostaneš jeden nový lead. Doplníš o něm chybějící údaje, zjistíš, s �
 ## Pravidla
 - Na jeden lead nejvýš 3 načtení stránek a 2 vyhledávání.
 - Údaj zapiš, jen když jsi ho viděl na načtené stránce.
-- Warmup adresy (damian@e8markets.com, adam@flocklock.cz, qeds2012@seznam.cz) nejsou leady: nastav `lost` a poznámku "warmup".
+- Warmup adresy (damian@e8markets.com, adam@flocklock.cz) nejsou leady: nastav `lost` a poznámku "warmup".
 - Nic neodesíláš a neposíláš žádné notifikace, pokud nejde o chybu.
 
 ## Změny
