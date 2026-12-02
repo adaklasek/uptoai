@@ -35,3 +35,17 @@
 - Pás "Jahody rostou na poli": výzva "Přijeďte si natrhat" a tlačítko Zavolat +420 777 000 111 (bod 3 QA).
 - Reveal skripty přesunuty z modulu three.js do samostatného skriptu. Když se CDN nenačte, obsah se i tak zobrazí (oprava rizika z bodu 1 QA). Ověřeno v Playwrightu na 390 px a 1440 px: 0 skrytých prvků, horizontální přetečení 0 px, žádná zmínka o Lovable.
 - Beze změny: fakta, ceny (nejsou v dossieru), recenze (nejsou), noindex, WhatsApp tlačítko vede na číslo z dossieru.
+
+## Kolo rebuild 3, 2026-12-02 (Web Builder, oprava podle qa_feedback kola 3, poslední kolo)
+- Hero: 3D jahoda na desktopu ztlumena (opacity 0,6). Ostatní beze změny.
+- Opakování: "bez chemických postřiků", "denně 8:00 až 18:00" a "sazenice" už nejsou na více než dvou místech. Odstraněny tři sloupce pod pásem (duplicitní údaje), text O farmě je jen o rodinné farmě a poli, odstraněn třetí sloupec patičky s otevírací dobou.
+- Pás "Jahody rostou na poli": výzva "Přijeďte si natrhat" spojena s větou výše, tlačítko Zavolat zůstává.
+- Karty sezónní nabídky: .card-body roste (flex-grow), spodní okraje karet v řádku jsou zarovnané (390 px ověřeno v Playwrightu).
+- Mapa: spodní část překryvu ztmavena na 80 %.
+- Otevírací doba: zvýrazněný řádek "Sezóna květen až srpen" nahoře, "Denně 8:00 až 18:00" místo "Pondělí až neděle".
+- FAQ: odpovědi zkráceny na jednu větu bez nového obsahu (stejně v JSON-LD).
+- Formulář: povinná jsou jen jméno a telefon (beze změny, už bylo tak).
+- Fotografie: kredit Unsplash ponechán, protože kolo 1 v tomto CHANGELOGu uvádí zdroj Unsplash.
+- Beze změny: fakta, ceny (nejsou v dossieru), recenze (nejsou), noindex, bez Lovable a emoji, bez online rezervace.
+- Kontrola: 390 px a 1440 px bez horizontálního přetečení, žádný skrytý .reveal prvek.
+- QA kolo 3 bylo poslední, další QA předávka se nenastavuje (web_stage = ready).
