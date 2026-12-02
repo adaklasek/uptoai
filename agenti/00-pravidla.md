@@ -17,9 +17,9 @@ Každý agent si na začátku běhu načte tento soubor a pak svůj pracovní li
 
 ## Airtable
 - Base `app2by9c8PSO1bKyi`, Leads `tblSLScVF1xL0gILR`. Běhy už v Airtable nejsou (viz Zápis do Běhy).
-- Pipeline řídí jen pole `Status`. Stavy: draft_web, draft_automation, prepared, feedback, revize, schvaleno, sent, remind, reminded, zavolat, replied, active, lost, finished. `feedback` = Adam napsal zpětnou vazbu k webu do pole `feedback` a přepnul Status: web větev ji převezme (Researcher bez dossieru, Builder s dossierem).
+- Pipeline řídí jen pole `Status`. Stavy: draft_web, draft_automation, prepared, feedback, revize, schvaleno, sent, reminded, zavolat, replied, active, lost, finished. `feedback` = Adam napsal zpětnou vazbu k webu do pole `feedback` a přepnul Status: web větev ji převezme (Researcher bez dossieru, Builder s dossierem).
 - singleSelect zapisuj jako prostý text, ne objekt.
-- REST přes Bash: `curl -s -H "Authorization: Bearer $AIRTABLE_TOKEN" "https://api.airtable.com/v0/app2by9c8PSO1bKyi/<tabulka>?filterByFormula=..."`, ošetři stránkování přes `offset`.
+- K Airtable přistupuj VÝHRADNĚ přes konektor Airtable (nástroje `list_records_for_table`, `update_records_for_table`, `create_records_for_table`, `search_records`). `AIRTABLE_TOKEN` v prostředí úloh NENÍ a nepotřebuješ ho: nikdy ho nehledej, nežádej ani nehlas jako blokér a nepoužívej curl na api.airtable.com. Při stránkování použij `cursor`. Když konektor opravdu selže, zapiš chybu do Běhy a skonči.
 
 ## Zápis do Běhy (povinné na konci každého běhu)
 Od 2.12.2026 se Běhy NEZAPISUJÍ do Airtable (limit 1000 záznamů na free plánu). Zapisuj je do Google Sheets: spreadsheet `1qS0Ei6yWnXFchSrfPabpHKJdICUGZ4ZCoM6y9rD-q0o`, list `behy`. Použij konektor Google_Sheets, nástroj `append_values`, range `behy!A1`, jeden řádek se sloupci v tomto pořadí:
