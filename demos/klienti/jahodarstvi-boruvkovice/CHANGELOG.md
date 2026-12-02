@@ -22,3 +22,10 @@
 - Hero: tlačítko Zavolat je bílý text na červeném podkladu (kontrast přes 6:1), ponecháno.
 - Beze změny: Fraunces a Manrope, teplá červená CTA, sezónní nabídka, formulář, fakta, bez Lovable a emoji, noindex.
 - Omezení: vyhledávání Unsplash přes veřejnou stránku je přesměrováno (307), nové fotky nelze stáhnout. Pro nové fotky je potřeba UNSPLASH_ACCESS_KEY.
+
+## Kolo rebuild, 2026-12-02 (Web Builder, oprava podle qa_feedback)
+- Desktop: obsah pod FAQ a kontakt se teď vykreslí. Reveal používá nižší práh a fallback po 1,5 s. Ověřeno v Playwrightu na 1440 px: žádný .reveal není skrytý, všechny 4 FAQ položky jsou vidět.
+- Mapa: karta má fotku farmy (img/o-farme.webp) místo prázdného bloku. Mapa jako iframe se nepoužila.
+- Pás "Jahody rostou na poli": pozadí z fotky pole (img/pole-dalka.webp) s tmavým přechodem.
+- Pill-boxy: přepsány na údaje z dossieru (denně 8:00 až 18:00, bez chemických postřiků, samosběr a prodej na Jahodové 12).
+- Neudělano: nic z QA kola nebylo přeskočeno kromě toho, že Pexels nebyl použit (fotky jsou z již dodaných img/).

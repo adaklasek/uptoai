@@ -481,7 +481,7 @@
 </section>
 
 <!-- PARALLAX PASAZ -->
-<section class="band" aria-label="Pole z jahod">
+<section class="band" aria-label="Pole z jahod" style="position:relative;background:linear-gradient(180deg,rgba(20,24,12,.55),rgba(20,24,12,.7)),url(img/pole-dalka.webp) center/cover no-repeat;color:#fff">
   <div class="wrap">
     <div class="band-text reveal">
       <h2>Jahody rostou na poli</h2>
@@ -495,8 +495,8 @@
   <div class="wrap">
     <div class="quote-row">
       <div class="pill-box reveal">
-        <h3>Sezóna od května do srpna</h3>
-        <p>Samosběr a prodej ze stánku jsou dostupné v sezóně. Na podzim prodáváme sazenice.</p>
+        <h3>Denně 8:00 až 18:00</h3>
+        <p>V sezóně od května do srpna je farma otevřená denně. Na podzim prodáváme sazenice.</p>
       </div>
       <div class="pill-box reveal">
         <h3>Bez chemických postřiků</h3>
@@ -504,7 +504,7 @@
       </div>
       <div class="pill-box reveal">
         <h3>Přímo z farmy</h3>
-        <p>Prodáváme přímo na farmě v Borůvkovicích, na Jahodové 12.</p>
+        <p>Samosběr, prodej ze stánku a domácí zavařeniny přímo na Jahodové 12.</p>
       </div>
     </div>
   </div>
@@ -525,10 +525,10 @@
         <a class="btn btn-primary" href="tel:+420777000111">Zavolat +420 777 000 111</a>
       </div>
     </div>
-    <div class="map-card reveal">
-      <div class="overlay">
-        <h3>Jahodová 12, Borůvkovice</h3>
-        <p>Farma je na adrese Jahodová 12 v Borůvkovicích.</p>
+    <div class="map-card reveal" style="background:linear-gradient(180deg,rgba(20,24,12,.15),rgba(20,24,12,.75)),url(img/o-farme.webp) center/cover no-repeat;">
+      <div class="overlay" style="color:#fff">
+        <h3 style="color:#fff">Jahodová 12, Borůvkovice</h3>
+        <p style="color:#f3efe8">Farma je na adrese Jahodová 12 v Borůvkovicích. Samosběr a prodej ze stánku v sezóně.</p>
         <a class="btn btn-ghost btn-small" href="https://www.google.com/maps/search/?api=1&amp;query=Jahodov%C3%A1+12+Bor%C5%AFvkovice" target="_blank" rel="noopener">Otevřít v Mapách</a>
       </div>
     </div>
@@ -541,19 +541,19 @@
     <span class="eyebrow reveal">Časté dotazy</span>
     <h2 id="faq-title" class="reveal">Na co se nás ptáte</h2>
     <div class="faq">
-      <details class="reveal">
+      <details>
         <summary>Kdy jsou jahody k dispozici?</summary>
         <p>Sezóna trvá od května do srpna. V sezóně je farma otevřená denně od 8:00 do 18:00.</p>
       </details>
-      <details class="reveal">
+      <details>
         <summary>Můžu si jahody natrhat sám?</summary>
         <p>Ano, nabízíme samosběr jahod v sezóně. Přijďte na Jahodovou 12 v Borůvkovicích.</p>
       </details>
-      <details class="reveal">
+      <details>
         <summary>Pěstujete bez chemie?</summary>
         <p>Jahody pěstujeme bez chemických postřiků.</p>
       </details>
-      <details class="reveal">
+      <details>
         <summary>Prodáváte i sazenice?</summary>
         <p>Ano, jahodové sazenice prodáváme na podzim.</p>
       </details>
@@ -668,8 +668,10 @@
   /* Reveal on scroll */
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.12 });
+  }, { threshold: 0, rootMargin: '0px 0px -4% 0px' });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  /* Safety: nothing stays hidden if the observer misses an element */
+  setTimeout(() => document.querySelectorAll('.reveal:not(.in)').forEach(el => { if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('in'); }), 1500);
 
   /* WhatsApp bubble after 6 s, closable */
   const bubble = document.getElementById('waBubble');
