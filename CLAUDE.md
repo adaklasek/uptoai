@@ -20,8 +20,8 @@ Vždy mluvím česky. Jsem praktický, konkrétní, neztrácím čas přehnanou 
 
 Zaznamenané z opakujících se instrukcí Adama:
 
-1. **NIKDY neposílat nic na adaklasek@gmail.com** – jedinou výjimkou jsou naplánované warmup emaily (trig_01C2j2MuHdND3WAJUVucivXo). Veškerá komunikace s Adamem = Claude Code nebo Airtable komentáře. **Email drafty pro klienty VŽDY z adam@uptoai.cz (Zoho) – NIKDY nevytvářet Gmail draft v adaklasek@gmail.com.** Pro draft: prezentovat text v chatu (Adam zkopíruje do Zoho), nebo odeslat přes Sender Agent (Airtable pipeline: email_draft + status=schvaleno).
-2. **Warmup příjemci nejsou leady:** damian@e8markets.com, adam@flocklock.cz jsou POUZE warmup adresy. Jejich odpovědi ignorovat, nikdy nepovažovat za reálné klienty.
+1. **NIKDY neposílat nic na adaklasek@gmail.com** – bez výjimky (vlastní warmup byl ukončen 2.12.2026). Veškerá komunikace s Adamem = Claude Code nebo Airtable komentáře. **Email drafty pro klienty VŽDY z adam@uptoai.cz (Zoho) – NIKDY nevytvářet Gmail draft v adaklasek@gmail.com.** Pro draft: prezentovat text v chatu (Adam zkopíruje do Zoho), nebo odeslat přes Sender Agent (Airtable pipeline: email_draft + status=schvaleno).
+2. **Vlastní warmup domény je ukončen (2.12.2026).** Adam používá placený nástroj. Žádný agent ani workflow neposílá warmup e-maily.
 3. **NIKDY commitovat API tokeny, klíče nebo hesla do git** – patří výhradně do environment secrets nebo Make.com/n8n credentials.
 4. **TELEGRAM JE VYPNUT (19.11.2026)** – neposlat nic na Telegram webhook ani přes Make COO-Telegram-Sender. Notifikace Adamovi = Claude Code chat nebo Airtable komentář u záznamu.
 5. **Problémy řeším systémově** – když se něco opakuje, opravím root cause, neopravuji symptom znovu a znovu.
@@ -353,10 +353,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Stav: aktivní (od 24.11.2026)
 
 ### Warmup domény uptoai.cz
-- n8n `AUP95izGefnZRev8`: adam@uptoai.cz na 2 externí adresy, Po/St/Pá 12:17
-- n8n `7IojZRRDcCSn3I97`: adam@uptoai.cz na Gmail
-- Claude úloha `trig_01C2j2MuHdND3WAJUVucivXo`: Gmail na adam@uptoai.cz, Po-Pá 10:17
-- Claude úloha `trig_014mZY6qcFaDhSvdzmzR5VDC`: odpovědi na warmup maily v Gmailu, Po-Pá každé 2 h
+UKONČEN 2.12.2026. Warmup řeší Adamův placený nástroj mimo repo. Vypnuté: n8n `AUP95izGefnZRev8`, `7IojZRRDcCSn3I97`, Claude úlohy `trig_01C2j2MuHdND3WAJUVucivXo`, `trig_014mZY6qcFaDhSvdzmzR5VDC`.
 
 ### Zastaralé, k vypnutí nebo smazání
 Stále zapnuté, ale pracují se starou pipeline (pole `pipeline_status`, stavy `web_offer`, `bid_*`), kterou nahradil Analyst, Mail agent v2 a Status:
@@ -412,9 +409,6 @@ Každý demo web musí splňovat:
 | Brand & Design Agent | Claude Code scheduled task | trig_011ZQc9EsYHtnWEvS7pBkSyN | VYPNUTO (1.12.2026, sloučeno do Web Researchera) | 11:00, 14:00, 17:00 CET Po-Pa: draft_web leady (bez design_brief) → hloubkovy vyzkum businessu (web, recenze, konkurence, standardy oboru) → kompletni Design Brief JSON (barvy, fonty, hero copy, sekce, trust signals) → hero image pres Runware.ai Flux Schnell (~$0.0013/img, model runware:100@1) → ulozi design_brief (fldkyaesztwucNVnB) + hero_image_url (fldgm8DspBr4IwWKq) do Airtable → Telegram notif; max 2/run; vyzaduje RUNWARE_API_KEY; migrovano na Runware 11.11.2026 (byl Replicate $0.003/img) |
 | Web Builder Agent | Claude Code scheduled task | trig_01XTBuM6e9ot3WyPCZW8tDfy | Aktivni | 11:45, 14:45, 17:45 CET Po-Pa: draft_web leady (s design_brief z Brand Agenta, bez demo_url) → cte design_brief z Airtable → stavi Lovable projekt presne dle brand briefu (barvy, fonty, copy, sekce) → demo_url do Airtable → status=prepared → Telegram notif; max 2/run; vlastni session session_01UaE9WFnRVm7YvW4ZffPacH; TODO: aktualizovat prompt na cteni design_brief (zatim generuje vlastni) |
 | Web Agent - Blog Publisher | Claude Code scheduled task | trig_017CqyqxszHRPJoYUQony7p3 | Aktivni | 1. a 15. kazdy mesic 9:23 CET: fronta článků z CLAUDE.md → web research → HTML článek → /blog/[slug]/ → aktualizace blog/index.html + sitemap → git push → Telegram notif Adamovi; vytvoren 1.11.2026 |
-| Email Warmup – gmail→uptoai | Claude Code scheduled task | trig_01C2j2MuHdND3WAJUVucivXo | Aktivni | Po-Pa 10:17 CET: (1) najde unread warmup emaily z adam@uptoai.cz a odpovi na ne; (2) odesle novy warmup email adaklasek@gmail.com → adam@uptoai.cz; zahrivani domeny; aktualizovano 11.11.2026 |
-| Email Warmup – uptoai→gmail | n8n | 7IojZRRDcCSn3I97 | Aktivni | Po-Pa 11:23 CET: SMTP z adam@uptoai.cz → adaklasek@gmail.com (rotating 5 templates); zahrivani domeny; vytvoren 2.11.2026 |
-| Email Warmup – uptoai→externi | n8n | AUP95izGefnZRev8 | Aktivni | Po/St/Pa 12:17 CET: SMTP z adam@uptoai.cz → damian@e8markets.com + adam@flocklock.cz (rotating 3 templates/kontakt); externi zahrivani domeny; vytvoren 2.11.2026 |
 | COO Telegram Agent | n8n | wrEFWuIA79kQwqck | DEAKTIVOVAN (19.11.2026) | Telegram kanal vypnut |
 | Telegram Queue Processor | Claude Code scheduled task | trig_01LzABvJUH4bHgLhHbHEer1w | DEAKTIVOVAN (19.11.2026) | Telegram kanal vypnut |
 | Drafter Agent (stary) | n8n | yPYTLTAgY0icGK8N | DEAKTIVOVAN (5.11.2026) | Duplicit Drafter Agent v2; mel "Send Draft to Adam" node ktery posilal SMTP emaily na adaklasek@gmail.com; email node disablovano 5.11 |

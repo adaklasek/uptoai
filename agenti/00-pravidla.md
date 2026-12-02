@@ -11,8 +11,7 @@ Každý agent si na začátku běhu načte tento soubor a pak svůj pracovní li
 - Vždy česky. Nikdy nepoužívej em dash (—).
 - Telegram se nepoužívá. Notifikace Adamovi jen přes PushNotification (max 200 znaků) nebo komentář u záznamu v Airtable.
 - Klientům nic neodesíláš. E-mail odešle jen Sender agent (n8n) a jen u leadu, který Adam přepnul na `schvaleno`. Žádný jiný agent neodesílá, ani z Zoho, ani z Gmailu.
-- Nikdy neposílej nic na adaklasek@gmail.com (výjimka: warmup rutiny).
-- Warmup adresy nejsou leady: damian@e8markets.com, adam@flocklock.cz.
+- Nikdy neposílej nic na adaklasek@gmail.com. Vlastní warmup domény je od 2.12.2026 ukončen (řeší placený nástroj).
 - Nic si nevymýšlej. Údaj zapiš, jen když jsi ho viděl na načtené stránce. Žádné placeholdery ("Jméno Příjmení", "123-456-789", "[email]", Lorem ipsum).
 - Tokeny a klíče nikdy nevypisuj.
 

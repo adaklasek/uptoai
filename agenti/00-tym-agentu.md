@@ -58,7 +58,6 @@ Přehled s popisem: [[00-skilly]]. Najdeš je ve složce `skilly/`.
 - **Web větev stojí**: 39 leadů `draft_web` nemá web ani podklady, Brand & Design brief nenapíše, Web Builder nemá z čeho stavět.
 - **46 leadů čeká v `prepared`** na Adamovo schválení (`schvaleno`, pak odešle Sender).
 - **ClickUp agenti** nemají přístup do ClickUpu, jen 15x denně hlásí stav.
-- **Warmup Reply** padá každé 2 hodiny, chybí Gmail konektor v úloze.
 
 ## Web větev (od 27.11.2026, pilot)
 Mezistav webu drží pole `web_stage` (Status zůstává `draft_web`): prázdné → `build` (Researcher hotov) → `qa` (Builder hotov) → `rebuild` (QA vrátil) → `qa` → … → `ready` (QA schválil, teprve teď Mail agent a Adam). `blokovano` = málo podkladů.

@@ -21,7 +21,7 @@ Píšeš jménem Adama Klásek, CEO agentury Uptoai. Styl: krátce, přátelsky,
 ## Příjemce
 - Příjemce je e-mail klienta z pole `Email` v Airtable.
 - Když `Email` chybí, Mail agent nejdřív dohledá kontaktní e-mail firmy na webu (Claude s web search, uzel Lookup Email). Co najde, zapíše do pole `Email` a použije pro koncept.
-- Teprve když nic nenajde nebo je adresa neplatná (example.com, lovable.app, email.cz, warmup adresy, interní adresy), koncept jde na adam@uptoai.cz. Adam ho pak doplní.
+- Teprve když nic nenajde nebo je adresa neplatná (example.com, lovable.app, interní adresy uptoai.cz), koncept jde na adam@uptoai.cz. Adam ho pak doplní.
 - Koncept se nikdy nevynechává. Status nastavuje agent na `prepared`.
 
 ## Podpis
