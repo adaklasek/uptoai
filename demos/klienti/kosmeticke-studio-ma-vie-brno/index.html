@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kosmetické studio Ma Vie, Brno | Kosmetika, řasy, obočí</title>
+<meta name="description" content="Kosmetické studio Ma Vie na Palackého třídě v Brně: kosmetická ošetření, péče o řasy a obočí, společenské účesy a líčení. Objednání telefonicky i online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Kosmetické studio Ma Vie",
+  "description": "Kosmetika, péče o řasy a obočí, společenské účesy a líčení v Brně, Královo Pole.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Palackého třída 105",
+    "postalCode": "612 00",
+    "addressLocality": "Brno",
+    "addressRegion": "Královo Pole",
+    "addressCountry": "CZ"
+  },
+  "telephone": "+420 737 157 006",
+  "email": "info@studiomavie.cz",
+  "sameAs": ["https://www.facebook.com/profile.php?id=61557316993750"],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kosmetická ošetření a poradenství"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kosmetika Janssen"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Prodlužování řas, lash lifting, úprava a laminace obočí"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Společenské a kanekalonové účesy, líčení"}}
+  ]
+}
+</script>
+<style>
+  :root {
+    --paper: #FAF6F1;
+    --sand: #F1E8DD;
+    --ink: #2B2224;
+    --muted: #6E5F62;
+    --rose: #B0386A;
+    --gold: #B8914A;
+    --line: rgba(43, 34, 36, 0.14);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #1D1719;
+      --sand: #261E21;
+      --ink: #F4ECE8;
+      --muted: #BBA9AC;
+      --rose: #E0668F;
+      --gold: #D7AF6A;
+      --line: rgba(244, 236, 232, 0.16);
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #1D1719;
+    --sand: #261E21;
+    --ink: #F4ECE8;
+    --muted: #BBA9AC;
+    --rose: #E0668F;
+    --gold: #D7AF6A;
+    --line: rgba(244, 236, 232, 0.16);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: "Jost", system-ui, sans-serif; font-weight: 300; font-size: 17px; line-height: 1.7;
+    overflow-x: hidden;
+  }
+  a { color: inherit; }
+  .wrap { width: min(1140px, calc(100% - 40px)); margin: 0 auto; }
+  h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; line-height: 1.08; margin: 0; }
+  h1 { font-size: clamp(3.2rem, 9vw, 7rem); font-weight: 400; letter-spacing: -0.015em; }
+  h2 { font-size: clamp(2.2rem, 4.8vw, 3.6rem); }
+  h3 { font-size: 1.65rem; }
+  .eyebrow { font-size: .75rem; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin: 0 0 18px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; padding: 15px 30px;
+    border: 1px solid var(--ink); text-decoration: none; font-size: .92rem; letter-spacing: .06em;
+    transition: background .3s, color .3s, border-color .3s;
+  }
+  .btn.solid { background: var(--rose); border-color: var(--rose); color: #fff; }
+  .btn.solid:hover { background: transparent; color: var(--rose); }
+  .btn.ghost:hover { background: var(--ink); color: var(--paper); }
+
+  header.top {
+    position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--paper) 90%, transparent);
+    backdrop-filter: blur(10px); border-bottom: 1px solid var(--line);
+  }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 74px; gap: 16px; }
+  .brand { font-family: "Cormorant Garamond", serif; font-size: 1.6rem; font-style: italic; text-decoration: none; }
+  nav.menu { display: flex; gap: 28px; font-size: .9rem; }
+  nav.menu a { text-decoration: none; color: var(--muted); }
+  nav.menu a:hover { color: var(--ink); }
+  .head-cta { padding: 10px 18px; font-size: .86rem; }
+
+  .hero { padding: 96px 0 110px; }
+  .hero-top { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: end; }
+  .hero p.lead { font-size: 1.22rem; color: var(--muted); max-width: 30em; margin: 0 0 36px; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero-note {
+    border-left: 1px solid var(--gold); padding: 6px 0 6px 26px; color: var(--muted);
+  }
+  .hero-note strong { display: block; font-family: "Cormorant Garamond", serif; font-size: 1.7rem; font-weight: 500; color: var(--ink); margin-bottom: 8px; font-style: italic; }
+
+  section { padding: 110px 0; }
+  .sec-head { display: flex; justify-content: space-between; align-items: end; gap: 32px; flex-wrap: wrap; margin-bottom: 56px; }
+  .sec-head p { max-width: 28em; color: var(--muted); margin: 0; }
+
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .card { background: var(--sand); padding: 44px 40px; }
+  .card .idx { font-family: "Cormorant Garamond", serif; font-style: italic; color: var(--gold); font-size: 1.1rem; }
+  .card h3 { margin: 8px 0 16px; }
+  .card ul { list-style: none; margin: 0; padding: 0; color: var(--muted); }
+  .card li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .card li:first-child { border-top: 0; padding-top: 0; }
+  .card .note { margin-top: 20px; font-size: .9rem; color: var(--gold); letter-spacing: .04em; }
+
+  .intro { background: var(--sand); }
+  .intro-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 72px; align-items: start; }
+  .intro p { color: var(--muted); margin: 0 0 18px; }
+  .intro p.big { font-family: "Cormorant Garamond", serif; font-size: 1.9rem; line-height: 1.3; color: var(--ink); font-style: italic; }
+  .brands { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .brands span { border: 1px solid var(--line); padding: 8px 14px; font-size: .85rem; letter-spacing: .08em; color: var(--ink); }
+
+  .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
+  .person { padding: 36px 32px 36px 0; border-bottom: 1px solid var(--line); }
+  .person:nth-child(3n+2), .person:nth-child(3n+3) { padding-left: 32px; border-left: 1px solid var(--line); }
+  .person h3 { font-size: 1.5rem; }
+  .person p { margin: 8px 0 0; color: var(--muted); font-size: .95rem; }
+
+  .price { border: 1px solid var(--line); padding: 48px; display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
+  .price p { margin: 0; color: var(--muted); max-width: 32em; }
+  .price h3 { font-size: 2rem; font-style: italic; }
+
+  .visit { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
+  .visit .addr { font-family: "Cormorant Garamond", serif; font-size: 2.2rem; line-height: 1.2; margin: 0 0 24px; }
+  .visit .ct { display: grid; gap: 8px; font-size: 1.12rem; margin: 26px 0 34px; }
+  .visit .ct a { text-decoration: none; border-bottom: 1px solid var(--line); width: fit-content; }
+  .visit p { color: var(--muted); }
+  .map-card { background: var(--sand); padding: 48px 40px; min-height: 300px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+  .map-card .k { font-size: .75rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+  .map-card .big { font-family: "Cormorant Garamond", serif; font-size: 2.2rem; line-height: 1.15; }
+  .map-card span.t { color: var(--muted); }
+
+  footer.foot { background: var(--ink); color: var(--paper); padding: 70px 0 40px; }
+  footer.foot .cols { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
+  footer.foot .brand { font-size: 2rem; color: var(--paper); }
+  footer.foot p, footer.foot a { color: color-mix(in srgb, var(--paper) 78%, transparent); text-decoration: none; margin: 0; }
+  footer.foot a:hover { color: var(--paper); }
+  footer.foot .small { margin-top: 52px; padding-top: 22px; border-top: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); font-size: .85rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity 1s ease, transform 1s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  @media (max-width: 900px) {
+    nav.menu { display: none; }
+    .hero-top, .intro-grid, .visit { grid-template-columns: 1fr; gap: 40px; }
+    .team { grid-template-columns: 1fr 1fr; }
+    .person:nth-child(3n+2), .person:nth-child(3n+3) { padding-left: 0; border-left: 0; }
+    .person:nth-child(2n) { padding-left: 28px; border-left: 1px solid var(--line); }
+    footer.foot .cols { grid-template-columns: 1fr; }
+    .price { grid-template-columns: 1fr; padding: 36px 28px; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { width: calc(100% - 32px); }
+    .hero { padding: 56px 0 72px; }
+    section { padding: 72px 0; }
+    .cards { grid-template-columns: 1fr; }
+    .card { padding: 32px 26px; }
+    .team { grid-template-columns: 1fr; }
+    .person, .person:nth-child(2n) { padding: 26px 0; border-left: 0; }
+    .head-cta { padding: 9px 12px; font-size: .82rem; }
+    .map-card { padding: 34px 26px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Ma Vie</a>
+    <nav class="menu" aria-label="Hlavní menu">
+      <a href="#sluzby">Služby</a>
+      <a href="#tym">Tým</a>
+      <a href="#cenik">Ceník</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="btn solid head-cta" href="tel:+420737157006">Zavolat</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div class="reveal">
+          <p class="eyebrow">Brno, Královo Pole</p>
+          <h1>Kosmetické studio Ma Vie</h1>
+        </div>
+        <div class="reveal">
+          <p class="lead">Kosmetika, péče o řasy a obočí, účesy a líčení na jednom místě. Parkování pro klientky v parkovacím dvoře.</p>
+          <div class="hero-cta">
+            <a class="btn solid" href="https://studio-ma-vie.myfox.cz/" target="_blank" rel="noopener">Objednat</a>
+            <a class="btn ghost" href="tel:+420737157006">Zavolat +420 737 157 006</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sluzby" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Služby</p>
+          <h2>Co u nás najdete</h2>
+        </div>
+        <p>Ceny jednotlivých služeb jsou na dotaz. Objednání telefonicky nebo přes rezervační systém na webu studia.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="idx">01</span>
+          <h3>Kosmetika a poradenství</h3>
+          <ul>
+            <li>HYDRA GLOW</li>
+            <li>SKIN BALANCE</li>
+            <li>AGE REPAIR</li>
+            <li>MEN DETOX</li>
+            <li>Epilace</li>
+          </ul>
+          <p class="note">Cena na dotaz</p>
+        </article>
+        <article class="card reveal">
+          <span class="idx">02</span>
+          <h3>Kosmetika Janssen</h3>
+          <ul>
+            <li>Hydratační ošetření s kyselinou hyaluronovou</li>
+            <li>Luxusní ošetření s anti-aging komplexy</li>
+          </ul>
+          <p class="note">Cena na dotaz</p>
+        </article>
+        <article class="card reveal">
+          <span class="idx">03</span>
+          <h3>Řasy a obočí</h3>
+          <ul>
+            <li>Prodlužování řas</li>
+            <li>Lash lifting</li>
+            <li>Úprava a barvení obočí</li>
+            <li>Laminace obočí</li>
+          </ul>
+          <p class="note">Cena na dotaz</p>
+        </article>
+        <article class="card reveal">
+          <span class="idx">04</span>
+          <h3>Účesy a líčení</h3>
+          <ul>
+            <li>Společenské a kanekalonové účesy</li>
+            <li>Dětské účesy a copánky</li>
+            <li>Výroba příčesků</li>
+            <li>Líčení</li>
+          </ul>
+          <p class="note">Cena na dotaz</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="wrap intro-grid">
+      <div class="reveal">
+        <p class="eyebrow">O studiu</p>
+        <h2>Kosmetika, která se dá jmenovat</h2>
+      </div>
+      <div class="reveal">
+        <p class="big">Studio nabízí kosmetiku německé značky Janssen vedle řady HYDRA GLOW, SKIN BALANCE, AGE REPAIR a MEN DETOX.</p>
+        <p>Péče o řasy, obočí a účesy se dělá ve stejném studiu, takže nemusíte chodit na několik míst. Ošetření je možné i pro muže, pro ně je připravena řada MEN DETOX.</p>
+        <div class="brands" aria-label="Řady kosmetiky">
+          <span>HYDRA GLOW</span>
+          <span>SKIN BALANCE</span>
+          <span>AGE REPAIR</span>
+          <span>MEN DETOX</span>
+          <span>Janssen</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tym">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">Tým</p>
+          <h2>Kdo vás obslouží</h2>
+        </div>
+      </div>
+      <div class="team">
+        <article class="person reveal">
+          <h3>Tereza Pokorná, DiS.</h3>
+          <p>Prodlužování řas</p>
+        </article>
+        <article class="person reveal">
+          <h3>Marie-Anna Havránková</h3>
+          <p>Kosmetika, laminace obočí, lash lifting</p>
+        </article>
+        <article class="person reveal">
+          <h3>Lenka Urbánková</h3>
+          <p>Účesy</p>
+        </article>
+        <article class="person reveal">
+          <h3>Sabina Kolbaba</h3>
+          <p>Kosmetika, epilace</p>
+        </article>
+        <article class="person reveal">
+          <h3>Veronika Máchová</h3>
+          <p>Řasy, obočí, kosmetika</p>
+        </article>
+        <article class="person reveal">
+          <h3>Gabriela Šianská</h3>
+          <p>Obočí, lash lifting, epilace</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cenik" style="padding-top:0">
+    <div class="wrap">
+      <div class="price reveal">
+        <div>
+          <p class="eyebrow">Ceník</p>
+          <h3>Ceník na dotaz</h3>
+          <p style="margin-top:12px">Ceny jednotlivých ošetření vám rádi sdělíme telefonicky. Ceník na webu zatím není uveden.</p>
+        </div>
+        <a class="btn solid" href="tel:+420737157006">Zavolat</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="intro">
+    <div class="wrap visit">
+      <div class="reveal">
+        <p class="eyebrow">Kontakt</p>
+        <p class="addr">Palackého třída 105<br>612 00 Brno, Královo Pole</p>
+        <p>Parkování pro klientky je v parkovacím dvoře.</p>
+        <div class="ct">
+          <a href="tel:+420737157006">+420 737 157 006</a>
+          <a href="mailto:info@studiomavie.cz">info@studiomavie.cz</a>
+        </div>
+        <div class="hero-cta">
+          <a class="btn solid" href="https://studio-ma-vie.myfox.cz/" target="_blank" rel="noopener">Objednat</a>
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Palack%C3%A9ho+t%C5%99%C3%ADda+105+Brno" target="_blank" rel="noopener">Otevřít v Mapách</a>
+        </div>
+      </div>
+      <div class="map-card reveal">
+        <span class="k">Jak se k nám dostat</span>
+        <span class="big">Palackého třída 105</span>
+        <span class="t">Královo Pole, Brno. Parkování pro klientky je v parkovacím dvoře.</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="#top" style="text-decoration:none">Ma Vie</a>
+        <p style="margin-top:14px;max-width:24em">Kosmetické studio v Brně, Královo Pole.</p>
+      </div>
+      <div>
+        <p><strong style="font-weight:500">Adresa</strong><br>Palackého třída 105<br>612 00 Brno</p>
+        <p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&query=Palack%C3%A9ho+t%C5%99%C3%ADda+105+Brno" target="_blank" rel="noopener">Otevřít v Mapách</a></p>
+      </div>
+      <div>
+        <p><strong style="font-weight:500">Kontakt</strong><br><a href="tel:+420737157006">+420 737 157 006</a><br><a href="mailto:info@studiomavie.cz">info@studiomavie.cz</a></p>
+        <p style="margin-top:12px"><a href="https://www.facebook.com/profile.php?id=61557316993750" target="_blank" rel="noopener">Facebook</a> &middot; <span>Instagram @mavie_kosmetickestudio</span></p>
+      </div>
+    </div>
+    <div class="small">
+      <span>&copy; 2026 Kosmetické studio Ma Vie</span>
+      <span>Palackého třída 105, Brno</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var els = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.12 });
+      els.forEach(function (el) { io.observe(el); });
+    } else {
+      els.forEach(function (el) { el.classList.add('in'); });
+    }
+  })();
+</script>
+</body>
+</html>
