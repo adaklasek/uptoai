@@ -14,6 +14,7 @@ Každý agent si na začátku běhu načte tento soubor a pak svůj pracovní li
 - Nikdy neposílej nic na adaklasek@gmail.com. Vlastní warmup domény je od 2.12.2026 ukončen (řeší placený nástroj).
 - Nic si nevymýšlej. Údaj zapiš, jen když jsi ho viděl na načtené stránce. Žádné placeholdery ("Jméno Příjmení", "123-456-789", "[email]", Lorem ipsum).
 - Tokeny a klíče nikdy nevypisuj.
+- Na začátku každého běhu si přečti `agenti/pokyny.md` (raw z GitHubu) a splň nesplněné pokyny pro svou roli. Pokyny od Adama v chatu tvého vlákna se po skončení běhu ztratí, trvale platí jen to, co je v pracovním listu a v pokyny.md.
 
 ## Airtable
 - Base `app2by9c8PSO1bKyi`, Leads `tblSLScVF1xL0gILR`. Běhy už v Airtable nejsou (viz Zápis do Běhy).
