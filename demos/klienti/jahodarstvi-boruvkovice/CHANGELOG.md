@@ -8,3 +8,9 @@
 - Ceny, recenze, sociální sítě, IČO: nejsou v dossieru, na web nedány.
 - JSON-LD LocalBusiness a FAQPage, noindex, llms.txt.
 - Fotky: 8 WebP z Unsplash (images.unsplash.com, stažené přes veřejnou stránku vyhledávání, UNSPLASH_ACCESS_KEY není nastaven). Chybí fotka provozovny a fotky klienta (dossier žádné nemá). Sekce mapy používá fotku pole, ne fotku místa.
+
+## Kolo 2 (2026-12-02), Web Builder (rebuild z QA kola 1)
+- Hero: slideshow ze 3 fotek (hero-pole, pole-dalka, o-farme), 4 s na snímek, Ken Burns, fallback pro prefers-reduced-motion. Fotky jsou z již použitých souborů, UNSPLASH_ACCESS_KEY není nastaven, nové fotky stažit nelze.
+- Kontakt: přidán formulář "Napište nám, kdy se k nám hodíte" (jméno, telefon, služba, preferovaný termín, zpráva). Odesílání přes mailto na qeds2012@email.cz, bez online objednávky a rezervace.
+- Mobil: nejmenší text 14 px (štítky, eyebrow a poznámky zvětšeny z 12,8 až 13,1 px). Kontrola v Playwright: horizontální přetečení 0 px na 390 px i 1440 px.
+- Beze změny: fakta, ceny (nejsou v dossieru), recenze (nejsou), sociální sítě (nejsou), noindex, bez Lovable a emoji.

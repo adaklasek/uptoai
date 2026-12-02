@@ -99,7 +99,7 @@
   .wrap { width: min(1120px, 100% - 2rem); margin-inline: auto; }
   section { padding: clamp(4rem, 9vw, 7.5rem) 0; position: relative; }
   .eyebrow {
-    font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em;
+    font-size: 0.875rem; font-weight: 700; letter-spacing: 0.14em;
     text-transform: uppercase; color: var(--green); margin-bottom: 0.9rem; display: block;
   }
   .btn {
@@ -142,10 +142,24 @@
   .hero-bg {
     position: absolute; inset: 0; z-index: -2;
   }
-  .hero-bg img {
+  .hero-bg { overflow: hidden; }
+  .hero-bg img.slide {
+    position: absolute; inset: 0;
     width: 100%; height: 100%; object-fit: cover; object-position: center 60%;
-    transform: scale(1.06); will-change: transform;
+    opacity: 0; will-change: transform, opacity;
+    animation: slideFade 12s infinite, kenBurns 12s infinite linear;
   }
+  .hero-bg img.s1 { animation-delay: 0s, 0s; }
+  .hero-bg img.s2 { animation-delay: 4s, 4s; }
+  .hero-bg img.s3 { animation-delay: 8s, 8s; }
+  @keyframes slideFade {
+    0% { opacity: 0; } 8% { opacity: 1; } 33% { opacity: 1; } 41% { opacity: 0; } 100% { opacity: 0; }
+  }
+  @keyframes kenBurns {
+    0% { transform: scale(1.02) translate3d(0,0,0); }
+    100% { transform: scale(1.12) translate3d(-1.5%, -1%, 0); }
+  }
+  .hero-bg img.slide:first-child { opacity: 1; }
   .hero::before {
     content: ""; position: absolute; inset: 0; z-index: -1;
     background: linear-gradient(180deg, rgba(20,16,12,0.25) 0%, rgba(20,16,12,0.55) 55%, rgba(20,16,12,0.85) 100%);
@@ -183,7 +197,7 @@
   .card img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
   .card-body { padding: 1.2rem 1.25rem 1.4rem; }
   .card-body p { color: var(--ink-soft); font-size: 0.97rem; }
-  .tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: .5rem; }
+  .tag { display: inline-block; font-size: 0.875rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: .5rem; }
 
   /* About */
   .about { background: var(--bg-2); }
@@ -270,7 +284,7 @@
   footer ul { display: grid; gap: .35rem; }
   footer a { text-decoration: none; }
   footer a:hover { text-decoration: underline; }
-  .credits { margin-top: 2rem; font-size: .82rem; color: var(--ink-soft); }
+  .credits { margin-top: 2rem; font-size: .875rem; color: var(--ink-soft); }
   .credits a { color: var(--ink-soft); }
 
   /* WhatsApp floating */
@@ -326,7 +340,20 @@
     .season-tag { display: none; }
     .berry-stage { width: 150px; height: 150px; right: -12px; bottom: auto; top: 84px; }
   }
+  .contact-form { margin-top: clamp(2.5rem, 6vw, 4rem); background: rgba(251,247,241,.06); border: 1px solid rgba(251,247,241,.16); border-radius: 18px; padding: clamp(1.4rem, 3vw, 2.2rem); }
+  .contact-form h3 { font-family: "Fraunces", serif; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--bg); margin-bottom: 1.2rem; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .contact-form label { display: grid; gap: .4rem; font-size: .95rem; font-weight: 600; color: rgba(251,247,241,.9); }
+  .contact-form label.full { margin-top: 1rem; }
+  .contact-form input, .contact-form select, .contact-form textarea {
+    font: inherit; font-size: 1rem; color: var(--ink); background: var(--bg); border: 1px solid transparent; border-radius: 10px; padding: .75rem .9rem; width: 100%;
+  }
+  .contact-form button { margin-top: 1.2rem; font-family: inherit; font-size: 1rem; font-weight: 600; }
+  @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
+
   @media (prefers-reduced-motion: reduce) {
+    .hero-bg img.slide { animation: none !important; }
+    .hero-bg img.s1 { opacity: 1; }
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
     .reveal { opacity: 1; transform: none; }
   }
@@ -364,7 +391,9 @@
 <!-- HERO -->
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-bg" aria-hidden="true">
-    <img src="img/hero-pole.webp" alt="Řádky jahodového pole v létě, na popředí kbelík plný jahod" fetchpriority="high">
+    <img class="slide s1" src="img/hero-pole.webp" alt="Řádky jahodového pole v létě, na popředí kbelík plný jahod" fetchpriority="high">
+    <img class="slide s2" src="img/pole-dalka.webp" alt="" loading="eager">
+    <img class="slide s3" src="img/o-farme.webp" alt="" loading="eager">
   </div>
   <div class="season-tag" aria-label="Sezóna">Sezóna <b>květen až srpen</b></div>
   <div class="berry-stage" id="berry3d" aria-hidden="true"></div>
@@ -571,6 +600,26 @@
         Jahodová 12, Borůvkovice
       </a>
     </div>
+  </div>
+  <div class="wrap">
+    <form class="contact-form reveal" action="mailto:qeds2012@email.cz" method="post" enctype="text/plain">
+      <h3>Napište nám, kdy se k nám hodíte</h3>
+      <div class="form-grid">
+        <label>Jméno<input type="text" name="jmeno" required autocomplete="name"></label>
+        <label>Telefon<input type="tel" name="telefon" required autocomplete="tel"></label>
+        <label>Co vás zajímá
+          <select name="sluzba">
+            <option>Samosběr jahod</option>
+            <option>Prodej ze stánku</option>
+            <option>Domácí zavařeniny</option>
+            <option>Jahodové sazenice na podzim</option>
+          </select>
+        </label>
+        <label>Preferovaný termín<input type="text" name="termin" placeholder="například sobota dopoledne"></label>
+      </div>
+      <label class="full">Zpráva<textarea name="zprava" rows="4"></textarea></label>
+      <button class="btn btn-primary" type="submit">Odeslat zprávu</button>
+    </form>
   </div>
 </section>
 
