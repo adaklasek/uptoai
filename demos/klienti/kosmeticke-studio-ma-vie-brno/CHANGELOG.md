@@ -26,3 +26,7 @@
 - Logo: logo klienta v hlavičce a patičce místo textového názvu.
 - Stále otevřené: 3D prvek z oboru (premium) není. Fotky klienta jsou nízké rozlišení (cca 600 x 740 px), v hero se mohou jevit měkčí; doporučeno vyžádat originály od klientky.
 - Stále otevřené: ceník (čeká na ceny od klientky), provozní doba (neověřena).
+
+## Kolo 3b, 2026-12-02 (Web Builder, oprava po automatické bráně)
+- Brána qa_check.py zastavila slovo "luxusní" (pravidlo A10, nepodložený přívlastek). Upraveno na "Ošetření s anti-aging komplexy" (text z dossieru bez přívlastku).
+- Web_stage nastaven na qa, předáno Web QA ke kolu 3.
