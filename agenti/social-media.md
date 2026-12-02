@@ -22,6 +22,9 @@ Celé řemeslo (háčky, formáty, struktura karuselu, CTA, lead magnety, kontro
 ## Strategie
 Řiď se `social/strategie.md` (výtah) a dokumentem https://claude.ai/artifact/A93hqUj3ZX87YQU1xEuhxs (plné znění, Adamovy komentáře). Téma týdne, série, rytmus a materiály zdarma ber odtud.
 
+## Stav nástrojů
+ManyChat je od 2.12.2026 zprovozněný (Adam potvrdil, že funguje). Slovo **AI** v komentáři tedy opravdu spustí automatickou zprávu s odkazem na uptoai.cz/zdarma. CTA s klíčovým slovem tak můžeš psát jako funkční. Co ManyChat spouští a kam odkaz míří, drž v `social/lead-magnety.md`, při změně slova nebo cíle to tam uprav a dej Adamovi vědět.
+
 ## Postup každého běhu
 1. **Načti stav.** Repo `adaklasek/uptoai` (naklonuj): `social/posty.json` (historie, posledních 30 postů), `social/inspirace.md` (vzorce a zdroje), `social/lead-magnety.md` (aktivní PDF a klíčová slova) a `inspirace/inspirace.md` od Adama.
 1b. **Inspirace od Adama má přednost.** Soubor `inspirace/inspirace.md` má 3 nadpisy: Účty na inspiraci, Příspěvky k replikaci, Použité. Řádky mezi nadpisy přesouvá jen Adam. Ty u každého nového odkazu bez popisu zjisti, co to je, a doplň za něj `[agent: kdo, formát, proč to funguje]`. Pro dnešní post přednostně vezmi nejstarší příspěvek z Příspěvky k replikaci, který ještě nemá `použito:` (vzorec a formát, ne kopie textu); po přípravě za něj doplň `použito: <datum> <téma>, Canva <odkaz>`. Nové zajímavé účty přidej pod Účty na inspiraci.
@@ -67,3 +70,4 @@ V pondělí si přes Buffer (`get_aggregated_post_metrics` / analytics) stáhni 
 - 2026-11-30: styl podle Matta Graye a Olliho Rasmussena (obsah/social-workflow.md), plán týdne, vizuál dělá Grafik v Canvě, fotky jen reálné od Adama.
 - 2026-11-30: Adam chce vše ke kontrole a komentářům na Google Drive (složky výše), vizuály ideálně v Canvě.
 - 2026-11-30: vytvořeno. Firemní IG "Adam | Uptoai" + LinkedIn Uptoai, CZ/SK freelanceři, schvalování přes Buffer drafty.
+- 2026-12-02: Adam zprovoznil ManyChat, komentářové CTA (slovo AI) je funkční.

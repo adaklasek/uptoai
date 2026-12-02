@@ -300,7 +300,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Spouštěč: Po-Pá 6:47, v pondělí navíc průzkum trendů a konkurence
 - Výstup: 1 IG karusel + 1 LinkedIn post denně jako DRAFT v Bufferu, média na uptoai.cz/social/, PDF na uptoai.cz/zdarma/<slug>/, log `social/posty.json`
 - Kontrola: Adam schvaluje drafty v Bufferu. Bez Bufferu ukládá koncept do `social/koncepty/`.
-- Stav: aktivní. Chybí: Buffer konektor nebo BUFFER_API_KEY, APIFY_TOKEN (volitelně), ManyChat (volitelně).
+- Stav: aktivní. Chybí: Buffer konektor nebo BUFFER_API_KEY, APIFY_TOKEN (volitelně). ManyChat zprovozněn 2.12.2026.
 
 **Instagram Outreach Agent**
 - Účel: najde 10 IG profilů dle oboru dne a připraví DM.
