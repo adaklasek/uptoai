@@ -124,6 +124,11 @@ nav.menu a:hover{opacity:1;color:var(--accent)}
   radial-gradient(circle at 85% 20%, rgba(181,131,90,.35), transparent 42%),
   radial-gradient(circle at 10% 90%, rgba(181,131,90,.18), transparent 40%);pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42;z-index:0}
+.svc-img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:20px;border-radius:2px}
+.about-img{width:100%;aspect-ratio:4/5;object-fit:cover;margin-top:36px;border-radius:2px}
+.contact-img{width:100%;aspect-ratio:16/10;object-fit:cover;margin-top:28px;border-radius:2px}
+.product-img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-top:28px;border-radius:2px}
 .hero .eyebrow{color:#d7b08a}
 .hero h1{max-width:12ch;margin-bottom:24px}
 .hero h1 em{font-style:italic;color:#e7c9aa}
@@ -259,6 +264,7 @@ footer p{margin-bottom:6px}
 <main id="top">
 
 <section class="hero">
+  <img class="hero-photo" src="img/hero-interior.webp" alt="Interiér kadeřnictví Davero s křesly a zrcadly">
   <div class="wrap">
     <p class="eyebrow">Kadeřnictví, Brno Bystrc</p>
     <h1>Stylové kadeřnické <em>studio</em> v Bystrci</h1>
@@ -282,21 +288,25 @@ footer p{margin-bottom:6px}
     <div class="services">
       <article class="service reveal">
         <span class="idx">01</span>
+        <img class="svc-img" src="img/sluzby-strihy.webp" alt="Kadeřnice stříhá dámské vlasy" loading="lazy">
         <h3>Dámské střihy</h3>
         <p>Nové trendy dámských střihů.</p>
       </article>
       <article class="service reveal">
         <span class="idx">02</span>
+        <img class="svc-img" src="img/sluzby-strihy.webp" alt="Střih a úprava vlasů v salonu" loading="lazy">
         <h3>Pánské střihy</h3>
         <p>Nové trendy pánských střihů.</p>
       </article>
       <article class="service reveal">
         <span class="idx">03</span>
+        <img class="svc-img" src="img/sluzby-barveni.webp" alt="Barvení vlasů v salonu" loading="lazy">
         <h3>Barvení</h3>
         <p>Barvení vlasů s použitím kvalitních vlasových přípravků.</p>
       </article>
       <article class="service reveal">
         <span class="idx">04</span>
+        <img class="svc-img" src="img/poradenstvi.webp" alt="Poradenství v oblasti image" loading="lazy">
         <h3>Poradenství v oblasti image</h3>
         <p>Poradíme, jak účes a barva ladí s vaším vzhledem.</p>
       </article>
@@ -312,6 +322,7 @@ footer p{margin-bottom:6px}
       <p>Kadeřnictví Davero je stylové kadeřnické studio v Brně Bystrci. Nabízíme kompletní kadeřnické služby pro ženy i muže.</p>
       <p>Pracujeme s kvalitními vlasovými přípravky. Personál je profesionálně vyškolený a stará se o váš vzhled od střihu po barvení.</p>
       <p>Naší předností je příjemné prostředí a poradenství v oblasti image. Přijďte se na nás podívat.</p>
+      <img class="product-img" src="img/o-salonu-produkty.webp" alt="Vlasové přípravky v salonu" loading="lazy">
     </div>
     <blockquote class="quote reveal">
       První dojem bývá vždy tím nejdůležitějším.
@@ -342,6 +353,7 @@ footer p{margin-bottom:6px}
 <section id="poptavka" class="alt">
   <div class="wrap contact" id="kontakt">
     <div class="info reveal">
+      <img class="contact-img" src="img/kontakt-recepce.webp" alt="Recepce a prostor salonu Davero" loading="lazy">
       <p class="eyebrow">Kontakt</p>
       <h2>Napište nám, kdy se k nám hodíte</h2>
       <p>Termín si můžete domluvit telefonicky nebo pomocí formuláře. Ozveme se vám s potvrzením.</p>
