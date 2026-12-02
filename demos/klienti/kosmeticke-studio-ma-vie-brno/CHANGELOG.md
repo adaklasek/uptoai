@@ -18,3 +18,11 @@
 - Provozní doba zůstává nezobrazena (dosud neověřena).
 - Stále otevřené: 0 fotek. UNSPLASH_ACCESS_KEY v prostředí chybí, image API nelze přes allowlist vyhledat. Web proto nepředán QA, web_stage zůstává rebuild.
 - Stále otevřené: premium efekty (slideshow hero, 3D prvek) čekají na fotky. Zůstává jemný fade-in při scrollu.
+
+## Kolo 3, 2026-12-02 (Web Builder, rebuild podle QA kola 1 a kola 2)
+- Fotky: místo Unsplash použity fotky klienta z jejich webu (studio-ma-vie.myfox.cz, 6 fotek a logo), převedeny do WebP v img/.
+- Hero: slideshow ze 4 fotek klienta (Ken Burns, prolnutí 3 s), tmavý gradient pro čitelnost, respektuje prefers-reduced-motion.
+- Galerie: 3 fotky klienta pod sekcí služeb.
+- Logo: logo klienta v hlavičce a patičce místo textového názvu.
+- Stále otevřené: 3D prvek z oboru (premium) není. Fotky klienta jsou nízké rozlišení (cca 600 x 740 px), v hero se mohou jevit měkčí; doporučeno vyžádat originály od klientky.
+- Stále otevřené: ceník (čeká na ceny od klientky), provozní doba (neověřena).
