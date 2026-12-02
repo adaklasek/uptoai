@@ -20,7 +20,7 @@ Přestaňte přepisovat data z jednoho místa na druhé.
 	Propojíme vaše nástroje a nasadíme AI agenty, kteří udělají rutinní práci za vás.  
 
 Nezaložili jste byznys proto, abyste celý den odpovídali na stejné dotazy.  
-Nechte svého vlastního AI asistenta řešit zákaznickou podporu i domlouvání schůzek.  
+	Přenechte zákaznickou podporu a domlouvání schůzek AI agentovi!  
 
 Víte, kolik hodin spálíte na úkolech, které vám nevydělají ani korunu?  
 	Ukážeme vám, jak tyto procesy předat AI agentovi během několika dnů. 
@@ -29,12 +29,13 @@ Potřebujete posilu, ale nechcete platit další lidi?
 	Najměte si AI agenta na míru za zlomek ceny jednoho juniora.  
 
 Škálujte své příjmy, ne počet odpracovaných hodin.  
-	AI agent na míru od nás vám umožní odbavit dvojnásobek klientů bez vyhoření.  
+	AI agent na míru od nás vám umožní odbavit stovky klientů bez vyhoření.  
 
 Jste na všechno sami? Pořiďte si tým AI specialistů.  
-Od tvorby obsahu po správu CRM. Postavíme vám systém, který drží krok s vaším tempem.  
+	Od tvorby obsahu po správu CRM. Postavíme vám systém, který drží krok s vaším tempem. 
 
-Malá firma s výkonem korporátu. Bez zbytečných nákladů.  
+Firma na steroidech!
+	Náš vlastní AI agent vám do
 Chytré automatizace srovnají krok s konkurencí, zatímco vy se soustředíte na strategii.  
 
 Další zaměstnanec není jediné řešení, jak stíhat zakázky.  
@@ -64,8 +65,8 @@ Navrhneme vám automatizace, které zkrátí cestu k penězům na minimum.
 Vaše konkurence už rutinu nedělá. A co vy?  
 Zjistěte, jak malé firmy a freelanceři využívají AI agenty k náskoku na trhu.  
 
-Děláte v roce 2026 věci ručně? Platíte za to svým volným časem.  
-Zautomatizujte svůj byznys s Up to AI a vraťte se k práci, která má smysl.  
+Děláte v dnešní době věci ručně? Platíte za to svým časem!
+	Zautomatizujte svůj byznys a vraťte se k práci, která má smysl.
 
 AI vám práci nevezme. Vezme vám ji někdo, kdo ji umí lépe zapojit.  
 Získejte svého vlastního digitálního asistenta dřív, než vás předběhnou ostatní.  
