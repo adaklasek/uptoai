@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Auto-K.S. | Autoservis a pneuservis Praha 8 Libeň</title>
+<meta name="description" content="Autoservis a pneuservis Auto-K.S. v Praze 8, Libeň. Opravy osobních vozidel a pneuservis. Adresa Klihařská 214/2, telefon +420 773 776 138.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#15171a;
+  --ink-2:#2a2e33;
+  --paper:#f4f3ef;
+  --muted:#5d636b;
+  --line:#d9d7d0;
+  --accent:#e0a100;
+  --white:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ink:#f4f3ef;
+    --ink-2:#d9d7d0;
+    --paper:#111315;
+    --muted:#a3a8ae;
+    --line:#2a2e33;
+    --accent:#f0b429;
+    --white:#1a1d20;
+  }
+}
+:root[data-theme="dark"]{
+  --ink:#f4f3ef;
+  --ink-2:#d9d7d0;
+  --paper:#111315;
+  --muted:#a3a8ae;
+  --line:#2a2e33;
+  --accent:#f0b429;
+  --white:#1a1d20;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:800;letter-spacing:.01em;line-height:1.05;text-transform:uppercase}
+h1{font-size:clamp(52px,9vw,112px)}
+h2{font-size:clamp(34px,5vw,56px);margin-bottom:24px}
+h3{font-size:26px;margin-bottom:10px}
+.eyebrow{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);font-size:15px;margin-bottom:14px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:26px;text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.top nav{display:flex;align-items:center;gap:22px}
+.top nav a.link{text-decoration:none;font-size:15px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--accent);color:#111;font-weight:600;text-decoration:none;padding:14px 24px;border-radius:2px;border:0;font-size:16px;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px);opacity:.92}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{padding:88px 0 96px;border-bottom:1px solid var(--line)}
+.hero .sub{font-size:20px;color:var(--ink-2);max-width:620px;margin:26px 0 36px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:28px;margin-top:56px;padding-top:28px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.hero .meta strong{display:block;color:var(--ink);font-size:17px;font-weight:600}
+
+/* sections */
+section{padding:96px 0;border-bottom:1px solid var(--line)}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);background:var(--white)}
+.service{padding:44px 40px;border-right:1px solid var(--line)}
+.service:last-child{border-right:0}
+.service p{color:var(--ink-2)}
+.service .num{font-family:"Barlow Condensed",sans-serif;font-weight:700;color:var(--accent);font-size:20px;margin-bottom:18px;letter-spacing:.08em}
+.note{margin-top:22px;color:var(--muted);font-size:15px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+.about p{color:var(--ink-2);margin-bottom:16px}
+.facts{background:var(--ink);color:var(--paper);padding:40px}
+.facts dt{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:14px;opacity:.7;margin-top:22px}
+.facts dt:first-child{margin-top:0}
+.facts dd{font-size:18px;font-weight:500}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact .big{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(40px,6vw,68px);text-decoration:none;display:block;line-height:1;margin:6px 0 26px}
+.contact address{font-style:normal;color:var(--ink-2);font-size:19px;margin-bottom:28px}
+.contact .map{background:var(--white);border:1px solid var(--line);padding:36px;display:flex;flex-direction:column;justify-content:space-between;min-height:240px}
+.contact .map p{color:var(--muted);margin-bottom:24px}
+
+footer{padding:48px 0 110px;font-size:15px;color:var(--muted)}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
+footer strong{color:var(--ink);font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:20px;display:block;margin-bottom:8px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* whatsapp */
+.wa{position:fixed;right:20px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+
+/* mobile */
+@media (max-width:860px){
+  .top nav a.link{display:none}
+  .services{grid-template-columns:1fr}
+  .service{border-right:0;border-bottom:1px solid var(--line);padding:36px 24px}
+  .service:last-child{border-bottom:0}
+  .about,.contact{grid-template-columns:1fr;gap:40px}
+  footer .wrap{grid-template-columns:1fr}
+  section{padding:72px 0}
+  .hero{padding:64px 0 72px}
+  .facts{padding:32px 24px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  .top .btn{padding:11px 16px;font-size:15px}
+  .hero .ctas .btn{width:100%}
+  .contact .map{padding:26px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Auto-K.S.</a>
+    <nav>
+      <a class="link" href="#sluzby">Služby</a>
+      <a class="link" href="#o-nas">O autoservisu</a>
+      <a class="link" href="#kontakt">Kontakt</a>
+      <a class="btn" href="tel:+420773776138">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        Zavolat
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow rv">Praha 8, Libeň</p>
+      <h1 class="rv">Auto-K.S.</h1>
+      <p class="sub rv">Autoservis a pneuservis pro běžná osobní vozidla. Opravy, pneumatiky a diagnostika v Libni, vjezd z ulice Na Labuťce.</p>
+      <div class="ctas rv">
+        <a class="btn" href="tel:+420773776138">Zavolat +420 773 776 138</a>
+        <a class="btn ghost" href="#kontakt">Jak nás najdete</a>
+      </div>
+      <div class="meta rv">
+        <div><strong>Autoservis</strong>opravy osobních vozidel</div>
+        <div><strong>Pneuservis</strong>výměna a údržba pneumatik</div>
+        <div><strong>Ceník</strong>na dotaz telefonicky</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="sluzby">
+    <div class="wrap">
+      <p class="eyebrow rv">Co děláme</p>
+      <h2 class="rv">Služby</h2>
+      <div class="services rv">
+        <article class="service">
+          <div class="num">01</div>
+          <h3>Opravy osobních vozidel</h3>
+          <p>Opravy běžných osobních aut v autoservisu v Libni. Závady nám popíšete telefonicky a řekneme vám, co je potřeba.</p>
+        </article>
+        <article class="service">
+          <div class="num">02</div>
+          <h3>Pneuservis</h3>
+          <p>Přezutí, výměna a údržba pneumatik pro osobní vozidla. Termín domluvíte telefonicky.</p>
+        </article>
+      </div>
+      <p class="note rv">Ceník na dotaz telefonicky: +420 773 776 138.</p>
+    </div>
+  </section>
+
+  <section id="o-nas">
+    <div class="wrap about">
+      <div class="rv">
+        <p class="eyebrow">O autoservisu</p>
+        <h2>Autoservis na Praze 8</h2>
+        <p>Auto-K.S. je autoservis a pneuservis v Praze 8, Libni. Specializujeme se na opravy běžných osobních vozidel a servis pneumatik.</p>
+        <p>Provozovna je v Klihařské ulici, vjezd z ulice Na Labuťce. Nejrychlejší způsob, jak se domluvit, je telefon.</p>
+      </div>
+      <dl class="facts rv">
+        <dt>Obor</dt>
+        <dd>Autoservis a pneuservis</dd>
+        <dt>Vozidla</dt>
+        <dd>Osobní automobily</dd>
+        <dt>Adresa</dt>
+        <dd>Klihařská 214/2, 180 00 Praha 8</dd>
+        <dt>Telefon</dt>
+        <dd>+420 773 776 138</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <div class="wrap contact">
+      <div class="rv">
+        <p class="eyebrow">Kontakt</p>
+        <h2>Zavolejte nebo přijeďte</h2>
+        <a class="big" href="tel:+420773776138">+420 773 776 138</a>
+        <address>Klihařská 214/2<br>180 00 Praha 8, Libeň<br>vjezd z ulice Na Labuťce</address>
+        <a class="btn" href="tel:+420773776138">Zavolat</a>
+      </div>
+      <div class="map rv">
+        <div>
+          <p class="eyebrow">Navigace</p>
+          <p>Otevřete adresu v mapách a najděte vjezd z ulice Na Labuťce.</p>
+        </div>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Klihařská+214%2F2+Praha+8" target="_blank" rel="noopener">Otevřít v Mapách</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Auto-K.S.</strong>
+      Autoservis a pneuservis, Praha 8, Libeň.<br>
+      Klihařská 214/2, 180 00 Praha 8
+    </div>
+    <div>
+      <strong>Kontakt</strong>
+      <a href="tel:+420773776138">+420 773 776 138</a><br>
+      <a href="https://www.facebook.com/autokscz/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <div>
+      <strong>Web</strong>
+      &copy; 2026 Auto-K.S.
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/420773776138?text=Dobr%C3%BD%20den%2C%20chci%20se%20domluvit%20na%20term%C3%ADnu." aria-label="Napsat na WhatsApp" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.7 11.4 11.4 0 0 0 4.4 3.9c2.2.9 2.6.7 3.1.7a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c-.1-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);} });
+  },{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Auto-K.S.",
+  "description": "Autoservis a pneuservis pro osobní vozidla v Praze 8, Libeň.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Klihařská 214/2",
+    "postalCode": "180 00",
+    "addressLocality": "Praha 8",
+    "addressCountry": "CZ"
+  },
+  "telephone": "+420 773 776 138",
+  "url": "https://uptoai.cz/demos/klienti/auto-ks-praha-8/",
+  "sameAs": ["https://www.facebook.com/autokscz/"]
+}
+</script>
+</body>
+</html>
