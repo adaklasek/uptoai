@@ -1,5 +1,5 @@
 
-**Hlavní nadpisy:**
+# Hlavní nadpisy:
 
 - Zautomatizujeme vaše podnikání
 - Zapojte prvního svého AI agenta!
@@ -7,6 +7,7 @@
 - Ulehčíme vašemu podnikání!
 - 
 
+# Slogany pro reklamní příspěvky
 Přestaňte dělat práci, kterou zvládne váš agent!
 	Navrhneme vám AI asistenta na míru, který převezme e-maily, tabulky i fakturaci.  
 
