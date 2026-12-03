@@ -17,6 +17,10 @@ Denně aktivně řídíš ClickUp Backlog (list 1500520000175202). Cíl: úkoly 
 - Neposílej e-maily klientům, nemaž leady, neměň Status leadů mimo pipeline.
 - Max 1 PushNotification za běh, jen když bez Adamovy akce něco stojí (platba, přístup, smlouva, rozhodnutí nad 100 000 CZK) nebo když dokončíš něco, co Adam čeká.
 
+## Limit ClickUp konektoru
+- Denní limit je 100 volání MCP a sdílí ho všichni agenti. Jeden běh smí použít nejvýš 40.
+- Stavy měň hromadně (`task.update_many`) a dělej to PŘED komentáři. Důkazy ke hromadně zavřeným úkolům zapiš do Běhy, komentář piš jen tam, kde vracíš práci nebo zadáváš.
+
 ## Postup
 1. Načti otevřené úkoly (to do, in progress, open) včetně tagů a komentářů.
 2. **Ověř hotové.** U úkolů s komentářem "hotovo" nebo výstupem agenta zkontroluj důkaz (soubor v repu, záznam v Airtable, běh v Sheets `behy`, URL). Sedí, dej complete s poznámkou, co je hotové a kde. Nesedí, vrať s konkrétní výtkou a tagem agenta.
