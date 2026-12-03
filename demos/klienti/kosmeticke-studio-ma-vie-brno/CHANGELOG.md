@@ -40,3 +40,10 @@
 - Kontrast: popisky "Ceník na dotaz, zavolejte" ztmaveny (#6B4E1C, ve tmavém režimu světlé).
 - Originalita: fotky klienta v kartách Kosmetika Janssen a Účesy a líčení (dekorativní, bez alt textu). Přiřazení fotek ke kartám nebylo vizuálně ověřeno.
 - Stále otevřené: ceny (čekají na klientku), provozní doba (neověřena), recenze (nedohledány), 3D prvek (premium) nebyl doplněn.
+
+## Kolo 5, 2026-12-03 (Web Builder, feedback od Adama ve Status feedback)
+- Feedback bod 3 (genericky, placeholdery, chybí popis služeb a ceník): odstraněno opakované "Ceník na dotaz, zavolejte" v kartách služeb, nahrazeno přímým číslem klienta. Sekce Ceník ukazuje konkrétní způsob, jak cenu zjistit (telefon a e-mail z dossieru).
+- Nadpis sekce "Kosmetika, která se dá jmenovat" (obecný marketingový text) nahrazen věcným "Kosmetika pro ženy i muže" (MEN DETOX z dossieru).
+- Nezměněno: fotky klienta, hero slideshow, typografie, sekce Kdo vás obslouží, FAQ, kontakt a patička.
+- Feedback bod 2 (proč web, když nabízíme automatizace) je interní otázka pro Adama, do webu nepatří.
+- Stále otevřené (nelze splnit z dossieru): ceny služeb (klientka je neuvedla v podkladech), popisy služeb z předchozího webu (studio-ma-vie.myfox.cz se v tomto běhu nepodařilo načíst, oprávnění nebylo potvrzeno), provozní doba (neověřena), 3D prvek premium (chybí podklad z oboru).
