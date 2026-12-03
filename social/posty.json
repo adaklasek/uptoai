@@ -81,10 +81,12 @@
     "cta": "uložit + sledovat + AI",
     "slidy": "https://uptoai.cz/social/ig/2026-12-04-prompt-na-patek/",
     "podklad": "obsah/social/podklady/2026-12-04-prompt-na-patek.md",
-    "buffer_ig": null,
-    "buffer_li": null,
+    "buffer_ig": "6b11034fd3dcc50e951be988",
+    "buffer_li": "6b11034fd3dcc50e951be9c0",
     "skore": null,
     "metriky": {},
-    "poznamka": "Připraveno run 3. 12. (Prompt na pátek, Papír, 8 slidů). Buffer drafty a Drive/Canva v tomto běhu."
+    "poznamka": "Run 3. 12.: karusel 8 slidů (Papír), Buffer drafty IG+LI, Canva ke schválení (složka Posty ke schválení), Drive texty ve složce ke schválení. PDF karuselu na uptoai.cz/social/ig/2026-12-04-prompt-na-patek/carousel.pdf (upload na Drive selhal: soubor mimo working dir, nahrát ručně, pokud Adam chce).",
+    "canva": "https://www.canva.com/d/walzmgyGhUFm8Vk",
+    "drive_texty": "https://docs.google.com/document/d/1OmlPr9n4xDnNdDwNW2x-u4Mrb7cH2jip7vfcusg2IO8/edit"
   }
 ]
