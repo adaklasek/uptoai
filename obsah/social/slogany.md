@@ -72,3 +72,6 @@ Slogany jsou Adamova nabídka, ne statistika. Používej je, pokud zní věrohod
 
 ## Vizuální inspirace (komentáře 1 až 3 v poznámce)
 Tři ikony aplikací (Fotky, Zprávy, Brave) bez textu. Čti jako: vizuální styl zaoblených ikon aplikací, reálné ikony nástrojů ve slidech. Adam to upřesní.
+
+## Použité slogany
+- 2026-12-03: A „Přestaňte přepisovat data“ (001), B „Další zaměstnanec není jediné řešení“ (002), C „Zatímco spíte“ (003)
