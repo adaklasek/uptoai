@@ -1,7 +1,7 @@
 ---
 agent: coo-clickup
 nazev_v_behy: CEO ClickUp
-stav: nefunkční (v úloze chybí ClickUp konektor)
+stav: vypnuto
 platforma: Claude úloha trig_01R4DTsgUFuqQ5cGtfdqoU1N
 spousti: Po-Pá 9, 11, 13, 15, 17
 ---

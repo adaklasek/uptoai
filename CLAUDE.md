@@ -552,3 +552,9 @@ Make.com = lineární workflow, ne skutečné agenty. n8n má nativní AI Agent 
 - **Účel**: všechny výstupní materiály agentury – nabídky, smlouvy, purchase ordery, faktury, demo weby
 - **CRM spreadsheet**: 1qS0Ei6yWnXFchSrfPabpHKJdICUGZ4ZCoM6y9rD-q0o (záložky: leads, hunter_targets, Untitled/import)
 - **Pravidlo**: každý dokument vyrobený pro klienta nebo interně ukládám sem přes Google Drive MCP
+
+### Denní řízení od 3.12.2026
+- **ClickUp manažer** (`trig_01HcFsE6KsU9gziCLMem7fos`, pracovní list `agenti/clickup-manazer.md`): Po-Pá 8:20 a 15:20, třídí Backlog, tagy `agent:<slug>`, ověřuje a zavírá hotové. Nahrazuje `trig_01R4DTsgUFuqQ5cGtfdqoU1N` a `trig_01Xjo3RPbSUuvvtAHpfqMxKs` (vypnuty).
+- **COO Obsidian** (`trig_01FuQjqP73VYv3iQ6pLLhc5h`, `agenti/coo-obsidian.md`): Po-Pá 7:50, čte změny v Obsidianu (Uptoai Dashboard, sekce Pro COO / Odpovědi COO), odpovídá, třídí, zadává práci agentům.
+- **Pokyny agentům**: `agenti/pokyny.md`, čte ho každý agent na začátku běhu. Slogany pro reklamní posty: `obsah/social/slogany.md`.
+- Web feedback: Google Doc `1C9zeroFGsiEng-qPInSaIuRsWQ2zr-5_j-JjFmCovBI` (po "zpracuj web doc" jde do `obsah/web-pozadavky.md`). UNSPLASH_ACCESS_KEY nastaven 3.12.2026.

@@ -1,7 +1,7 @@
 ---
 agent: clickup-kontrola
 nazev_v_behy: ClickUp kontrola
-stav: aktivni, ale neúčinný
+stav: vypnuto
 platforma: Claude úloha trig_01Xjo3RPbSUuvvtAHpfqMxKs
 spousti: Po-Pá 9:07 až 18:07 každou hodinu
 skilly: [[clickup-hourly-review]]
