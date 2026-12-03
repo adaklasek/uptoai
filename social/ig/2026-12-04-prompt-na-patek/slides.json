@@ -1,0 +1,77 @@
+{
+ "sablona": "papir",
+ "format": "karusel",
+ "slides": [
+  {
+   "type": "hook",
+   "eyebrow": "Prompt na pátek: jeden prompt na konec týdne",
+   "title": "Pátek bez přehledu? Tenhle prompt ti ho ==sepíše== za pět minut.",
+   "size": 96,
+   "subtitle": "Ukážu ti jak.",
+   "chips": [
+    "chatgpt",
+    "claude",
+    "gemini"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Problém",
+   "title": "Pondělí začíná *hledáním*",
+   "body": "Co jsi slíbil, komu máš odpovědět a kdy je termín. Hledáš to v e-mailech, v kalendáři a v poznámkách. Něco ti vždycky uteče."
+  },
+  {
+   "type": "text",
+   "kicker": "Co vložit",
+   "title": "Tři zdroje, *bez jmen*",
+   "body": "Předměty e-mailů za týden, termíny z kalendáře a tvoje poznámky. Jména klientů a částky nahraď písmeny, ať v chatu nic citlivého nezůstane."
+  },
+  {
+   "type": "steps",
+   "n": 1,
+   "title": "Vlož *data*",
+   "body": "Vlož do chatu seznam za tento týden.",
+   "code": "Seznam e-mailů za týden:\n[předmět, odesílatel, datum]\nTermíny z kalendáře:\n[vlož sem]"
+  },
+  {
+   "type": "steps",
+   "n": 2,
+   "title": "Zadej *prompt*",
+   "body": "Celý text vlož za svoje data.",
+   "code": "Z těchto e-mailů a termínů:\n1. Shrň, co je hotové.\n2. Vypiš, na co čekám na odpověď (kdo, od kdy).\n3. Seřaď úkoly na pondělí podle termínu.\n4. Navrhni jednu věc, kterou můžu přestat dělat ručně.\nVýstup jako tabulku: úkol | kdo | termín | priorita.\nChybí-li datum, napiš to, nedomýšlej."
+  },
+  {
+   "type": "steps",
+   "n": 3,
+   "title": "Zkontroluj *výstup*",
+   "body": "Tři věci, než to začneš věřit.",
+   "code": "Je tu všechno, na co čekám?\nSedí termíny s kalendářem?\nNepřibylo něco, co jsem nezadal?"
+  },
+  {
+   "type": "result",
+   "big": "1 h",
+   "title": "měsíčně zpátky",
+   "size": 230,
+   "body": "Odhad: 15 min hledání v pondělí × 4 týdny. Prompt ti zabere 5 min v pátek."
+  },
+  {
+   "type": "cta",
+   "title": "Chceš další prompty *k vyzkoušení*?",
+   "size": 84,
+   "lines": [
+    {
+     "icon": "save",
+     "text": "Ulož si tenhle příspěvek, ať se ti neztratí"
+    },
+    {
+     "icon": "follow",
+     "text": "Tenhle profil už možná nikdy neuvidíš. Sleduj mě, ať ti další tipy s AI neuniknou"
+    },
+    {
+     "icon": "comment",
+     "text": "Napiš *AI* do komentáře, pošlu ti odkaz na materiály zdarma"
+    }
+   ]
+  }
+ ]
+}

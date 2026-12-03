@@ -68,5 +68,23 @@
     "skore": null,
     "metriky": {},
     "poznamka": "Ke schválení v Canvě (Posty ke schválení). Nenaplánováno."
+  },
+  {
+    "datum": "2026-12-04",
+    "vytvoreno": "2026-12-03",
+    "pilir": "Prompty a šablony",
+    "serie": "Prompt na pátek",
+    "tema": "Prompt na pátek: konec týdne v jednom zadání (ChatGPT, Claude, Gemini)",
+    "hacek_ig": "Pátek bez přehledu? Tenhle prompt ti ho sepíše za pět minut.",
+    "hacek_li": "Pátek bez přehledu u freelancera znamená pondělí strávené hledáním.",
+    "lead_magnet": null,
+    "cta": "uložit + sledovat + AI",
+    "slidy": "https://uptoai.cz/social/ig/2026-12-04-prompt-na-patek/",
+    "podklad": "obsah/social/podklady/2026-12-04-prompt-na-patek.md",
+    "buffer_ig": null,
+    "buffer_li": null,
+    "skore": null,
+    "metriky": {},
+    "poznamka": "Připraveno run 3. 12. (Prompt na pátek, Papír, 8 slidů). Buffer drafty a Drive/Canva v tomto běhu."
   }
 ]
