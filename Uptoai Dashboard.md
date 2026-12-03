@@ -17,6 +17,9 @@
 
 [https://www.instagram.com/p/DfyXs71ivWK/?img_index=7&lqvp=c21jdnozbXllZXFm](https://www.instagram.com/p/DfyXs71ivWK/?img_index=7&lqvp=c21jdnozbXllZXFm)
 
+https://www.thedeepview.com/
+
+
 # Nabídka, kterou je šílené odmítnout
 
 ### Hodnota
@@ -55,7 +58,9 @@ Nejsme jako ostatní agentury, děláme práci jinak. Náš důvod proč, naše 
 
 [https://www.aimplementace.cz/](https://www.aimplementace.cz/)
 
-prozkoumat automatizace pro živnostníky konkurenci: [https://www.google.com/search?q=automatizace+pro+živnostníky&sca_esv=893914484a7407f0&rlz=1C5OZZY_enCZ1211CZ1211&sxsrf=APpeQnubp0bOeDP1jlLA4KyCXoIYsNFDeQ:1792753906850&ei=8kDbao21M_iH9u8P3fyk4Ao&start=10&sa=N&sstk=AS6-VmL-LyVxSZQLQTvIf3H5rxB7iQLmLQ1xYxL_jmU00e0HfmVU0Kv8VC2-KdpVjyhvlkLT5VnBXvxWNz6sfdjjpVEj9AAD-jJ-Zw&ved=2ahUKEwiN9qXegNCXAxX4g_0HHV0-CawQ8tMDegQIJBAE&biw=1470&bih=749&dpr=2](https://www.google.com/search?q=automatizace+pro+%C5%BEivnostn%C3%ADky&sca_esv=893914484a7407f0&rlz=1C5OZZY_enCZ1211CZ1211&sxsrf=APpeQnubp0bOeDP1jlLA4KyCXoIYsNFDeQ:1792753906850&ei=8kDbao21M_iH9u8P3fyk4Ao&start=10&sa=N&sstk=AS6-VmL-LyVxSZQLQTvIf3H5rxB7iQLmLQ1xYxL_jmU00e0HfmVU0Kv8VC2-KdpVjyhvlkLT5VnBXvxWNz6sfdjjpVEj9AAD-jJ-Zw&ved=2ahUKEwiN9qXegNCXAxX4g_0HHV0-CawQ8tMDegQIJBAE&biw=1470&bih=749&dpr=2)
+prozkoumat automatizace pro živnostníky konkurenci:
+
+[https://www.google.com/search?q=automatizace+pro+živnostníky&sca_esv=893914484a7407f0&rlz=1C5OZZY_enCZ1211CZ1211&sxsrf=APpeQnubp0bOeDP1jlLA4KyCXoIYsNFDeQ:1792753906850&ei=8kDbao21M_iH9u8P3fyk4Ao&start=10&sa=N&sstk=AS6-VmL-LyVxSZQLQTvIf3H5rxB7iQLmLQ1xYxL_jmU00e0HfmVU0Kv8VC2-KdpVjyhvlkLT5VnBXvxWNz6sfdjjpVEj9AAD-jJ-Zw&ved=2ahUKEwiN9qXegNCXAxX4g_0HHV0-CawQ8tMDegQIJBAE&biw=1470&bih=749&dpr=2](https://www.google.com/search?q=automatizace+pro+%C5%BEivnostn%C3%ADky&sca_esv=893914484a7407f0&rlz=1C5OZZY_enCZ1211CZ1211&sxsrf=APpeQnubp0bOeDP1jlLA4KyCXoIYsNFDeQ:1792753906850&ei=8kDbao21M_iH9u8P3fyk4Ao&start=10&sa=N&sstk=AS6-VmL-LyVxSZQLQTvIf3H5rxB7iQLmLQ1xYxL_jmU00e0HfmVU0Kv8VC2-KdpVjyhvlkLT5VnBXvxWNz6sfdjjpVEj9AAD-jJ-Zw&ved=2ahUKEwiN9qXegNCXAxX4g_0HHV0-CawQ8tMDegQIJBAE&biw=1470&bih=749&dpr=2)
 
 [https://frankensteindigital.com/](https://frankensteindigital.com/)
 
