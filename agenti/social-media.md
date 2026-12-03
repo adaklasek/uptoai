@@ -2,8 +2,8 @@
 agent: social-media
 nazev_v_behy: Social Media
 stav: aktivni
-platforma: Claude úloha trig_017W2soysbPxV726pUpVYvGH
-spousti: Po-Pá 6:47 a 15:07 (publikace schválených, feedback, nové drafty)
+platforma: Claude úloha trig_01B8US4h95DkNNT4A2cYtjkF (od 3.12.2026, stará trig_017W2soysbPxV726pUpVYvGH vypnuta, neměla Canva a Buffer)
+spousti: Po-Pá 6:47 a 15:47 (publikace schválených, feedback, nové drafty)
 vstup: trendy, konkurence, inspirační účty, historie postů v social/posty.json
 vystup: 1 koncept Instagram (karusel) + 1 koncept LinkedIn denně jako DRAFT v Bufferu, záznam v social/posty.json, zápis do Běhy
 limit: 1 post na kanál za běh, 1 nový lead magnet (PDF) za 14 dní

@@ -558,3 +558,4 @@ Make.com = lineární workflow, ne skutečné agenty. n8n má nativní AI Agent 
 - **COO Obsidian** (`trig_01FuQjqP73VYv3iQ6pLLhc5h`, `agenti/coo-obsidian.md`): Po-Pá 7:50, čte změny v Obsidianu (Uptoai Dashboard, sekce Pro COO / Odpovědi COO), odpovídá, třídí, zadává práci agentům.
 - **Pokyny agentům**: `agenti/pokyny.md`, čte ho každý agent na začátku běhu. Slogany pro reklamní posty: `obsah/social/slogany.md`.
 - Web feedback: Google Doc `1C9zeroFGsiEng-qPInSaIuRsWQ2zr-5_j-JjFmCovBI` (po "zpracuj web doc" jde do `obsah/web-pozadavky.md`). UNSPLASH_ACCESS_KEY nastaven 3.12.2026.
+- **Social Media agent** od 3.12.2026: `trig_01B8US4h95DkNNT4A2cYtjkF` (Po-Pá 6:47 a 15:47, Sonnet, s konektory Canva a Buffer), nahrazuje `trig_017W2soysbPxV726pUpVYvGH` (vypnuta). Canva pipeline: Šablony, Posty ke schválení (Drafty), Schváleno `FAHcrIsMSi4`, Published.
