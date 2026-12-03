@@ -52,3 +52,9 @@
 - Opraveno: chyběl formulář poptávky (QA kolo 2, bod 3). Doplněn nadpis "Napište nám, kdy se k nám hodíte" a pole jméno, telefon, služba, preferovaný termín, zpráva. Odeslání jen ukáže potvrzení (bez online rezervace).
 - Stav ostatních bodů QA kola 2 beze změny: mapa je karta s tlačítkem "Otevřít v Mapách" (bez iframe). Jednu větu u každé služby nepřidáno, dossier pro ni nemá zdroj.
 - Stále otevřené: ceny služeb (klientka je neuvedla), provozní doba (neověřena), 3D prvek (premium) a recenze (nedohledány).
+
+## Kolo 7, 2026-12-03 (Web Builder, oprava podle QA kola 3)
+- Opraveno: prázdná mezera mezi sekcí Ceník a FAQ na desktopu (dvojité odsazení sekcí, FAQ bez horního odsazení).
+- Ověřeno v Playwrightu: horizontální scroll 0 na 390 px a 1440 px, formulář poptávky je vykreslen, hero je slideshow z fotek klienta.
+- Mapa zůstává jako karta s tlačítkem "Otevřít v Mapách" (standard A7 zakazuje iframe).
+- Stále otevřené: ceny, provozní doba, recenze, 3D prvek (premium).
