@@ -560,6 +560,11 @@ Make.com = lineární workflow, ne skutečné agenty. n8n má nativní AI Agent 
 - Web feedback: od 3.12.2026 v Obsidianu `Uptoai/Web Feedback/Web Points to Improve.md` (Google Doc `1C9zeroFGsiEng-qPInSaIuRsWQ2zr-5_j-JjFmCovBI` se už nepoužívá). UNSPLASH_ACCESS_KEY nastaven 3.12.2026.
 - **Social Media agent** od 3.12.2026: `trig_01B8US4h95DkNNT4A2cYtjkF` (Po-Pá 6:47 a 15:47, Sonnet, s konektory Canva a Buffer), nahrazuje `trig_017W2soysbPxV726pUpVYvGH` (vypnuta). Canva pipeline: Šablony, Posty ke schválení (Drafty), Schváleno `FAHcrIsMSi4`, Published.
 
+### Kvalita webů a učení z feedbacku (od 3.12.2026)
+- Závazné minimum každého demo webu je v `skilly/demo-web-standards/SKILL.md`, sekce H: scroll efekty, hover efekty, 3 druhy animací, 10+ fotek, sekce recenzí (jen skutečné), ikony sociálních sítí firmy. Měří to `skilly/web-qa/qa_check.py` a nesplnění je stopka (`rebuild`).
+- Učení: každý bod z pole `feedback` v Airtable se zobecní a zapíše do `skilly/demo-web-standards/poucky-od-adama.md`, měřitelné body i do `qa_check.py`. Researcher, Builder i QA tento soubor čtou při každém běhu.
+- Šablony: registr oborů je `skilly/web-sablony/00-sablony.md`. Adam schválí šablonu zápisem `ŠABLONA: <obor>` do `feedback` a Status `feedback`. Builder pak staví weby na míru podle schválené šablony oboru.
+
 ### Struktura Obsidianu od 3.12.2026
 - `Uptoai/` je složka pro Adama: `Dashboard/` (Uptoai Dashboard), `Web Feedback/` (Web Points to Improve), `Nápady/` (slogany, inspirace sociální sítě), `Archiv/` (nepoužívané), vstup `Uptoai/00 Uptoai.md`.
 - Zůstává v rootu, nepřesouvat: `agenti/`, `skilly/`, `obsah/`, `social/`, `docs/` (agenti je čtou z GitHubu podle cesty), `CLAUDE.md` a soubory webu uptoai.cz.
