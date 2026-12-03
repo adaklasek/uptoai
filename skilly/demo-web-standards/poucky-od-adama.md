@@ -1,0 +1,26 @@
+---
+aliases: [poucky-od-adama]
+typ: pravidla
+---
+
+# Poučky od Adama (učí se z pole feedback v Airtable)
+
+Každá Adamova připomínka k webu se tu stane obecným pravidlem pro všechny další weby. Čtou to Researcher, Builder i QA před každou prací. Adam nesmí stejnou věc říct dvakrát.
+
+**Jak se sem zapisuje.** Ten, kdo zpracuje `feedback` (Researcher bez dossieru, Builder s dossierem), udělá před stavbou tohle:
+1. Každý bod z `feedback` přeformuluj jako obecné pravidlo ("Hero nadpis musí obsahovat službu a město", ne "u Davero změň nadpis").
+2. Když už stejná poučka je, nepřidávej ji, jen u ní zvyš počet výskytů a připiš lead.
+3. Když jde pravidlo změřit (počet prvků, přítomnost sekce, zakázaná fráze), přidej kontrolu do `skilly/web-qa/qa_check.py`. Když ne, zůstane jako vizuální bod pro QA.
+4. Připiš řádek do tabulky níže: datum, lead, poučka, měří se skriptem (ano/ne), počet výskytů.
+5. Teprve potom web uprav.
+
+| Datum | Lead | Poučka (obecně) | Skript | Výskyty |
+|---|---|---|---|---|
+| 2026-12-03 | obecně | Web musí mít scroll efekty (reveal prvků, parallax), viz demo-web-standards H1 | ano | 1 |
+| 2026-12-03 | obecně | Web musí mít hover efekty na tlačítkách, kartách, fotkách, odkazech (H2) | ano | 1 |
+| 2026-12-03 | obecně | Více druhů animací, ne jen základní statický web (H3) | ano | 1 |
+| 2026-12-03 | obecně | Víc fotografií: aspoň 10, galerie 8+ (H4) | ano | 1 |
+| 2026-12-03 | obecně | Sekce s recenzemi doslova z dossieru, hvězdičky, odkaz na Google (H5) | ano | 1 |
+| 2026-12-03 | obecně | Ikony všech sociálních sítí, které byznys používá, a aktivní hledání jejich profilů (H6) | ano | 1 |
+| 2026-11-29 | tenisová hala | Logo: typografický wordmark nebo logo klienta, nikdy kreslená ikonka | ne | 1 |
+| 2026-11-29 | tenisová hala | 3D prvek vypadá jako skutečný předmět (textura, švy, světlo) a nepřekrývá text ani CTA | ne | 1 |

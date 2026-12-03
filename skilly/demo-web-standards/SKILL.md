@@ -14,7 +14,7 @@ Cíl: majitel firmy otevře odkaz a do 5 sekund si řekne "tohle chci". Nikoho n
 3. **Jen pravdivé údaje z dossieru.** Telefon, adresa, hodiny, ceny, jména, recenze. Co v dossieru není, na webu není. Žádné vymyšlené recenze, čísla ani roky praxe.
 4. **Žádné placeholdery:** "Jméno Příjmení", "[email]", "123 456 789", "Lorem ipsum", "Vaše firma", "Popis služby".
 5. **Povinné funkce z dossieru.** Když měl starý web rezervaci, nový ji má taky (vložený widget nebo odkaz na jejich systém). Když nabízíme rezervaci, demo má funkční rezervační formulář: výběr služby, datum, čas, jméno, telefon, potvrzovací obrazovka.
-6. **Fotky klienta first.** Minimálně 6 fotek, z toho všechny dostupné dobré fotky klienta, každou použij jen jednou. Doplňky z Unsplash přes API (`UNSPLASH_ACCESS_KEY`, `https://api.unsplash.com/search/photos`, stahuj z `images.unsplash.com`, dodrž atribuci v patičce jedním drobným řádkem "Foto: Jméno / Unsplash" s odkazy, a po použití fotky zavolej její `download_location` z API odpovědi). Nikdy AI ilustrace s textem nebo deformacemi.
+6. **Fotky klienta first.** Minimálně 10 fotek (viz H), z toho všechny dostupné dobré fotky klienta, každou použij jen jednou. Doplňky z Unsplash přes API (`UNSPLASH_ACCESS_KEY`, `https://api.unsplash.com/search/photos`, stahuj z `images.unsplash.com`, dodrž atribuci v patičce jedním drobným řádkem "Foto: Jméno / Unsplash" s odkazy, a po použití fotky zavolej její `download_location` z API odpovědi). Nikdy AI ilustrace s textem nebo deformacemi.
 7. **Patička:** logo nebo název, adresa s odkazem na mapu, telefon (tel:), e-mail (mailto:), otevírací doba, sociální sítě, IČO, odkaz do Google Map. Mapu nevkládej jako iframe (v náhledech zůstává šedá), použij fotku provozovny s tlačítkem "Otevřít v Mapách". Žádná prázdná patička.
 8. **Demo má `noindex`.** `<meta name="robots" content="noindex">`.
 9. **Žádný AI patos.** Zakázané vzorce: krátké heslovité věty typu "Jeden kurt. Žádné kompromisy.", "Žádné X." a "Bez X." jako samostatná věta, trojice sloves ("Přijedete, převléknete se, hrajete"), "za minutu", "bez starostí", "postaráme se o vše", "v klidu", "žádné příplatky", "Tenis i v lednu." a podobné řečnické zkratky. Piš věcně jako člověk z oboru: oznamovací věty s konkrétním faktem.
@@ -40,7 +40,7 @@ Cíl: majitel firmy otevře odkaz a do 5 sekund si řekne "tohle chci". Nikoho n
 ## C. Design
 - Typografie: výrazný nadpisový font + čitelný textový (Google Fonts). Beauty: Cormorant Garamond, Playfair, Fraunces. Právo a finance: Libre Caslon, Inter Tight. Auto a řemesla: Barlow Condensed, Archivo. Nikdy samotný Inter, Roboto nebo Arial.
 - Barvy odvozené z loga a fotek klienta, max 1 akcentová barva. Hodně prostoru, velká typografie, asymetrie, překryvy fotek. Ne "3 karty vedle sebe s ikonou" všude.
-- Mikrointerakce: jemný fade a posun při scrollu (IntersectionObserver), hover stavy, plynulé přechody. Respektuj `prefers-reduced-motion`.
+- Mikrointerakce jsou povinné a měří se, viz sekce H (reveal při scrollu, hover, počty). Respektuj `prefers-reduced-motion`.
 - Výkon: fotky WebP, `loading="lazy"`, LCP pod 2,5 s, žádné těžké knihovny ve standard tieru.
 
 ## D. 3D prvek z oboru (premium povinně, standard doporučeně)
@@ -62,12 +62,26 @@ Cíl: "wow" efekt jako produktové stránky Apple. Vyber jeden hlavní efekt pod
 - Odstavec "O firmě" psaný fakticky (kdo, co, kde, od kdy, pro koho), aby ho AI mohla citovat.
 - Soubor `llms.txt` vedle `index.html` s fakty o firmě.
 
+## H. Minimum živosti a důvěry (od 3.12.2026, tvrdá pravidla, měří je `qa_check.py`)
+Základní statický web je chyba. Každý web (standard i premium) musí mít tohle, jinak se vrací do přestavby:
+1. **Scroll efekty.** Aspoň 8 prvků se objeví při scrollu (fade, posun, zvětšení), s postupným zpožděním u skupin karet (stagger). Aspoň jeden nadpis se odhalí po slovech nebo řádcích. Jedna sekce s parallaxem (fotka na pozadí se pohybuje pomaleji než text). Přes `IntersectionObserver` nebo GSAP ScrollTrigger. Prvky pojmenuj třídou `reveal` (nebo `fade-up`, `animate-in`), jinak je kontrola nenajde.
+2. **Hover efekty.** Aspoň 8 různých hover pravidel v CSS: tlačítka (posun, stín, změna barvy), karty služeb (zvednutí, stín), fotky v galerii (jemný zoom s ořezem), odkazy v menu (podtržení, které se rozjede), ikony sociálních sítí. Všude `transition` 0,2 až 0,4 s. Na dotykových zařízeních nic nesmí záviset jen na hoveru.
+3. **Více druhů animací, aspoň 3 různé:** počítadla čísel (roky, počet zákazníků jen z dossieru), běžící pás s logy nebo hodnocením (marquee), sticky sekce, prolnutí hero, animace ikon při najetí, plynulý scroll k sekcím. Nepřeplácat, vše plynule a s fallbackem `prefers-reduced-motion`.
+4. **Fotky: aspoň 10 na stránce**, z toho galerie aspoň 8 a jedna široká fotka přes celou šířku mezi sekcemi. Fotky klienta mají přednost, zbytek z Unsplash podle oboru (A6). Žádná fotka dvakrát.
+5. **Recenze.** Samostatná sekce s aspoň 3 recenzemi doslova z dossieru (jméno, hvězdičky jako SVG, zdroj) a odkaz na Google profil. Nad nimi celkové hodnocení a počet recenzí. Když dossier recenze opravdu nemá, sekce se vynechá a Researcher to musí vyřešit hledáním (Google, Firmy.cz, Facebook), ne vymyslet.
+6. **Ikony sociálních sítí.** Každá síť, kterou firma má (Instagram, Facebook, TikTok, YouTube, LinkedIn, Google profil, WhatsApp), je jako SVG ikona s odkazem v hlavičce nebo patičce, s hover efektem. U Instagramu navíc pás s odkazem a výzvou ke sledování. Researcher hledá profily aktivně (vyhledávání názvu firmy), nespoléhá jen na starý web.
+7. **Konverze.** Sticky CTA, telefon klikatelný, formulář nebo rezervace, tlačítko po scrollu zpět nahoru nebo plovoucí kontakt.
+8. **Poučky od Adama.** Před stavbou přečti `skilly/demo-web-standards/poucky-od-adama.md`. Každá poučka platí pro všechny weby, ne jen pro ten, u kterého vznikla.
+
+## I. Šablony podle oboru
+Cíl je mít pro každý obor schválenou šablonu (kadeřnictví, autoservis, kosmetika, zubař, právník, ...). Registr je v `skilly/web-sablony/00-sablony.md`. Když pro obor schválená šablona existuje, začni z její struktury a efektů, ale vše ostatní je na míru klientovi: texty, barvy z jeho loga, fotky, služby, ceny, recenze. Nic z jiného klienta nesmí zůstat.
+
 ## G. Checklist před odevzdáním (Builder) a při kontrole (QA)
 - [ ] Žádné emoji (`grep -P '[\x{1F300}-\x{1FAFF}\x{2600}-\x{27BF}]'` nic nenajde)
 - [ ] Žádné placeholdery a zakázané fráze
 - [ ] Každý údaj sedí s dossierem (telefon, adresa, hodiny, ceny)
 - [ ] Povinné funkce z dossieru jsou na webu a fungují
-- [ ] Minimálně 6 fotek, fotky klienta použité
+- [ ] Minimálně 10 fotek, fotky klienta použité
 - [ ] Patička kompletní
 - [ ] JSON-LD validní, h1, title, description
 - [ ] Mobil 390 px bez vodorovného scrollu, CTA viditelné
@@ -78,3 +92,5 @@ Cíl: "wow" efekt jako produktové stránky Apple. Vyber jeden hlavní efekt pod
 - [ ] Všechny sociální sítě z dossieru odkázané
 - [ ] Žádný AI patos a nepodložené přívlastky (pravidla A9 a A10)
 - [ ] 3D prvek (premium povinně) nepřekrývá text a má fallback
+- [ ] Sekce H: 8+ scroll prvků, 8+ hover pravidel, 3 druhy animací, galerie 8+, sekce recenzí, ikony sociálních sítí
+- [ ] Poučky od Adama splněny (poucky-od-adama.md)

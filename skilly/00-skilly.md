@@ -22,5 +22,7 @@ Každý skill je složka se souborem `SKILL.md` (ten název vyžaduje Claude), p
 | [[skilly/uptoai-agent-builder/SKILL\|Stavba agentů]] | Stavba, úprava a správa AI agentů agentury Uptoai (n8n, Make, Claude úlohy, skilly, registr agentů) | COO |
 | [[skilly/web-qa/SKILL\|Kontrola kvality webu]] | Kritické hodnocení demo webu Uptoai, skóre a feedback pro přepracování | [[web-qa]], [[web-builder]] |
 | [[skilly/web-research/SKILL\|Research firmy pro web]] | Sběr všech veřejných údajů o firmě a sepsání dossieru pro stavbu demo webu Uptoai | [[web-builder]], [[web-researcher]] |
+| [[skilly/web-sablony/00-sablony\|Šablony webů podle oboru]] | registr schválených šablon, jak se z nich staví web na míru | Builder |
+| [[skilly/demo-web-standards/poucky-od-adama\|Poučky od Adama]] | obecná pravidla z Adamovy zpětné vazby k webům | Researcher, Builder, QA |
 
 **Úprava:** otevři skill, oprav pravidlo, dole do sekce Změny napiš datum, co a proč. Nový skill založí COO.
