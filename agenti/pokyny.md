@@ -6,3 +6,4 @@ Formát: `- [ ] datum | agent (nebo "všichni") | pokyn`
 
 - [ ] 2026-12-02 | všichni | Airtable jen přes konektor. AIRTABLE_TOKEN nehledej a nehlas ho jako blocker.
 - [ ] 2026-12-02 | Web Builder | Fotky z Unsplash: po použití fotky zavolej její `download_location` (GET s hlavičkou `Authorization: Client-ID $UNSPLASH_ACCESS_KEY`) a do patičky dej jeden drobný řádek "Foto: Jméno / Unsplash" s odkazy.
+- [ ] 2026-12-03 | Social Media | Přečti `obsah/social/slogany.md` a vytvoř z něj reklamní příspěvky v Canvě (brand-uptoai, max 3 za běh, každý z jiné kategorie A až D), exportuj do složky "Posty ke schválení" a text ulož jako DRAFT do Bufferu. Dodržuj sekci "Zakázané formulace". Nic nepublikuj. Až projdeš všechny slogany, odškrtni pokyn.
