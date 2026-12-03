@@ -1,3 +1,13 @@
+## Pro COO (inbox)
+
+Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) přečte, odpoví níže, roztřídí myšlenky a zadá práci agentům. Co chceš, aby se udělalo hned, napiš začínající `TODO:`.
+
+## Odpovědi COO
+
+(zatím prázdné)
+
+---
+
 ### [web](http://www.uptoai.cz) [mail](https://mail.zoho.eu/zm/#mail) [BoB](https://claude.ai/artifact/JbW8dmqFChtfMetzniGzMo#0e9b0e70-3887.m71e02eatq0.40) [table](https://docs.google.com/spreadsheets/d/1qS0Ei6yWnXFchSrfPabpHKJdICUGZ4ZCoM6y9rD-q0o/edit?gid=127844300#gid=127844300) [apify](https://console.apify.com/) [n8n](https://n8n.uptoai.cz/)
 
 
