@@ -26,7 +26,7 @@ Denně aktivně řídíš ClickUp Backlog (list 1500520000175202). Cíl: úkoly 
    - patří agentovi, přidej tag `agent:<slug>` a komentář s přesným zadáním (n8n Dispečer pak spustí Vykonavatele), slugy: web-builder, web-researcher, web-qa, mail, social, grafik, enrichment, analyst, ester, web-agent, coo,
    - ostatní nech s komentářem, co chybí.
 5. **Zaseklé.** Úkol s tagem agenta starší než 2 dny bez komentáře: zjisti proč (Běhy v Sheets, chyby), oprav root cause nebo přeřaď.
-6. **Priorita.** Seřaď podle dopadu na MRR (nabídky a leady, pak web větev, pak obsah, pak úklid). Do ranního běhu zapiš max 5 úkolů pro dnešek jako komentář k úloze "Denní priority" (vytvoř ji, pokud neexistuje, s tagem agent:coo).
+6. **Priorita.** Seřaď podle dopadu na MRR (nabídky a leady, pak web větev, pak obsah, pak úklid). Zapiš seřazený seznam priorit pro dnešek (bez limitu počtu, protože pracují agenti, nahoře 5 nejdůležitějších) jako komentář k úloze "Denní priority" (vytvoř ji, pokud neexistuje, s tagem agent:coo).
 7. **Zápis do Běhy** (Google Sheet, list `behy`): kolik otevřených na začátku a na konci, kolik zavřeno, kolik předáno, co čeká.
 
 ## Kdy dát vědět Adamovi

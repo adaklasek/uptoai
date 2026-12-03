@@ -13,17 +13,12 @@ Zdroj je Adamův seznam v Obsidianu. Tady je očištěný a roztříděný. Náz
 - Reklamní příspěvky jsou placená propagace, ne organický obsah. Cíl: kliknutí na Calendly (adaklasek/meet) nebo uptoai.cz.
 - Dělej max 3 příspěvky za běh, každý z jiné kategorie, ať se neopakují.
 
-## Zakázané formulace (neověřitelné nebo slibují víc, než umíme doložit)
-Dokud nemáme reálná čísla od klienta, NEPOUŽÍVEJ:
-- konkrétní počet ušetřených hodin ("15 hodin týdně", "3 hodiny denně"), jen "hodiny týdně" nebo "desítky hodin měsíčně" bez čísla,
-- "pracujeme zadarmo, když nepřinese úsporu" (garanci Adam teprve definuje),
-- "prvních 10 klientů za poloviční sazbu" a "zbývají 4 místa" (platí jen, když to Adam potvrdí a je to pravda),
-- "za zlomek ceny juniora", "během několika dní" (bez konkrétního případu),
-- "AI vám práci nevezme..." v ostré formě, držet tón přátelský, ne strašit.
-Co Adam potvrdí, přidáme do sekce "Povoleno" níže.
-
-## Povoleno
-(zatím prázdné, doplní Adam nebo COO po ověření)
+## Pravidla pro tvrzení (zdravý rozum)
+Slogany jsou Adamova nabídka, ne statistika. Používej je, pokud zní věrohodně a atraktivně. Platí:
+- Čísla o úspoře času piš jako rozumný odhad nebo "až" (např. "až desítky hodin měsíčně", "hodiny týdně"), ne jako zaručený fakt o konkrétním klientovi.
+- Nabídky (poloviční sazba pro prvních klientů, garance "nepřinese úsporu, pracujeme zadarmo", omezený počet míst) jsou Adamovy a smí se použít. Musí sedět s tím, co je na uptoai.cz. Když nabídka na webu chybí, napiš to Adamovi do komentáře u designu.
+- Nevymýšlej příběhy a jména klientů ani konkrétní výsledky, které se nestaly.
+- Tón přátelský a sebevědomý, ne strašení.
 
 ## Hlavní nadpisy
 - Zautomatizujeme vaše podnikání
@@ -65,3 +60,15 @@ Co Adam potvrdí, přidáme do sekce "Povoleno" níže.
 
 ## Co z poznámek NEJDE na reklamní post, ale patří na web a do nabídky
 (Adam píše o struktuře nabídky: hodnota, důvěra, cenová kotva, garance, jak spolupráce probíhá, odlišení, mise "automatizovat Česko".) Uloženo v dashboardu, zpracuje COO v denním průchodu.
+
+## Další slogany z poznámek (část 2)
+- Přestaňte být otrokem vlastního podnikání. | Chytré systémy a AI asistenti vám vrátí svobodu, kvůli které jste začali podnikat.
+- Nemusíte být ajťák, abyste měli firmu poháněnou umělou inteligencí. | Zanalyzujeme procesy, navrhneme AI asistenta a vše spustíme za vás.
+- Žádné složité kurzy. Hotoví AI agenti rovnou do vašeho byznysu. | Ušetřete měsíce zkoušení a získejte ověřené automatizace.
+- Řekněte nám, co vás v práci nebaví nejvíc. My to zautomatizujeme. | Praktické využití AI pro freelancery a malé týmy.
+- Návratnost investice v řádu týdnů, ne let. | Podívejte se, kolik hodin a peněz ušetří první nasazený AI agent.
+- Chcete využívat AI naplno, ale nevíte, kde začít? | Nezávazná konzultace: odhalíme, kde vám utíká nejvíc času.
+- Technologie mají sloužit vám, ne vy jim. | Stavíme srozumitelné automatizace, které vám každý den ulehčí život.
+
+## Vizuální inspirace (komentáře 1 až 3 v poznámce)
+Tři ikony aplikací (Fotky, Zprávy, Brave) bez textu. Čti jako: vizuální styl zaoblených ikon aplikací, reálné ikony nástrojů ve slidech. Adam to upřesní.
