@@ -324,7 +324,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - E-maily: koncepty odpovědí pro ester@uptoai.cz, Po-Pá 9:00, `trig_01DcVALHMpBTBCgQKgYxyDuf` ([otevřít](https://claude.ai/code/routines/trig_01DcVALHMpBTBCgQKgYxyDuf)). Běží naprázdno, schránka není napojená.
 
 **Web agent (uptoai.cz)** (od 30.11.2026)
-- Účel: úpravy webu podle `obsah/web-pozadavky.md` dávkou (jen když Adam přepne `spustit: ano`, screenshoty v `obsah/prilohy/`), publikace článků se `stav: schvaleno` z `obsah/blog/`, ukázky práce z `obsah/portfolio.md` (jen `souhlas: ano`), v úterý nový koncept článku ke kontrole.
+- Účel: úpravy webu podle `App2AI/Web Feedback/Web Points to Improve.md` dávkou (jen když Adam přepne `spustit: ano`, screenshoty v `obsah/prilohy/`), publikace článků se `stav: schvaleno` z `obsah/blog/`, ukázky práce z `obsah/portfolio.md` (jen `souhlas: ano`), v úterý nový koncept článku ke kontrole.
 - Platforma: Claude úloha `trig_01WW2oGq5LkCiAqKPdsVCQjg`, pracovní list `agenti/web-agent.md`, Po-Pá 9:41 a 15:41. Push přímo do main po kontrole v Playwright.
 
 **Web větev aktivní od 1.12.2026** (Adam schválil pilot): Researcher, Builder a QA mají ve stavu `aktivni`, fronta 34 leadů `draft_web`.
@@ -555,7 +555,12 @@ Make.com = lineární workflow, ne skutečné agenty. n8n má nativní AI Agent 
 
 ### Denní řízení od 3.12.2026
 - **ClickUp manažer** (`trig_01HcFsE6KsU9gziCLMem7fos`, pracovní list `agenti/clickup-manazer.md`): Po-Pá 8:20 a 15:20, třídí Backlog, tagy `agent:<slug>`, ověřuje a zavírá hotové. Nahrazuje `trig_01R4DTsgUFuqQ5cGtfdqoU1N` a `trig_01Xjo3RPbSUuvvtAHpfqMxKs` (vypnuty).
-- **COO Obsidian** (`trig_01FuQjqP73VYv3iQ6pLLhc5h`, `agenti/coo-obsidian.md`): Po-Pá 7:50, čte změny v Obsidianu (Uptoai Dashboard, sekce Pro COO / Odpovědi COO), odpovídá, třídí, zadává práci agentům.
+- **COO Obsidian** (`trig_01FuQjqP73VYv3iQ6pLLhc5h`, `agenti/coo-obsidian.md`): Po-Pá 7:50, čte změny v Obsidianu (App2AI/Dashboard/Uptoai Dashboard, sekce Pro COO / Odpovědi COO), odpovídá, třídí, zadává práci agentům.
 - **Pokyny agentům**: `agenti/pokyny.md`, čte ho každý agent na začátku běhu. Slogany pro reklamní posty: `obsah/social/slogany.md`.
-- Web feedback: Google Doc `1C9zeroFGsiEng-qPInSaIuRsWQ2zr-5_j-JjFmCovBI` (po "zpracuj web doc" jde do `obsah/web-pozadavky.md`). UNSPLASH_ACCESS_KEY nastaven 3.12.2026.
+- Web feedback: od 3.12.2026 v Obsidianu `App2AI/Web Feedback/Web Points to Improve.md` (Google Doc `1C9zeroFGsiEng-qPInSaIuRsWQ2zr-5_j-JjFmCovBI` se už nepoužívá). UNSPLASH_ACCESS_KEY nastaven 3.12.2026.
 - **Social Media agent** od 3.12.2026: `trig_01B8US4h95DkNNT4A2cYtjkF` (Po-Pá 6:47 a 15:47, Sonnet, s konektory Canva a Buffer), nahrazuje `trig_017W2soysbPxV726pUpVYvGH` (vypnuta). Canva pipeline: Šablony, Posty ke schválení (Drafty), Schváleno `FAHcrIsMSi4`, Published.
+
+### Struktura Obsidianu od 3.12.2026
+- `App2AI/` je složka pro Adama: `Dashboard/` (Uptoai Dashboard), `Web Feedback/` (Web Points to Improve), `Nápady/` (slogany, inspirace sociální sítě), `Systém/` (00 Start, zkratky), vstup `App2AI/00 App2AI.md`.
+- Zůstává v rootu, nepřesouvat: `agenti/`, `skilly/`, `obsah/`, `social/`, `docs/` (agenti je čtou z GitHubu podle cesty), `CLAUDE.md` a soubory webu uptoai.cz.
+- Odkazy na inspiraci: `App2AI/Nápady/Inspirace sociální sítě/inspirace.md`. Požadavky na web: `App2AI/Web Feedback/Web Points to Improve.md` (už ne `obsah/web-pozadavky.md`).

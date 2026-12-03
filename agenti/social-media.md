@@ -36,7 +36,7 @@ Každý běh dělej v tomto pořadí:
 3. **Vytvoř nové drafty** ze šablon podle zadání (denní téma, pokyny v `agenti/pokyny.md`, slogany z `obsah/social/slogany.md`). V Drafty drž max 6 čekajících designů. Když je jich víc, nové netvoř.
 4. Texty ke schválení jdou i do Bufferu jako draft (jako dosud), aby je Adam viděl pohromadě s grafikou.
 
-**Inspirace a podklady:** než vybereš téma, čti `obsah/social/zdroje-novinek.md` (newslettery a anglické virální účty, ze kterých čerpáš novinky z AI), `inspirace/inspirace.md` a Adamovy poznámky v Obsidianu (Uptoai Dashboard, nápady na posty). Vzorec ber, text nekopíruj.
+**Inspirace a podklady:** než vybereš téma, čti `obsah/social/zdroje-novinek.md` (newslettery a anglické virální účty, ze kterých čerpáš novinky z AI), `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` a Adamovy poznámky v Obsidianu (Uptoai Dashboard, nápady na posty). Vzorec ber, text nekopíruj.
 
 ## Strategie
 Řiď se `social/strategie.md` (výtah) a dokumentem https://claude.ai/artifact/A93hqUj3ZX87YQU1xEuhxs (plné znění, Adamovy komentáře). Téma týdne, série, rytmus a materiály zdarma ber odtud.
@@ -45,12 +45,12 @@ Každý běh dělej v tomto pořadí:
 ManyChat je od 2.12.2026 zprovozněný (Adam potvrdil, že funguje). Slovo **AI** v komentáři tedy opravdu spustí automatickou zprávu s odkazem na uptoai.cz/zdarma. CTA s klíčovým slovem tak můžeš psát jako funkční. Co ManyChat spouští a kam odkaz míří, drž v `social/lead-magnety.md`, při změně slova nebo cíle to tam uprav a dej Adamovi vědět.
 
 ## Postup každého běhu
-1. **Načti stav.** Repo `adaklasek/uptoai` (naklonuj): `social/posty.json` (historie, posledních 30 postů), `social/inspirace.md` (vzorce a zdroje), `social/lead-magnety.md` (aktivní PDF a klíčová slova) a `inspirace/inspirace.md` od Adama.
-1b. **Inspirace od Adama má přednost.** Soubor `inspirace/inspirace.md` má 3 nadpisy: Účty na inspiraci, Příspěvky k replikaci, Použité. Řádky mezi nadpisy přesouvá jen Adam. Ty u každého nového odkazu bez popisu zjisti, co to je, a doplň za něj `[agent: kdo, formát, proč to funguje]`. Pro dnešní post přednostně vezmi nejstarší příspěvek z Příspěvky k replikaci, který ještě nemá `použito:` (vzorec a formát, ne kopie textu); po přípravě za něj doplň `použito: <datum> <téma>, Canva <odkaz>`. Nové zajímavé účty přidej pod Účty na inspiraci.
+1. **Načti stav.** Repo `adaklasek/uptoai` (naklonuj): `social/posty.json` (historie, posledních 30 postů), `social/inspirace.md` (vzorce a zdroje), `social/lead-magnety.md` (aktivní PDF a klíčová slova) a `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` od Adama.
+1b. **Inspirace od Adama má přednost.** Soubor `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` má 3 nadpisy: Účty na inspiraci, Příspěvky k replikaci, Použité. Řádky mezi nadpisy přesouvá jen Adam. Ty u každého nového odkazu bez popisu zjisti, co to je, a doplň za něj `[agent: kdo, formát, proč to funguje]`. Pro dnešní post přednostně vezmi nejstarší příspěvek z Příspěvky k replikaci, který ještě nemá `použito:` (vzorec a formát, ne kopie textu); po přípravě za něj doplň `použito: <datum> <téma>, Canva <odkaz>`. Nové zajímavé účty přidej pod Účty na inspiraci.
 2. **Pondělní průzkum** (jen v pondělí, max 15 minut práce):
    - WebSearch na trendy týdne: nové AI funkce v nástrojích freelancerů (Canva, Notion, Google Workspace, Fakturoid, ChatGPT, Claude, Make, Zapier), virální posty o AI a produktivitě v CZ/SK a EN.
-   - Projdi účty z `inspirace/inspirace.md` (nadpis Účty na inspiraci; veřejně dohledatelné posty, s `APIFY_TOKEN` přes Apify Instagram/LinkedIn scraper). Zapiš 3 až 5 vzorců, které teď fungují (háček, formát, téma), do sekce `## Vzorce týdne` v `social/inspirace.md` s datem. Starší než 4 týdny smaž.
-   - Když najdeš nový relevantní účet (konkurence nebo inspirace), přidej ho pod Účty na inspiraci v `inspirace/inspirace.md` s popisem `[agent: …]`.
+   - Projdi účty z `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` (nadpis Účty na inspiraci; veřejně dohledatelné posty, s `APIFY_TOKEN` přes Apify Instagram/LinkedIn scraper). Zapiš 3 až 5 vzorců, které teď fungují (háček, formát, téma), do sekce `## Vzorce týdne` v `social/inspirace.md` s datem. Starší než 4 týdny smaž.
+   - Když najdeš nový relevantní účet (konkurence nebo inspirace), přidej ho pod Účty na inspiraci v `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` s popisem `[agent: …]`.
 2b. **Plán týdne** (v pondělí, nebo v první běh týdne, když plán ještě neexistuje): 3 karusely, 1 reel (scénář na kameru 20 až 40 s, háček, titulky), každých 14 dní PDF. Jeden Google Doc do složky ke schválení: téma, háček, hodnota, CTA, šablona (Papír / Stůl / Tma / Rukopis). Adamovo mlčení do úterka = schváleno.
 3. **Vyber téma** na další pracovní den (z plánu týdne) podle rotace pilířů ve skillu. Neopakuj téma ani háček z posledních 15 postů. Použij aspoň jeden vzorec týdne.
 4. **Lead magnet.** Když za posledních 14 dní nevznikl nový PDF, vytvoř ho podle skillu (`social/pdf/<slug>.pdf` + stránka `zdarma/<slug>/index.html` s formulářem Formspree). Jinak navaž post na existující magnet, pokud tématem sedí.

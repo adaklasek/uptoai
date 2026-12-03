@@ -23,12 +23,12 @@ Nechce se ti psát? Napiš mi do chatu „uprav agenta X, aby…“ a udělám t
 
 | Kde              | Co tam je                                                                | Kdo to mění          |
 | ---------------- | ------------------------------------------------------------------------ | -------------------- |
-| `00 Start.md`    | tahle stránka                                                            | COO                  |
+| `App2AI/`        | tvoje složka: Dashboard, Web Feedback, Nápady, Systém (viz [[00 App2AI]])  | ty a COO             |
 | `CLAUDE.md`      | ústava agentury: pravidla, ID systémů, registr                           | COO, ty jen pravidla |
 | `agenti/`        | pracovní listy agentů, index [[00-tym-agentu]], společná [[00-pravidla]] | ty a COO             |
 | `agenti/archiv/` | vypnutí agenti, jejichž úloha už neběží                                  | nikdo                |
 | `skilly/`        | návody, index [[00-skilly]]                                              | ty a COO             |
-| `inspirace/inspirace.md` | inspirace na sociální sítě: účty, posty k replikaci, použité (jeden soubor) | ty přesouváš, agent doplňuje popisy |
+| `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` | inspirace na sociální sítě: účty, posty k replikaci, použité (jeden soubor) | ty přesouváš, agent doplňuje popisy |
 | `docs/`          | strategie, ceník, briefy                                                 | COO                  |
 | `docs/archiv/`   | předávky sezení a staré podklady                                         | nikdo                |
 | `social/`        | data Social Media agenta (posty, inspirace, lead magnety)                | agent                |
