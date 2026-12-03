@@ -98,3 +98,12 @@ Zarezervujte si nezávaznou konzultaci a odhalte místa, kde vám utíká nejví
 
 Technologie mají sloužit vám, ne vy jim.  
 V Up to AI stavíme srozumitelné automatizace, které vám každý den ulehčí život.
+
+
+
+
+Komentář 1: ![[Pasted image 20261203113623.png]]
+
+Koméntář 2:![[Pasted image 20261203113648.png]]
+Komentář 3:![[Pasted image 20261203113700.png]]
+
