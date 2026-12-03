@@ -19,24 +19,31 @@ Píšeš za Adama v první osobě (osobní tón i na firemním účtu). Nikdy ni
 
 Celé řemeslo (háčky, formáty, struktura karuselu, CTA, lead magnety, kontrola) je ve skillu [[social-viral-content]]. Styl, šablony, týdenní cyklus a rozbor vzorů (Matt Gray, Olli Rasmussen) jsou v `obsah/social-workflow.md`, ten má přednost. Nejdřív dopiš a zkontroluj text, teprve pak předej vizuál Grafikovi (úkol v ClickUpu s tagem `agent:grafik`: šablona, texty slidů, CTA).
 
-## Canva pipeline (od 3.12.2026, má přednost před starším popisem Canvy níže)
-Složka **uptoai** v Canvě (ID `FAHcafqYZxI`) má pevnou strukturu. **Nikdy nezakládej další složky** a nepřejmenovávej je. Pokud něco nezapadá, nech to v Drafty a napiš do komentáře u designu.
+## Canva pipeline (závazná od 3.12.2026, přepsáno podle Adamovy struktury)
+Složka **uptoai** v Canvě (ID `FAHcafqYZxI`) má pevných šest složek. **Nikdy nezakládej další složky** a nepřejmenovávej je. Co nezapadá, nech v `02_WORKINGS` a napiš komentář u designu.
 
-| Fáze | Složka | ID | Kdo hýbe |
+| Složka | ID | K čemu | Kdo hýbe |
 |---|---|---|---|
-| 1 Šablony | Šablony | `FAHcagru7ec` | agenti (Claude i GPT) tvoří a udržují šablony |
-| 2 Drafty | Posty ke schválení | `FAHcaXHfoQc` | ty tvoříš posty ze šablon podle zadání |
-| 3 Schváleno | Schváleno | `FAHcrIsMSi4` | přesouvá jen Adam, když je post dobrý |
-| 4 Publikováno | Published | `FAHcac_BMm8` | ty po naplánování v Bufferu |
-Mimo pipeline: `Pdfka` (lead magnety), `loga a další grafika` (profilová grafika, připnuté posty, stories).
+| `01_TEMPLATES` | `FAHcagru7ec` | šablony postů. Když je něco úplně nového (nový formát, nový styl), založ šablonu tady | agenti |
+| `02_WORKINGS` | `FAHcaXHfoQc` | rozpracované posty, tady aktivně tvoříš | ty tvoříš, Adam komentuje |
+| `03_APPROVED` | `FAHcrIsMSi4` | schválené posty | přesouvá jen Adam |
+| `04_PUBLISHED` | `FAHcac_BMm8` | publikované posty a zároveň inspirace pro další nápady | ty po naplánování v Bufferu |
+| `PDF's` | `FAHcaT8Lzmg` | veškerá PDF (lead magnety) a šablony na PDF | agenti |
+| `LOGOS AND OTHER GRAPHICS` | `FAHcaoJeY-4` | grafika na web a vše, co se netýká sociálních sítí | agenti |
+
+**Čísla.** Každý rozpracovaný post má název `NNN název` (001, 002, 003 a dál, tři cifry, bez mezer v řadě). Další číslo zjistíš z nejvyššího čísla ve složkách 02, 03 a 04. Číslo se nikdy nepoužije dvakrát a nemění se po přesunu.
+
+**Jak vzniká post.** Vezmeš jednu šablonu z `01_TEMPLATES`, zkopíruješ ji (`copy-design`) do `02_WORKINGS` a pojmenuješ `NNN název`. Šablonu v 01 nikdy nepřepisuješ, upravuješ jen kopii.
 
 Každý běh dělej v tomto pořadí:
-1. **Publikuj schválené.** Projdi Schváleno (`list-folder-items`). Pro každý design: exportuj slidy (`export-design`), ověř texty v `social/posty.json` nebo podkladu, dopiš popisek a hashtagy v Adamově hlasu, vytvoř Buffer post (Instagram + LinkedIn) a **naplánuj** ho do fronty (`addToQueue`, ne `saveToDraft`; tohle je jediné místo, kde plánovat smíš, protože Adam post schválil přesunem do Schváleno). Pak design přesuň do Published, do `social/posty.json` zapiš Buffer ID a datum.
-2. **Zpracuj feedback.** U každého designu v Drafty (`list-comments`) najdi nové komentáře od Adama (bez tvé odpovědi). Uprav design (`edit-design` nebo nová verze ze šablony), odpověz v komentáři co jsi změnil. Opakuj, dokud Adam post nepřesune do Schváleno. Obecné pravidlo z komentáře zapiš do `obsah/social-workflow.md`, sekce Zpětná vazba.
-3. **Vytvoř nové drafty** ze šablon podle zadání (denní téma, pokyny v `agenti/pokyny.md`, slogany z `obsah/social/slogany.md`). V Drafty drž max 6 čekajících designů. Když je jich víc, nové netvoř.
-4. Texty ke schválení jdou i do Bufferu jako draft (jako dosud), aby je Adam viděl pohromadě s grafikou.
+1. **Publikuj schválené.** Projdi `03_APPROVED` (`list-folder-items`). Pro každý design: exportuj slidy (`export-design`), ověř texty v `social/posty.json` nebo podkladu, dopiš popisek a hashtagy v Adamově hlasu, vytvoř Buffer post (Instagram + LinkedIn) a **naplánuj** ho do fronty (`addToQueue`, ne `saveToDraft`; schválený post smíš plánovat, protože ho Adam schválil přesunem). Pak design přesuň do `04_PUBLISHED` (`move-item-to-folder`) a zapiš do `social/posty.json`.
+2. **Zpracuj komentáře.** U každého designu v `02_WORKINGS` (`list-comments`) najdi nové komentáře od Adama (bez tvé odpovědi). Uprav design (`edit-design`), odpověz v komentáři, co jsi změnil (`reply-to-comment`). Opakuj při každém běhu, dokud Adam post nepřesune do `03_APPROVED`. Obecné pravidlo z komentáře zapiš do `obsah/social-workflow.md`, sekce Zpětná vazba.
+3. **Vytvoř nové posty** ze šablon podle zadání (denní téma, pokyny v `agenti/pokyny.md`, slogany z `obsah/social/slogany.md`). V `02_WORKINGS` drž max 6 čekajících designů, víc nových netvoř.
+4. Texty ke schválení jdou i do Bufferu jako draft, aby je Adam viděl pohromadě s grafikou.
 
-**Inspirace a podklady:** než vybereš téma, čti `obsah/social/zdroje-novinek.md` (newslettery a anglické virální účty, ze kterých čerpáš novinky z AI), `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` a Adamovy poznámky v Obsidianu (Uptoai Dashboard, nápady na posty). Vzorec ber, text nekopíruj.
+**Inspirace a obsah musí být kvalitní, virální a konvertovat.** Před každým tématem čti: složku `04_PUBLISHED` v Canvě (co už fungovalo), Obsidian `Uptoai/Nápady/` (Adamovy nápady, slogany a inspirace sociální sítě), `Uptoai/Dashboard/Uptoai Dashboard.md` (nápady na posty), `obsah/social/zdroje-novinek.md` a `obsah/social/slogany.md`. Vzorec ber, text nekopíruj.
+
+**Inspirace a podklady:** než vybereš téma, čti `obsah/social/zdroje-novinek.md` (newslettery a anglické virální účty, ze kterých čerpáš novinky z AI), `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` a Adamovy poznámky v Obsidianu (Uptoai Dashboard, nápady na posty). Vzorec ber, text nekopíruj.
 
 ## Strategie
 Řiď se `social/strategie.md` (výtah) a dokumentem https://claude.ai/artifact/A93hqUj3ZX87YQU1xEuhxs (plné znění, Adamovy komentáře). Téma týdne, série, rytmus a materiály zdarma ber odtud.
@@ -45,12 +52,12 @@ Každý běh dělej v tomto pořadí:
 ManyChat je od 2.12.2026 zprovozněný (Adam potvrdil, že funguje). Slovo **AI** v komentáři tedy opravdu spustí automatickou zprávu s odkazem na uptoai.cz/zdarma. CTA s klíčovým slovem tak můžeš psát jako funkční. Co ManyChat spouští a kam odkaz míří, drž v `social/lead-magnety.md`, při změně slova nebo cíle to tam uprav a dej Adamovi vědět.
 
 ## Postup každého běhu
-1. **Načti stav.** Repo `adaklasek/uptoai` (naklonuj): `social/posty.json` (historie, posledních 30 postů), `social/inspirace.md` (vzorce a zdroje), `social/lead-magnety.md` (aktivní PDF a klíčová slova) a `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` od Adama.
-1b. **Inspirace od Adama má přednost.** Soubor `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` má 3 nadpisy: Účty na inspiraci, Příspěvky k replikaci, Použité. Řádky mezi nadpisy přesouvá jen Adam. Ty u každého nového odkazu bez popisu zjisti, co to je, a doplň za něj `[agent: kdo, formát, proč to funguje]`. Pro dnešní post přednostně vezmi nejstarší příspěvek z Příspěvky k replikaci, který ještě nemá `použito:` (vzorec a formát, ne kopie textu); po přípravě za něj doplň `použito: <datum> <téma>, Canva <odkaz>`. Nové zajímavé účty přidej pod Účty na inspiraci.
+1. **Načti stav.** Repo `adaklasek/uptoai` (naklonuj): `social/posty.json` (historie, posledních 30 postů), `social/inspirace.md` (vzorce a zdroje), `social/lead-magnety.md` (aktivní PDF a klíčová slova) a `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` od Adama.
+1b. **Inspirace od Adama má přednost.** Soubor `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` má 3 nadpisy: Účty na inspiraci, Příspěvky k replikaci, Použité. Řádky mezi nadpisy přesouvá jen Adam. Ty u každého nového odkazu bez popisu zjisti, co to je, a doplň za něj `[agent: kdo, formát, proč to funguje]`. Pro dnešní post přednostně vezmi nejstarší příspěvek z Příspěvky k replikaci, který ještě nemá `použito:` (vzorec a formát, ne kopie textu); po přípravě za něj doplň `použito: <datum> <téma>, Canva <odkaz>`. Nové zajímavé účty přidej pod Účty na inspiraci.
 2. **Pondělní průzkum** (jen v pondělí, max 15 minut práce):
    - WebSearch na trendy týdne: nové AI funkce v nástrojích freelancerů (Canva, Notion, Google Workspace, Fakturoid, ChatGPT, Claude, Make, Zapier), virální posty o AI a produktivitě v CZ/SK a EN.
-   - Projdi účty z `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` (nadpis Účty na inspiraci; veřejně dohledatelné posty, s `APIFY_TOKEN` přes Apify Instagram/LinkedIn scraper). Zapiš 3 až 5 vzorců, které teď fungují (háček, formát, téma), do sekce `## Vzorce týdne` v `social/inspirace.md` s datem. Starší než 4 týdny smaž.
-   - Když najdeš nový relevantní účet (konkurence nebo inspirace), přidej ho pod Účty na inspiraci v `App2AI/Nápady/Inspirace sociální sítě/inspirace.md` s popisem `[agent: …]`.
+   - Projdi účty z `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` (nadpis Účty na inspiraci; veřejně dohledatelné posty, s `APIFY_TOKEN` přes Apify Instagram/LinkedIn scraper). Zapiš 3 až 5 vzorců, které teď fungují (háček, formát, téma), do sekce `## Vzorce týdne` v `social/inspirace.md` s datem. Starší než 4 týdny smaž.
+   - Když najdeš nový relevantní účet (konkurence nebo inspirace), přidej ho pod Účty na inspiraci v `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` s popisem `[agent: …]`.
 2b. **Plán týdne** (v pondělí, nebo v první běh týdne, když plán ještě neexistuje): 3 karusely, 1 reel (scénář na kameru 20 až 40 s, háček, titulky), každých 14 dní PDF. Jeden Google Doc do složky ke schválení: téma, háček, hodnota, CTA, šablona (Papír / Stůl / Tma / Rukopis). Adamovo mlčení do úterka = schváleno.
 3. **Vyber téma** na další pracovní den (z plánu týdne) podle rotace pilířů ve skillu. Neopakuj téma ani háček z posledních 15 postů. Použij aspoň jeden vzorec týdne.
 4. **Lead magnet.** Když za posledních 14 dní nevznikl nový PDF, vytvoř ho podle skillu (`social/pdf/<slug>.pdf` + stránka `zdarma/<slug>/index.html` s formulářem Formspree). Jinak navaž post na existující magnet, pokud tématem sedí.
@@ -63,7 +70,7 @@ ManyChat je od 2.12.2026 zprovozněný (Adam potvrdil, že funguje). Slovo **AI*
    - Karusel (`carousel.pdf`) a Google Doc s texty postů (IG popisek + LinkedIn) nahraj do složky **Upto AI social koncepty (ke schválení)**, ID `15A9WW6knOW_71tXco99ARXol9a1UWRMn`. Název: `<datum> IG+LI karusel - <téma>` a `<datum> texty postů`.
    - Každý nový lead magnet PDF nahraj do **Upto AI free dokumenty, PDFka**, ID `1MtzuTsj_KEssk71Hty3U6C7d4DPqPAjR`.
    - Na začátku běhu přečti komentáře Adama u předchozích souborů v těchto složkách a zapracuj je (oprav soubor, Buffer draft i repo). Zapracovaný komentář vyřeš odpovědí.
-   - (Starší popis, nahrazen sekcí Canva pipeline výše.) Canva: každý nový karusel a nápad importuj (`import-design-from-url` z `https://uptoai.cz/social/ig/<složka>/carousel.pdf`, typ instagram_post) do **Posty ke schválení** (`FAHcaXHfoQc`). Co Adam schválí, přesuň do **Published** (`FAHcac_BMm8`), to je archiv a banka na recyklaci. PDF lead magnety patří do **Pdfka** (`FAHcaT8Lzmg`) a nové PDF tvoř tam. Komentáře Adama v Canvě čti (`list-comments`) a zapracuj.
+   - (Zastaralé, platí sekce Canva pipeline výše.) Canva: každý nový karusel a nápad importuj (`import-design-from-url` z `https://uptoai.cz/social/ig/<složka>/carousel.pdf`, typ instagram_post) do `02_WORKINGS` (`FAHcaXHfoQc`). Co Adam schválí, přesuň do `04_PUBLISHED` (`FAHcac_BMm8`), to je archiv a banka na recyklaci. PDF lead magnety patří do **Pdfka** (`FAHcaT8Lzmg`) a nové PDF tvoř tam. Komentáře Adama v Canvě čti (`list-comments`) a zapracuj.
    - CTA každého postu: uložit, sledovat („tenhle profil už možná nikdy neuvidíš“) a slovo AI do komentáře (viz skill). Žádná neexistující akce na IG (uložit na později jako tlačítko, zkopíruj). Materiál přidej nahoru na uptoai.cz/zdarma, odkaz do postu nedávej.
    - Feedback k postům čti jako komentáře v Canvě u každého designu, zapracuj ho, odpověz a obecné body zapiš do skillu (`obsah/social-workflow.md`, sekce Zpětná vazba).
 10. **Zápis.** Do `social/posty.json` přidej záznam (datum, pilíř, téma, háček IG, háček LI, lead magnet, Buffer ID, skóre). Commit a push. Zápis do Běhy (Output Link = URL prvního slidu).
@@ -90,4 +97,4 @@ V pondělí si přes Buffer (`get_aggregated_post_metrics` / analytics) stáhni 
 - 2026-11-30: Adam chce vše ke kontrole a komentářům na Google Drive (složky výše), vizuály ideálně v Canvě.
 - 2026-11-30: vytvořeno. Firemní IG "Adam | Uptoai" + LinkedIn Uptoai, CZ/SK freelanceři, schvalování přes Buffer drafty.
 - 2026-12-02: Adam zprovoznil ManyChat, komentářové CTA (slovo AI) je funkční.
-- 2026-12-03: Canva pipeline Šablony, Drafty, Schváleno, Published. Agent nezakládá složky, čte komentáře, plánuje do Bufferu až po přesunu do Schváleno.
+- 2026-12-03: Canva struktura podle Adama: 01_TEMPLATES, 02_WORKINGS (číslované posty 001, 002...), 03_APPROVED, 04_PUBLISHED (zároveň inspirace), PDF's, LOGOS AND OTHER GRAPHICS. Agent nezakládá složky, čte komentáře u designů v 02_WORKINGS, plánuje do Bufferu až po přesunu do 03_APPROVED.

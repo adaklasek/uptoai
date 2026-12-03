@@ -10,7 +10,7 @@ spustit: ne
 # 1. Todo
 - [ ] 
 
-# Otázky od agenta
+# 2. Otázky od agenta
 (když něčemu nerozumí, přesune bod sem a připíše `> Otázka: ...`. Odpověz pod to a bod vrať do Todo.)
 
-# 2. Done
+# 3. Done

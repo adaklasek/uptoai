@@ -8,7 +8,7 @@ spousti: Po-Pá 7:50 (jednou denně)
 
 # COO: komunikace s Adamem přes Obsidian
 
-Vault je repo adaklasek/uptoai. Adam píše do "App2AI/Dashboard/Uptoai Dashboard.md" a do poznámek. Ty jednou denně:
+Vault je repo adaklasek/uptoai. Adam píše do "Uptoai/Dashboard/Uptoai Dashboard.md" a do poznámek. Ty jednou denně:
 
 ## Postup
 1. `git pull --rebase`. Zjisti, co se od posledního běhu změnilo: `git log --since="26 hours ago" --name-only` a diff u poznámek z Obsidianu (commity "Obsidian: úprava ...").
