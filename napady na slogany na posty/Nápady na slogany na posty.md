@@ -1,5 +1,5 @@
 
-Hlavní nadpisy:
+**Hlavní nadpisy:**
 
 - Zautomatizujeme vaše podnikání
 - Zapojte prvního svého AI agenta!
