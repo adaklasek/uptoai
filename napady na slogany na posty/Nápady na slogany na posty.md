@@ -35,7 +35,7 @@ Jste na všechno sami? Pořiďte si tým AI specialistů.
 	Od tvorby obsahu po správu CRM. Postavíme vám systém, který drží krok s vaším tempem. 
 
 Firma na steroidech!
-	Náš vlastní AI agent vám do
+	Náš vlastní AI agent vám dodá drive.
 Chytré automatizace srovnají krok s konkurencí, zatímco vy se soustředíte na strategii.  
 
 Další zaměstnanec není jediné řešení, jak stíhat zakázky.  
