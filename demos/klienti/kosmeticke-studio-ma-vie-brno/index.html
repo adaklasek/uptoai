@@ -462,6 +462,43 @@
         <span class="t">Královo Pole, Brno. Parkování pro klientky je v parkovacím dvoře.</span>
       </div>
     </div>
+    <div class="wrap">
+      <form class="ma-req reveal" id="ma-req" novalidate>
+        <h3>Napište nám, kdy se k nám hodíte</h3>
+        <div class="ma-two">
+          <div class="ma-field">
+            <label for="ma-jmeno">Jméno</label>
+            <input id="ma-jmeno" name="jmeno" type="text" autocomplete="name" required>
+          </div>
+          <div class="ma-field">
+            <label for="ma-telefon">Telefon</label>
+            <input id="ma-telefon" name="telefon" type="tel" autocomplete="tel" required>
+          </div>
+        </div>
+        <div class="ma-field">
+          <label for="ma-sluzba">Služba</label>
+          <select id="ma-sluzba" name="sluzba">
+            <option>Kosmetické ošetření</option>
+            <option>Kosmetika Janssen</option>
+            <option>Prodlužování řas</option>
+            <option>Lash lifting nebo laminace</option>
+            <option>Úprava a barvení obočí</option>
+            <option>Účesy a líčení</option>
+            <option>Epilace</option>
+          </select>
+        </div>
+        <div class="ma-field">
+          <label for="ma-termin">Preferovaný termín</label>
+          <input id="ma-termin" name="termin" type="text" placeholder="Například úterý dopoledne">
+        </div>
+        <div class="ma-field">
+          <label for="ma-zprava">Zpráva</label>
+          <textarea id="ma-zprava" name="zprava"></textarea>
+        </div>
+        <button class="btn solid" type="submit">Odeslat poptávku</button>
+        <p class="ma-thanks" id="ma-thanks" role="status">Děkujeme, poptávku jsme přijali. Ozveme se vám telefonicky nebo e-mailem.</p>
+      </form>
+    </div>
   </section>
 </main>
 
@@ -503,6 +540,34 @@
       els.forEach(function (el) { el.classList.add('in'); });
     }
   })();
+</script>
+<style id="ma-form-css">
+.ma-req{max-width:640px;margin:0 auto;padding:40px 36px;background:#fff;border:1px solid rgba(0,0,0,.08)}
+.ma-req h3{font-family:inherit;font-size:1.8rem;margin-bottom:22px}
+.ma-field{margin-bottom:16px}
+.ma-field label{display:block;font-size:.9rem;font-weight:600;margin-bottom:6px}
+.ma-field input,.ma-field select,.ma-field textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:1px solid rgba(0,0,0,.2);background:#fdfaf7;color:inherit;border-radius:2px}
+.ma-field textarea{min-height:110px;resize:vertical}
+.ma-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ma-req .btn{width:100%}
+.ma-thanks{display:none;margin-top:16px;font-weight:600}
+.ma-thanks.show{display:block}
+@media (max-width:640px){.ma-req{padding:28px 20px}.ma-two{grid-template-columns:1fr}}
+</style>
+<script id="ma-form-js">
+(function(){
+  var form=document.getElementById('ma-req');
+  if(!form)return;
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var ok=true;
+    ['ma-jmeno','ma-telefon'].forEach(function(id){
+      var f=document.getElementById(id);
+      if(!f.value.trim()){ok=false;f.style.borderColor='#b03a2e';}else{f.style.borderColor='';}
+    });
+    if(ok){document.getElementById('ma-thanks').classList.add('show');form.reset();}
+  });
+})();
 </script>
 </body>
 </html>

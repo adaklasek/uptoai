@@ -47,3 +47,8 @@
 - Nezměněno: fotky klienta, hero slideshow, typografie, sekce Kdo vás obslouží, FAQ, kontakt a patička.
 - Feedback bod 2 (proč web, když nabízíme automatizace) je interní otázka pro Adama, do webu nepatří.
 - Stále otevřené (nelze splnit z dossieru): ceny služeb (klientka je neuvedla v podkladech), popisy služeb z předchozího webu (studio-ma-vie.myfox.cz se v tomto běhu nepodařilo načíst, oprávnění nebylo potvrzeno), provozní doba (neověřena), 3D prvek premium (chybí podklad z oboru).
+
+## Kolo 6, 2026-12-03 (Web Builder, doplnění podle QA kola 2 a 3)
+- Opraveno: chyběl formulář poptávky (QA kolo 2, bod 3). Doplněn nadpis "Napište nám, kdy se k nám hodíte" a pole jméno, telefon, služba, preferovaný termín, zpráva. Odeslání jen ukáže potvrzení (bez online rezervace).
+- Stav ostatních bodů QA kola 2 beze změny: mapa je karta s tlačítkem "Otevřít v Mapách" (bez iframe). Jednu větu u každé služby nepřidáno, dossier pro ni nemá zdroj.
+- Stále otevřené: ceny služeb (klientka je neuvedla), provozní doba (neověřena), 3D prvek (premium) a recenze (nedohledány).
