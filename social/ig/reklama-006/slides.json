@@ -1,0 +1,18 @@
+{
+ "sablona": "papir",
+ "format": "karusel",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Trávíte hodiny denně *rutinou*?",
+   "size": 112,
+   "subtitle": "Digitální kolega pracuje 24/7 a nikdy si neřekne o dovolenou.",
+   "chips": [
+    "gmail",
+    "gcal",
+    "gsheets"
+   ],
+   "next": false
+  }
+ ]
+}

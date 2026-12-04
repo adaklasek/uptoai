@@ -1,0 +1,81 @@
+{
+ "sablona": "papir",
+ "format": "karusel",
+ "slides": [
+  {
+   "type": "hook",
+   "eyebrow": "Rychlá automatizace v Gmailu",
+   "title": "Jsi freelancer?\nAť Gmail na poptávky\n==odpoví== za tebe.",
+   "size": 92,
+   "subtitle": "Šablona + filtr. Bez placených nástrojů navíc.",
+   "chips": [
+    "gmail"
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Problém",
+   "title": "Poptávka přijde, ty *pracuješ*",
+   "body": "Klient čeká na první reakci. Ty píšeš pořád stejnou odpověď: díky, ozvu se, pošli mi podrobnosti."
+  },
+  {
+   "type": "steps",
+   "n": 1,
+   "title": "Zapni *šablony*",
+   "body": "V Gmailu na počítači.",
+   "code": "Nastavení (ozubené kolo)\nZobrazit všechna nastavení\nRozšířené (Advanced)\nŠablony (Templates): Povolit\nUložit změny"
+  },
+  {
+   "type": "steps",
+   "n": 2,
+   "title": "Ulož *odpověď*",
+   "body": "Napiš nový e-mail s tímto textem.",
+   "code": "Díky za poptávku!\nOzvu se do 2 pracovních dnů.\nMezitím mi prosím pošli:\ntermín, rozpočet a ukázku,\nkterá se ti líbí."
+  },
+  {
+   "type": "text",
+   "n": 3,
+   "title": "Uprav a ulož jako *šablonu*",
+   "body": "V okně zprávy otevři **tři tečky**, pak **Šablony**, **Uložit koncept jako šablonu** a **Uložit jako novou šablonu**. Lhůtu v textu nastav takovou, kterou opravdu dodržíš."
+  },
+  {
+   "type": "steps",
+   "n": 4,
+   "title": "Nastav *filtr*",
+   "body": "V hledání otevři možnosti vyhledávání.",
+   "code": "Předmět: poptávka\nVytvořit filtr (Create filter)\nZaškrtni: Odeslat šablonu\n(Send template)\nVytvořit filtr"
+  },
+  {
+   "type": "text",
+   "kicker": "Než to pustíš",
+   "title": "Nejdřív *test*",
+   "body": "Pošli si zkušební e-mail z jiné adresy. Filtr drž úzký, třeba na předmět z tvého formuláře, ať automat neodpovídá komukoliv."
+  },
+  {
+   "type": "result",
+   "big": "2 h",
+   "title": "měsíčně zpátky",
+   "size": 230,
+   "body": "Odhad: 10 poptávek týdně × 3 min na první odpověď × 4 týdny = 120 minut."
+  },
+  {
+   "type": "cta",
+   "title": "Chceš další *rychlé automatizace*?",
+   "size": 84,
+   "lines": [
+    {
+     "icon": "save",
+     "text": "Ulož si tenhle příspěvek, ať se ti neztratí"
+    },
+    {
+     "icon": "follow",
+     "text": "Tenhle profil už možná nikdy neuvidíš. Sleduj mě, ať ti další tipy s AI neuniknou"
+    },
+    {
+     "icon": "comment",
+     "text": "Napiš *AI* do komentáře, pošlu ti odkaz na materiály zdarma"
+    }
+   ]
+  }
+ ]
+}

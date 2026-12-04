@@ -1,0 +1,18 @@
+{
+ "sablona": "papir",
+ "format": "karusel",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Nejtěžší na automatizaci je ==začít==. Zbytek uděláme za vás.",
+   "size": 112,
+   "subtitle": "Nemusíte rozumět kódu ani nástrojům. Dodáme funkční řešení na klíč.",
+   "chips": [
+    "gmail",
+    "gsheets",
+    "make"
+   ],
+   "next": false
+  }
+ ]
+}
