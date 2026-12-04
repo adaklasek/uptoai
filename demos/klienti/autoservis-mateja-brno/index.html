@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Autoservis Mateja Brno-Maloměřice | Osobní vozy</title>
+<meta name="description" content="Autoservis Mateja na Fryčajově 607/165 v Brně-Maloměřicích a Obřanech. Hodnocení 4,7 z 5 z 58 hodnocení. Zavolejte nebo napište na WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta property="og:title" content="Autoservis Mateja Brno-Maloměřice">
+<meta property="og:description" content="Autoservis pro osobní vozy v Brně-Maloměřicích. Hodnocení 4,7 z 5.">
+<meta property="og:image" content="img/dilna-1200.webp">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Autoservis Mateja",
+  "description": "Autoservis pro osobní vozy v Brně-Maloměřicích a Obřanech.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Fryčajova 607/165",
+    "addressLocality": "Brno",
+    "postalCode": "614 00",
+    "addressCountry": "CZ"
+  },
+  "telephone": "+420777268037",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "bestRating": "5",
+    "ratingCount": "58"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Kde autoservis najdu?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Autoservis Mateja je na adrese Fryčajova 607/165, 614 00 Brno-Maloměřice a Obřany."}
+    },
+    {
+      "@type": "Question",
+      "name": "Jak se mohu objednat?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Zavolejte na +420 777 268 037, napište na WhatsApp, nebo vyplňte formulář na webu. Ozveme se a domluvíme termín."}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --dark:#1F2328;
+  --dark-2:#2A3038;
+  --accent:#D9622B;
+  --accent-d:#B94F20;
+  --light:#F5F3F0;
+  --white:#FFFFFF;
+  --text:#1E1E1E;
+  --muted:#5B6068;
+  --line:#E3E0DB;
+  --wa:#25D366;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--light);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-weight:800;line-height:1.05;letter-spacing:.2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.eyebrow{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:3px;font-weight:600;color:var(--accent);font-size:15px}
+.skip{position:absolute;left:-999px}
+
+/* header */
+header.top{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(31,35,40,.92);backdrop-filter:blur(8px);transition:background .3s var(--ease),box-shadow .3s var(--ease)}
+header.top.scrolled{background:var(--dark);box-shadow:0 4px 20px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:26px;color:var(--white);text-decoration:none;letter-spacing:.5px;transition:color .3s var(--ease)}
+.brand span{color:var(--accent)}
+.brand:hover{color:var(--accent)}
+.menu{display:flex;gap:26px;list-style:none}
+.menu a{color:#E8E6E2;text-decoration:none;font-weight:500;font-size:15px;position:relative;padding:4px 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--accent);transition:width .3s var(--ease)}
+.menu a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:4px;font-weight:600;text-decoration:none;font-size:15px;border:2px solid transparent;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s var(--ease),color .25s var(--ease)}
+.btn-accent{background:var(--accent);color:var(--white)}
+.btn-accent:hover{background:var(--accent-d);transform:translateY(-3px);box-shadow:0 10px 22px rgba(217,98,43,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:var(--white)}
+.btn-ghost:hover{background:var(--white);color:var(--dark);transform:translateY(-3px)}
+.btn-dark{background:var(--dark);color:var(--white)}
+.btn-dark:hover{background:var(--accent);transform:translateY(-3px);box-shadow:0 10px 22px rgba(31,35,40,.3)}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .25s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.call-top{padding:10px 16px;font-size:14px}
+
+/* hero with Ken Burns slideshow */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:var(--white);overflow:hidden;background:var(--dark)}
+.slides{position:absolute;inset:0;z-index:0}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1);transition:transform 6s linear}
+.slide.on{opacity:1}
+.slide.on img{transform:scale(1.12)}
+.slide:nth-child(2n).on img{transform:scale(1.12) translateX(-2%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,35,40,.35) 0%,rgba(31,35,40,.55) 45%,rgba(31,35,40,.92) 100%);z-index:1}
+.hero-inner{position:relative;z-index:2;padding:140px 0 90px;max-width:880px}
+.hero h1{font-size:clamp(44px,8vw,88px);margin:14px 0 18px}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line span{display:inline-block;transform:translateY(105%);transition:transform .9s var(--ease)}
+.hero.ready h1 .line span{transform:translateY(0)}
+.hero h1 .line:nth-child(2) span{transition-delay:.12s}
+.hero-sub{font-size:19px;color:#E9E7E3;max-width:620px;margin-bottom:30px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.scroll-hint{position:absolute;bottom:22px;right:24px;z-index:2;color:#E9E7E3;font-size:13px;letter-spacing:2px;text-transform:uppercase;writing-mode:vertical-rl}
+.scroll-hint::after{content:"";display:block;width:1px;height:46px;margin:12px auto 0;background:linear-gradient(var(--accent),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.marquee{background:var(--accent);color:var(--white);overflow:hidden;white-space:nowrap;padding:16px 0}
+.marquee-track{display:inline-flex;gap:48px;animation:marq 28s linear infinite;font-family:"Barlow Condensed",sans-serif;font-size:24px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
+.marquee-track span{display:inline-flex;align-items:center;gap:48px}
+.marquee-track span::after{content:"";width:8px;height:8px;background:var(--dark);transform:rotate(45deg)}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:110px 0;position:relative}
+.sec-head{margin-bottom:46px;max-width:720px}
+.sec-head h2{font-size:clamp(36px,5vw,58px);margin-top:10px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:17px}
+
+/* about with parallax image */
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.about-text p{font-size:18px;margin-bottom:18px;color:#333}
+.about-text .lead{font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1.15;font-weight:700;color:var(--dark);margin-bottom:22px}
+.about-img{position:relative;height:520px;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -25px rgba(31,35,40,.45)}
+.about-img img{position:absolute;inset:-8% 0 auto 0;width:100%;height:116%;object-fit:cover;will-change:transform;transition:transform .6s var(--ease)}
+.about-img:hover img{transform:scale(1.04)}
+.tag-list{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tag-list li{border:1px solid var(--dark);padding:8px 14px;border-radius:30px;font-size:14px;font-weight:500;transition:background .25s var(--ease),color .25s var(--ease),transform .25s var(--ease)}
+.tag-list li:hover{background:var(--dark);color:var(--white);transform:translateY(-2px)}
+
+/* wide photo band */
+.band{height:52vh;min-height:320px;position:relative;overflow:hidden}
+.band img{position:absolute;inset:-12% 0 auto 0;width:100%;height:124%;object-fit:cover;will-change:transform}
+.band-quote{position:absolute;inset:0;display:flex;align-items:center;background:linear-gradient(90deg,rgba(31,35,40,.85),rgba(31,35,40,.2));color:var(--white)}
+.band-quote h2{font-size:clamp(34px,5vw,64px);max-width:760px}
+.band-quote h2 em{font-style:normal;color:var(--accent)}
+
+/* rating */
+.rating{background:var(--dark);color:var(--white)}
+.rating .sec-head p{color:#C9CCD1}
+.rating-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stat{background:var(--dark-2);padding:36px 28px;border-radius:6px;border-top:3px solid var(--accent);transition:transform .35s var(--ease),background .35s var(--ease),box-shadow .35s var(--ease)}
+.stat:hover{transform:translateY(-8px);background:#323841;box-shadow:0 22px 40px -20px rgba(0,0,0,.6)}
+.stat .num{font-family:"Barlow Condensed",sans-serif;font-size:82px;font-weight:800;line-height:1;color:var(--white)}
+.stat .num small{font-size:34px;color:var(--accent);margin-left:4px}
+.stat .lbl{color:#C9CCD1;margin-top:10px;font-size:15px}
+.stars{display:flex;gap:4px;margin-top:14px}
+.stars svg{width:22px;height:22px;fill:var(--accent)}
+.rating-src{margin-top:30px;font-size:15px;color:#C9CCD1}
+.rating-src a{color:var(--accent);text-underline-offset:3px}
+.rating-src a:hover{color:var(--white)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+.g{position:relative;overflow:hidden;border-radius:4px;background:var(--dark);cursor:zoom-in}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease),filter .5s var(--ease)}
+.g:hover img{transform:scale(1.1);filter:saturate(1.15)}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(31,35,40,.6));opacity:0;transition:opacity .4s var(--ease)}
+.g:hover::after{opacity:1}
+.g.wide{grid-column:span 2}
+.g.tall{grid-row:span 2}
+.g figcaption{position:absolute;left:16px;bottom:14px;z-index:2;color:var(--white);font-family:"Barlow Condensed",sans-serif;font-size:18px;font-weight:700;letter-spacing:.5px;transform:translateY(12px);opacity:0;transition:transform .4s var(--ease),opacity .4s var(--ease)}
+.g:hover figcaption{transform:none;opacity:1}
+
+/* visit / contact */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.info-list{list-style:none;margin-top:26px}
+.info-list li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);transition:padding .3s var(--ease)}
+.info-list li:hover{padding-left:10px}
+.info-list strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.info-list a{text-decoration:none;font-weight:600;font-size:19px;transition:color .25s var(--ease)}
+.info-list a:hover{color:var(--accent)}
+.map-card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:34px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.map-card:hover{transform:translateY(-6px);box-shadow:0 26px 40px -26px rgba(31,35,40,.5)}
+.map-card h3{font-size:34px;margin-bottom:12px}
+.map-card p{color:var(--muted);margin-bottom:22px}
+
+/* form */
+.req{background:var(--white);border-radius:6px;padding:40px;box-shadow:0 20px 50px -30px rgba(31,35,40,.35)}
+.req h3{font-size:36px;margin-bottom:6px}
+.req > p{color:var(--muted);margin-bottom:24px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.field input,.field textarea{width:100%;padding:13px 14px;border:1.5px solid #D6D2CC;border-radius:4px;font:inherit;background:#FCFBFA;transition:border-color .25s var(--ease),box-shadow .25s var(--ease)}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(217,98,43,.15)}
+.req .btn{width:100%;justify-content:center;font-size:16px}
+.req-ok{display:none;margin-top:18px;padding:16px;background:#EEF7EF;border-left:4px solid #2E8B57;color:#1F4D30;border-radius:4px}
+.req-ok.show{display:block;animation:fadeUp .5s var(--ease)}
+
+/* footer */
+footer{background:var(--dark);color:#C9CCD1;padding:60px 0 28px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{font-family:"Barlow Condensed",sans-serif;color:var(--white);font-size:22px;margin-bottom:12px}
+footer p,footer a{font-size:15px;color:#C9CCD1;text-decoration:none}
+footer a{display:block;margin-bottom:8px;transition:color .25s var(--ease),transform .25s var(--ease)}
+footer a:hover{color:var(--accent);transform:translateX(4px)}
+.socials{display:flex;gap:12px;margin-top:6px}
+.bottom{margin-top:44px;padding-top:22px;border-top:1px solid #353B43;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:#9EA3AB}
+.bottom a{display:inline;margin:0;color:#C9CCD1}
+.bottom a:hover{transform:none;color:var(--accent)}
+
+/* whatsapp float */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(37,211,102,.45);transition:transform .3s var(--ease);animation:pulse 2.4s infinite}
+.wa-float:hover{transform:scale(1.1) rotate(-4deg)}
+.wa-float svg{width:32px;height:32px;fill:var(--white)}
+.wa-bubble{position:fixed;right:90px;bottom:34px;z-index:60;background:var(--white);color:var(--text);padding:12px 36px 12px 16px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.2);font-size:14px;max-width:250px;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.wa-bubble.show{opacity:1;transform:none;pointer-events:auto}
+.wa-bubble button{position:absolute;top:4px;right:6px;border:0;background:none;font-size:18px;cursor:pointer;color:#777}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* scroll reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.from-left{transform:translateX(-40px)}
+.reveal.zoom{transform:scale(.94)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+.g.reveal:nth-child(2n).in{transition-delay:.1s}
+.js .hero-sub.reveal{transition-delay:.3s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* mobile */
+.menu-btn{display:none;background:none;border:0;color:var(--white);cursor:pointer;padding:6px}
+@media (max-width:900px){
+  .menu{display:none}
+  .menu-btn{display:block}
+  .menu.open{display:flex;position:absolute;top:70px;left:0;right:0;flex-direction:column;background:var(--dark);padding:18px 20px;gap:16px}
+  .about,.visit,.foot{grid-template-columns:1fr}
+  .about-img{height:380px}
+  .rating-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:190px}
+  .g.wide{grid-column:span 2}
+  .scroll-hint{display:none}
+  section{padding:80px 0}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .field-row{grid-template-columns:1fr}
+  .req{padding:26px 22px}
+  .hero-ctas .btn{width:100%;justify-content:center}
+  .call-top{display:none}
+  .gallery{grid-auto-rows:160px;gap:10px}
+  .stat .num{font-size:66px}
+  .wa-bubble{right:84px;max-width:200px}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .hero h1 .line span{transform:none}
+  .slide{transition:none}
+}
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#hlavni">Přeskočit na obsah</a>
+
+<header class="top" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top">Autoservis <span>Mateja</span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#o-servisu">O servisu</a></li>
+      <li><a href="#hodnoceni">Hodnocení</a></li>
+      <li><a href="#galerie">Fotky</a></li>
+      <li><a href="#kde">Kde nás najdete</a></li>
+      <li><a href="#poptavka">Napište nám</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:12px">
+      <a class="btn btn-accent call-top" href="tel:+420777268037">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        Zavolat
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="hlavni">
+  <!-- HERO -->
+  <div class="hero" id="hero">
+    <div class="slides" aria-hidden="true">
+      <div class="slide on"><img src="img/hero-kolo-1920.webp" alt="" width="1920" height="1280"></div>
+      <div class="slide"><img src="img/hero-zvedak-1920.webp" alt="" width="1920" height="1280"></div>
+      <div class="slide"><img src="img/hero-prezuti-1920.webp" alt="" width="1920" height="1280"></div>
+    </div>
+    <div class="wrap hero-inner">
+      <span class="eyebrow reveal">Autoservis pro osobní vozy · Brno-Maloměřice</span>
+      <h1>
+        <span class="line"><span>Autoservis Mateja</span></span>
+        <span class="line"><span>v Brně-Maloměřicích</span></span>
+      </h1>
+      <p class="hero-sub reveal">Hodnocení 4,7 z 5 na základě 58 hodnocení. Zavolejte nebo napište na WhatsApp, ozveme se a domluvíme termín.</p>
+      <div class="hero-ctas reveal d1">
+        <a class="btn btn-accent" href="tel:+420777268037">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Zavolat +420 777 268 037
+        </a>
+        <a class="btn btn-ghost" href="https://wa.me/420777268037?text=Dobr%C3%BD%20den%2C%20pot%C5%99ebuji%20objednat%20servis." target="_blank" rel="noopener">
+          WhatsApp
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-hint">Dál</div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Osobní vozy</span><span>Brno-Maloměřice a Obřany</span><span>Hodnocení 4,7 z 5</span><span>Zlatá firma 2023 až 2026</span><span>Osobní vozy</span><span>Brno-Maloměřice a Obřany</span><span>Hodnocení 4,7 z 5</span><span>Zlatá firma 2023 až 2026</span>
+    </div>
+  </div>
+
+  <!-- O SERVISU -->
+  <section id="o-servisu">
+    <div class="wrap about">
+      <div class="about-text">
+        <span class="eyebrow reveal from-left">O servisu</span>
+        <h2 class="reveal from-left d1" style="font-size:clamp(36px,5vw,58px);margin:12px 0 22px">Servis osobních vozů přímo v Maloměřicích</h2>
+        <p class="lead reveal d1">Autoservis pro osobní vozy na Fryčajově 607/165 v Brně-Maloměřicích.</p>
+        <p class="reveal d2">Obsluhujeme řidiče z Brna-Maloměřic, Obřan a okolí. Když potřebujete servis rychle domluvit, stačí zavolat nebo napsat na WhatsApp.</p>
+        <p class="reveal d3">Servis se dlouhodobě hodnotí dobře. Firma je oceněná odznakem Zlatá firma za roky 2023 až 2026 (zdroj: zlatafirma.cz).</p>
+        <ul class="tag-list reveal d4">
+          <li>Osobní vozy</li>
+          <li>Brno-Maloměřice</li>
+          <li>Obřany</li>
+          <li>Zlatá firma 2023 až 2026</li>
+        </ul>
+      </div>
+      <div class="about-img reveal zoom" data-parallax="0.12">
+        <img src="img/mechanik-dilna-800.webp" alt="Mechanik pracuje na autě v dílně" loading="lazy" width="800" height="1000">
+      </div>
+    </div>
+  </section>
+
+  <!-- PÁSMO FOTKA -->
+  <div class="band" data-band>
+    <img src="img/dilna-1200.webp" alt="Pracovní prostor v autoservisní dílně" loading="lazy" data-parallax="0.18">
+    <div class="band-quote">
+      <div class="wrap">
+        <h2 class="reveal from-left">Auto v dobrých rukou, <em>domluvíme to po telefonu</em></h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- HODNOCENÍ -->
+  <section class="rating" id="hodnoceni">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Hodnocení zákazníků</span>
+        <h2>4,7 z 5 od řidičů z okolí</h2>
+        <p>Hodnocení z veřejných zdrojů. Počty vycházejí z Google Maps a Firmy.cz.</p>
+      </div>
+      <div class="rating-grid">
+        <div class="stat reveal d1">
+          <div class="num"><span data-count="4.7" data-dec="1">0</span><small>/5</small></div>
+          <div class="lbl">Průměrné hodnocení</div>
+          <div class="stars" aria-label="4,7 z 5 hvězdiček">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z"/></svg>
+            <svg viewBox="0 0 24 24" style="opacity:.45"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z"/></svg>
+          </div>
+        </div>
+        <div class="stat reveal d2">
+          <div class="num"><span data-count="58" data-dec="0">0</span></div>
+          <div class="lbl">Hodnocení celkem</div>
+          <div class="lbl" style="margin-top:6px;font-size:14px">40 na Google Maps, 17 na Firmy.cz</div>
+        </div>
+        <div class="stat reveal d3">
+          <div class="num" style="font-size:64px">2023<small>–2026</small></div>
+          <div class="lbl">Zlatá firma, ocenění za roky 2023 až 2026</div>
+        </div>
+      </div>
+      <p class="rating-src reveal">Zdroj: <a href="https://www.zlatafirma.cz" target="_blank" rel="noopener">zlatafirma.cz</a> a veřejné profily firmy na Google Maps a Firmy.cz.</p>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section id="galerie">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Fotky z provozu</span>
+        <h2>Dílna, zvedáky a nářadí</h2>
+        <p>Ilustrační fotografie, ne fotky konkrétní provozovny.</p>
+      </div>
+      <div class="gallery">
+        <figure class="g wide reveal"><img src="img/motor-900.webp" alt="Motor vozu v dílně" loading="lazy"><figcaption>Motor</figcaption></figure>
+        <figure class="g tall reveal d1"><img src="img/diagnostika-900.webp" alt="Diagnostika vozu" loading="lazy"><figcaption>Diagnostika</figcaption></figure>
+        <figure class="g reveal d2"><img src="img/pneu-900.webp" alt="Pneumatika při výměně" loading="lazy"><figcaption>Pneu</figcaption></figure>
+        <figure class="g reveal d3"><img src="img/brzdy-900.webp" alt="Brzdový kotouč a dílna" loading="lazy"><figcaption>Brzdy</figcaption></figure>
+        <figure class="g reveal"><img src="img/opravy-900.webp" alt="Oprava vozu" loading="lazy"><figcaption>Opravy</figcaption></figure>
+        <figure class="g reveal d1"><img src="img/tablet-800.webp" alt="Objednávka termínu na tabletu" loading="lazy"><figcaption>Objednávky</figcaption></figure>
+        <figure class="g wide reveal d2"><img src="img/hero-motor-900.webp" alt="Detail motoru při opravě" loading="lazy"><figcaption>Detail</figcaption></figure>
+        <figure class="g reveal d3"><img src="img/objednavka-900.webp" alt="Příprava vozu na servis" loading="lazy"><figcaption>Servis</figcaption></figure>
+        <figure class="g reveal"><img src="img/pneuservis-900.webp" alt="Pneuservis" loading="lazy"><figcaption>Pneuservis</figcaption></figure>
+      </div>
+      <p class="reveal" style="font-size:13px;color:var(--muted);margin-top:18px">Foto: ilustrační fotografie z <a href="https://www.pexels.com" target="_blank" rel="noopener" style="color:var(--accent)">Pexels</a></p>
+    </div>
+  </section>
+
+  <!-- KDE -->
+  <section id="kde" style="padding-top:20px">
+    <div class="wrap visit">
+      <div>
+        <span class="eyebrow reveal from-left">Kde nás najdete</span>
+        <h2 class="reveal from-left d1" style="font-size:clamp(36px,5vw,54px);margin:12px 0 4px">Fryčajova 607/165</h2>
+        <p class="reveal d1" style="color:var(--muted);font-size:17px">614 00 Brno-Maloměřice a Obřany</p>
+        <ul class="info-list">
+          <li class="reveal d2"><div><strong>Adresa</strong><a href="https://www.google.com/maps/search/?api=1&query=Fryčajova+607%2F165+Brno" target="_blank" rel="noopener">Fryčajova 607/165, Brno</a></div></li>
+          <li class="reveal d3"><div><strong>Telefon</strong><a href="tel:+420777268037">+420 777 268 037</a></div></li>
+          <li class="reveal d4"><div><strong>WhatsApp</strong><a href="https://wa.me/420777268037" target="_blank" rel="noopener">Napsat na WhatsApp</a></div></li>
+        </ul>
+      </div>
+      <div class="map-card reveal zoom">
+        <h3>Přijeďte za námi</h3>
+        <p>Otevřete adresu v mapách a zavolejte, až budete na místě. Případně napište, kdy přijedete.</p>
+        <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Fryčajova+607%2F165+Brno" target="_blank" rel="noopener">
+          Otevřít v Mapách
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPTÁVKA -->
+  <section id="poptavka" style="padding-top:40px">
+    <div class="wrap visit">
+      <div>
+        <span class="eyebrow reveal from-left">Napište nám</span>
+        <h2 class="reveal from-left d1" style="font-size:clamp(36px,5vw,54px);margin:12px 0 18px">Napište, co auto dělá</h2>
+        <p class="reveal d2" style="font-size:18px;color:#333">Vyplňte krátký formulář s popisem problému a ozveme se vám. Termín domluvíme telefonicky nebo přes WhatsApp.</p>
+        <p class="reveal d3" style="margin-top:14px;color:var(--muted)">Pokud je to naléhavé, zavolejte na <a href="tel:+420777268037" style="color:var(--accent);font-weight:600">+420 777 268 037</a>.</p>
+      </div>
+      <form class="req reveal zoom" id="reqForm" novalidate>
+        <h3>Ozveme se a domluvíme termín</h3>
+        <p>Odeslání formuláře je poptávka, ne rezervace s výběrem termínu.</p>
+        <div class="field-row">
+          <div class="field"><label for="jmeno">Jméno</label><input id="jmeno" name="jmeno" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="tel">Telefon</label><input id="tel" name="telefon" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="field"><label for="auto">Značka a model</label><input id="auto" name="auto" type="text" required></div>
+        <div class="field"><label for="popis">Popis problému</label><textarea id="popis" name="popis" required></textarea></div>
+        <button class="btn btn-accent" type="submit">Odeslat poptávku</button>
+        <div class="req-ok" id="reqOk" role="status">Děkujeme, poptávku jsme přijali. Ozveme se na uvedené číslo.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>Autoservis Mateja</h4>
+        <p>Autoservis pro osobní vozy<br>Fryčajova 607/165, 614 00 Brno-Maloměřice a Obřany</p>
+        <div class="socials">
+          <a href="https://wa.me/420777268037" target="_blank" rel="noopener" aria-label="WhatsApp" style="display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;border:1px solid #3B424B;border-radius:50%;margin:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4c1.6.7 2.3.7 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <a href="tel:+420777268037">+420 777 268 037</a>
+        <a href="#kde">Kde nás najdete</a>
+      </div>
+      <div>
+        <h4>Stránky</h4>
+        <a href="#o-servisu">O servisu</a>
+        <a href="#hodnoceni">Hodnocení</a>
+        <a href="#galerie">Fotky</a>
+        <a href="#poptavka">Napište nám</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© Autoservis Mateja, Brno</span>
+      <span>Foto: <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/420777268037?text=Dobr%C3%BD%20den%2C%20chci%20domluvit%20servis." target="_blank" rel="noopener" aria-label="Napsat na WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.7-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4c1.6.7 2.3.7 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+</a>
+<div class="wa-bubble" id="waBubble">Napište nám na WhatsApp, odpovídáme přes den.<button type="button" id="waClose" aria-label="Zavřít">×</button></div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // header state + mobile menu
+  var header = document.getElementById('top');
+  var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 30); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  var menuBtn = document.getElementById('menuBtn'), menu = document.getElementById('menu');
+  menuBtn.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ menu.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); }); });
+
+  // hero intro + slideshow
+  var hero = document.getElementById('hero');
+  requestAnimationFrame(function(){ setTimeout(function(){ hero.classList.add('ready'); }, 80); });
+  var slides = hero.querySelectorAll('.slide'), idx = 0;
+  if (!reduce && slides.length > 1) {
+    setInterval(function(){
+      slides[idx].classList.remove('on');
+      idx = (idx + 1) % slides.length;
+      slides[idx].classList.add('on');
+    }, 3000);
+  }
+
+  // scroll reveal (IntersectionObserver)
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold: 0.15, rootMargin: '0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // counters
+  var counters = document.querySelectorAll('[data-count]');
+  var runCount = function(el){
+    var target = parseFloat(el.getAttribute('data-count'));
+    var dec = parseInt(el.getAttribute('data-dec'), 10) || 0;
+    if (reduce) { el.textContent = target.toFixed(dec).replace('.', ','); return; }
+    var start = null, dur = 1400;
+    var step = function(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = (target * eased).toFixed(dec).replace('.', ',');
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  if ('IntersectionObserver' in window) {
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { runCount(e.target); cio.unobserve(e.target); } });
+    }, {threshold: 0.5});
+    counters.forEach(function(c){ cio.observe(c); });
+  } else { counters.forEach(runCount); }
+
+  // parallax (images and bands)
+  var px = document.querySelectorAll('[data-parallax]');
+  var ticking = false;
+  var parallax = function(){
+    var vh = window.innerHeight;
+    px.forEach(function(el){
+      var rect = el.getBoundingClientRect();
+      if (rect.bottom < 0 || rect.top > vh) return;
+      var speed = parseFloat(el.getAttribute('data-parallax')) || 0.1;
+      var center = rect.top + rect.height / 2 - vh / 2;
+      var y = -center * speed;
+      var img = el.tagName === 'IMG' ? el : el.querySelector('img');
+      if (img) img.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0)';
+    });
+    ticking = false;
+  };
+  if (!reduce) {
+    window.addEventListener('scroll', function(){
+      if (!ticking) { ticking = true; requestAnimationFrame(parallax); }
+    }, {passive:true});
+    parallax();
+  }
+
+  // form (poptávka, bez odeslání na server v demu)
+  var form = document.getElementById('reqForm');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var ok = true;
+    form.querySelectorAll('[required]').forEach(function(f){
+      if (!f.value.trim()) { ok = false; f.style.borderColor = '#B94F20'; } else { f.style.borderColor = ''; }
+    });
+    if (ok) { document.getElementById('reqOk').classList.add('show'); form.reset(); }
+  });
+
+  // WhatsApp bubble
+  var bubble = document.getElementById('waBubble');
+  var bubbleTimer = setTimeout(function(){
+    if (!sessionStorage.getItem('waClosed')) bubble.classList.add('show');
+  }, 6000);
+  document.getElementById('waClose').addEventListener('click', function(){
+    bubble.classList.remove('show'); clearTimeout(bubbleTimer);
+    try { sessionStorage.setItem('waClosed', '1'); } catch(e) {}
+  });
+})();
+</script>
+</body>
+</html>
