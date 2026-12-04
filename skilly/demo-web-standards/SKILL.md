@@ -43,7 +43,9 @@ Cíl: majitel firmy otevře odkaz a do 5 sekund si řekne "tohle chci". Nikoho n
 - Mikrointerakce jsou povinné a měří se, viz sekce H (reveal při scrollu, hover, počty). Respektuj `prefers-reduced-motion`.
 - Výkon: fotky WebP, `loading="lazy"`, LCP pod 2,5 s, žádné těžké knihovny ve standard tieru.
 
-## D. 3D prvek z oboru (premium povinně, standard doporučeně)
+## D. 3D prvek z oboru (volitelný, jen u tvrdých předmětů)
+**Zákaz (Adam 4.12.2026):** žádný 3D model ovoce, zeleniny, jídla ani jiných organických tvarů (3D jahoda nebyla hezká). U takových oborů 3D vynech a nahraď živými fotkami klienta, parallaxem a jemnými animacemi. 3D je povinné nikdy, jen když jde o tvrdý předmět a dá se udělat opravdu věrně.
+
 Jeden 3D objekt, který souvisí s oborem a dělá web živým: tenisový míček nebo raketa, pneumatika nebo disk, nůžky, zubní kartáček, láhev produktu. Three.js (importmap z jsDelivr), realistické materiály (filc, kov, guma, sklo), skutečný tvar (např. šev tenisového míčku jako křivka na kouli), světla key a rim. Reaguje na myš a scroll, jemně se pohybuje (skok, rotace). Nesmí překrývat nadpis ani CTA, na mobilu menší. Když WebGL selže, prvek zmizí a web funguje dál. Žádné kreslené ani "clipart" modely.
 
 ## E. Premium tier (navíc)
@@ -91,6 +93,6 @@ Cíl je mít pro každý obor schválenou šablonu (kadeřnictví, autoservis, k
 - [ ] WhatsApp tlačítko (když má firma WhatsApp nebo mobil)
 - [ ] Všechny sociální sítě z dossieru odkázané
 - [ ] Žádný AI patos a nepodložené přívlastky (pravidla A9 a A10)
-- [ ] 3D prvek (premium povinně) nepřekrývá text a má fallback
+- [ ] 3D prvek jen u tvrdých předmětů (nikdy ovoce či organické tvary), nepřekrývá text a má fallback
 - [ ] Sekce H: 8+ scroll prvků, 8+ hover pravidel, 3 druhy animací, galerie 8+, sekce recenzí, ikony sociálních sítí
 - [ ] Poučky od Adama splněny (poucky-od-adama.md)

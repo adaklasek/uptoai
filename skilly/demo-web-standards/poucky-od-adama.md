@@ -24,3 +24,4 @@ Každá Adamova připomínka k webu se tu stane obecným pravidlem pro všechny 
 | 2026-12-03 | obecně | Ikony všech sociálních sítí, které byznys používá, a aktivní hledání jejich profilů (H6) | ano | 1 |
 | 2026-11-29 | tenisová hala | Logo: typografický wordmark nebo logo klienta, nikdy kreslená ikonka | ne | 1 |
 | 2026-11-29 | tenisová hala | 3D prvek vypadá jako skutečný předmět (textura, švy, světlo) a nepřekrývá text ani CTA | ne | 1 |
+| 2026-12-04 | Steinsland Jordbær | Žádný 3D model ovoce ani organických předmětů, 3D jen u tvrdých předmětů nebo vůbec, nahradit živými fotkami a parallaxem | ne | 1 |
