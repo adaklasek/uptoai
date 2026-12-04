@@ -14,3 +14,10 @@
 - Sociální sítě: Facebook a Instagram odkazy z dossieru, ikony v kontaktu a v patičce.
 - Stav sezóny: mimo sezónu (sezóna 2026 skončila 23.8.2026 podle poznámek v Airtable).
 - JSON-LD LocalBusiness, noindex, llms.txt.
+
+## Kolo 2 (2026-12-04), Web Builder (oprava podle QA kola 1)
+- QA bod 1, recenze: sekce recenzí na webu není (dossier nemá ověřené recenze). Nic se nevymýšlí, čísla 72 recenzí a 98 % z Airtable na web nedávám. Rozhodne Adam, zda najít zdroj (Google, Facebook).
+- QA bod 2, formulář: přidán tlačítko "Skriv til oss" (mailto) a řádek s telefonem pro větší množství. Rezervace ani formulář se nedělají (dossier).
+- QA bod 3, mobil: nejmenší text zvětšen na 13 px (kontakt, patička).
+- QA bod 4, GEO: přidán JSON-LD FAQPage se 4 otázkami, odpovědi jen z dossieru (sezóna, selvplukk, utsalgssteder, objednávky).
+- Zachováno: vzhled, barvy, parallax na hero.

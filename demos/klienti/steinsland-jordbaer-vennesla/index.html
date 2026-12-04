@@ -35,6 +35,34 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Når er det sesong for jordbær?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Jordbærsesongen varer typisk fra slutten av juni til august, avhengig av været. Sesongen 2026 er over. Følg Facebook og Instagram for start av neste sesong."}
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jeg plukke jordbær selv?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Ja. Steinsland Jordbær er selvplukk og selvbetjening. Utsalgene er døgnåpne hele året."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hvor kan jeg kjøpe jordbær?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Tre utsalgssteder: Vennesla sentrum (Torsbyvegen 4700, ved Sport 1), Mosby (4619, ved Moseid bakeri) og Vigeland (Vigeland Brugs veg 4708, ved Holbæk Rør)."}
+    },
+    {
+      "@type": "Question",
+      "name": "Hvordan bestiller jeg større mengder?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Ring +47 413 60 545 noen dager i forveien."}
+    }
+  ]
+}
+</script>
 <style>
 :root{
   --red:#B82132;
@@ -171,7 +199,7 @@ section{padding:96px 0;position:relative}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .contact-card{display:flex;flex-direction:column;gap:10px;padding:34px;border-radius:var(--radius);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);text-decoration:none;transition:background-color .35s,transform .35s var(--ease),border-color .35s}
 .contact-card:hover{background:rgba(255,255,255,.14);transform:translateY(-6px);border-color:rgba(255,255,255,.35)}
-.contact-card small{text-transform:uppercase;letter-spacing:.12em;font-size:12px;opacity:.7;font-weight:700}
+.contact-card small{text-transform:uppercase;letter-spacing:.12em;font-size:13px;opacity:.7;font-weight:700}
 .contact-card strong{font-family:"Fraunces",serif;font-size:clamp(24px,3vw,34px);font-weight:600;word-break:break-word}
 .contact-card span{opacity:.8;font-size:15px}
 .social{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
@@ -186,7 +214,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;
 footer .logo{color:var(--cream)}
 footer a{text-decoration:none;transition:color .3s}
 footer a:hover{color:#E9B949}
-footer .credits{width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:12px;opacity:.7}
+footer .credits{width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:13px;opacity:.7}
 
 /* whatsapp float */
 .wa{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px}
@@ -384,6 +412,10 @@ footer .credits{width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top
         <strong>john@hommegaard.no</strong>
         <span>John, Steinsland Jordbær</span>
       </a>
+    </div>
+    <div class="reveal" style="--d:.12s;margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+      <a class="btn btn-primary" href="mailto:john@hommegaard.no?subject=Hei%20fra%20nettsiden">Skriv til oss</a>
+      <span style="opacity:.8;font-size:15px">Skriv til oss på e-post, eller ring for større mengder.</span>
     </div>
     <div class="social reveal" style="--d:.15s" aria-label="Sosiale medier">
       <a href="https://www.facebook.com/steinslandjordber/" target="_blank" rel="noopener" aria-label="Facebook Steinsland Jordbær">
