@@ -196,6 +196,14 @@ section{padding:96px 0;position:relative}
 .contact{background:var(--green);color:var(--cream)}
 .contact .sec-head p{color:rgba(251,246,238,.78)}
 .contact .eyebrow{color:#E9B949}
+.contact-form{margin-top:28px;max-width:640px;display:grid;gap:14px}
+.contact-form h3{font-family:"Fraunces",serif;font-size:clamp(24px,3vw,30px);font-weight:600;margin:0}
+.contact-form .cf-note{opacity:.8;font-size:15px;margin:0}
+.contact-form label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.contact-form input,.contact-form textarea{font:inherit;font-size:16px;padding:14px 16px;border-radius:12px;border:1px solid rgba(251,246,238,.35);background:rgba(255,255,255,.08);color:var(--cream);transition:border-color .3s,background-color .3s}
+.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:#E9B949;background:rgba(255,255,255,.14)}
+.contact-form .btn{justify-self:start}
+.contact-form .cf-status{margin:0;font-size:15px;min-height:1em}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .contact-card{display:flex;flex-direction:column;gap:10px;padding:34px;border-radius:var(--radius);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);text-decoration:none;transition:background-color .35s,transform .35s var(--ease),border-color .35s}
 .contact-card:hover{background:rgba(255,255,255,.14);transform:translateY(-6px);border-color:rgba(255,255,255,.35)}
@@ -413,10 +421,15 @@ footer .credits{width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top
         <span>John, Steinsland Jordbær</span>
       </a>
     </div>
-    <div class="reveal" style="--d:.12s;margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center">
-      <a class="btn btn-primary" href="mailto:john@hommegaard.no?subject=Hei%20fra%20nettsiden">Skriv til oss</a>
-      <span style="opacity:.8;font-size:15px">Skriv til oss på e-post, eller ring for større mengder.</span>
-    </div>
+    <form class="contact-form reveal" id="kontaktForm" style="--d:.12s" novalidate>
+      <h3>Skriv til oss</h3>
+      <p class="cf-note">Napište nám, co potřebujete. Větší množství nejlépe objednáte telefonem několik dní předem. Zprávu otevřeme v e-mailu.</p>
+      <label>Jméno<input type="text" name="jmeno" autocomplete="name" required></label>
+      <label>Telefon nebo e-mail<input type="text" name="kontakt" autocomplete="tel" required></label>
+      <label>Zpráva<textarea name="zprava" rows="4" required></textarea></label>
+      <button class="btn btn-primary" type="submit">Odeslat zprávu</button>
+      <p class="cf-status" id="kontaktStatus" role="status"></p>
+    </form>
     <div class="social reveal" style="--d:.15s" aria-label="Sosiale medier">
       <a href="https://www.facebook.com/steinslandjordber/" target="_blank" rel="noopener" aria-label="Facebook Steinsland Jordbær">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
@@ -557,6 +570,20 @@ footer .credits{width:100%;border-top:1px solid rgba(255,255,255,.1);padding-top
   }, 6000);
   document.getElementById('waClose').addEventListener('click', function(){
     closed = true; bubble.classList.remove('show');
+  });
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('kontaktForm'); if(!f) return;
+  var st=document.getElementById('kontaktStatus');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var j=f.jmeno.value.trim(), k=f.kontakt.value.trim(), z=f.zprava.value.trim();
+    if(!j||!k||!z){ st.textContent='Vyplňte prosím jméno, kontakt a zprávu.'; return; }
+    var body='Jméno: '+j+'\nKontakt: '+k+'\n\n'+z;
+    window.location.href='mailto:john@hommegaard.no?subject='+encodeURIComponent('Zpráva z webu: '+j)+'&body='+encodeURIComponent(body);
+    st.textContent='Otevírá se váš e-mailový program.';
   });
 })();
 </script>

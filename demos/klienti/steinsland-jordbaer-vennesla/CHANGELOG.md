@@ -21,3 +21,9 @@
 - QA bod 3, mobil: nejmenší text zvětšen na 13 px (kontakt, patička).
 - QA bod 4, GEO: přidán JSON-LD FAQPage se 4 otázkami, odpovědi jen z dossieru (sezóna, selvplukk, utsalgssteder, objednávky).
 - Zachováno: vzhled, barvy, parallax na hero.
+
+## Kolo 3 (2026-12-04), Web Builder (oprava podle QA kola 2)
+- QA bod 2, kontakt: tlačítko "Skriv til oss" nahrazeno skutečným kontaktním formulářem (jméno, telefon nebo e-mail, zpráva). Bez výběru termínu, bez košíku, bez slibu objednávky. Odeslání otevře e-mail na john@hommegaard.no s vyplněným textem. Tlačítka Ring a e-mail zůstávají nad formulářem.
+- QA bod 1, recenze: ZŮSTÁVÁ OTEVŘENÉ. Dossier nemá ověřené recenze (FB a IG nebyly načteny). Citace z Airtable Notes se na web nedávají. Stopku H5 nelze splnit poctivě bez zdroje. Rozhodne Adam: najít zdroj (Google profil, Facebook) nebo výjimku z H5.
+- Adresa: stále Homme 10, 4715 Øvrebø (web farmy), Drivenesvegen 101 čeká na potvrzení Adama.
+- Zachováno: mobilní písmo 13 px, FAQPage, parallax, barvy a fonty, žádné 3D ovoce, bez ceny, bez zmínky Lovable.
