@@ -24,7 +24,7 @@ Sem házej odkazy, každý na vlastní řádek s pomlčkou. Poznámka je dobrovo
 
 # Mé vlastní nápady
 
-Příspěv
+- Příspěvek o tom, jak díky obsidianu můžu pro ai držet kontext a řídit agenty
 
 # Použité
 - 
