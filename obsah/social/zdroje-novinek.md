@@ -8,7 +8,7 @@ upravuje: Adam (přidává odkazy), COO
 Agent z nich čerpá novinky a vzorce virálních postů. Vzorec ber, text nekopíruj. Každé tvrzení o funkci nástroje ověř na oficiálním webu nástroje.
 
 ## Newslettery a blogy o AI (EN)
-- The Deep View: https://www.thedeepview.ai
+- The Deep View: https://www.thedeepview.com (odkaz od Adama)
 - The Rundown AI: https://www.therundown.ai
 - TLDR AI: https://tldr.tech/ai
 - Ben's Bites: https://www.bensbites.com

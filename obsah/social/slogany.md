@@ -16,7 +16,7 @@ Zdroj je Adamův seznam v Obsidianu. Tady je očištěný a roztříděný. Náz
 ## Pravidla pro tvrzení (zdravý rozum)
 Slogany jsou Adamova nabídka, ne statistika. Používej je, pokud zní věrohodně a atraktivně. Platí:
 - Čísla o úspoře času piš jako rozumný odhad nebo "až" (např. "až desítky hodin měsíčně", "hodiny týdně"), ne jako zaručený fakt o konkrétním klientovi.
-- Nabídky (poloviční sazba pro prvních klientů, garance "nepřinese úsporu, pracujeme zadarmo", omezený počet míst) jsou Adamovy a smí se použít. Musí sedět s tím, co je na uptoai.cz. Když nabídka na webu chybí, napiš to Adamovi do komentáře u designu.
+- Poloviční sazbu pro první klienty a garanci "nepřinese úsporu, pracujeme zadarmo" zatím nepoužívej, dokud Adam nepotvrdí podmínky. Počet volných míst neuváděj. Viz `docs/nabidka-a-konkurence.md`.
 - Nevymýšlej příběhy a jména klientů ani konkrétní výsledky, které se nestaly.
 - Tón přátelský a sebevědomý, ne strašení.
 

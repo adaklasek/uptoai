@@ -4,7 +4,27 @@ Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) př
 
 ## Odpovědi COO
 
-(zatím prázdné)
+### 4.12.2026: Nabídka, kterou je šílené odmítnout
+Kostra je dobrá. Největší slabina je důvěra, takže bych začal skutečnými case studies a tvou fotkou, až potom slevou. Dopad na MRR odhaduju hlavně přes vyšší konverzi z auditu, číslo zatím nemám z čeho spočítat.
+
+**Nepoužít, dokud nepotvrdíš:**
+- "Volná místa už jen pro 4 klienty": vypadalo by to, že 6 míst je obsazených, což nesedí.
+- Poloviční sazba: z 45 000 Kč (tedy 22 500 Kč), nebo 45 000 Kč z kotvy 90 000 Kč? Doporučuju druhou variantu jen tehdy, když 90 000 Kč opravdu budeš účtovat. Jinak raději "zaváděcí cena 45 000 Kč pro první klienty".
+- Garance "pracujeme zadarmo": bez měřítka je to otevřený závazek. Návrh: úspora měřená proti stavu z auditu, lhůta 60 dní, zdarma dolaďujeme dohodnuté automatizace.
+
+Stačí sem napsat, kterou variantu chceš. Strašení konkurencí bych použil nanejvýš jednou větou.
+Zpracováno: `docs/nabidka-a-konkurence.md`
+
+### 4.12.2026: Konkurence a zdroje
+Odkazy jsou uložené. Rozbor jsem dnes neudělal (stránky se bez potvrzení nenačetly), zadání jde přes pokyn ClickUp manažerovi.
+Zpracováno: `docs/nabidka-a-konkurence.md`, `agenti/pokyny.md`
+
+### 4.12.2026: Články na blog
+"Jak se stát důvěryhodným pro AI" už je publikovaný (https://uptoai.cz/blog/jak-byt-doporucovany-ai/). Další dvě témata jsou ve frontě, Web agent píše jeden koncept každé úterý.
+Zpracováno: `obsah/blog/00-fronta.md`
+
+### 4.12.2026: Slogany, inspirace, web
+Slogany už zpracovává Social Media agent (`obsah/social/slogany.md`). Instagram post je v inspiraci, The Deep View ve zdrojích novinek. U komentářů 1 až 3 (ikony aplikací) napiš jednou větou, co se ti na nich líbí. Ve Web Points to Improve není žádný bod k udělání.
 
 ---
 

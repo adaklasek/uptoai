@@ -20,7 +20,7 @@ Sem házej odkazy, každý na vlastní řádek s pomlčkou. Poznámka je dobrovo
 - fakturoid.cz/blog [agent: nástroj naší cílovky, měsíční souhrny novinek = zdroj témat]
 
 ## Příspěvky k replikaci
-- 
+- https://www.instagram.com/p/DfyXs71ivWK/?img_index=7 [z dashboardu 3.12., Social Media agent doplní popis]
 
 ## Použité
 - 
