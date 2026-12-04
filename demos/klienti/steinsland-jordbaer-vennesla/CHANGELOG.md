@@ -1,0 +1,16 @@
+# CHANGELOG: Steinsland Jordbær (Vennesla, Norsko)
+
+## Kolo 1 (2026-12-04), Web Builder
+- Lead: zadání od Adama (4.12.2026), tier standard, web v norštině (bokmål). Fakta jen z dossieru (web farmy hommegaard.no).
+- Vlastní kód HTML/CSS/JS v jednom souboru, bez Lovable a bez 3D modelu ovoce (podle poučky z 4.12.2026).
+- Fonty: Fraunces (nadpisy) a Manrope (text). Barvy: #B82132, #1F3B2D, #FBF6EE, #2A2222.
+- Sekce H: scroll reveal (třída reveal, reveal-left, reveal-zoom, stagger, slova po jednom), parallax pásmo, počítadlo 40+ a 3 utsalgssteder, marquee, hover efekty na tlačítkách, kartách, galerii, odkazech, ikonách sítí, počítadla.
+- Hero: slideshow ze 3 fotek klienta z Unsplash, Ken Burns, fallback pro prefers-reduced-motion.
+- Fotky: 10 WebP z Unsplash (CDN images.unsplash.com, ID z veřejných stránek fotek). UNSPLASH_ACCESS_KEY není nastaven (API vrací 401), proto nelze volat download_location. Chybí fotky klienta (FB a IG nebyly načteny, robots.txt).
+- Adresa: sídlo Homme 10, 4715 Øvrebø (z webu farmy). Adresa Drivenesvegen 101 z zadání NENÍ na webu, dokud Adam nepotvrdí, že je to prodejní místo.
+- Ceny, recenze a otevírací doba jednotlivých míst: nejsou na webu (dossier je neověřuje). Sekce recenzí vynechána (dossier: zdroje neověřené).
+- Rezervace: není. Formulář ani online objednávka nejsou v dossieru, na webu je telefon a e-mail.
+- WhatsApp: plovoucí tlačítko na +47 413 60 545 (ověřit, že jde o WhatsApp číslo).
+- Sociální sítě: Facebook a Instagram odkazy z dossieru, ikony v kontaktu a v patičce.
+- Stav sezóny: mimo sezónu (sezóna 2026 skončila 23.8.2026 podle poznámek v Airtable).
+- JSON-LD LocalBusiness, noindex, llms.txt.
