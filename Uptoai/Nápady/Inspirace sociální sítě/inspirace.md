@@ -20,11 +20,13 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - fakturoid.cz/blog [agent: nástroj naší cílovky, měsíční souhrny novinek = zdroj témat]
 
 ## Příspěvky k replikaci
-- https://www.instagram.com/p/DfyXs71ivWK/?img_index=7 [z dashboardu 3.12., Social Media agent doplní popis]
+- [] https://www.instagram.com/p/DfyXs71ivWK/?img_index=7 [z dashboardu 3.12., Social Media agent doplní popis]
+- []
+
 
 # Mé vlastní nápady
 
 (přesunuto: vlastní nápady a hlasovky piš do `Nápady na posty.md`)
 
-# Použité
+# Hotovo
 - 

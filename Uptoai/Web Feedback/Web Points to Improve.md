@@ -1,6 +1,6 @@
 ---
 typ: pozadavky
-spustit: ne
+spustit: ano
 ---
 
 # Web Points to Improve (uptoai.cz)
@@ -8,13 +8,30 @@ spustit: ne
 **Jak to funguje:** do sekce Todo piš cokoli, kdykoli (`- [ ] co a kde`, screenshot vlož přes Ctrl+V, odkaz na inspiraci s popisem, detaily odsazeně pod bod). Až budeš chtít, přepni `spustit: ne` na `spustit: ano`. Web agent při nejbližším běhu (Po-Pá 9:41 a 15:41) udělá všechno najednou jedním commitem a přepne zpět na `ne`. Nebo mi napiš do chatu "zpracuj web feedback".
 
 # 1. Todo
-- [ ] 
+- [ ] To schéma se mi líbí ale mám k tomu pár úprav:
+
+1. Odstraň ty tečky v pozadí.
+2. Chtěl bych, aby to moje logo bylo v kruhovém rámečku a ne ve čtvercovém.
+3. Ty efekty kolem loga a ty jezdící čáry dej na poloviční rychlost.
+4. Chci, aby se to logo točilo pomaličku proti směru hodinových ručiček a aby pokaždé, když do něj přijede čára, tak se mírně zvětšilo a pak zmenšilo. ![[Pasted image 20261205131743.png]]
+- [ ] tlačítka teď jezdí plynule, ale ty barvy se na sebe moc namačkaly. Potřebuju, ať jsou roztažené a ať to přechází plynuleji. ![[Pasted image 20261205132046.png]]
+- [ ] Šlo by udělat, aby hoover efekt toho tlačítka byl, že se prolínání barev dynamicky zrychlí a to tlačítko se malinko zvětší?  Zatím to udělej jenom na tom tlačítku v liště a až vyladíme to tlačítko v liště, tak pak to aplikujeme na ostatní tlačítka na webu. 
+- [ ]   jak na webu máme" # Rutinu předáme AI agentům. Vám zůstane práce, za kterou vás platí.", tak bych chtěl, aby se u "práce, za kterou vás platí."  Přidal následující efekt: tento text se smaže s kurzorem a dopíše se tam „více volného času“, opět barevně. další věc: to se pak smaže a dopíše se tam "čas na to podstatné".  To se smaže a dopíše se tam "prostor pro další projekty".  To se smaže a zase se tam napíše „práce, za kterou vás platí“ a pojede to takhle dokolečka. 
+- [ ] Navrhneme, postavíme a provozujeme AI agenty, kteří odpovídají zákazníkům, hlídají follow-upy a dělají back-office. Na vašich nástrojích, s vaší kontrolou. První výsledky do 14 dní.  Tady dopiš s garancí vrácení peněz.
+- [ ]  Logo v liště je super. Chtěl bych, aby se točilo nonstop pomaličku proti směru hodinových ručiček a hover efekt bude ten, že se malinko zvětší a pořád se bude točit. ![[Pasted image 20261205132710.png]]
+- [ ] V liště bych ty odkazy potřeboval trošku roztáhnout, aby nebyly tak namačkané, a chtěl bych, aby hover efekt tak měly víc mentolovou barvu firmy. ![[Pasted image 20261205133238.png]]
+- [ ] ## Vytvoříme vám agenta na míru, který bude -> ## Vytvoříme vám  AI agenta na míru, který bude
+- [ ] Do sekce otázek přidej otázku: „Co přesně znamená garance vrácení peněz?“ A jako odpověď tam dej, že uděláme maximum pro to, abyste byli spokojení. To znamená, že ručíme za to, že automatizace bude dělat přesně to, co chcete, podle zadání. Pokud ne, vrátíme vám peníze v plné výši. 
+- [ ]  Na místech na webu, kde se píše o garanci vrácení peněz, to udělají jako odkaz a ten odkaz povede na otevřenou otázku v sekci FAQ. 
+- [ ] ty čtyři kroky bych chtěl udělat interaktivní.  Moje vize je taková, že by to byly kartičky, které by byly očíslované. V podstatě na každé kartičce by bylo to, co je popsané tady níže. Ty kartičky by byly na sobě s tím, že pod nejvyšší kartičkou by bylo vidět, že je pod ní další kartička, která by byla mírně pootočená, aby bylo vidět, že tam něco je, taky i pomocí stínování. Vedle toho by byly šipky, které by si uživatel mohl překlikávat, a bylo by tam potom efekt, že ta kartička se vysune, hodí se dozadu a zobrazí se kartička s dalším krokem. U tady tohodle bych chtěl ještě takový easter egg, který by tam přidal pátou kartičku, a to takovou, že „pustíme se do další automatizace“. ![[Pasted image 20261205133800.png]]
+
+
 
 # 2. Otázky od agenta
 (když něčemu nerozumí, přesune bod sem a připíše `> Otázka: ...`. Odpověz pod to a bod vrať do Todo.)
 - [ ] Doplnění k bodu „Weby“
   > Otázka: Odkaz zatím vede na hotové weby na /portfolio/. Myslel jsi tam i ukázkové designy podle oborů? Šablony v demos/ mají nevyplněná místa a demo weby leadů nemají souhlas klienta, proto jsem je nezveřejnil.
-- [ ] Doplnění k bodu „garance vrácení peněz“
+- [x] Doplnění k bodu „garance vrácení peněz“
   > Otázka: Text je na webu podle zadání. Podmínky garance (za jakých okolností a do kdy) na webu nejsou. Pošli je a doplním je do FAQ. V anglické verzi jsem nadpis neměnil.
 
 # 3. Done
