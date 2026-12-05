@@ -12,7 +12,7 @@ import json, re, sys, argparse, pathlib
 from playwright.sync_api import sync_playwright
 
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0001F000-\U0001F2FF]")
-PLACEHOLDER = re.compile(r"lorem ipsum|jméno příjmení|vaše firma|popis služby|\[email\]|\[hodiny\]|123[- ]?456[- ]?789|TODO", re.I)
+PLACEHOLDER = re.compile(r"lorem ipsum|jméno příjmení|vaše firma|popis služby|\[email\]|\[hodiny\]|123[- ]?456[- ]?789|\bTODO\b", re.I)
 GENERATOR = re.compile(r"lovable|gptengineer|edit with|built with|made with|wix\.com|webnode", re.I)
 # AI patos (demo-web-standards A9). Při každé Adamově připomínce sem přidej vzor.
 PATOS = [

@@ -16,3 +16,7 @@
 - Adresa: dossier uvádí Klimešova 2/62 (Airtable, design_brief), Zivefirmy.cz uvádí Staňkova 597/22. Na demu je Klimešova, ověřit telefonem.
 - Recenze, sociální sítě a vlastní fotky klienta nebyly nalezeny. Doplnit, až budou k dispozici.
 - Formulář nemá backend: rezervace se zatím potvrzuje přes WhatsApp nebo telefonicky. Napojení na e-mail nebo kalendář je další krok.
+
+## Kolo 0, doplnění (5. 12. 2026)
+- Přidán JSON-LD FAQPage z reálných otázek sekce FAQ.
+- Ověření sociálních sítí a recenzí (WebSearch, info-brno.cz, nejremeslnici): nic nenalezeno, sekce zůstávají vynechané podle H5 a H6. Pokud se profil nebo recenze najdou, doplnit.
