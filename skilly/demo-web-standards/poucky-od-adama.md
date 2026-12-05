@@ -29,3 +29,5 @@ Každá Adamova připomínka k webu se tu stane obecným pravidlem pro všechny 
 | 2026-12-05 | Elstep, Studio Crystal, BUDvet | Přestavba mimo Lovable: nový web do repa demos/klienti/<slug>/, nahradit demo_url, Lovable se nepoužívá (zadal Adam) | ne | 3 |
 | 2026-12-05 | AUTO ROBERT | Hero s rotující slideshow: 3 fotky, pomalý zoom, přepínání po 5 s, aby hero působil jako prezentační video | ne | 1 |
 | 2026-12-05 | AUTO ROBERT | Online rezervace termínu musí být v demu funkční (formulář s potvrzením), protože ji Adam klientovi nabízí | ne | 1 |
+| 2026-12-05 | Elstep | Na mobilu nesmí sekce přesahovat přes obrázek ani pás s parallaxem: oříznout pozadí (overflow hidden) a omezit posun, nadpis sekce musí mít odsazení (měří se vizuálně) | ne | 1 |
+| 2026-12-05 | Elstep | Formulář po odeslání ukáže potvrzení ("Děkujeme, ozveme se"), nebo se nabídka nesmí tvářit jako poptávka přes web | ne | 1 |

@@ -43,3 +43,13 @@
 - Dossier (Airtable web_dossier): doplněn řádek `RECENZE: NENALEZENY (Google, Firmy.cz, Facebook, NejŘemeslnící, Zbozi.cz)`. Sekce recenzí na webu zůstává vynechána.
 - Dossier opraven: URL elstep.cz/inpage/reference-firmy-elstep-elektrikar/ se přesměrovává (302) na nicsell.com, tedy jde o stránku k prodeji domény, ne o reference firmy. Parkovaná doména platí.
 - Web beze změny kódu (kolo 4 zůstává na main), QA předáno ke kontrole.
+
+## Kolo 6 (Web Builder, 5. 12. 2026, oprava podle QA kola 2, qa_round 2, skóre 7)
+- Mobil, sekce O firmě: pás s parallaxem je nyní oříznutý (overflow hidden) a jeho posun se omezuje na ±55 px, takže nepřekrývá nadpis. Nad sekcí O firmě je na mobilu větší odsazení.
+- Pás "Jedna firma pro celý elektro rozvod": překryv ztmaven z 55 % na 65 %, bílý text má lepší kontrast.
+- Stat "5 oblastí služeb": popisek zůstává (pruh pod hero, "oblastí služeb od jedné firmy").
+- Sekce Realizace: přidán popisek "Ilustrační fotografie, ne z klientových zakázek".
+- Kontakt: po odeslání formuláře se zobrazí potvrzení "Děkujeme, ozveme se" (formulář je odeslán přes e-mailového klienta, nabídka nic neslibuje navíc).
+- Hero slideshow (3 fotky), počítadlo, marquee a WhatsApp zůstávají beze změny.
+- Známé mezery: UNSPLASH_ACCESS_KEY v prostředí chybí (API vrací 401), fotky zůstávají z kola 3 a jména autorů nejsou k dispozici. Fotka galerie-8 je použita dvakrát (O firmě a galerie); nová fotka nebyla dostupná bez API klíče.
+- Recenze a sociální sítě: beze změny, dossier má RECENZE: NENALEZENY a žádný profil.
