@@ -1,5 +1,17 @@
-# Nápady na posty
+---
+typ: napady-na-posty
+spustit: ne
+---
 
-Sem piš jeden nápad na řádek, stačí jedna věta. Agent ho při dalším běhu zpracuje (brief, texty, karusel v Canvě, draft v Bufferu) a řádek označí [x].
+# Nápady na posty (Instagram a LinkedIn)
 
+**Jak to funguje:** do sekce Todo piš cokoli, kdykoli (`- [ ] jedna věta o čem post má být`, klidně odkaz na inspiraci nebo screenshot přes Ctrl+V, detaily odsazeně pod bod). Až budeš chtít, přepni `spustit: ne` na `spustit: ano`. Social Media agent při nejbližším běhu (Po-Pá 6:47 a 15:47) zpracuje všechny nápady najednou, přepne zpět na `ne` a hotové body přesune do Done. Nebo mi napiš do chatu "zpracuj nápady na posty".
+
+# 1. Todo
 - [ ] 
+
+# 2. Otázky od agenta
+(když něčemu nerozumí, přesune bod sem a připíše `> Otázka: ...`. Odpověz pod to a bod vrať do Todo.)
+
+# 3. Done
+(hotový bod: `- [x] nápad (hotovo DD.MM., číslo a název designu v Canvě 02_WORKINGS, draft v Bufferu)`)

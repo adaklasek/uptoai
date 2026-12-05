@@ -9,7 +9,7 @@ agenti: "[[social-media]]"
 Cíl: Adam napíše nebo nadiktuje jednu větu, zbytek udělají agenti. Adam schvaluje jen jednou, v Canvě.
 
 ## Tok
-1. **Nápad.** Adam napíše větu (nebo nadiktuje hlasovku) do chatu s COO, nebo do Obsidianu do souboru `Uptoai/Nápady/Nápady na posty.md` (jeden řádek = jeden nápad). Social Media agent ten soubor čte při každém běhu, zpracovaný nápad označí `[x]` a odkáže na podklad. Agent ji zapíše do `obsah/social/podklady/<datum>-<slug>.md` podle `00-sablona-podkladu.md`.
+1. **Nápad.** Adam napíše větu (nebo nadiktuje hlasovku) do chatu s COO, nebo do Obsidianu do souboru `Uptoai/Nápady/Nápady na posty.md`, stejný režim jako web feedback: sekce Todo, Otázky od agenta, Done, přepínač `spustit: ano/ne`, nebo pokyn "zpracuj nápady na posty" v chatu (COO pak spustí Social Media agenta přes `fire_trigger`). Agent ji zapíše do `obsah/social/podklady/<datum>-<slug>.md` podle `00-sablona-podkladu.md`.
 2. **Brief.** Agent doplní: komu to pomůže, hook (nástroj + výsledek, ne obecná věta), osnova 5 až 8 slidů (1 myšlenka na slide), seznam nástrojů s logy, co je infografika nebo šipka, jedna CTA. Bez hotového briefu se nic nesází.
 3. **Text.** Texty slidů, pak popisky zvlášť (viz níže). Kontrola kvality podle skillu před grafikou.
 4. **Sazba.** Kopie schválené šablony z `01_TEMPLATES` do `02_WORKINGS` jako `NNN název`. Loga z knihovny log, šipky a ikony z šablony, infografika (porovnání, tok, před/po) tam, kde ji brief označí.
@@ -36,6 +36,10 @@ Zdroj log: Simple Icons (npm `simple-icons`), uložená jako SVG na uptoai.cz/so
 - Porovnání nástrojů nebo hype vs. realita: Stůl se dvěma sloupci.
 - Velké číslo nebo lead magnet: Tma, max 1 z 5 postů.
 Před sazbou agent otevře posledních 5 postů v `04_PUBLISHED` a `02_WORKINGS` a nesmí použít stejnou šablonu a stejné rozložení obálky dvakrát po sobě. Šablonu vždy přizpůsobí obsahu (jiný počet slidů, jiné barevné akcenty v rámci značky, jiný typ diagramu).
+
+## Úsudek a editovatelnost
+- Který podklad (šablonu, rozložení, fotku, typ diagramu) použít, rozhoduje agent vlastním úsudkem podle obsahu a podle toho, co se nedávno publikovalo. Pravidla výše jsou vodítko, ne tabulka. Svou volbu stručně zdůvodní v komentáři u designu v Canvě.
+- Texty v Canvě jsou vždy samostatné textové bloky podle druhu: nadpis zvlášť, tělo zvlášť, popisek, číslo a CTA každé zvlášť, žádný souvislý blok se dvěma styly. Bloky jsou pojmenované a nesloučené, aby Adam mohl upravit jedno bez rozbití zbytku.
 
 ## Kontrola layoutu před předáním (povinná)
 Po sazbě agent každý slide zkontroluje: `export-design` do PNG a podívá se na každý slide. Zkontroluje překryv textů, text přetékající mimo okraj, logo přes text, nečitelný kontrast, příliš mnoho textu na slide (max cca 35 slov), zarovnání a konzistentní okraje (min. 80 px). Cokoli z toho najde, opraví a export zopakuje, max 3 kola. Do `02_WORKINGS` smí jen post, který by Adam mohl poslat bez úprav.
