@@ -38,3 +38,8 @@
 - Sociální sítě: dossier žádné nenašel, ikony nejsou. Jediná ikona je WhatsApp.
 - Známá mezera: UNSPLASH_ACCESS_KEY není v prostředí, fotky jsou z kola 3 (14 souborů v img/), některé se opakují (hero a galerie), atribuce je obecná. Po doplnění klíče přidat ostatní fotky z Unsplash a jména autorů.
 - Mezera: ceny ani otevírací doba nejsou v dossieru, na webu nejsou.
+
+## Kolo 5 (Web Builder, 5. 12. 2026, oprava dossieru podle QA kola 1)
+- Dossier (Airtable web_dossier): doplněn řádek `RECENZE: NENALEZENY (Google, Firmy.cz, Facebook, NejŘemeslnící, Zbozi.cz)`. Sekce recenzí na webu zůstává vynechána.
+- Dossier opraven: URL elstep.cz/inpage/reference-firmy-elstep-elektrikar/ se přesměrovává (302) na nicsell.com, tedy jde o stránku k prodeji domény, ne o reference firmy. Parkovaná doména platí.
+- Web beze změny kódu (kolo 4 zůstává na main), QA předáno ke kontrole.
