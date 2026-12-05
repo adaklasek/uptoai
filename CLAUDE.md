@@ -533,6 +533,8 @@ Make.com = lineární workflow, ne skutečné agenty. n8n má nativní AI Agent 
 ### n8n nasazeno (1.11.2026)
 - **URL**: https://n8n.uptoai.cz (Hetzner VPS, Caddy reverse proxy, Docker)
 - **Credentials**: Airtable, Anthropic, SMTP (Zoho), Apify, Telegram – vše nastaveno
+- **Credentials (ověřeno 5.12.2026, před zakládáním nového vždy `list_credentials`)**: Airtable `duvLxWR2drySwYsB`, Anthropic `2FkLBbUBQMEMy7fb`, Zoho `GmPDnh1EXxC0iXAh`, ClickUp API `vDFrjkZslfYJi0vf` (už používá Dispečer od 30.11.), Header Auth `7c2IV3H7Mvd3RfLD` (token Vykonavatele), Header Auth `RqyTm09UUmzLB5Rk` (token Runnera `trig_01Egj7YKZLoev3fdHZsQAuDG`; hlavička musí mít Name `Authorization`, Value `Bearer <token>`).
+- **Runner s API triggerem** (od 5.12.2026): jediná rutina, která jde spustit z n8n. API trigger jde přidat jen při vytvoření úlohy (claude.ai/code/routines, New task, Set up manually, tlačítko + u Trigger, API). Router `6mg4y9ovRrawrSFv` posílá `{"agent":"<slug>","record_id":"..."}`, Runner načte `agenti/<slug>.md`.
 - **Aktivní workflows**: Analyst Agent (cOEBh1jIYPL8SUI7), Drafter v2 (dx76QKy76Na3OyiQ), Sender (yRA3kCuQauHtzRME)
 
 ### Agenti plánovaní pro n8n
