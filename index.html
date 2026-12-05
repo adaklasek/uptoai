@@ -79,27 +79,29 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@200;300;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/home.css?v=20261117a">
+  <link rel="stylesheet" href="/home.css?v=20261205">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/nav.css?v=20261205">
+<link rel="stylesheet" href="/hub.css?v=20261205">
 </head>
 <body>
 
-  <header class="nav" id="nav">
-    <div class="wrap">
-      <a href="/" class="logo" aria-label="uptoai domů"><img src="/logo.svg" alt="" class="nav-logo-img" width="26" height="26"><span class="logo-text">upto<span>ai</span></span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#co-stavime">Co stavíme</a></li>
-        <li><a href="#cenik">Ceník</a></li>
-        <li><a href="#jak">Jak to probíhá</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="/reference/">Reference</a></li>
-        <li><a href="/reseni/">Řešení</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="/en/" class="nav-lang" hreflang="en">EN</a></li>
-        <li><a href="#audit" class="btn btn-volt nav-cta">Audit zdarma</a></li>
+  <header class="un" id="unNav">
+    <div class="un-in">
+      <a href="/" class="un-logo" aria-label="uptoai domů"><img src="/logo.svg" alt="" width="34" height="34"><span>upto<b>ai</b></span></a>
+      <ul class="un-links" id="unLinks">
+        <li><a class="un-a" href="/#co-stavime">Co stavíme</a></li>
+        <li><a class="un-a" href="/#cenik">Ceník</a></li>
+        <li><a class="un-a" href="/#jak">Jak to probíhá</a></li>
+        <li><a class="un-a" href="/#faq">FAQ</a></li>
+        <li><a class="un-a" href="/reference/">Reference</a></li>
+        <li><a class="un-a" href="/reseni/">Řešení</a></li>
+        <li><a class="un-a" href="/portfolio/">Weby</a></li>
+        <li><a class="un-a" href="/blog/">Blog</a></li>
+        <li><a class="un-cta" href="/#audit">Audit zdarma</a></li>
+        <li><a class="un-flag" href="/en/" hreflang="en" aria-label="English version" title="English version"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7"/></svg></a></li>
       </ul>
-      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
+      <button class="un-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="unLinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </header>
 
@@ -124,48 +126,34 @@
           </div>
         </div>
 
-        <div class="demo-widget" aria-label="Ukázka provozu AI agentů">
-          <div class="demo-header">
-            <div class="dots"><i></i><i></i><i></i></div>
-            <nav class="demo-tabs-nav" role="tablist">
-              <button class="demo-tab active" role="tab" data-idx="0">Hledání klientů</button>
-              <button class="demo-tab" role="tab" data-idx="1">Odpověď zákazníkovi</button>
-              <button class="demo-tab" role="tab" data-idx="2">Týdenní report</button>
-            </nav>
+        <div class="hubx" role="group" aria-label="Napojení agentů Uptoai na vaše nástroje">
+          <div class="hubx-stage">
+            <svg viewBox="0 0 1000 920" aria-hidden="true">
+            <defs><linearGradient id="hubGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="920"><stop offset="0" stop-color="#2DBF4A"/><stop offset=".35" stop-color="#0BCB91"/><stop offset=".65" stop-color="#0B8ACB"/><stop offset="1" stop-color="#7B5CF0"/></linearGradient></defs>
+            <path class="hubx-wire" d="M120 138H293Q315 138 315 160V438Q315 460 337 460H500"/>
+            <path class="hubx-wire" d="M120 349.6H243Q265 349.6 265 371.6V438Q265 460 287 460H500"/>
+            <path class="hubx-wire" d="M120 570.4H243Q265 570.4 265 548.4V482Q265 460 287 460H500"/>
+            <path class="hubx-wire" d="M120 782H293Q315 782 315 760V482Q315 460 337 460H500"/>
+            <path class="hubx-wire" d="M500 110.39999999999999V460"/>
+            <path class="hubx-wire" d="M880 138H707Q685 138 685 160V438Q685 460 663 460H500"/>
+            <path class="hubx-wire" d="M880 349.6H757Q735 349.6 735 371.6V438Q735 460 713 460H500"/>
+            <path class="hubx-wire" d="M880 570.4H757Q735 570.4 735 548.4V482Q735 460 713 460H500"/>
+            <path class="hubx-wire" d="M880 782H707Q685 782 685 760V482Q685 460 663 460H500"/>
+            <path class="hubx-wire" d="M500 809.5999999999999V460"/>
+            </svg>
+          <button type="button" class="hubx-node" style="left:12%;top:15%" aria-label="WhatsApp" data-text=" agent odpoví na poptávku a domluví termín."><img src="/img/nastroje/whatsapp.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:12%;top:38%" aria-label="Instagram" data-text=" zprávy z profilu se mění na leady."><img src="/img/nastroje/instagram.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:12%;top:62%" aria-label="Gmail" data-text=" agent roztřídí poštu a připraví koncepty odpovědí."><img src="/img/nastroje/gmail.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:12%;top:85%" aria-label="Google Calendar" data-text=" schůzky se zapisují a připomínají samy."><img src="/img/nastroje/googlecalendar.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:50%;top:12%" aria-label="Notion" data-text=" poznámky a úkoly jsou po každém hovoru doplněné."><img src="/img/nastroje/notion.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:88%;top:15%" aria-label="Airtable" data-text=" CRM se aktualizuje bez ručního přepisování."><img src="/img/nastroje/airtable.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:88%;top:38%" aria-label="Shopify" data-text=" agent hlídá objednávky a dotazy zákazníků."><img src="/img/nastroje/shopify.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:88%;top:62%" aria-label="HubSpot" data-text=" follow-upy odcházejí včas a po vašem schválení."><img src="/img/nastroje/hubspot.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:88%;top:85%" aria-label="Make" data-text=" propojí vaše nástroje do jednoho procesu."><img src="/img/nastroje/make.svg" alt=""></button>
+          <button type="button" class="hubx-node" style="left:50%;top:88%" aria-label="Stripe" data-text=" platby a faktury se párují samy."><img src="/img/nastroje/stripe.svg" alt=""></button>
+          <div class="hubx-core"><img src="/logo.svg" alt="Uptoai"></div>
           </div>
-          <div class="demo-body">
-            <div class="demo-card active" data-card="0">
-              <div class="demo-flow">
-                <div class="demo-step" data-delay="0"><span class="ds-agent">Hunter</span><span class="ds-msg">Našel 14 lokálních firem bez online objednávek.</span></div>
-                <div class="demo-step" data-delay="1600"><span class="ds-agent">Analyst</span><span class="ds-msg">6 z nich nemá rezervace ani rychlou odpověď na poptávky.</span></div>
-                <div class="demo-step" data-delay="3200"><span class="ds-agent">Drafter</span><span class="ds-msg">Napsal 6 e-mailů, každý odkazuje na konkrétní věc z webu.</span></div>
-                <div class="demo-step" data-delay="4800"><span class="ds-agent ds-k">Kontrolor</span><span class="ds-msg">1 vrácen k přepisu. 5 prošlo. Opraveno.</span></div>
-                <div class="demo-step" data-delay="6000"><span class="ds-agent ds-a">člověk</span><span class="ds-msg">Schválil v Telegramu jedním klikem.</span></div>
-              </div>
-              <div class="demo-result" data-delay="7200"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>7 oslovení odesláno · 08:14</div>
-            </div>
-            <div class="demo-card" data-card="1">
-              <div class="demo-flow">
-                <div class="demo-step" data-delay="0"><span class="ds-agent ds-ext">Zákazník</span><span class="ds-msg">Napsal v sobotu v 9:12. „Mám zájem o cenovou nabídku."</span></div>
-                <div class="demo-step" data-delay="1600"><span class="ds-agent">Agent</span><span class="ds-msg">Přečetl poptávku, identifikoval zájem o základní balíček.</span></div>
-                <div class="demo-step" data-delay="3200"><span class="ds-agent ds-k">Kontrolor</span><span class="ds-msg">Ověřil odpověď. Vše sedí, cena správná.</span></div>
-                <div class="demo-step" data-delay="4800"><span class="ds-agent ds-a">Vy</span><span class="ds-msg">Dostali jste shrnutí. Odpověď odeslána automaticky.</span></div>
-              </div>
-              <div class="demo-result" data-delay="6200"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Odpověď za 4 minuty · i o víkendu</div>
-            </div>
-            <div class="demo-card" data-card="2">
-              <div class="demo-flow">
-                <div class="demo-step" data-delay="0"><span class="ds-agent">Reporter</span><span class="ds-msg">Vytáhl data z CRM, e-mailu a Airtable. Pondělí 7:00.</span></div>
-                <div class="demo-step" data-delay="1600"><span class="ds-agent">Analyst</span><span class="ds-msg">3 nové leady tento týden. 2 čekají na follow-up.</span></div>
-                <div class="demo-step" data-delay="3200"><span class="ds-agent">Reporter</span><span class="ds-msg">Sestavil přehled. Upozornil na 2 otevřené nabídky starší 7 dní.</span></div>
-              </div>
-              <div class="demo-result" data-delay="4800"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Report v Telegramu v 7:03</div>
-            </div>
-          </div>
-          <div class="demo-footer">
-            <div class="demo-progress"><div class="demo-bar"></div></div>
-            <span>Zjednodušená ukázka z provozu vlastní agentury</span>
-          </div>
+          <p class="hubx-cap">Najeďte nebo klepněte na nástroj a uvidíte, co s ním agent udělá.</p>
         </div>
       </div>
     </section>
@@ -197,8 +185,8 @@
       <div class="wrap">
         <div class="sec-head rv">
           <span class="eyebrow"><b>02</b> · Co stavíme</span>
-          <h2>Konkrétní agenti na konkrétní práci.</h2>
-          <p>Neprodáváme „AI transformaci“. Vezmeme jednu otravnou věc, kterou děláte každý týden, a předáme ji agentovi. Pak další.</p>
+          <h2>Vytvoříme vám agenta na míru, který bude skutečně dělat to, co chcete. <span class="em">S garancí vrácení peněz.</span></h2>
+          <p>Vezmeme jednu otravnou věc, kterou děláte každý den, a naučíme ji dělat Vašeho osobního AI agenta.</p>
         </div>
         <div class="use-cards">
           <article class="use-card rv">
@@ -626,6 +614,8 @@
   </footer>
 
   <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
-  <script src="/home.js" defer></script>
+  <script src="/home.js?v=20261205" defer></script>
+  <script src="/nav.js?v=20261205" defer></script>
+  <script src="/hub.js?v=20261205" defer></script>
 </body>
 </html>

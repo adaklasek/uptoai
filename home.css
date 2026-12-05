@@ -88,11 +88,9 @@ p { margin: 0; }
 }
 .btn-primary { background: var(--accent-gradient); color: var(--accent-ink); }
 .btn-primary:hover { filter: brightness(0.9); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(31,111,74,.3); }
-@keyframes voltShift {
-  0% { background-position: 0% 50%; }
-  100% { background-position: 100% 50%; }
-}
-.btn-volt { background: linear-gradient(90deg, #2DBF4A, #0BCB91, #0B8ACB, #5B3FD4, #9B2DBF, #2DBF4A); background-size: 500% 100%; animation: voltShift 4s linear infinite; color: #fff; }
+@keyframes voltShift { from { background-position: 0% 0; } to { background-position: 100% 0; } }
+/* dvě stejné poloviny gradientu = smyčka bez skoku */
+.btn-volt { background: linear-gradient(90deg, #2DBF4A 0%, #0BCB91 10%, #0B8ACB 20%, #5B3FD4 30%, #0B8ACB 40%, #2DBF4A 50%, #0BCB91 60%, #0B8ACB 70%, #5B3FD4 80%, #0B8ACB 90%, #2DBF4A 100%) border-box; background-size: 200% 100%; animation: voltShift 6s linear infinite; color: #fff; }
 .btn-volt:hover { filter: brightness(1.15); transform: translateY(-1px); }
 .btn-ghost { border-color: var(--line); color: var(--ink); background: transparent; }
 .btn-ghost:hover { border-color: var(--ink); }
@@ -474,7 +472,9 @@ a.port-item:hover { border-color: var(--accent); transform: translateY(-2px); }
   body { font-size: 16.5px; }
   .wrap { padding: 0 16px; }
   .section, .final { padding: 76px 0; }
-  .hero { padding: 56px 0 72px; }
+  .hero { padding: calc(40px + 68px) 0 72px; }
+  .portfolio { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .port-item { min-width: 0; overflow-wrap: anywhere; }
   .sec-head { margin-bottom: 40px; }
   .sec-head p, .hero-sub { font-size: 17.5px; }
   .pains, .plans, .explain, .steps, .calc, .use-cards { grid-template-columns: 1fr; }

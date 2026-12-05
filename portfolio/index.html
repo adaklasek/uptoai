@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio webů | Uptoai</title>
+  <title>Weby, které stavíme | Uptoai</title>
   <meta name="description" content="Weby postavené Adamem Kláskem – od osobních prezentací přes sportovní kluby až po SaaS produkty. Každý web připravený na automatizaci.">
   <link rel="canonical" href="https://uptoai.cz/portfolio/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -125,32 +125,35 @@
       .pf-grid { grid-template-columns: 1fr; gap: 14px; }
     }
   </style>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/nav.css?v=20261205">
 </head>
 <body>
 
   <!-- NAV -->
-  <nav id="nav">
-    <div class="nav-inner">
-      <a href="/" class="nav-logo">
-        <span class="logo-upto">upto</span><span class="logo-ai">ai</span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="/#sluzby">Služby</a></li>
-        <li><a href="/#jak">Jak pracujeme</a></li>
-        <li><a href="/#reference">Reference</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="/#booking" class="nav-cta">Audit zdarma →</a></li>
+  <header class="un" id="unNav">
+    <div class="un-in">
+      <a href="/" class="un-logo" aria-label="uptoai domů"><img src="/logo.svg" alt="" width="34" height="34"><span>upto<b>ai</b></span></a>
+      <ul class="un-links" id="unLinks">
+        <li><a class="un-a" href="/#co-stavime">Co stavíme</a></li>
+        <li><a class="un-a" href="/#cenik">Ceník</a></li>
+        <li><a class="un-a" href="/#jak">Jak to probíhá</a></li>
+        <li><a class="un-a" href="/#faq">FAQ</a></li>
+        <li><a class="un-a" href="/reference/">Reference</a></li>
+        <li><a class="un-a" href="/reseni/">Řešení</a></li>
+        <li><a class="un-a" href="/portfolio/" aria-current="page">Weby</a></li>
+        <li><a class="un-a" href="/blog/">Blog</a></li>
+        <li><a class="un-cta" href="/#audit">Audit zdarma</a></li>
+        <li><a class="un-flag" href="/en/" hreflang="en" aria-label="English version" title="English version"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7"/></svg></a></li>
       </ul>
-      <button class="nav-burger" id="burger">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="un-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="unLinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-  </nav>
+  </header>
 
   <!-- HERO -->
   <section class="pf-hero">
     <div class="pf-hero-inner">
-      <div class="pf-eyebrow">Portfolio</div>
+      <div class="pf-eyebrow">Weby</div>
       <h1>Weby, které <em>fungují.</em></h1>
       <p>Každý web stavíme s výhledem na automatizaci. Formulář, rezervace nebo chat rovnou vstupuje do procesů firmy.</p>
       <div class="pf-cta-row">
@@ -174,7 +177,6 @@
         <h3>Josef Aron</h3>
         <p>Filmový skladatel a muzikant. Čistý osobní web s audio ukázkami a životopisem pro filmové producenty.</p>
         <div class="pf-card-result">
-          <span class="pf-card-result-icon">🎯</span>
           <span class="pf-card-result-text"><strong>SEO pro jméno</strong> – snadno dohledatelný při googlu jménem.</span>
         </div>
       </div>
@@ -191,7 +193,6 @@
         <h3>Tenis Jindřichův Hradec</h3>
         <p>Tenisový oddíl s online přehledem kurztů, turnajů a kontaktů. Mobilní verze pro hráče v pohybu.</p>
         <div class="pf-card-result">
-          <span class="pf-card-result-icon">📱</span>
           <span class="pf-card-result-text"><strong>Mobile-first</strong> – informace dostupné přímo na kurtu.</span>
         </div>
       </div>
@@ -208,7 +209,6 @@
         <h3>Coffee for Ukraine</h3>
         <p>Solidární kavárna na podporu Ukrajiny. Čistý, sdílitelný web s jasnou výzvou k akci a transparentní komunikací.</p>
         <div class="pf-card-result">
-          <span class="pf-card-result-icon">🤝</span>
           <span class="pf-card-result-text"><strong>Virální sdílitelnost</strong> – jednoduchý odkaz, který se šíří dál.</span>
         </div>
       </div>
@@ -225,7 +225,6 @@
         <h3>Flocklock</h3>
         <p>Produktový web SaaS platformy v angličtině. Zaměřený na konverzi – od prvního dojmu po registraci.</p>
         <div class="pf-card-result">
-          <span class="pf-card-result-icon">🚀</span>
           <span class="pf-card-result-text"><strong>Conversion-first</strong> – jasná hodnota, minimální tření při nákupu.</span>
         </div>
       </div>
@@ -242,7 +241,6 @@
         <h3>Adam Klásek</h3>
         <p>Osobní web zakladatele Uptoai. Blog, projekty a kontakt – vše na jednom místě.</p>
         <div class="pf-card-result">
-          <span class="pf-card-result-icon">✍️</span>
           <span class="pf-card-result-text"><strong>Osobní brand</strong> – profesionální online přítomnost mimo LinkedIn.</span>
         </div>
       </div>
@@ -259,7 +257,6 @@
         <h3>Jane Mark</h3>
         <p>Kadeřnický salón. Web s galerií prací, ceníkem a rezervací online přes systém přímo napojený na kalendář.</p>
         <div class="pf-card-result">
-          <span class="pf-card-result-icon">📅</span>
           <span class="pf-card-result-text"><strong>Online rezervace</strong> – zákazník si zarezervuje bez telefonátu.</span>
         </div>
       </div>
@@ -276,7 +273,6 @@
         <h3>Martin Muller</h3>
         <p>Elektroprojektant. Firemní prezentace s portfoliem realizovaných projektů a kontaktním formulářem do CRM.</p>
         <div class="pf-card-result">
-          <span class="pf-card-result-icon">⚡</span>
           <span class="pf-card-result-text"><strong>Poptávky do CRM</strong> – formulář přímo spouští zpracování zakázky.</span>
         </div>
       </div>
@@ -296,5 +292,6 @@
   </section>
 
   <script src="/script.js"></script>
+  <script src="/nav.js?v=20261205" defer></script>
 </body>
 </html>

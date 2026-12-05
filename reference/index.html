@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Public+Sans:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/home.css?v=20261117a">
+  <link rel="stylesheet" href="/home.css?v=20261205">
   <style>
     body.refp .nav { background: var(--dark); }
     .ref { max-width: 820px; margin: 0 auto; padding: 72px 24px 80px; }
@@ -60,22 +60,26 @@
       .bfa-label { grid-column: 1 / -1; font-weight: 600; margin-top: 8px; }
     }
   </style>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/nav.css?v=20261205">
 </head>
 <body class="refp">
-  <header class="nav" id="nav">
-    <div class="wrap">
-      <a href="/" class="logo" aria-label="uptoai domů"><img src="/logo.svg" alt="" class="nav-logo-img" width="26" height="26"><span class="logo-text">upto<span>ai</span></span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="/#co-stavime">Co stavíme</a></li>
-        <li><a href="/#cenik">Ceník</a></li>
-        <li><a href="/reference/">Reference</a></li>
-        <li><a href="/reseni/">Řešení</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="https://calendly.com/adaklasek/meet" class="btn btn-volt nav-cta">Audit zdarma</a></li>
+  <header class="un" id="unNav">
+    <div class="un-in">
+      <a href="/" class="un-logo" aria-label="uptoai domů"><img src="/logo.svg" alt="" width="34" height="34"><span>upto<b>ai</b></span></a>
+      <ul class="un-links" id="unLinks">
+        <li><a class="un-a" href="/#co-stavime">Co stavíme</a></li>
+        <li><a class="un-a" href="/#cenik">Ceník</a></li>
+        <li><a class="un-a" href="/#jak">Jak to probíhá</a></li>
+        <li><a class="un-a" href="/#faq">FAQ</a></li>
+        <li><a class="un-a" href="/reference/" aria-current="page">Reference</a></li>
+        <li><a class="un-a" href="/reseni/">Řešení</a></li>
+        <li><a class="un-a" href="/portfolio/">Weby</a></li>
+        <li><a class="un-a" href="/blog/">Blog</a></li>
+        <li><a class="un-cta" href="/#audit">Audit zdarma</a></li>
+        <li><a class="un-flag" href="/en/" hreflang="en" aria-label="English version" title="English version"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7"/></svg></a></li>
       </ul>
-      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
+      <button class="un-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="unLinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </header>
   <main class="ref"><p class="ref-eyebrow">Reference</p><h1>Co jsme automatizovali a kolik to přineslo</h1><p class="lead">Studie jsou anonymní. Podrobnosti rádi ukážeme na auditu.</p><div class="ref-list"><a class="ref-card" href="/reference/marketingova-agentura-obchodni-proces/"><p class="ref-eyebrow">Přední česká marketingová agentura, přibližně 30 lidí</p><h2>Marketingová agentura s 30 lidmi zkrátila založení klienta ze 43 na 6 minut</h2><p>Automatizace obchodního procesu od přípravy na call po založení klienta. Každý obchodník ušetří přibližně 15 hodin týdně.</p><span class="more">Číst studii →</span></a><a class="ref-card" href="/reference/prop-trading-emailova-kampan/"><p class="ref-eyebrow">Prop tradingová firma z USA, přibližně 60 lidí</p><h2>Prop tradingová firma s 60 lidmi zvýšila open rate e-mailů ze 4 % na 21 %</h2><p>Automatizace celé e-mailové kampaně pro 15 000 nových kontaktů měsíčně. Open rate vzrostl na 21 % a tržby přibližně o 15 %.</p><span class="more">Číst studii →</span></a></div><div class="cta-box"><h2>Chcete podobná čísla u vás?</h2><p>Za 30 minut projdeme vaše procesy a řekneme, co automatizovat jako první.</p><a class="btn btn-volt" href="https://calendly.com/adaklasek/meet">Rezervovat audit zdarma</a></div></main>
@@ -91,6 +95,7 @@
       </nav>
     </div>
   </footer>
-  <script src="/home.js" defer></script>
+  <script src="/home.js?v=20261205" defer></script>
+  <script src="/nav.js?v=20261205" defer></script>
 </body>
 </html>

@@ -1,12 +1,13 @@
 // NAV scroll effect
 const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
+if (nav) window.addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', window.scrollY > 40);
 });
 
 // Mobile burger
 const burger = document.getElementById('burger');
 const navLinks = document.querySelector('.nav-links');
+if (burger && navLinks) {
 burger.addEventListener('click', () => {
   burger.classList.toggle('open');
   navLinks.classList.toggle('open');
@@ -17,6 +18,8 @@ navLinks.querySelectorAll('a').forEach(a => {
     navLinks.classList.remove('open');
   });
 });
+
+}
 
 // Counter animation
 function animateCounter(el) {
