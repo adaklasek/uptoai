@@ -325,7 +325,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 
 **Web agent (uptoai.cz)** (od 30.11.2026)
 - Účel: úpravy webu podle `Uptoai/Web Feedback/Web Points to Improve.md` dávkou (jen když Adam přepne `spustit: ano`, screenshoty v `obsah/prilohy/`), publikace článků se `stav: schvaleno` z `obsah/blog/`, ukázky práce z `obsah/portfolio.md` (jen `souhlas: ano`), v úterý nový koncept článku ke kontrole.
-- Platforma: Claude úloha `trig_01WW2oGq5LkCiAqKPdsVCQjg` (Internal web dev, Sonnet od 5.12.2026), pracovní list `agenti/web-agent.md`, Po-Pá 9:41 a 15:41. Body v Todo bere se zaškrtávátkem i bez. Push přímo do main po kontrole v Playwright.
+- Platforma: Claude úloha `trig_01WW2oGq5LkCiAqKPdsVCQjg` (Internal web dev, Sonnet od 5.12.2026), pracovní list `agenti/web-agent.md`, Po-Pá 9:41 (od 5.12.2026 jednou denně, feedback navíc hned na pokyn Adama, přepínač `spustit` zůstává). Body v Todo bere se zaškrtávátkem i bez. Push přímo do main po kontrole v Playwright.
 
 **Web větev aktivní od 1.12.2026** (Adam schválil pilot): Researcher, Builder a QA mají ve stavu `aktivni`, fronta 34 leadů `draft_web`.
 
