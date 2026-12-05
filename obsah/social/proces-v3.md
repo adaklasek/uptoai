@@ -8,9 +8,22 @@ agenti: "[[social-media]]"
 
 Cíl: Adam napíše nebo nadiktuje jednu větu, zbytek udělají agenti. Adam schvaluje jen jednou, v Canvě.
 
+## Dvě fáze v Obsidianu
+- **Fáze 1, `Uptoai/Nápady/Nápady na posty.md`:** jen Adamovy surové drafty (věta, přepis hlasovky, odkaz). Nic dalšího tam nepatří.
+- **Fáze 2, `Uptoai/Nápady/Rozpracované posty.md` + podklady v `obsah/social/podklady/`:** agent surový draft pochopí a rozepíše do plného podkladu (hook, slidy doslova, CTA, popisek IG a LinkedIn zvlášť, nástroje a loga). Teprve podklad se stavem `ke-grafice` se předává do Canvy. Stejnou fázi 2 spouští i agent sám ze zdrojů (`zdroj: agent`).
+
+## Inspirace se tvoří sama
+Při každém běhu agent projde nové odkazy v `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` a v `obsah/social/zdroje-novinek.md` (u řádku bez popisu v hranatých závorkách) a doplní krátký popis, co z toho vzít. Z nejlepšího nového zdroje udělá max. 2 podklady na běh (`zdroj: agent`, stav `koncept`, po vlastní kontrole `ke-grafice`). Vzorec bere, text nekopíruje, tvrzení o nástrojích ověří na jejich oficiálním webu.
+
+## Agent se učí
+1. Na začátku běhu přečte `obsah/social/poucky-od-adama.md` a použije je.
+2. Komentáře k designům (Canva), poznámky v Obsidianu a pokyny z chatu zobecní do poučky a zapíše je tam.
+3. Porovná, co Adam v designu změnil po agentově verzi (hotový post v 03_APPROVED vs. verze z 02_WORKINGS): opakující se úprava = nová poučka.
+4. V pondělí stáhne metriky z Bufferu (`get_aggregated_post_metrics`), zapíše do `social/posty.json` a podle strategie vyřadí slabé formáty a přidá víc vítězných.
+
 ## Tok
 1. **Nápad.** Adam napíše větu (nebo nadiktuje hlasovku) do chatu s COO, nebo do Obsidianu do souboru `Uptoai/Nápady/Nápady na posty.md`, stejný režim jako web feedback: sekce Todo, Otázky od agenta, Done, přepínač `spustit: ano/ne`, nebo pokyn "zpracuj nápady na posty" v chatu (COO pak spustí Social Media agenta přes `fire_trigger`). Agent ji zapíše do `obsah/social/podklady/<datum>-<slug>.md` podle `00-sablona-podkladu.md`.
-2. **Brief.** Agent doplní: komu to pomůže, hook (nástroj + výsledek, ne obecná věta), osnova 5 až 8 slidů (1 myšlenka na slide), seznam nástrojů s logy, co je infografika nebo šipka, jedna CTA. Bez hotového briefu se nic nesází.
+2. **Podklad (brief).** Fáze 2: agent doplní: komu to pomůže, hook (nástroj + výsledek, ne obecná věta), osnova 5 až 8 slidů (1 myšlenka na slide), seznam nástrojů s logy, co je infografika nebo šipka, jedna CTA. Bez hotového briefu se nic nesází.
 3. **Text.** Texty slidů, pak popisky zvlášť (viz níže). Kontrola kvality podle skillu před grafikou.
 4. **Sazba.** Kopie schválené šablony z `01_TEMPLATES` do `02_WORKINGS` jako `NNN název`. Loga z knihovny log, šipky a ikony z šablony, infografika (porovnání, tok, před/po) tam, kde ji brief označí.
 5. **Buffer draft.** Hotový post agent uloží jako draft (IG a LinkedIn zvlášť) a ID draftu zapíše do `social/posty.json`.

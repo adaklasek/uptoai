@@ -10,13 +10,14 @@ Základní pravidlo: **v podkladu je všechno rozepsané doslova**. Když je kar
 ---
 slug: <slug>
 format: karusel | reel | jeden-obrazek | story
-platforma: instagram (LinkedIn později: u jednoho obrázku je celý obsah v obrázku a CTA v popisku)
+platforma: instagram + linkedin (popisek pro každou síť zvlášť)
 sablona: papir | tma
 pilir: <z rotace>
 serie: <volitelně>
 cil: co má čtenář po postu udělat (uložit, sledovat, napsat AI)
 lead_magnet: <slug nebo ne>
-stav: koncept | ke-grafice | v-canve | ke-schvaleni | schvaleno
+zdroj: adam | agent
+stav: koncept | ke-grafice | v-canve | ke-schvaleni | schvaleno | publikovano | pozastaveno
 ---
 
 # <Téma>
