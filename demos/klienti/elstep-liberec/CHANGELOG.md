@@ -11,3 +11,10 @@
 - Poptávka přes mailto s předvyplněným textem (bez backendu), potvrzovací obrazovka.
 - noindex, JSON-LD Electrician.
 - Známé mezery: download_location z Unsplash API nebylo možné zavolat (v prostředí chybí UNSPLASH_ACCESS_KEY). Fotky byly vzaty z výsledků vyhledávání Unsplash.
+
+## Kolo 1 (Web Builder, 5. 12. 2026, oprava podle QA kola 1)
+- Hero: slideshow ze tří fotek místo jedné, překryv ztmaven na cca 30 %.
+- Slovo "Rychlý" odstraněno z popisků (A10, nepodloženo v dossieru).
+- Přidána sekce Časté otázky (4 otázky) a JSON-LD FAQPage se stejnými údaji z dossieru.
+- Recenze a ikony sociálních sítí se nepřidávají (dossier žádné nenašel).
+- Známé mezery: UNSPLASH_ACCESS_KEY v prostředí chybí, download_location se nevolal. Fotky z kola 0 nemají u sebe jména autorů, atribuce v patičce je jen obecná. Hero slidy 2 a 3 jsou zároveň fotky ze služeb (porušení pravidla použít každou fotku jen jednou).

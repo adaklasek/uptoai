@@ -82,9 +82,14 @@
 
   /* Hero */
   .hero { position: relative; min-height: min(92vh, 820px); display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: var(--ink); }
-  .hero-img { position: absolute; inset: -8% 0 auto 0; height: 116%; background: url("img/hero-elektro.webp") center/cover no-repeat; transform: translate3d(0,0,0); animation: kenburns 22s ease-in-out infinite alternate; will-change: transform; }
+  .hero-img { position: absolute; inset: 0; overflow: hidden; }
+  .hero-slide { position: absolute; inset: -8% 0 auto 0; height: 116%; background-size: cover; background-position: center; opacity: 0; animation: heroFade 12s infinite, kenburns 12s ease-in-out infinite alternate; will-change: transform, opacity; }
+  .hero-slide:nth-child(1) { background-image: url("img/hero-elektro.webp"); animation-delay: 0s, 0s; }
+  .hero-slide:nth-child(2) { background-image: url("img/sluzba-elektroinstalace.webp"); animation-delay: 4s, 0s; }
+  .hero-slide:nth-child(3) { background-image: url("img/sluzba-osvetleni.webp"); animation-delay: 8s, 0s; }
+  @keyframes heroFade { 0% { opacity: 0; } 6% { opacity: 1; } 33% { opacity: 1; } 39% { opacity: 0; } 100% { opacity: 0; } }
   @keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.12); } }
-  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,42,55,.35) 0%, rgba(31,42,55,.75) 60%, rgba(31,42,55,.95) 100%); }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,42,55,.20) 0%, rgba(31,42,55,.30) 60%, rgba(31,42,55,.55) 100%); }
   .hero-body { position: relative; z-index: 2; padding: 120px 0 80px; max-width: 880px; }
   .hero h1 { font-size: clamp(44px, 7vw, 84px); font-weight: 800; text-transform: uppercase; margin-bottom: 18px; }
   .hero h1 .line { display: block; overflow: hidden; }
@@ -250,6 +255,18 @@
     .hero h1 .line span { transform: none; }
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Kde firma sídlí?", "acceptedAnswer": { "@type": "Answer", "text": "Kašparova 68, 463 12 Liberec 25 (Vesec)." } },
+    { "@type": "Question", "name": "Jaké služby Elstep nabízí?", "acceptedAnswer": { "@type": "Answer", "text": "Elektroinstalační práce a revize, prodej a montáž svítidel a osvětlení, elektrické topení, antény a satelity, počítačové sítě (instalace, správa, servis)." } },
+    { "@type": "Question", "name": "Jak se s firmou spojit?", "acceptedAnswer": { "@type": "Answer", "text": "Telefonicky na čísle 724 024 861 nebo e-mailem na elstep@elstep.cz." } },
+    { "@type": "Question", "name": "Jaké je IČO firmy?", "acceptedAnswer": { "@type": "Answer", "text": "IČO 72652217. Majitel firmy je Peter Štefkovič." } }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -271,7 +288,7 @@
 
 <main>
   <section class="hero" id="hero" style="padding:0">
-    <div class="hero-img" id="heroImg" aria-hidden="true"></div>
+    <div class="hero-img" id="heroImg" aria-hidden="true"><div class="hero-slide"></div><div class="hero-slide"></div><div class="hero-slide"></div></div>
     <div class="wrap hero-body">
       <span class="eyebrow" style="color:#d9dee6">Elektrikář, Liberec a okolí</span>
       <h1>
@@ -351,7 +368,7 @@
   <div class="parallax" id="parallax">
     <div class="bg" id="parallaxBg"></div>
     <div class="wrap in reveal">
-      <span class="eyebrow" style="color:#d9dee6">Rychlý kontakt</span>
+      <span class="eyebrow" style="color:#d9dee6">Kontakt</span>
       <h2>Potřebujete elektrikáře tento týden?</h2>
       <p>Zavolejte na 724 024 861. Odpoví majitel firmy, Peter Štefkovič.</p>
     </div>
@@ -373,6 +390,17 @@
         <div><dt>E-mail</dt><dd><a href="mailto:elstep@elstep.cz">elstep@elstep.cz</a></dd></div>
         <div><dt>IČO</dt><dd>72652217</dd></div>
       </dl>
+    </div>
+  </section>
+
+  <section class="wrap" id="faq" style="padding:70px 0 20px">
+    <span class="eyebrow">Časté otázky</span>
+    <h2 style="margin:10px 0 24px">Základní informace</h2>
+    <div class="faq-list" style="display:grid;gap:12px;max-width:820px">
+      <details style="border:1px solid #d9dee6;border-radius:8px;padding:16px 20px"><summary style="cursor:pointer;font-weight:600">Kde firma sídlí?</summary><p style="margin-top:10px">Kašparova 68, 463 12 Liberec 25 (Vesec).</p></details>
+      <details style="border:1px solid #d9dee6;border-radius:8px;padding:16px 20px"><summary style="cursor:pointer;font-weight:600">Jaké služby Elstep nabízí?</summary><p style="margin-top:10px">Elektroinstalační práce a revize, prodej a montáž svítidel a osvětlení, elektrické topení, antény a satelity, počítačové sítě (instalace, správa, servis).</p></details>
+      <details style="border:1px solid #d9dee6;border-radius:8px;padding:16px 20px"><summary style="cursor:pointer;font-weight:600">Jak se s firmou spojit?</summary><p style="margin-top:10px">Telefonicky na čísle 724 024 861 nebo e-mailem na elstep@elstep.cz.</p></details>
+      <details style="border:1px solid #d9dee6;border-radius:8px;padding:16px 20px"><summary style="cursor:pointer;font-weight:600">Jaké je IČO firmy?</summary><p style="margin-top:10px">IČO 72652217. Majitel firmy je Peter Štefkovič.</p></details>
     </div>
   </section>
 
@@ -475,6 +503,7 @@
       <span class="credit">Ilustrační fotografie: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
     </div>
   </div>
+  <p style="font-size:13px;opacity:.75;margin-top:18px">Fotografie: Unsplash</p>
 </footer>
 
 <div class="wa" id="wa">
@@ -484,7 +513,7 @@
   </a>
 </div>
 
-<div class="mobile-bar" aria-label="Rychlý kontakt">
+<div class="mobile-bar" aria-label="Kontakt">
   <a href="tel:+420724024861">Zavolat</a>
   <a href="#poptavka">Poptávka</a>
 </div>
