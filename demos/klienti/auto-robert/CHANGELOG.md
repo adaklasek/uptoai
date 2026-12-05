@@ -20,3 +20,11 @@
 ## Kolo 0, doplnění (5. 12. 2026)
 - Přidán JSON-LD FAQPage z reálných otázek sekce FAQ.
 - Ověření sociálních sítí a recenzí (WebSearch, info-brno.cz, nejremeslnici): nic nenalezeno, sekce zůstávají vynechané podle H5 a H6. Pokud se profil nebo recenze najdou, doplnit.
+
+## Kolo 1 (Web Builder, 5. 12. 2026, přestavba podle QA kola 2)
+- Opraveno horizontální přetečení na mobilu 390 px (sekce rezervace měla šířku větší než viewport)
+- Kontakt: fotka dílny se nepoužije podruhé, nahrazena mapovou značkou s adresou Klimešova 2/62
+- Footer: ikona WhatsApp (SVG) s hover efektem, text zůstává
+- Ověřeno v prohlížeči: hero přepíná každých 5 s (3 fotky), rezervace projde od výběru termínu po potvrzovací obrazovku s WhatsApp odkazem
+- Recenze: dohledání (Google Maps, Firmy.cz, Facebook) bez výsledku, v dossieru řádek RECENZE: NENALEZENY, sekce se nezobrazuje
+- Atribuce: fotky jsou z Pexels, odpovídající řádek je v patičce. Unsplash klíč v tomto běhu nebyl k dispozici, žádná fotka z Unsplash se nepoužila

@@ -269,6 +269,8 @@ footer p,footer li{color:var(--muted)}
 footer ul{list-style:none;display:grid;gap:8px}
 footer a{text-decoration:none;color:var(--muted);transition:color .25s}
 footer a:hover{color:var(--accent)}
+footer a.soc svg{transition:transform .3s var(--ease),color .3s}
+footer a.soc:hover svg{transform:translateY(-3px) scale(1.15);color:var(--wa)}
 .f-bottom{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:#7d8a98;font-size:.85rem}
 .up{position:fixed;right:18px;bottom:88px;z-index:40;width:44px;height:44px;border-radius:50%;background:var(--bg2);border:1px solid var(--line);color:var(--text);display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s,background .25s}
 .up.on{opacity:1;transform:none}
@@ -310,6 +312,8 @@ footer a:hover{color:var(--accent)}
   .gal.wide{grid-column:span 2}
   .gal.tall{grid-row:span 1}
   form.bk{grid-template-columns:1fr;padding:22px}
+  .book,.book>*{min-width:0}
+  .book{grid-template-columns:minmax(0,1fr)!important}
   .hero-meta{display:none}
   .hero .lead{font-size:1.05rem}
   .hero-ctas .btn{width:100%;justify-content:center}
@@ -563,7 +567,7 @@ footer a:hover{color:var(--accent)}
 <section id="kontakt" aria-labelledby="kont-h" style="padding-top:0">
   <div class="wrap">
     <div class="contact reveal">
-      <div class="pic" role="img" aria-label="Fotografie dílny" style="background-image:url('img/sirka-dilna.webp')"></div>
+      <div class="pic" role="img" aria-label="Mapa: Klimešova 2/62, Brno-Ořešín" style="background:linear-gradient(135deg,var(--primary),var(--bg3));display:grid;place-items:center"><svg viewBox="0 0 24 24" width="72" height="72" fill="none" stroke="#F46A1A" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
       <div class="info">
         <span class="eyebrow">Kontakt</span>
         <h2 id="kont-h" style="font-size:2.4rem">AUTO ROBERT, s.r.o.</h2>
@@ -591,7 +595,7 @@ footer a:hover{color:var(--accent)}
         <ul>
           <li><a href="tel:+420603537776">603 537 776</a></li>
           <li><a href="mailto:autorobert@volny.cz">autorobert@volny.cz</a></li>
-          <li><a href="https://wa.me/420603537776" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a class="soc" href="https://wa.me/420603537776" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c0-.1-.2-.2-.4-.3z"/></svg></a></li>
         </ul>
       </div>
       <div>
