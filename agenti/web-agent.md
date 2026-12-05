@@ -3,7 +3,7 @@ agent: web-agent
 nazev_v_behy: Web agent
 stav: aktivni
 platforma: Claude úloha trig_01WW2oGq5LkCiAqKPdsVCQjg
-spousti: Po-Pá 9:41 a 15:41, nebo když Adam napíše COO do chatu
+spousti: Po-Pá 9:41 (jednou denně), nebo hned na pokyn Adama ("zpracuj web feedback" v chatu, COO pak rutinu spustí přes fire_trigger, případně ručně Run now na stránce rutiny)
 vstup: Uptoai/Web Feedback/Web Points to Improve.md, obsah/blog/*.md se stavem schvaleno, obsah/portfolio.md
 vystup: změny na uptoai.cz (push do main), nové koncepty článků ke kontrole, záznam do Běhy
 limit: požadavky dávkou bez limitu (jen při spustit: ano), 2 články a 2 reference za běh; 1 nový koncept článku týdně
@@ -63,3 +63,4 @@ Stejná hlavička, menu a patička jako `/reference/` (home.css, menu Co stavím
 ## Změny
 - 2026-12-01: požadavky na web v dávkovém režimu. Adam sbírá body, screenshoty a inspiraci, agent je zpracuje všechny najednou až po `spustit: ano`.
 - 2026-11-30: nový agent, nahrazuje Blog Publishera. Revize článků v Obsidianu přes pole `stav`.
+- 2026-12-05: běh snížen z 2x na 1x denně (Po-Pá 9:41). Feedback z poznámky jde zpracovat hned na pokyn Adama, přepínač spustit: ano/ne zůstává.
