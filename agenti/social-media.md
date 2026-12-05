@@ -37,7 +37,7 @@ Složka **uptoai** v Canvě (ID `FAHcafqYZxI`) má pevných šest složek. **Nik
 
 **Jak vzniká post.** Vezmeš jednu šablonu z `01_TEMPLATES`, zkopíruješ ji (`copy-design`) do `02_WORKINGS` a pojmenuješ `NNN název`. Šablonu v 01 nikdy nepřepisuješ, upravuješ jen kopii.
 
-Každý běh dělej v tomto pořadí:
+Každý běh dělej v tomto pořadí (nejdřív přečti `Uptoai/Nápady/Nápady na posty.md`, nezpracované řádky `[ ]` jsou zadání, postup v `obsah/social/proces-v3.md`, včetně výběru šablony a kontroly layoutu):
 1. **Publikuj schválené.** Projdi `03_APPROVED` (`list-folder-items`). Pro každý design: exportuj slidy (`export-design`), ověř texty v `social/posty.json` nebo podkladu, dopiš popisek a hashtagy v Adamově hlasu, vytvoř Buffer post (Instagram + LinkedIn) a **naplánuj** ho do fronty (`addToQueue`, ne `saveToDraft`; schválený post smíš plánovat, protože ho Adam schválil přesunem). Pak design přesuň do `04_PUBLISHED` (`move-item-to-folder`) a zapiš do `social/posty.json`.
 2. **Zpracuj komentáře.** U každého designu v `02_WORKINGS` (`list-comments`) najdi nové komentáře od Adama (bez tvé odpovědi). Uprav design (`edit-design`), odpověz v komentáři, co jsi změnil (`reply-to-comment`). Opakuj při každém běhu, dokud Adam post nepřesune do `03_APPROVED`. Obecné pravidlo z komentáře zapiš do `obsah/social-workflow.md`, sekce Zpětná vazba.
 3. **Vytvoř nové posty** ze šablon podle zadání (denní téma, pokyny v `agenti/pokyny.md`, slogany z `obsah/social/slogany.md`). V `02_WORKINGS` drž max 6 čekajících designů, víc nových netvoř.
