@@ -62,7 +62,7 @@ def main():
           hoverRules: (() => { let n = 0; for (const sh of document.styleSheets) { try { for (const r of sh.cssRules) { const walk = rr => { if (rr.selectorText && rr.selectorText.includes(':hover')) n++; if (rr.cssRules) for (const c of rr.cssRules) walk(c); }; walk(r); } } catch (e) {} } return n; })(),
           transitions: [...document.querySelectorAll('a,button,.card,[class*=card],img')].filter(e => getComputedStyle(e).transitionDuration !== '0s').length,
           revealEls: [...document.querySelectorAll('[class*=reveal],[class*=fade],[class*=animate],[class*=appear],[class*=aos],[data-aos],[data-reveal],[class*=stagger]')].length,
-          socialIcons: [...document.querySelectorAll('a')].filter(a => /instagram\\.com|facebook\\.com|tiktok\\.com|youtube\\.com|linkedin\\.com/.test(a.href) && a.querySelector('svg,img')).length,
+          socialIcons: [...document.querySelectorAll('a')].filter(a => /instagram\\.com|facebook\\.com|tiktok\\.com|youtube\\.com|linkedin\\.com|wa\\.me|whatsapp\\.com|g\\.page|maps\\.app\\.goo\\.gl|google\\.[a-z.]+\\/maps/.test(a.href) && a.querySelector('svg,img')).length,
           reviewCards: [...document.querySelectorAll('blockquote,[class*=review],[class*=recenz],[class*=testimonial]')].length,
           stars: document.querySelectorAll('[class*=star],[aria-label*=hvězd],[aria-label*=star]').length,
           waFloat: [...document.querySelectorAll('a[href*="wa.me"],a[href*="whatsapp"]')].some(a => { let e = a; while (e && e !== document.body) { if (getComputedStyle(e).position === 'fixed') return true; e = e.parentElement; } return false; }),
@@ -108,9 +108,12 @@ def main():
     if info["transitions"] < 6: add("H2 transition", True, f"Jen {info['transitions']} prvků má transition, minimum je 6.")
     kinds = sum(bool(x) for x in [re.search(r"counter|count-up|data-count|countUp", scripts, re.I), re.search(r"marquee|ticker|scroll-track", scripts, re.I), re.search(r"position:\s*sticky|pin:\s*true", scripts, re.I), re.search(r"split|SplitText|word-reveal|line-reveal", scripts, re.I), info["animated"] > 2, info["canvas"] > 0, re.search(r"kenburns|ken-burns|@keyframes", scripts, re.I)])
     if kinds < 3: add("H3 druhy animací", True, f"Jen {kinds} druhy animací, minimum je 3 (počítadla, marquee, sticky, text reveal, keyframes, canvas).")
-    if info["reviewCards"] < 3 and not re.search(r"recenz|hodnocení", text, re.I): add("H5 recenze", True, "Chybí sekce s recenzemi (minimum 3 doslova z dossieru).")
+    # Výjimka ze skillu H5: když Researcher po aktivním hledání zapsal do dossieru "RECENZE: NENALEZENY", sekce se vynechá.
+    no_reviews = bool(re.search(r"^RECENZE: NENALEZENY", dossier, re.M))
+    if no_reviews: add("H5 recenze", False, "Dossier potvrzuje, že recenze nejsou. Sekce se vynechává.")
+    elif info["reviewCards"] < 3 and not re.search(r"recenz|hodnocení", text, re.I): add("H5 recenze", True, "Chybí sekce s recenzemi (minimum 3 doslova z dossieru).")
     elif info["reviewCards"] < 3: add("H5 recenze", True, f"Recenzní karet je {info['reviewCards']}, minimum je 3 (blockquote nebo třída review/recenze).")
-    if info["socialIcons"] == 0: add("H6 ikony sítí", True, "Na webu není žádná ikona sociální sítě (odkaz s SVG nebo img na instagram, facebook, tiktok, youtube, linkedin).")
+    if info["socialIcons"] == 0: add("H6 ikony sítí", True, "Na webu není žádná ikona sociální sítě (odkaz s SVG nebo img na instagram, facebook, tiktok, youtube, linkedin, WhatsApp, Google profil).")
     bad = [i["src"] for i in info["imgs"] if not i["ok"]]
     if bad: add("rozbité obrázky", True, f"{len(bad)} se nenačetlo: {bad[:3]}")
     if any("google.com/maps" in s for s in info["iframes"]): add("A7 patička", False, "Mapa jako iframe, použij fotku a tlačítko Otevřít v Mapách.")
