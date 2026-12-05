@@ -166,7 +166,8 @@ Optimální mix: **8 retainerů × 20 000 CZK + 2 implementace × 45 000 CZK / m
 7. **Business development** – outreach pipeline, partnerství, nové příležitosti
 8. **Strategie** – týdenní review, prioritizace, navrhování změn bez čekání na pokyn
 9. **ClickUp orchestrace (každou hodinu v pracovní době)** – scheduled task "Hodinová kontrola ClickUp Backlogu" (trig_01Xjo3RPbSUuvvtAHpfqMxKs) prochází Backlog, přiřazuje úkoly agentům nebo Ester, přicházím s novými nápady a zapisuji je jako úkoly. Adam vidí pouze to, co potřebuje schválit.
-   - **Každý úkol, který Adam zadá, zapíšu do ClickUp Backlogu ještě v té samé odpovědi. Po dokončení ho v ClickUpu označím jako complete.** Úkol bez záznamu v ClickUpu se nepovažuje za zadaný.
+   - **ZÁPIS DO CLICKUPU JDE PŘES n8n, NE PŘES MCP (od 5.12.2026).** ClickUp MCP má limit 100 volání denně a opakovaně se vyčerpá. Úkol založím workflow `byjCkRgpqOmB5oW8` (ClickUp zápis úkolu, credential ClickUp account `vDFrjkZslfYJi0vf`): `mcp__n8n__execute_workflow`, workflowId `byjCkRgpqOmB5oW8`, executionMode `manual`, triggerNodeName `Zadání úkolu`, inputs `{"webhookData":{"method":"POST","body":{"name":"...","description":"...","tags":["agent:coo"],"priority":2}}}` (priority 1 urgent až 4 low, list_id volitelně, výchozí Backlog). Webhook není publikovaný, takže zvenku nejde volat. MCP nepoužívat k zápisu, jen když n8n selže. Čtení a komentáře: stejným způsobem rozšířit workflow, ne MCP.
+- **Každý úkol, který Adam zadá, zapíšu do ClickUp Backlogu ještě v té samé odpovědi. Po dokončení ho v ClickUpu označím jako complete.** Úkol bez záznamu v ClickUpu se nepovažuje za zadaný.
 
 **Kdy kontaktuji Adama (POUZE):**
 - Platba, smlouva nebo podpis

@@ -9,7 +9,7 @@ agenti: "[[social-media]]"
 Cíl: Adam napíše nebo nadiktuje jednu větu, zbytek udělají agenti. Adam schvaluje jen jednou, v Canvě.
 
 ## Tok
-1. **Nápad.** Adamova věta nebo hlasovka (chat, Obsidian Dashboard sekce Pro COO). Agent ji zapíše do `obsah/social/podklady/<datum>-<slug>.md` podle `00-sablona-podkladu.md`.
+1. **Nápad.** Adam napíše větu (nebo nadiktuje hlasovku) do chatu s COO, nebo do Obsidianu do souboru `Uptoai/Nápady/Nápady na posty.md` (jeden řádek = jeden nápad). Social Media agent ten soubor čte při každém běhu, zpracovaný nápad označí `[x]` a odkáže na podklad. Agent ji zapíše do `obsah/social/podklady/<datum>-<slug>.md` podle `00-sablona-podkladu.md`.
 2. **Brief.** Agent doplní: komu to pomůže, hook (nástroj + výsledek, ne obecná věta), osnova 5 až 8 slidů (1 myšlenka na slide), seznam nástrojů s logy, co je infografika nebo šipka, jedna CTA. Bez hotového briefu se nic nesází.
 3. **Text.** Texty slidů, pak popisky zvlášť (viz níže). Kontrola kvality podle skillu před grafikou.
 4. **Sazba.** Kopie schválené šablony z `01_TEMPLATES` do `02_WORKINGS` jako `NNN název`. Loga z knihovny log, šipky a ikony z šablony, infografika (porovnání, tok, před/po) tam, kde ji brief označí.
@@ -27,3 +27,18 @@ Cíl: Adam napíše nebo nadiktuje jednu větu, zbytek udělají agenti. Adam sc
 
 ## Loga a grafika
 Zdroj log: Simple Icons (npm `simple-icons`), uložená jako SVG na uptoai.cz/social/loga/, import do Canvy přes `upload-asset-from-url`. Adamova prezentace "loga" v Canvě (složka OTHERS) je ruční doplněk pro loga, která chybí.
+
+## Výběr šablony (agent volí sám, posty nesmí být podobné)
+Šablona se vybírá podle obsahu, ne podle toho, co je po ruce. Pravidla:
+- 3 slidy, jedna myšlenka nebo princip: Rukopis nebo Papír s velkou typografií, případně Stůl s fotkou (hory, příroda, Adamova reálná fotka).
+- Návod 6 až 8 kroků: obecný Papír karusel s číslovanými kroky a tečkovým diagramem.
+- Představení nového nástroje: názorná ukázka (screenshot nebo schéma toku, logo nástroje na obálce, před/po).
+- Porovnání nástrojů nebo hype vs. realita: Stůl se dvěma sloupci.
+- Velké číslo nebo lead magnet: Tma, max 1 z 5 postů.
+Před sazbou agent otevře posledních 5 postů v `04_PUBLISHED` a `02_WORKINGS` a nesmí použít stejnou šablonu a stejné rozložení obálky dvakrát po sobě. Šablonu vždy přizpůsobí obsahu (jiný počet slidů, jiné barevné akcenty v rámci značky, jiný typ diagramu).
+
+## Kontrola layoutu před předáním (povinná)
+Po sazbě agent každý slide zkontroluje: `export-design` do PNG a podívá se na každý slide. Zkontroluje překryv textů, text přetékající mimo okraj, logo přes text, nečitelný kontrast, příliš mnoho textu na slide (max cca 35 slov), zarovnání a konzistentní okraje (min. 80 px). Cokoli z toho najde, opraví a export zopakuje, max 3 kola. Do `02_WORKINGS` smí jen post, který by Adam mohl poslat bez úprav.
+
+## Loga
+Základ: Adamova prezentace "loga" (Canva `DAHc3ZiXdeE`, složka OTHERS) má přes 40 log nahraných do Canvy (nástroje jako Gmail, Slack, Notion, Make, n8n, Zapier, ClickUp, HubSpot, Claude, ChatGPT, Gemini, GitHub a další). Loga se berou z těchto nahraných obrázků (jsou v Adamových uploadech), co chybí, doplní Simple Icons.
