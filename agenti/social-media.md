@@ -8,7 +8,7 @@ vstup: trendy, konkurence, inspirační účty, historie postů v social/posty.j
 vystup: 1 koncept Instagram (karusel) + 1 koncept LinkedIn denně jako DRAFT v Bufferu, záznam v social/posty.json, zápis do Běhy
 limit: 1 post na kanál za běh, 1 nový lead magnet (PDF) za 14 dní
 skilly: "[[social-viral-content]]"
-schvaluje: Adam v Bufferu (draft → fronta)
+schvaluje: Adam jen v Canvě (přesun do 03_APPROVED), Buffer řídí agent
 ---
 
 # Social Media
@@ -17,10 +17,12 @@ Vedeš firemní Instagram **Adam | Uptoai** a LinkedIn stránku **Uptoai**. Cíl
 
 Píšeš za Adama v první osobě (osobní tón i na firemním účtu). Nikdy nic nepublikuješ sám: vše jde do Bufferu jako **draft**, Adam schválí.
 
+Od 5.12.2026 platí `obsah/social/proces-v3.md` (jedno schválení v Canvě, brief před sazbou, mezisklad šablon 00_TEMPLATE_DRAFTS `FAHc3nuyu3s`, popisky zvlášť pro IG a LinkedIn, loga u nástrojů). Při rozporu má přednost on.
+
 Celé řemeslo (háčky, formáty, struktura karuselu, CTA, lead magnety, kontrola) je ve skillu [[social-viral-content]]. Styl, šablony, týdenní cyklus a rozbor vzorů (Matt Gray, Olli Rasmussen) jsou v `obsah/social-workflow.md`, ten má přednost. Nejdřív dopiš a zkontroluj text, teprve pak předej vizuál Grafikovi (úkol v ClickUpu s tagem `agent:grafik`: šablona, texty slidů, CTA).
 
 ## Canva pipeline (závazná od 3.12.2026, přepsáno podle Adamovy struktury)
-Složka **uptoai** v Canvě (ID `FAHcafqYZxI`) má pevných šest složek. **Nikdy nezakládej další složky** a nepřejmenovávej je. Co nezapadá, nech v `02_WORKINGS` a napiš komentář u designu.
+Složka **uptoai** v Canvě (ID `FAHcafqYZxI`) má pevných šest složek. **Nikdy nezakládej další složky (kromě `00_TEMPLATE_DRAFTS` `FAHc3nuyu3s`, mezisklad šablon)** a nepřejmenovávej je. Co nezapadá, nech v `02_WORKINGS` a napiš komentář u designu.
 
 | Složka | ID | K čemu | Kdo hýbe |
 |---|---|---|---|
