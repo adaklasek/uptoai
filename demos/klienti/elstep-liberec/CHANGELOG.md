@@ -18,3 +18,12 @@
 - Přidána sekce Časté otázky (4 otázky) a JSON-LD FAQPage se stejnými údaji z dossieru.
 - Recenze a ikony sociálních sítí se nepřidávají (dossier žádné nenašel).
 - Známé mezery: UNSPLASH_ACCESS_KEY v prostředí chybí, download_location se nevolal. Fotky z kola 0 nemají u sebe jména autorů, atribuce v patičce je jen obecná. Hero slidy 2 a 3 jsou zároveň fotky ze služeb (porušení pravidla použít každou fotku jen jednou).
+
+## Kolo 3 (Web Builder, 5. 12. 2026, přepracování podle QA, qa_round 3, předchozí commit b557d7c nebyl na main)
+- Hero: jedna fotka (hero-elektro), slidy 2 a 3 ze služeb odstraněny (žádná fotka se neopakuje).
+- Galerie: 8 fotek ve čtyřech sloupcích, odstraněna prázdná buňka v posledním řádku a prázdný tmavý pás.
+- Mobil: karty služeb 2:1, menší mezery mezi sekcemi, parallax se zmenšil. Výška na 390 px cca 8 200 px (dříve cca 9 400).
+- WhatsApp plovoucí tlačítko a bublina odstraněny (QA: firma nemá doklad o WhatsApp).
+- Odstraněna duplicitní věta "Fotografie: Unsplash" v patičce.
+- Známá mezera: UNSPLASH_ACCESS_KEY v prostředí chybí, download_location se nevolal a jména autorů fotek nejsou k dispozici. Atribuce zůstává obecná ("Ilustrační fotografie: Unsplash"), nedoplňuji vymyšlená jména.
+- Stopky H5 a H6 se nevyžadují (zadání QA): recenze ani profily sociálních sítí v dossieru nejsou.

@@ -83,11 +83,7 @@
   /* Hero */
   .hero { position: relative; min-height: min(92vh, 820px); display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: var(--ink); }
   .hero-img { position: absolute; inset: 0; overflow: hidden; }
-  .hero-slide { position: absolute; inset: -8% 0 auto 0; height: 116%; background-size: cover; background-position: center; opacity: 0; animation: heroFade 12s infinite, kenburns 12s ease-in-out infinite alternate; will-change: transform, opacity; }
-  .hero-slide:nth-child(1) { background-image: url("img/hero-elektro.webp"); animation-delay: 0s, 0s; }
-  .hero-slide:nth-child(2) { background-image: url("img/sluzba-elektroinstalace.webp"); animation-delay: 4s, 0s; }
-  .hero-slide:nth-child(3) { background-image: url("img/sluzba-osvetleni.webp"); animation-delay: 8s, 0s; }
-  @keyframes heroFade { 0% { opacity: 0; } 6% { opacity: 1; } 33% { opacity: 1; } 39% { opacity: 0; } 100% { opacity: 0; } }
+  .hero-slide { position: absolute; inset: -8% 0 auto 0; height: 116%; background-size: cover; background-position: center; background-image: url("img/hero-elektro.webp"); animation: kenburns 14s ease-in-out infinite alternate; will-change: transform; }
   @keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.12); } }
   .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,42,55,.20) 0%, rgba(31,42,55,.30) 60%, rgba(31,42,55,.55) 100%); }
   .hero-body { position: relative; z-index: 2; padding: 120px 0 80px; max-width: 880px; }
@@ -156,7 +152,6 @@
   .gallery-wrap .eyebrow { color: #aab3c0; }
   .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 40px; }
   .gallery figure { position: relative; overflow: hidden; aspect-ratio: 1/1; cursor: zoom-in; background: #111; }
-  .gallery figure:nth-child(1) { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
   .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s var(--ease), filter .4s; }
   .gallery figure:hover img { transform: scale(1.08); filter: saturate(1.15) contrast(1.05); }
   .gallery figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 14px; font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 1px; font-size: 15px; background: linear-gradient(transparent, rgba(0,0,0,.75)); transform: translateY(100%); transition: transform .35s var(--ease); }
@@ -199,15 +194,7 @@
   .credit a { color: #98a2b2; text-decoration: underline; }
   .credit a:hover { color: var(--accent); }
 
-  /* WhatsApp a mobilní lišta */
-  .wa { position: fixed; right: 22px; bottom: 22px; z-index: 60; display: flex; align-items: center; gap: 10px; }
-  .wa-btn { width: 60px; height: 60px; border-radius: 50%; background: #25D366; display: grid; place-items: center; box-shadow: 0 10px 24px -8px rgba(0,0,0,.5); animation: pulse 2.4s infinite; transition: transform .25s var(--ease); }
-  .wa-btn:hover { transform: scale(1.1); }
-  .wa-btn svg { width: 32px; height: 32px; fill: #fff; }
-  .wa-bubble { background: #fff; color: var(--ink); padding: 10px 14px; font-size: 15px; box-shadow: 0 10px 24px -12px rgba(0,0,0,.5); position: relative; opacity: 0; transform: translateX(10px); transition: opacity .4s, transform .4s var(--ease); pointer-events: none; }
-  .wa.show-bubble .wa-bubble { opacity: 1; transform: none; pointer-events: auto; }
-  .wa-bubble button { background: none; border: 0; color: var(--muted); cursor: pointer; margin-left: 8px; font-size: 16px; }
-  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); } 70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+  /* Mobilní lišta */
 
   .mobile-bar { display: none; }
   .to-top { position: fixed; left: 18px; bottom: 22px; z-index: 55; width: 44px; height: 44px; border: 2px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s, transform .3s var(--ease); font-size: 18px; }
@@ -228,18 +215,22 @@
     .cards { grid-template-columns: 1fr 1fr; }
     .intro, .about, .contact { grid-template-columns: 1fr; gap: 40px; }
     .gallery { grid-template-columns: repeat(2, 1fr); }
-    .gallery figure:nth-child(1) { grid-column: span 2; grid-row: span 1; aspect-ratio: 4/3; }
     .foot { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 640px) {
     body { font-size: 16px; }
-    section { padding: 64px 0; }
+    section { padding: 56px 0; }
+    .card .ph { aspect-ratio: 2/1; }
+    .card .tx { padding: 18px; }
+    .parallax { min-height: 320px; height: auto; padding: 56px 0; }
+    .section-head { margin-bottom: 28px; }
+    .hero-body { padding: 100px 0 56px; }
     .top-phone span { display: none; }
     .cards { grid-template-columns: 1fr; }
     .gallery { gap: 8px; }
+    .gallery figure { aspect-ratio: 4/3; }
     .facts div { grid-template-columns: 1fr; gap: 4px; }
     .foot { grid-template-columns: 1fr; }
-    .wa { display: none; }
     .mobile-bar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; }
     .mobile-bar a { padding: 16px 10px; text-align: center; font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase; text-decoration: none; font-size: 18px; }
     .mobile-bar a:first-child { background: var(--accent); color: var(--accent-ink); }
@@ -288,7 +279,7 @@
 
 <main>
   <section class="hero" id="hero" style="padding:0">
-    <div class="hero-img" id="heroImg" aria-hidden="true"><div class="hero-slide"></div><div class="hero-slide"></div><div class="hero-slide"></div></div>
+    <div class="hero-img" id="heroImg" aria-hidden="true"><div class="hero-slide"></div></div>
     <div class="wrap hero-body">
       <span class="eyebrow" style="color:#d9dee6">Elektrikář, Liberec a okolí</span>
       <h1>
@@ -503,15 +494,7 @@
       <span class="credit">Ilustrační fotografie: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
     </div>
   </div>
-  <p style="font-size:13px;opacity:.75;margin-top:18px">Fotografie: Unsplash</p>
 </footer>
-
-<div class="wa" id="wa">
-  <div class="wa-bubble" id="waBubble">Napište nám na WhatsApp <button type="button" aria-label="Zavřít" id="waClose">×</button></div>
-  <a class="wa-btn" id="waBtn" href="https://wa.me/420724024861?text=Dobr%C3%BD%20den%2C%20pot%C5%99ebuji%20elektrikáře." target="_blank" rel="noopener" aria-label="WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4 5.4 5.4 0 0 0 3 .6 2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
-  </a>
-</div>
 
 <div class="mobile-bar" aria-label="Kontakt">
   <a href="tel:+420724024861">Zavolat</a>
@@ -552,8 +535,6 @@
 
   // Parallax pás a hero
   const pBg = document.getElementById('parallaxBg');
-  let waHidden = false;
-  try { waHidden = sessionStorage.getItem('waHidden') === '1'; } catch (e) {}
   const onScroll = () => {
     const y = window.scrollY;
     if (!reduce) {
@@ -565,17 +546,10 @@
     }
     document.getElementById('top').classList.toggle('scrolled', y > 10);
     document.getElementById('toTop').classList.toggle('show', y > 600);
-    document.getElementById('waBubble').parentElement.classList.toggle('show-bubble', y > 500 && !waHidden);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // WhatsApp bublina, zavře se a zůstane zavřená
-  document.getElementById('waClose').addEventListener('click', () => {
-    waHidden = true; try { sessionStorage.setItem('waHidden', '1'); } catch (e) {}
-    document.getElementById('wa').classList.remove('show-bubble');
-  });
-  setTimeout(() => { onScroll(); }, 6000);
 
   document.getElementById('toTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
 
