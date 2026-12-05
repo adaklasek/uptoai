@@ -53,3 +53,14 @@
 - Hero slideshow (3 fotky), počítadlo, marquee a WhatsApp zůstávají beze změny.
 - Známé mezery: UNSPLASH_ACCESS_KEY v prostředí chybí (API vrací 401), fotky zůstávají z kola 3 a jména autorů nejsou k dispozici. Fotka galerie-8 je použita dvakrát (O firmě a galerie); nová fotka nebyla dostupná bez API klíče.
 - Recenze a sociální sítě: beze změny, dossier má RECENZE: NENALEZENY a žádný profil.
+
+## Kolo 7 (Web Builder, 5. 12. 2026, oprava podle QA kola 3, qa_round 3, skóre 7)
+- Mobil, pás "Jedna firma pro celý elektro rozvod": překryv 74 %, písmo 22 px, text se stínem (kontrast).
+- Parallax pás: pozadí už není fixed, posun omezen v kontejneru s overflow hidden, výška na mobilu 300 px. Nepřelévá se do sekce Galerie.
+- Hero slideshow: přepsané keyframes (3 fotky, každá cca 5 s, pomalý zoom), funguje i při prefers-reduced-motion (fade bez pohybu není nutný, běží).
+- Sekce Služby: pod úvodem CTA "Zavolat 724 024 861".
+- Pás "5 oblastí služeb" na mobilu vycentrován, zalomení vyrovnané.
+- WhatsApp plovoucí tlačítko na mobilu menší a bublina skrytá; hero CTA má odsazení, nepřekrývá se.
+- Sekce fotek přejmenována na "Ilustrační fotografie" (viditelný popisek zůstává).
+- Formulář: po odeslání se zobrazí "Děkujeme, ozveme se" (beze změny, ověřeno v kódu).
+- Známé mezery: UNSPLASH_ACCESS_KEY v prostředí chybí (401), fotky a jména autorů beze změny. Recenze: dossier RECENZE NENALEZENY, sekce vynechána. Sociální sítě: jen WhatsApp.

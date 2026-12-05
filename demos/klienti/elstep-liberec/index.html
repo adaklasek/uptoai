@@ -73,11 +73,11 @@ p{margin:0 0 14px}
 .slide:nth-child(2){animation-delay:5s}
 .slide:nth-child(3){animation-delay:10s}
 @keyframes slide{
-  0%{opacity:0;transform:scale(1.02)}
-  6%{opacity:1}
-  33%{opacity:1;transform:scale(1.12)}
-  36%{opacity:0;transform:scale(1.12)}
-  100%{opacity:0}
+  0%{opacity:0;transform:scale(1)}
+  4%{opacity:1}
+  30%{opacity:1;transform:scale(1.1)}
+  34%{opacity:0;transform:scale(1.1)}
+  100%{opacity:0;transform:scale(1)}
 }
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(31,42,55,.92) 0%,rgba(31,42,55,.55) 55%,rgba(31,42,55,.35) 100%)}
 .hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:72px}
@@ -101,6 +101,10 @@ p{margin:0 0 14px}
 .strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .count{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:64px;line-height:1}
 .strip-label{font-weight:600;font-size:18px;max-width:340px}
+@media (max-width:760px){.strip .wrap{flex-direction:column;align-items:center;text-align:center;gap:8px}.strip-label{max-width:none;text-wrap:balance}.count{font-size:56px}}
+.services-cta{margin-top:26px}
+.services-cta .btn{background:var(--ink);color:#fff}
+.services-cta .btn:hover{background:var(--ink-2)}
 
 /* marquee */
 .marquee{overflow:hidden;background:var(--ink);color:#fff;padding:16px 0;white-space:nowrap}
@@ -131,12 +135,12 @@ section{padding:84px 0}
 @media (max-width:820px){.services{grid-template-columns:1fr}.services-side{position:static}.card{grid-template-columns:1fr}.card img{height:200px}}
 
 /* parallax band */
-.band{position:relative;overflow:hidden;height:420px;background:url("img/galerie-5.webp") center/cover fixed;color:#fff;display:flex;align-items:center}
-.band::before{content:"";position:absolute;inset:0;background:rgba(31,42,55,.65)}
-.band .wrap{position:relative;z-index:1}
-.band .parallax-bg{position:absolute;inset:-60px 0;z-index:0;background:url("img/galerie-5.webp") center/cover no-repeat;will-change:transform}
-.band p{font-size:20px;max-width:640px;color:#EEF2F7}
-@media (hover:none){.band{background-attachment:scroll}}
+.band{position:relative;overflow:hidden;isolation:isolate;height:420px;background:var(--ink);color:#fff;display:flex;align-items:center}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(31,42,55,.74)}
+.band .wrap{position:relative;z-index:2}
+.band .parallax-bg{position:absolute;inset:-40px 0;z-index:0;background:url("img/galerie-5.webp") center/cover no-repeat;will-change:transform}
+.band p{font-size:20px;max-width:640px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+@media (max-width:760px){.band{height:300px}.band p{font-size:22px;font-weight:600}.band .parallax-bg{inset:-20px 0}}
 
 /* about */
 .about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
@@ -195,13 +199,16 @@ footer .credit{margin-top:28px;font-size:13px;color:#8D99AA;border-top:1px solid
 .wa svg{width:32px;height:32px;fill:#fff}
 .bubble{position:fixed;right:90px;bottom:30px;z-index:61;background:#fff;color:var(--ink);padding:12px 34px 12px 14px;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.2);font-weight:600;font-size:15px;max-width:240px;opacity:0;transform:translateX(10px);transition:opacity .4s ease,transform .4s ease;pointer-events:none}
 .bubble.show{opacity:1;transform:none;pointer-events:auto}
+@media (max-width:760px){.wa{width:52px;height:52px;right:12px;bottom:12px}.wa svg{width:28px;height:28px}.bubble{display:none!important}.hero .ctas{padding-right:70px}}
 .bubble button{position:absolute;top:4px;right:6px;background:none;border:0;font-size:18px;cursor:pointer;color:var(--mute)}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
-  .slide:first-child{opacity:1}
+  .slide{animation:slide 15s infinite!important}
+  .slide:nth-child(2){animation-delay:5s!important}
+  .slide:nth-child(3){animation-delay:10s!important}
 }
 </style>
 </head>
@@ -213,7 +220,7 @@ footer .credit{margin-top:28px;font-size:13px;color:#8D99AA;border-top:1px solid
     <nav class="nav" aria-label="Hlavní menu">
       <a href="#sluzby">Služby</a>
       <a href="#o-firme">O firmě</a>
-      <a href="#galerie">Realizace</a>
+      <a href="#galerie">Galerie</a>
       <a href="#dotazy">Dotazy</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
@@ -265,6 +272,12 @@ footer .credit{margin-top:28px;font-size:13px;color:#8D99AA;border-top:1px solid
         <span class="kicker reveal">Služby</span>
         <h2 class="reveal">Co u nás zařídíte</h2>
         <p class="reveal">Elektroinstalační práce a revize, prodej a montáž osvětlení, elektrického topení, antén a satelitů a instalace počítačových sítí. Ceny sdělíme po telefonu nebo e-mailu podle zakázky.</p>
+        <div class="services-cta reveal">
+          <a class="btn" href="tel:+420724024861">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Zavolat 724 024 861
+          </a>
+        </div>
       </div>
       <div class="cards stagger">
         <article class="card reveal" style="--i:0">
@@ -317,8 +330,8 @@ footer .credit{margin-top:28px;font-size:13px;color:#8D99AA;border-top:1px solid
   <section id="galerie" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="kicker">Realizace</span>
-        <h2>Fotografie z práce</h2>
+        <span class="kicker">Galerie</span>
+        <h2>Ilustrační fotografie</h2>
         <p class="caption" style="margin:10px 0 0;color:var(--mute);font-size:15px">Ilustrační fotografie, ne z klientových zakázek.</p>
       </div>
       <div class="gal stagger">
