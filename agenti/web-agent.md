@@ -20,7 +20,7 @@ Adam s tebou mluví přes soubory v Obsidianu (požadavky na web v `Uptoai/Web F
 ## Postup (v tomto pořadí)
 1. **Repo.** Naklonuj `adaklasek/uptoai`, pracuj v `main`.
 2. **Požadavky na web** (`Uptoai/Web Feedback/Web Points to Improve.md`): dávkový režim. Když je v hlavičce `spustit: ne`, sekci „# 1. Todo“ vůbec neotevírej a pokračuj dalším krokem. Když je `spustit: ano`:
-   - Vezmi VŠECHNY nezaškrtnuté body `- [ ]` ze sekce „# 1. Todo“ i s odsazenými podbody (bez limitu). Screenshoty (`![[soubor]]`) najdi v `obsah/prilohy/` a prohlédni si je nástrojem Read. Odkazy na inspiraci otevři v Playwright a udělej si screenshot.
+   - Vezmi VŠECHNY nezaškrtnuté body ze sekce „# 1. Todo“ i s odsazenými podbody (bez limitu). Bod je `- [ ] text` i obyčejná odrážka `- text` bez zaškrtávátka. Screenshoty (`![[soubor]]`) najdi v `obsah/prilohy/` a prohlédni si je nástrojem Read. Odkazy na inspiraci otevři v Playwright a udělej si screenshot.
    - Nejdřív si všechny body projdi a udělej plán, ať se změny na stejné stránce nepřepisují. Pak je implementuj a zkontroluj (krok 6).
    - Hotový bod přesuň do sekce „# 3. Done“, odškrtni a doplň `(hotovo DD.MM., co jsi změnil)`. Podbody s přílohami nech u něj.
    - Bod, který je nejasný nebo by něco rozbil, přesuň do sekce „# 2. Otázky od agenta“ a připiš odsazeně `> Otázka: ...`. Ostatní body udělej i tak.
