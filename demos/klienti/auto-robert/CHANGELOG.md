@@ -28,3 +28,7 @@
 - Ověřeno v prohlížeči: hero přepíná každých 5 s (3 fotky), rezervace projde od výběru termínu po potvrzovací obrazovku s WhatsApp odkazem
 - Recenze: dohledání (Google Maps, Firmy.cz, Facebook) bez výsledku, v dossieru řádek RECENZE: NENALEZENY, sekce se nezobrazuje
 - Atribuce: fotky jsou z Pexels, odpovídající řádek je v patičce. Unsplash klíč v tomto běhu nebyl k dispozici, žádná fotka z Unsplash se nepoužila
+
+## Kolo 3 (Web Builder, 5. 12. 2026, přestavba podle QA kola 3, brána)
+- Dossier doplněn o řádek `RECENZE: NENALEZENY (kde hledáno: Google, Firmy.cz, Facebook, info-brno.cz, nejremeslnici.cz, bez výsledku)`. Sekce recenzí se proto nezobrazuje (H5), nic se nevymýšlelo
+- QA brána (qa_check.py s --dossier): 0 stopek, hero slideshow, rezervace, WhatsApp, sociální sítě bez profilu (H6 splněno WhatsApp ikonou a tlačítkem)
