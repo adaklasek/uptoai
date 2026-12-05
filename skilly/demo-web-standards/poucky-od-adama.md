@@ -31,3 +31,6 @@ Každá Adamova připomínka k webu se tu stane obecným pravidlem pro všechny 
 | 2026-12-05 | AUTO ROBERT | Online rezervace termínu musí být v demu funkční (formulář s potvrzením), protože ji Adam klientovi nabízí | ne | 1 |
 | 2026-12-05 | Elstep | Na mobilu nesmí sekce přesahovat přes obrázek ani pás s parallaxem: oříznout pozadí (overflow hidden) a omezit posun, nadpis sekce musí mít odsazení (měří se vizuálně) | ne | 1 |
 | 2026-12-05 | Elstep | Formulář po odeslání ukáže potvrzení ("Děkujeme, ozveme se"), nebo se nabídka nesmí tvářit jako poptávka přes web | ne | 1 |
+| 2026-12-03 | Zezula | Když klient web už má, nový web musí nabídnout konkrétní benefit (online rezervace, čitelnost pro AI vyhledávače, úspora času), ne jen hezčí vzhled | ne | 1 |
+| 2026-12-03 | Zezula | Když klient rezervaci už vede u třetí strany (doktor.cz, Reservio apod.), nový web ji musí obsahovat: odkaz nebo formulář viditelný z hlavní stránky, s potvrzením odeslání | ne | 1 |
+| 2026-12-03 | obecně | Každý web musí být čitelný pro AI vyhledávače: jeden H1 s oborem a městem, strukturovaná data (JSON-LD), unikátní meta description, FAQ jako text v HTML, sitemap (doplnit do qa_check.py) | ne | 1 |
