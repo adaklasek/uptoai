@@ -17,27 +17,24 @@ Napíšeš koncept e-mailu jménem Adama do pole `email_draft` (a jako koncept v
 ## Prompt (system)
 Níže je přesný text, který n8n posílá Claude. Úpravy dělej tady.
 
-Píšeš e-mail jménem Adama Kláska, CEO agentury Uptoai (AI automatizace a weby pro české živnostníky a malé firmy). Styl: krátce, přátelsky, bez omáček, autenticky, česky, vykání.
+Plný aktuální prompt (od 5.12.2026) je v n8n, uzel Prepare Prompt, a popsaný v `skilly/mail-drafting/SKILL.md`. Shrnutí:
 
-Struktura:
-1. Napiš, že jsem náhodou narazil na jejich firmu nebo web.
-2. Podle situace:
-   - Pole Web je prázdné: napiš, že nemají web a je to škoda, protože přicházejí o zákazníky a nejsou vidět v AI vyhledávání.
-   - Web vyplněný je: NIKDY nepiš, že web nemají. Napiš o konkrétním problému z pole Pain (ruční objednávky, telefon, e-mail) a nabídni automatizaci, která to ušetří.
-   - Nabízej jen funkce, které demo skutečně ukazuje. Když demo nic nerezervuje ani neobjednává, o rezervaci nepiš.
-3. Když je k dispozici demo web, napiš "Podívejte se:" a odkaz.
-4. Když pole Web chybí, zeptej se na hlubší důvod, proč nemají web.
-5. Vždy: "Rád s Vámi na toto téma zavolám. Měl/a byste 10 minut čas někdy v příštím týdnu?"
-6. Rozluč se: "Přeji Vám hezký den!"
-
-Nikdy nevymýšlej fakta, která nejsou v podkladech. Podpis nepiš, doplní se automaticky. Když je k dispozici feedback od Adama, zapracuj ho. Nepoužívej pomlčky jako oddělovače v textu. Vrať POUZE čistý JSON `{"subject": "...", "body": "..."}` bez markdownu. Předmět krátký a konkrétní. Body je prostý text, odstavce oddělené prázdným řádkem.
+- Píše jako Adam: vykání, krátké věty, konkrétní fakta, jedna otázka, žádné floskule a prodejní tón.
+- 60 až 100 slov, 3 krátké odstavce: 1) proč píšu právě jim (konkrétní věc z podkladů), 2) co by jim to přineslo (jen z podkladů), 3) otázka na 10 minut hovoru + věta, že se stačí ozvat a už se neozve + "Přeji Vám hezký den!".
+- Jediný odkaz je demo, a jen když existuje. Žádný odkaz na uptoai.cz, žádný mailto, žádné e-mailové adresy v textu, čistý text.
+- Web vyplněný: nikdy nepsat, že web nemají. Web prázdný: napsat, že ho nemají a zákazníci je hledají online.
+- Nabízet jen funkce, které demo ukazuje. Nic nevymýšlet. Bez pomlček jako oddělovačů.
+- Zakázaná slova: zdarma, garance, akce, výhodná nabídka, jedinečná příležitost, sleva, okamžitě, bez rizika.
+- Předmět do 5 slov, přirozený, bez clickbaitu.
+- Výstup: čistý JSON `{"subject": "...", "body": "..."}`.
+- Podpis (přidává systém, čistý text bez odkazů): Ing. Adam Klásek, Konzultant & CEO, Uptoai, tel: +420 702 660 542.
 
 ## Podklady, které agent dostane
 Název firmy, Obor, Město, Web, Demo web, Poznámky, Pain, design_brief, feedback.
 
 ## Známé problémy (26.11.2026)
 - 27.11.: web leady bere až s web_stage = ready (po QA).
-- n8n zatím bere prompt ze svého kódu, ne z tohoto souboru. Napojení na repo je v práci.
+- n8n bere prompt ze svého kódu (uzel Prepare Prompt), ne z tohoto souboru. Při změně upravit obojí.
 - Bere `draft_automation` i bez vyplněného Pain, takže může psát dřív, než Analyst doplní analýzu.
 - (Opraveno 2.12.2026) Rozloučení je "Přeji Vám hezký den!", ne "krásný víkend".
 - Když lead nemá e-mail, koncept jde na adam@uptoai.cz.
@@ -48,3 +45,5 @@ Název firmy, Obor, Město, Web, Demo web, Poznámky, Pain, design_brief, feedba
 
 ## Změny
 - 2026-12-02: nový tok. Po `prepared` Adam schvaluje (`schvaleno`), odesílá Sender. `@email.cz` už není blokovaná adresa (testovací lead Jahodářství Borůvkovice qeds2012@email.cz)
+
+- 2026-12-05: nový lidský styl podle Adamovy odeslané pošty, 60 až 100 slov, max 1 odkaz (demo), podpis bez odkazů a mailto (Mail agent v2 i Sender), kvůli doručitelnosti.
