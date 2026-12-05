@@ -27,3 +27,5 @@ Každá Adamova připomínka k webu se tu stane obecným pravidlem pro všechny 
 | 2026-12-04 | Steinsland Jordbær | Žádný 3D model ovoce ani organických předmětů, 3D jen u tvrdých předmětů nebo vůbec, nahradit živými fotkami a parallaxem | ne | 1 |
 | 2026-12-05 | obecně | Nové demo weby se staví v repu demos/klienti/<slug>/, ne v Lovable. Stávající lovable.app demo se přestaví do repa a demo_url se nahradí (zadání Adama 5.12.2026) | ne | 2 |
 | 2026-12-05 | Elstep, Studio Crystal | Přestavba mimo Lovable: nový web do repa demos/klienti/<slug>/, nahradit demo_url, Lovable se nepoužívá (zadal Adam) | ne | 2 |
+| 2026-12-05 | AUTO ROBERT | Hero s rotující slideshow: 3 fotky, pomalý zoom, přepínání po 5 s, aby hero působil jako prezentační video | ne | 1 |
+| 2026-12-05 | AUTO ROBERT | Online rezervace termínu musí být v demu funkční (formulář s potvrzením), protože ji Adam klientovi nabízí | ne | 1 |
