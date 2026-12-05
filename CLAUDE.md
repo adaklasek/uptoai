@@ -342,6 +342,13 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 
 ### Řízení a kontrola
 
+**COO smyčka** (od 5.12.2026)
+- Účel: řídicí vrstva. Měří pipeline podle Status, hlídá agenty v `behy`, předává práci přes `fire_trigger` (nahrazuje chybějící n8n tokeny), denně hledá příležitosti k růstu MRR, zakládá úkoly `agent:coo` bez limitu počtu.
+- Platforma: Claude úloha `trig_01BxQFm96QpPRWbXeU7XM3bu`, pracovní list `agenti/coo-smycka.md`, Sonnet
+- Spouštěč: denně včetně víkendu 7:47, 9:47, 11:47, 13:47, 15:47, 17:47, 19:47
+- Limit: max 15 volání ClickUp MCP za běh, max 1 push Adamovi
+- Stav: aktivní
+
 **COO ClickUp Orchestrace**
 - Účel: přiřazuje a plní úkoly z Backlogu, hlídá `prepared` leady, zapisuje běh do Airtable Tasks.
 - Platforma: Claude úloha `trig_01R4DTsgUFuqQ5cGtfdqoU1N`
