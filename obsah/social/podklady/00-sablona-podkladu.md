@@ -16,7 +16,7 @@ pilir: <z rotace>
 serie: <volitelně>
 cil: co má čtenář po postu udělat (uložit, sledovat, napsat AI)
 lead_magnet: <slug nebo ne>
-zdroj: adam | agent
+zdroj: adam | inspirace | replikace
 stav: koncept | ke-grafice | v-canve | ke-schvaleni | schvaleno | publikovano | pozastaveno
 ---
 

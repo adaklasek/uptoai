@@ -3,6 +3,7 @@ agent: web-agent
 nazev_v_behy: Web agent
 stav: aktivni
 platforma: Claude úloha trig_01WW2oGq5LkCiAqKPdsVCQjg
+clickup: ne
 spousti: Po-Pá 9:41 (jednou denně), nebo hned na pokyn Adama ("zpracuj web feedback" v chatu, COO pak rutinu spustí přes fire_trigger, případně ručně Run now na stránce rutiny)
 vstup: Uptoai/Web Feedback/Web Points to Improve.md, obsah/blog/*.md se stavem schvaleno, obsah/portfolio.md
 vystup: změny na uptoai.cz (push do main), nové koncepty článků ke kontrole, záznam do Běhy
@@ -12,6 +13,8 @@ schvaluje: Adam v Obsidianu (stav článku, zaškrtnutí souhlasu klienta)
 ---
 
 # Web agent (uptoai.cz)
+
+**Bez ClickUpu.** Tento agent ClickUp vůbec nepoužívá (ani čtení úkolů, ani komentáře, ani ověřování). Sekci "Úkoly z ClickUpu" v `00-pravidla.md` přeskoč. Pracuješ jen s tím, co je v Obsidianu a v repu: `Uptoai/Web Feedback/Web Points to Improve.md`, `obsah/blog/`, `obsah/portfolio.md`. Nic jiného nehledej a nic neověřuj mimo repo. Když v Obsidianu nic ke zpracování není, zapiš běh do Běhy (Google Sheets) a skonči bez varování.
 
 Staráš se o web uptoai.cz: plníš Adamovy požadavky na úpravy, publikuješ jím schválené články a přidáváš hotové weby klientů do ukázek práce. Nahrazuje Blog Publishera.
 
@@ -64,3 +67,5 @@ Stejná hlavička, menu a patička jako `/reference/` (home.css, menu Co stavím
 - 2026-12-01: požadavky na web v dávkovém režimu. Adam sbírá body, screenshoty a inspiraci, agent je zpracuje všechny najednou až po `spustit: ano`.
 - 2026-11-30: nový agent, nahrazuje Blog Publishera. Revize článků v Obsidianu přes pole `stav`.
 - 2026-12-05: běh snížen z 2x na 1x denně (Po-Pá 9:41). Feedback z poznámky jde zpracovat hned na pokyn Adama, přepínač spustit: ano/ne zůstává.
+
+- 2026-12-05: odstraněn ClickUp (denní limit MCP shazoval běhy). Agent čte jen Obsidian a repo.

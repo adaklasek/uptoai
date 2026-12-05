@@ -12,8 +12,11 @@ Cíl: Adam napíše nebo nadiktuje jednu větu, zbytek udělají agenti. Adam sc
 - **Fáze 1, `Uptoai/Nápady/Nápady na posty.md`:** jen Adamovy surové drafty (věta, přepis hlasovky, odkaz). Nic dalšího tam nepatří.
 - **Fáze 2, `Uptoai/Nápady/Rozpracované posty.md` + podklady v `obsah/social/podklady/`:** agent surový draft pochopí a rozepíše do plného podkladu (hook, slidy doslova, CTA, popisek IG a LinkedIn zvlášť, nástroje a loga). Teprve podklad se stavem `ke-grafice` se předává do Canvy. Stejnou fázi 2 spouští i agent sám ze zdrojů (`zdroj: agent`).
 
-## Inspirace se tvoří sama
-Při každém běhu agent projde nové odkazy v `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` a v `obsah/social/zdroje-novinek.md` (u řádku bez popisu v hranatých závorkách) a doplní krátký popis, co z toho vzít. Z nejlepšího nového zdroje udělá max. 2 podklady na běh (`zdroj: agent`, stav `koncept`, po vlastní kontrole `ke-grafice`). Vzorec bere, text nekopíruje, tvrzení o nástrojích ověří na jejich oficiálním webu.
+## Tři zdroje podkladů (každý končí stejně: podklad)
+Podklad je popis celého příspěvku (hook, slidy doslova, CTA, popisky IG a LinkedIn, nástroje a loga). Teprve ten předává agent dál do Canvy. Zdroj se píše do hlavičky podkladu (`zdroj: inspirace | replikace | adam`).
+- **A) Inspirace (`zdroj: inspirace`).** `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md`, sekce Účty na inspiraci, plus `obsah/social/zdroje-novinek.md`. Je to statický seznam zdrojů nápadů, neobnovuje se. Agent při KAŽDÉM běhu projde všechny zdroje (nejen nové odkazy), zjistí, co je tam nového od posledního běhu (nové příspěvky, novinky, funkce nástrojů), a z toho vytvoří nápady a podklady (max. 2 na běh). Stav, co už viděl, si vede v `social/zdroje-stav.json` (zdroj, naposledy projito, použité položky). Když se nic nového nenajde, to samé řekne v Běhy, ale nejdřív to opravdu zkusí (otevřít účet nebo web, ne se spoléhat na to, že přibyl odkaz).
+- **B) Příspěvky k replikaci (`zdroj: replikace`).** Sekce Příspěvky k replikaci v `inspirace.md`. Virální posty od jiných, často anglické. Agent post otevře, doplní popis, co ho dělá virálním, a udělá český podklad se stejnou strukturou a myšlenkou. Doslovný text nekopíruje, použije vlastní formulace. Pokud k odkazu Adam připsal vlastní myšlenku, přidá ji do podkladu. Zdroj uvede v podkladu. Zpracovaný odkaz přesune do sekce Použité.
+- **C) Adamovy hlasovky a nápady (`zdroj: adam`).** `Uptoai/Nápady/Nápady na posty.md`. Přepis hlasovky nebo věta se rozepíše do celé struktury.
 
 ## Agent se učí
 1. Na začátku běhu přečte `obsah/social/poucky-od-adama.md` a použije je.

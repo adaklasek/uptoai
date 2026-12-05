@@ -38,6 +38,7 @@ Nikdy nezapisuj Běhy do Airtable tabulky Běhy (je prázdná a nepoužívá se)
 Do `adaklasek/uptoai` píše víc agentů současně. Každý běh si repo naklonuje čerstvě, pracuje jen ve svých souborech a před pushem udělá `git pull --rebase origin main`. Když push selže, zopakuj pull a push (max 3x). Nikdy `git push --force`. Když rebase skončí konfliktem v cizím souboru, vezmi verzi z `main` a do `Průběh` napiš, co se stalo.
 
 ## Úkoly z ClickUpu
+(Výjimka: pracovní list s `clickup: ne` v hlavičce, např. web-agent, tuto sekci celou přeskočí.)
 Na začátku každého běhu se podívej do ClickUp Backlogu (seznam 1500520000175202) na otevřené úkoly s tagem `agent:<tvůj agent>` (např. `agent:web-agent`). Dispečer je tam přiděluje automaticky. Udělej je (max 2 za běh) spolu s běžnou prací, do úkolu napiš komentář co jsi udělal a nastav ho na `complete`. Úkoly, které sám zakládáš, vždy rovnou označ tagem `agent:<komu>`: Dispečer je nepřiděluje znovu, ale hned je spustí přes Vykonavatele (od 30. 11. 2026). Tag `agent:coo` se nespouští.
 
 ## Předávka práce mezi agenty
