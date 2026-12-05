@@ -27,3 +27,14 @@
 - Odstraněna duplicitní věta "Fotografie: Unsplash" v patičce.
 - Známá mezera: UNSPLASH_ACCESS_KEY v prostředí chybí, download_location se nevolal a jména autorů fotek nejsou k dispozici. Atribuce zůstává obecná ("Ilustrační fotografie: Unsplash"), nedoplňuji vymyšlená jména.
 - Stopky H5 a H6 se nevyžadují (zadání QA): recenze ani profily sociálních sítí v dossieru nejsou.
+
+## Kolo 4 (Web Builder, 5. 12. 2026, přestavba mimo Lovable podle zadání Adama)
+- Nový web v repu (demos/klienti/elstep-liberec/index.html), Lovable se nepoužívá. Stará verze na lovable.app se nahrazuje.
+- Hero: slideshow ze tří fotek (střídání po 5 s), gradient pro čitelnost.
+- Plovoucí WhatsApp tlačítko (mobilní číslo 724 024 861, odkaz wa.me), bublina po 6 s, jde zavřít.
+- Scroll reveal, počítadlo, marquee, sticky nadpis služeb, parallax pás, hover efekty na kartách, tlačítkách, odkazech a galerii.
+- Sekce služeb (5 karet bez cen), O firmě, galerie 8 fotek, FAQ 4 otázky (jen z dossieru), kontakt s formulářem (mailto) a odkazem Otevřít v Mapách (bez iframe).
+- Recenze: sekce vynechána, dossier obsahuje řádek RECENZE: NENALEZENY.
+- Sociální sítě: dossier žádné nenašel, ikony nejsou. Jediná ikona je WhatsApp.
+- Známá mezera: UNSPLASH_ACCESS_KEY není v prostředí, fotky jsou z kola 3 (14 souborů v img/), některé se opakují (hero a galerie), atribuce je obecná. Po doplnění klíče přidat ostatní fotky z Unsplash a jména autorů.
+- Mezera: ceny ani otevírací doba nejsou v dossieru, na webu nejsou.

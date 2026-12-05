@@ -4,461 +4,370 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Elektrikář Liberec | Elstep, elektroinstalace a revize</title>
-<meta name="description" content="Elektroinstalace, revize, osvětlení, elektrické topení, antény a počítačové sítě v Liberci. Volejte majiteli Petru Štefkovičovi na 724 024 861.">
-<meta name="theme-color" content="#1F2A37">
+<title>Elektrikář Liberec: elektroinstalace, revize, osvětlení | Elstep</title>
+<meta name="description" content="Elstep, elektrikář v Liberci (Vesec). Elektroinstalační práce a revize, osvětlení, elektrické topení, antény a satelity, počítačové sítě. Tel. 724 024 861.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Electrician",
-  "name": "Elstep - elektrikář Liberec",
-  "description": "Elektroinstalační práce a revize, prodej a montáž svítidel, elektrické topení, antény a satelity, počítačové sítě.",
+  "name": "Elstep elektrikář Liberec",
   "telephone": "+420724024861",
   "email": "elstep@elstep.cz",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Kašparova 68",
-    "addressLocality": "Liberec",
-    "postalCode": "463 12",
-    "addressCountry": "CZ"
-  },
-  "identifier": "72652217",
-  "founder": { "@type": "Person", "name": "Peter Štefkovič" },
-  "areaServed": "Liberec a okolí"
+  "vatID": "72652217",
+  "address": {"@type": "PostalAddress", "streetAddress": "Kašparova 68", "postalCode": "463 12", "addressLocality": "Liberec 25", "addressCountry": "CZ"},
+  "founder": {"@type": "Person", "name": "Peter Štefkovič"},
+  "description": "Elektroinstalační práce a revize, prodej a montáž svítidel, elektrické topení, antény a satelity, počítačové sítě.",
+  "makesOffer": ["Elektroinstalační práce a revize", "Prodej a montáž svítidel a osvětlení", "Elektrické topení: dodávka a montáž", "Antény a satelity: prodej a montáž", "Počítačové sítě: instalace, správa, servis"]
 }
 </script>
-<style>
-  :root {
-    --ink: #1F2A37;
-    --ink-2: #2b3a4d;
-    --accent: #F5B800;
-    --accent-ink: #1F2A37;
-    --paper: #FFFFFF;
-    --mist: #F3F4F6;
-    --muted: #5B6676;
-    --line: #E3E6EB;
-    --ease: cubic-bezier(.2,.7,.2,1);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) { --paper: #141b26; --mist: #1b2533; --ink: #f2f4f7; --muted: #a7b0bd; --line: #2a3442; --accent-ink: #1F2A37; }
-  }
-  :root[data-theme="dark"] { --paper: #141b26; --mist: #1b2533; --ink: #f2f4f7; --muted: #a7b0bd; --line: #2a3442; }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { background: var(--paper); color: var(--ink); font-family: "Barlow", system-ui, sans-serif; font-size: 17px; line-height: 1.6; overflow-x: hidden; }
-  img { display: block; max-width: 100%; }
-  a { color: inherit; }
-  h1, h2, h3 { font-family: "Barlow Condensed", sans-serif; font-weight: 700; line-height: 1.05; letter-spacing: .2px; }
-  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-  .eyebrow { display: inline-block; font-family: "Barlow Condensed", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 14px; color: var(--muted); margin-bottom: 12px; }
-  .eyebrow::before { content: ""; display: inline-block; width: 28px; height: 3px; background: var(--accent); vertical-align: middle; margin-right: 10px; }
-  section { padding: 96px 0; }
-
-  /* Tlačítka */
-  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 18px; text-transform: uppercase; letter-spacing: 1px; text-decoration: none; border: 2px solid transparent; border-radius: 2px; transition: transform .25s var(--ease), box-shadow .25s var(--ease), background-color .25s, color .25s; cursor: pointer; }
-  .btn svg { width: 20px; height: 20px; flex: none; }
-  .btn-primary { background: var(--accent); color: var(--accent-ink); }
-  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 24px -10px rgba(245,184,0,.7); }
-  .btn-ghost { border-color: currentColor; color: inherit; background: transparent; }
-  .btn-ghost:hover { background: #fff; color: var(--ink); transform: translateY(-3px); box-shadow: 0 12px 24px -12px rgba(0,0,0,.5); }
-
-  /* Hlavička */
-  header.top { position: sticky; top: 0; z-index: 50; background: rgba(31,42,55,.96); color: #fff; backdrop-filter: blur(6px); transition: box-shadow .3s; }
-  header.top.scrolled { box-shadow: 0 8px 24px -12px rgba(0,0,0,.5); }
-  .top-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-  .wordmark { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 26px; letter-spacing: .5px; text-decoration: none; }
-  .wordmark span { color: var(--accent); }
-  nav.menu { display: flex; gap: 26px; }
-  nav.menu a { position: relative; text-decoration: none; font-family: "Barlow Condensed", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; font-size: 15px; padding: 6px 0; }
-  nav.menu a::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0; background: var(--accent); transition: width .3s var(--ease); }
-  nav.menu a:hover::after { width: 100%; }
-  .top-phone { color: #fff; text-decoration: none; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 18px; display: inline-flex; gap: 8px; align-items: center; padding: 8px 14px; border: 2px solid var(--accent); border-radius: 2px; transition: background-color .25s, color .25s; }
-  .top-phone:hover { background: var(--accent); color: var(--ink); }
-  .top-phone svg { width: 18px; height: 18px; }
-
-  /* Hero */
-  .hero { position: relative; min-height: min(92vh, 820px); display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: var(--ink); }
-  .hero-img { position: absolute; inset: 0; overflow: hidden; }
-  .hero-slide { position: absolute; inset: -8% 0 auto 0; height: 116%; background-size: cover; background-position: center; background-image: url("img/hero-elektro.webp"); animation: kenburns 14s ease-in-out infinite alternate; will-change: transform; }
-  @keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.12); } }
-  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,42,55,.20) 0%, rgba(31,42,55,.30) 60%, rgba(31,42,55,.55) 100%); }
-  .hero-body { position: relative; z-index: 2; padding: 120px 0 80px; max-width: 880px; }
-  .hero h1 { font-size: clamp(44px, 7vw, 84px); font-weight: 800; text-transform: uppercase; margin-bottom: 18px; }
-  .hero h1 .line { display: block; overflow: hidden; }
-  .hero h1 .line span { display: inline-block; transform: translateY(105%); animation: rise .9s var(--ease) forwards; }
-  .hero h1 .line:nth-child(2) span { animation-delay: .12s; }
-  .hero h1 .line:nth-child(3) span { animation-delay: .24s; }
-  @keyframes rise { to { transform: translateY(0); } }
-  .hero p.lead { font-size: clamp(18px, 2vw, 21px); max-width: 620px; color: #e6e9ee; margin-bottom: 34px; }
-  .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; }
-  .hero-note { margin-top: 22px; font-size: 15px; color: #cfd5de; }
-
-  /* Pás oborů */
-  .marquee { background: var(--accent); color: var(--accent-ink); overflow: hidden; white-space: nowrap; padding: 16px 0; }
-  .marquee-track { display: inline-flex; gap: 48px; animation: slide 28s linear infinite; font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase; font-size: 22px; letter-spacing: 1px; }
-  .marquee-track span::after { content: "•"; margin-left: 48px; }
-  @keyframes slide { to { transform: translateX(-50%); } }
-
-  /* Úvod s počítadly */
-  .intro { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
-  .intro h2 { font-size: clamp(36px, 4.6vw, 56px); margin-bottom: 20px; text-transform: uppercase; }
-  .intro p { color: var(--muted); margin-bottom: 16px; max-width: 580px; }
-  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .stat { border: 1px solid var(--line); padding: 26px 22px; background: var(--mist); transition: transform .35s var(--ease), border-color .35s, box-shadow .35s; }
-  .stat:hover { transform: translateY(-6px); border-color: var(--accent); box-shadow: 0 18px 30px -20px rgba(31,42,55,.6); }
-  .stat b { display: block; font-family: "Barlow Condensed", sans-serif; font-size: 52px; font-weight: 800; line-height: 1; color: var(--ink); }
-  .stat small { font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
-
-  /* Služby */
-  .services { background: var(--mist); }
-  .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 48px; }
-  .section-head h2 { font-size: clamp(36px, 4.6vw, 56px); text-transform: uppercase; }
-  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-  .card { background: var(--paper); border: 1px solid var(--line); overflow: hidden; display: flex; flex-direction: column; transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s; }
-  .card:hover { transform: translateY(-8px); box-shadow: 0 26px 40px -26px rgba(31,42,55,.7); border-color: var(--accent); }
-  .card .ph { aspect-ratio: 4/3; overflow: hidden; }
-  .card .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
-  .card:hover .ph img { transform: scale(1.07); }
-  .card .tx { padding: 24px; }
-  .card h3 { font-size: 28px; text-transform: uppercase; margin-bottom: 10px; }
-  .card p { color: var(--muted); font-size: 16px; }
-  .card .bar { display: block; width: 36px; height: 3px; background: var(--accent); margin-bottom: 14px; transition: width .35s var(--ease); }
-  .card:hover .bar { width: 96px; }
-
-  /* Parallax pás */
-  .parallax { position: relative; height: 60vh; min-height: 380px; overflow: hidden; color: #fff; display: flex; align-items: center; }
-  .parallax .bg { position: absolute; inset: -15% 0; background: url("img/sluzba-site.webp") center/cover fixed, var(--ink); will-change: transform; }
-  .parallax::after { content: ""; position: absolute; inset: 0; background: rgba(31,42,55,.7); }
-  .parallax .in { position: relative; z-index: 2; max-width: 760px; }
-  .parallax h2 { font-size: clamp(36px, 5vw, 60px); text-transform: uppercase; margin-bottom: 16px; }
-  .parallax p { color: #e3e8ef; font-size: 19px; }
-
-  /* O firmě */
-  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
-  .about h2 { font-size: clamp(36px, 4.6vw, 56px); text-transform: uppercase; margin-bottom: 18px; }
-  .about p { color: var(--muted); margin-bottom: 14px; }
-  .facts { border-top: 2px solid var(--ink); }
-  .facts div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 16px 4px; border-bottom: 1px solid var(--line); transition: background-color .3s, padding .3s var(--ease); }
-  .facts div:hover { background: var(--mist); padding-left: 14px; }
-  .facts dt { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); font-weight: 600; }
-  .facts dd { font-weight: 500; }
-
-  /* Galerie */
-  .gallery-wrap { background: var(--ink); color: #fff; }
-  .gallery-wrap .eyebrow { color: #aab3c0; }
-  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 40px; }
-  .gallery figure { position: relative; overflow: hidden; aspect-ratio: 1/1; cursor: zoom-in; background: #111; }
-  .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s var(--ease), filter .4s; }
-  .gallery figure:hover img { transform: scale(1.08); filter: saturate(1.15) contrast(1.05); }
-  .gallery figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 14px; font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 1px; font-size: 15px; background: linear-gradient(transparent, rgba(0,0,0,.75)); transform: translateY(100%); transition: transform .35s var(--ease); }
-  .gallery figure:hover figcaption { transform: translateY(0); }
-  .lightbox { position: fixed; inset: 0; background: rgba(10,14,20,.92); display: none; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
-  .lightbox.open { display: flex; animation: fade .3s; }
-  .lightbox img { max-height: 86vh; max-width: 100%; object-fit: contain; }
-  .lightbox button { position: absolute; top: 16px; right: 16px; background: var(--accent); border: 0; width: 44px; height: 44px; font-size: 26px; cursor: pointer; color: var(--accent-ink); transition: transform .25s; }
-  .lightbox button:hover { transform: rotate(90deg); }
-  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-
-  /* Kontakt a poptávka */
-  .contact { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; }
-  .contact h2 { font-size: clamp(36px, 4.6vw, 56px); text-transform: uppercase; margin-bottom: 18px; }
-  .contact-card { display: grid; gap: 14px; margin-top: 26px; }
-  .contact-card a { display: flex; gap: 14px; align-items: center; text-decoration: none; padding: 16px 18px; border: 1px solid var(--line); transition: border-color .25s, transform .25s var(--ease), background-color .25s; }
-  .contact-card a:hover { border-color: var(--accent); transform: translateX(6px); background: var(--mist); }
-  .contact-card svg { width: 24px; height: 24px; flex: none; color: var(--ink); }
-  .contact-card strong { display: block; font-family: "Barlow Condensed", sans-serif; font-size: 22px; }
-  .contact-card small { color: var(--muted); }
-  form.poptavka { background: var(--mist); padding: 32px; border: 1px solid var(--line); display: grid; gap: 16px; }
-  form.poptavka label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
-  form.poptavka input, form.poptavka textarea { font: inherit; font-weight: 400; padding: 13px 14px; border: 1px solid #c9ced6; background: var(--paper); color: var(--ink); border-radius: 2px; transition: border-color .25s, box-shadow .25s; }
-  form.poptavka input:focus, form.poptavka textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(245,184,0,.25); }
-  form.poptavka textarea { min-height: 120px; resize: vertical; }
-  form.poptavka .btn { justify-self: start; }
-  .thanks { display: none; padding: 32px; background: var(--mist); border-left: 4px solid var(--accent); }
-  .thanks.show { display: block; animation: rise2 .6s var(--ease); }
-  @keyframes rise2 { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
-
-  /* Patička */
-  footer { background: var(--ink); color: #c8cfd9; padding: 56px 0 28px; }
-  .foot { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 36px; }
-  footer h4 { font-family: "Barlow Condensed", sans-serif; color: #fff; text-transform: uppercase; letter-spacing: 1px; font-size: 18px; margin-bottom: 12px; }
-  footer a { color: #c8cfd9; text-decoration: none; transition: color .25s, padding-left .25s var(--ease); display: inline-block; }
-  footer a:hover { color: var(--accent); padding-left: 6px; }
-  footer ul { list-style: none; display: grid; gap: 8px; }
-  .foot-bottom { margin-top: 40px; padding-top: 22px; border-top: 1px solid #334155; font-size: 14px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-  .credit { font-size: 13px; color: #98a2b2; }
-  .credit a { color: #98a2b2; text-decoration: underline; }
-  .credit a:hover { color: var(--accent); }
-
-  /* Mobilní lišta */
-
-  .mobile-bar { display: none; }
-  .to-top { position: fixed; left: 18px; bottom: 22px; z-index: 55; width: 44px; height: 44px; border: 2px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s, transform .3s var(--ease); font-size: 18px; }
-  .to-top.show { opacity: 1; pointer-events: auto; }
-  .to-top:hover { transform: translateY(-4px); background: var(--accent); }
-
-  /* Scroll reveal */
-  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: var(--d, 0s); }
-  .reveal.in { opacity: 1; transform: none; }
-  .reveal-left { opacity: 0; transform: translateX(-36px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
-  .reveal-left.in { opacity: 1; transform: none; }
-  .reveal-zoom { opacity: 0; transform: scale(.94); transition: opacity .9s var(--ease), transform .9s var(--ease); }
-  .reveal-zoom.in { opacity: 1; transform: none; }
-
-  /* Mobil */
-  @media (max-width: 980px) {
-    nav.menu { display: none; }
-    .cards { grid-template-columns: 1fr 1fr; }
-    .intro, .about, .contact { grid-template-columns: 1fr; gap: 40px; }
-    .gallery { grid-template-columns: repeat(2, 1fr); }
-    .foot { grid-template-columns: 1fr 1fr; }
-  }
-  @media (max-width: 640px) {
-    body { font-size: 16px; }
-    section { padding: 56px 0; }
-    .card .ph { aspect-ratio: 2/1; }
-    .card .tx { padding: 18px; }
-    .parallax { min-height: 320px; height: auto; padding: 56px 0; }
-    .section-head { margin-bottom: 28px; }
-    .hero-body { padding: 100px 0 56px; }
-    .top-phone span { display: none; }
-    .cards { grid-template-columns: 1fr; }
-    .gallery { gap: 8px; }
-    .gallery figure { aspect-ratio: 4/3; }
-    .facts div { grid-template-columns: 1fr; gap: 4px; }
-    .foot { grid-template-columns: 1fr; }
-    .mobile-bar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; bottom: 0; left: 0; right: 0; z-index: 70; }
-    .mobile-bar a { padding: 16px 10px; text-align: center; font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase; text-decoration: none; font-size: 18px; }
-    .mobile-bar a:first-child { background: var(--accent); color: var(--accent-ink); }
-    .mobile-bar a:last-child { background: var(--ink); color: #fff; }
-    body { padding-bottom: 56px; }
-    .to-top { bottom: 72px; }
-    .parallax .bg { background-attachment: scroll; }
-    .btn { font-size: 17px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-    .reveal, .reveal-left, .reveal-zoom { opacity: 1; transform: none; }
-    .hero h1 .line span { transform: none; }
-  }
-</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Kde firma sídlí?", "acceptedAnswer": { "@type": "Answer", "text": "Kašparova 68, 463 12 Liberec 25 (Vesec)." } },
-    { "@type": "Question", "name": "Jaké služby Elstep nabízí?", "acceptedAnswer": { "@type": "Answer", "text": "Elektroinstalační práce a revize, prodej a montáž svítidel a osvětlení, elektrické topení, antény a satelity, počítačové sítě (instalace, správa, servis)." } },
-    { "@type": "Question", "name": "Jak se s firmou spojit?", "acceptedAnswer": { "@type": "Answer", "text": "Telefonicky na čísle 724 024 861 nebo e-mailem na elstep@elstep.cz." } },
-    { "@type": "Question", "name": "Jaké je IČO firmy?", "acceptedAnswer": { "@type": "Answer", "text": "IČO 72652217. Majitel firmy je Peter Štefkovič." } }
+    {"@type": "Question", "name": "Jaké služby děláte?", "acceptedAnswer": {"@type": "Answer", "text": "Elektroinstalační práce a revize, prodej a montáž svítidel, elektrické topení, antény a satelity a počítačové sítě (instalace, správa, servis)."}},
+    {"@type": "Question", "name": "Kde sídlíte?", "acceptedAnswer": {"@type": "Answer", "text": "Kašparova 68, 463 12 Liberec 25 (Vesec)."}},
+    {"@type": "Question", "name": "Jak se objednat?", "acceptedAnswer": {"@type": "Answer", "text": "Zavolejte na 724 024 861 nebo napište na elstep@elstep.cz a popište, co potřebujete."}},
+    {"@type": "Question", "name": "Jaké jsou ceny?", "acceptedAnswer": {"@type": "Answer", "text": "Ceny nejsou na webu uvedeny. Cenu práce sdělíme po telefonu nebo e-mailu podle popisu zakázky."}}
   ]
 }
 </script>
+<style>
+:root{
+  --ink:#1F2A37; --ink-2:#2B3A4D; --accent:#F5B800; --accent-d:#D99F00; --paper:#FFFFFF; --mute:#5B6573; --line:#E3E7ED; --soft:#F4F6F9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+h1,h2,h3,.display{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:1.02;margin:0}
+h1{font-size:clamp(40px,7vw,80px)}
+h2{font-size:clamp(32px,4.5vw,52px)}
+h3{font-size:24px;font-weight:700}
+p{margin:0 0 14px}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:26px;text-transform:uppercase;text-decoration:none;letter-spacing:.03em}
+.brand span{color:var(--accent)}
+.nav{display:flex;gap:18px}
+.nav a{text-decoration:none;font-weight:600;position:relative;padding:4px 0;font-size:15px}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:width .3s ease}
+.nav a:hover::after{width:100%}
+.nav a:hover{color:var(--accent)}
+.phone-top{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--ink);font-weight:700;text-decoration:none;padding:10px 16px;border-radius:4px;transition:transform .25s ease,box-shadow .25s ease}
+.phone-top:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.phone-top svg{width:18px;height:18px}
+@media (max-width:760px){.nav{display:none}}
+
+/* hero with slideshow */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
+.slides{position:absolute;inset:0;z-index:0}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:slide 15s infinite;transform-origin:center}
+.slide:nth-child(2){animation-delay:5s}
+.slide:nth-child(3){animation-delay:10s}
+@keyframes slide{
+  0%{opacity:0;transform:scale(1.02)}
+  6%{opacity:1}
+  33%{opacity:1;transform:scale(1.12)}
+  36%{opacity:0;transform:scale(1.12)}
+  100%{opacity:0}
+}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(31,42,55,.92) 0%,rgba(31,42,55,.55) 55%,rgba(31,42,55,.35) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:72px}
+.eyebrow{display:inline-block;background:var(--accent);color:var(--ink);font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.08em;padding:6px 10px;margin-bottom:18px}
+.lead{font-size:clamp(18px,2.2vw,21px);max-width:620px;color:#E6EBF2;margin:18px 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;font-weight:700;text-decoration:none;border-radius:4px;font-size:17px;border:2px solid transparent;transition:transform .25s ease,background-color .25s ease,color .25s ease,box-shadow .25s ease}
+.btn svg{width:20px;height:20px}
+.btn-primary{background:var(--accent);color:var(--ink)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.3);background:#FFC928}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--ink);transform:translateY(-3px)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.stagger > *{transition-delay:calc(var(--i,0) * 120ms)}
+
+/* counter strip */
+.strip{background:var(--accent);color:var(--ink);padding:26px 0}
+.strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.count{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:64px;line-height:1}
+.strip-label{font-weight:600;font-size:18px;max-width:340px}
+
+/* marquee */
+.marquee{overflow:hidden;background:var(--ink);color:#fff;padding:16px 0;white-space:nowrap}
+.marquee-track{display:inline-block;animation:marq 28s linear infinite;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:28px;text-transform:uppercase;letter-spacing:.04em}
+.marquee-track span{margin-right:36px}
+.marquee-track span::after{content:"";}
+.marquee-track b{color:var(--accent);margin-right:36px;font-weight:700}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:84px 0}
+.sec-head{margin-bottom:36px}
+.kicker{color:var(--accent-d);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:14px;margin-bottom:10px;display:block}
+
+/* services with sticky header */
+.services{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;align-items:start}
+.services-side{position:sticky;top:104px}
+.services-side p{color:var(--mute)}
+.cards{display:grid;gap:22px}
+.card{display:grid;grid-template-columns:200px 1fr;background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(31,42,55,.16);border-color:var(--accent)}
+.card img{width:100%;height:100%;object-fit:cover;min-height:160px}
+.card .body{padding:22px 22px 24px}
+.card p{color:var(--mute);margin:0}
+.card .ico{width:40px;height:4px;background:var(--accent);margin-bottom:14px;transition:width .35s ease}
+.card:hover .ico{width:90px}
+.card h3{margin-bottom:8px}
+@media (max-width:820px){.services{grid-template-columns:1fr}.services-side{position:static}.card{grid-template-columns:1fr}.card img{height:200px}}
+
+/* parallax band */
+.band{position:relative;height:420px;background:url("img/galerie-5.webp") center/cover fixed;color:#fff;display:flex;align-items:center}
+.band::before{content:"";position:absolute;inset:0;background:rgba(31,42,55,.55)}
+.band .wrap{position:relative;z-index:1}
+.band .parallax-bg{position:absolute;inset:-60px 0;z-index:0;background:url("img/galerie-5.webp") center/cover no-repeat;will-change:transform}
+.band p{font-size:20px;max-width:640px;color:#EEF2F7}
+@media (hover:none){.band{background-attachment:scroll}}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about img{border-radius:6px;box-shadow:0 16px 36px rgba(31,42,55,.18);transition:transform .6s ease}
+.about img:hover{transform:scale(1.02)}
+.facts{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.facts li{padding:12px 14px;background:var(--soft);border-left:4px solid var(--accent);transition:background-color .25s ease,padding-left .25s ease}
+.facts li:hover{background:#EDF1F6;padding-left:20px}
+@media (max-width:820px){.about{grid-template-columns:1fr}}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal a{display:block;overflow:hidden;border-radius:4px;aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s ease}
+.gal a:hover img{transform:scale(1.08);filter:saturate(1.15)}
+@media (max-width:820px){.gal{grid-template-columns:repeat(2,1fr)}}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:18px 4px;transition:background-color .25s ease}
+.faq details:hover{background:var(--soft)}
+.faq summary{font-weight:700;font-size:19px;cursor:pointer;list-style:none;transition:color .25s ease}
+.faq summary:hover{color:var(--accent-d)}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin:12px 0 0;color:var(--mute)}
+
+/* contact form */
+.contact{background:var(--soft)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,textarea{font:inherit;padding:13px 14px;border:1px solid #C8CFD9;border-radius:4px;background:#fff;color:var(--ink);transition:border-color .25s ease,box-shadow .25s ease}
+input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(245,184,0,.25)}
+textarea{min-height:110px;resize:vertical}
+.btn-dark{background:var(--ink);color:#fff;border:0;cursor:pointer;justify-content:center}
+.btn-dark:hover{background:var(--ink-2);transform:translateY(-2px)}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.contact-list a{font-weight:700;text-decoration:none;font-size:20px;transition:color .25s ease}
+.contact-list a:hover{color:var(--accent-d);text-decoration:underline}
+.map-btn{display:inline-block;margin-top:10px;padding:12px 18px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;border-radius:4px;transition:background-color .25s ease,color .25s ease}
+.map-btn:hover{background:var(--ink);color:#fff}
+@media (max-width:820px){.contact-grid{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:var(--ink);color:#C9D2DE;padding:44px 0 90px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}
+footer h3{color:#fff;font-size:20px;margin-bottom:10px}
+footer a{color:#fff;text-decoration:none;transition:color .25s ease}
+footer a:hover{color:var(--accent)}
+footer .credit{margin-top:28px;font-size:13px;color:#8D99AA;border-top:1px solid #34445A;padding-top:16px}
+@media (max-width:820px){footer .cols{grid-template-columns:1fr}}
+
+/* whatsapp float */
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:transform .25s ease,box-shadow .25s ease;animation:pulse 2.4s infinite}
+.wa:hover{transform:scale(1.08);box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.wa svg{width:32px;height:32px;fill:#fff}
+.bubble{position:fixed;right:90px;bottom:30px;z-index:61;background:#fff;color:var(--ink);padding:12px 34px 12px 14px;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.2);font-weight:600;font-size:15px;max-width:240px;opacity:0;transform:translateX(10px);transition:opacity .4s ease,transform .4s ease;pointer-events:none}
+.bubble.show{opacity:1;transform:none;pointer-events:auto}
+.bubble button{position:absolute;top:4px;right:6px;background:none;border:0;font-size:18px;cursor:pointer;color:var(--mute)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .slide:first-child{opacity:1}
+}
+</style>
 </head>
 <body>
 
-<header class="top" id="top">
-  <div class="wrap top-inner">
-    <a class="wordmark" href="#top">Elstep<span>.</span></a>
-    <nav class="menu">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Elstep<span> elektro</span></a>
+    <nav class="nav" aria-label="Hlavní menu">
       <a href="#sluzby">Služby</a>
       <a href="#o-firme">O firmě</a>
       <a href="#galerie">Realizace</a>
+      <a href="#dotazy">Dotazy</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
-    <a class="top-phone" href="tel:+420724024861">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-      <span>724 024 861</span>
+    <a class="phone-top" href="tel:+420724024861" aria-label="Zavolat 724 024 861">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      724 024 861
     </a>
   </div>
 </header>
 
-<main>
-  <section class="hero" id="hero" style="padding:0">
-    <div class="hero-img" id="heroImg" aria-hidden="true"><div class="hero-slide"></div></div>
-    <div class="wrap hero-body">
-      <span class="eyebrow" style="color:#d9dee6">Elektrikář, Liberec a okolí</span>
-      <h1>
-        <span class="line"><span>Elektroinstalace</span></span>
-        <span class="line"><span>a revize</span></span>
-        <span class="line"><span>v Liberci</span></span>
-      </h1>
-      <p class="lead">Elektroinstalace, revize, osvětlení, elektrické topení, antény a počítačové sítě. Zavolejte přímo majiteli firmy.</p>
-      <div class="hero-cta">
+<main id="top">
+  <div class="hero">
+    <div class="slides" aria-hidden="true">
+      <div class="slide" style="background-image:url('img/hero-elektro.webp')"></div>
+      <div class="slide" style="background-image:url('img/galerie-1.webp')"></div>
+      <div class="slide" style="background-image:url('img/galerie-2.webp')"></div>
+    </div>
+    <div class="wrap">
+      <span class="eyebrow reveal">Elektrikář, Liberec Vesec</span>
+      <h1 class="reveal">Elektrikář v Liberci: elektroinstalace, revize a osvětlení</h1>
+      <p class="lead reveal">Elektroinstalace, revize, osvětlení, elektrické topení, antény a počítačové sítě. Zavolejte přímo majiteli, Peteru Štefkovičovi.</p>
+      <div class="ctas reveal">
         <a class="btn btn-primary" href="tel:+420724024861">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
           Zavolat 724 024 861
         </a>
-        <a class="btn btn-ghost" href="#poptavka">Napsat poptávku</a>
+        <a class="btn btn-ghost" href="mailto:elstep@elstep.cz">Napsat e-mail</a>
       </div>
-      <p class="hero-note">Adresa: Kašparova 68, 463 12 Liberec 25 (Vesec). Termín podle domluvy.</p>
-    </div>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track" id="marquee">
-      <span>Elektroinstalace</span><span>Revize</span><span>Osvětlení</span><span>Elektrické topení</span><span>Antény a satelity</span><span>Počítačové sítě</span><span>Elektroinstalace</span><span>Revize</span><span>Osvětlení</span><span>Elektrické topení</span><span>Antény a satelity</span><span>Počítačové sítě</span>
     </div>
   </div>
 
-  <section>
-    <div class="wrap intro">
-      <div class="reveal-left">
-        <span class="eyebrow">Co děláme</span>
-        <h2>Pět oborů z jedné ruky</h2>
-        <p>Elstep dělá elektroinstalační práce, revize, montáž osvětlení a elektrického topení. Montuje antény a satelity a stará se o počítačové sítě: instalaci, správu a servis.</p>
-        <p>Pokud potřebujete jednu věc nebo celý rozvod, napište nebo zavolejte. Řekneme, co je potřeba a kdy můžeme přijet.</p>
-      </div>
-      <div class="stats reveal-zoom" id="stats">
-        <div class="stat"><b data-count="5">0</b><small>oborů v jednom místě</small></div>
-        <div class="stat"><b data-count="1">0</b><small>majitel, který odpovídá</small></div>
-        <div class="stat"><b>Liberec</b><small>a okolí</small></div>
-        <div class="stat"><b>IČO</b><small>72652217</small></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="services" id="sluzby">
+  <div class="strip">
     <div class="wrap">
-      <div class="section-head reveal">
-        <div>
-          <span class="eyebrow">Služby</span>
-          <h2>Co pro vás uděláme</h2>
-        </div>
-        <a class="btn btn-primary" href="#poptavka">Poptat cenu</a>
+      <div class="count" data-count="5">0</div>
+      <div class="strip-label reveal">oblastí služeb od jedné firmy: instalace, revize, osvětlení, topení, antény a sítě</div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Elektroinstalace</span><b>/</b><span>Revize</span><b>/</b><span>Osvětlení</span><b>/</b><span>Elektrické topení</span><b>/</b><span>Antény a satelity</span><b>/</b><span>Počítačové sítě</span><b>/</b>
+      <span>Elektroinstalace</span><b>/</b><span>Revize</span><b>/</b><span>Osvětlení</span><b>/</b><span>Elektrické topení</span><b>/</b><span>Antény a satelity</span><b>/</b><span>Počítačové sítě</span><b>/</b>
+    </div>
+  </div>
+
+  <section id="sluzby">
+    <div class="wrap services">
+      <div class="services-side">
+        <span class="kicker reveal">Služby</span>
+        <h2 class="reveal">Co u nás zařídíte</h2>
+        <p class="reveal">Elektroinstalační práce a revize, prodej a montáž osvětlení, elektrického topení, antén a satelitů a instalace počítačových sítí. Ceny sdělíme po telefonu nebo e-mailu podle zakázky.</p>
       </div>
-      <div class="cards">
-        <article class="card reveal" style="--d:0s">
-          <div class="ph"><img src="img/sluzba-elektroinstalace.webp" alt="Elektroinstalační práce na zapojení vodičů" loading="lazy"></div>
-          <div class="tx"><span class="bar"></span><h3>Elektroinstalace a revize</h3><p>Nové rozvody, rekonstrukce a revizní zprávy pro domácnosti i firmy.</p></div>
+      <div class="cards stagger">
+        <article class="card reveal" style="--i:0">
+          <img src="img/sluzba-elektroinstalace.webp" alt="Elektroinstalační práce a revize" loading="lazy">
+          <div class="body"><div class="ico"></div><h3>Elektroinstalace a revize</h3><p>Elektroinstalační práce a revize elektrických zařízení.</p></div>
         </article>
-        <article class="card reveal" style="--d:.1s">
-          <div class="ph"><img src="img/sluzba-osvetleni.webp" alt="Montáž elektroinstalace v stropě" loading="lazy"></div>
-          <div class="tx"><span class="bar"></span><h3>Osvětlení</h3><p>Prodej a montáž svítidel a osvětlení v interiéru i exteriéru.</p></div>
+        <article class="card reveal" style="--i:1">
+          <img src="img/sluzba-osvetleni.webp" alt="Montáž osvětlení" loading="lazy">
+          <div class="body"><div class="ico"></div><h3>Osvětlení</h3><p>Prodej a montáž svítidel a osvětlení.</p></div>
         </article>
-        <article class="card reveal" style="--d:.2s">
-          <div class="ph"><img src="img/sluzba-topeni.webp" alt="Vodiče a spínací prvky" loading="lazy"></div>
-          <div class="tx"><span class="bar"></span><h3>Elektrické topení</h3><p>Dodávka a montáž elektrického topení.</p></div>
+        <article class="card reveal" style="--i:2">
+          <img src="img/sluzba-topeni.webp" alt="Elektrické topení" loading="lazy">
+          <div class="body"><div class="ico"></div><h3>Elektrické topení</h3><p>Dodávka a montáž elektrického topení.</p></div>
         </article>
-        <article class="card reveal" style="--d:.3s">
-          <div class="ph"><img src="img/sluzba-anteny.webp" alt="Venkovní vedení a stožáry" loading="lazy"></div>
-          <div class="tx"><span class="bar"></span><h3>Antény a satelity</h3><p>Prodej a montáž televizních antén a satelitních systémů.</p></div>
+        <article class="card reveal" style="--i:3">
+          <img src="img/sluzba-anteny.webp" alt="Montáž antény a satelitu" loading="lazy">
+          <div class="body"><div class="ico"></div><h3>Antény a satelity</h3><p>Prodej a montáž antén a satelitů.</p></div>
         </article>
-        <article class="card reveal" style="--d:.4s">
-          <div class="ph"><img src="img/sluzba-site.webp" alt="Technik při práci na síťovém zařízení" loading="lazy"></div>
-          <div class="tx"><span class="bar"></span><h3>Počítačové sítě</h3><p>Instalace, správa a servis počítačových sítí.</p></div>
+        <article class="card reveal" style="--i:4">
+          <img src="img/sluzba-site.webp" alt="Počítačová síť" loading="lazy">
+          <div class="body"><div class="ico"></div><h3>Počítačové sítě</h3><p>Instalace, správa a servis počítačových sítí.</p></div>
         </article>
       </div>
     </div>
   </section>
 
-  <div class="parallax" id="parallax">
-    <div class="bg" id="parallaxBg"></div>
-    <div class="wrap in reveal">
-      <span class="eyebrow" style="color:#d9dee6">Kontakt</span>
-      <h2>Potřebujete elektrikáře tento týden?</h2>
-      <p>Zavolejte na 724 024 861. Odpoví majitel firmy, Peter Štefkovič.</p>
+  <div class="band" aria-hidden="true">
+    <div class="parallax-bg" data-speed="0.25"></div>
+    <div class="wrap">
+      <p class="reveal">Jedna firma pro celý elektro rozvod: od revize po osvětlení a sítě. Zakázku posoudíme podle popisu a ozveme se.</p>
     </div>
   </div>
 
   <section id="o-firme">
     <div class="wrap about">
-      <div class="reveal-left">
-        <span class="eyebrow">O firmě</span>
-        <h2>Elstep, elektrikář z Liberce</h2>
-        <p>Firma sídlí ve Vesci v Liberci XXV. Majitelem je Peter Štefkovič, podnikatel v oboru elektro.</p>
-        <p>Práce děláme podle potřeb zákazníka: od jedné zásuvky po kompletní rozvod, od revizí po servis sítí.</p>
+      <div>
+        <span class="kicker reveal">O firmě</span>
+        <h2 class="reveal">Elstep, Liberec Vesec</h2>
+        <p class="reveal">Firmu Elstep vede majitel Peter Štefkovič, podnikatel v oboru elektro. Sídlíme v Liberci, v části Vesec. Pracujeme v Liberci a okolí pro domácnosti i firmy.</p>
+        <ul class="facts reveal">
+          <li>Sídlo: Kašparova 68, 463 12 Liberec 25 (Vesec)</li>
+          <li>Majitel: Peter Štefkovič</li>
+          <li>IČO: 72652217</li>
+        </ul>
       </div>
-      <dl class="facts reveal">
-        <div><dt>Firma</dt><dd>Elstep, elektrikář Liberec</dd></div>
-        <div><dt>Majitel</dt><dd>Peter Štefkovič</dd></div>
-        <div><dt>Sídlo</dt><dd>Kašparova 68, 463 12 Liberec 25</dd></div>
-        <div><dt>Telefon</dt><dd><a href="tel:+420724024861">724 024 861</a></dd></div>
-        <div><dt>E-mail</dt><dd><a href="mailto:elstep@elstep.cz">elstep@elstep.cz</a></dd></div>
-        <div><dt>IČO</dt><dd>72652217</dd></div>
-      </dl>
+      <img src="img/galerie-8.webp" alt="Realizace elektro" loading="lazy" class="reveal">
     </div>
   </section>
 
-  <section class="wrap" id="faq" style="padding:70px 0 20px">
-    <span class="eyebrow">Časté otázky</span>
-    <h2 style="margin:10px 0 24px">Základní informace</h2>
-    <div class="faq-list" style="display:grid;gap:12px;max-width:820px">
-      <details style="border:1px solid #d9dee6;border-radius:8px;padding:16px 20px"><summary style="cursor:pointer;font-weight:600">Kde firma sídlí?</summary><p style="margin-top:10px">Kašparova 68, 463 12 Liberec 25 (Vesec).</p></details>
-      <details style="border:1px solid #d9dee6;border-radius:8px;padding:16px 20px"><summary style="cursor:pointer;font-weight:600">Jaké služby Elstep nabízí?</summary><p style="margin-top:10px">Elektroinstalační práce a revize, prodej a montáž svítidel a osvětlení, elektrické topení, antény a satelity, počítačové sítě (instalace, správa, servis).</p></details>
-      <details style="border:1px solid #d9dee6;border-radius:8px;padding:16px 20px"><summary style="cursor:pointer;font-weight:600">Jak se s firmou spojit?</summary><p style="margin-top:10px">Telefonicky na čísle 724 024 861 nebo e-mailem na elstep@elstep.cz.</p></details>
-      <details style="border:1px solid #d9dee6;border-radius:8px;padding:16px 20px"><summary style="cursor:pointer;font-weight:600">Jaké je IČO firmy?</summary><p style="margin-top:10px">IČO 72652217. Majitel firmy je Peter Štefkovič.</p></details>
-    </div>
-  </section>
-
-  <section class="gallery-wrap" id="galerie">
+  <section id="galerie" style="padding-top:0">
     <div class="wrap">
-      <div class="section-head reveal" style="margin-bottom:0">
-        <div>
-          <span class="eyebrow">Fotogalerie</span>
-          <h2 style="font-size:clamp(36px,4.6vw,56px);text-transform:uppercase">Práce a detaily</h2>
-        </div>
+      <div class="sec-head reveal">
+        <span class="kicker">Realizace</span>
+        <h2>Fotografie z práce</h2>
       </div>
-      <div class="gallery" id="gallery">
-        <figure class="reveal" data-src="img/galerie-1.webp"><img src="img/galerie-1.webp" alt="Rozvaděč s elektroměrem a jištěním" loading="lazy"><figcaption>Rozvaděč a jištění</figcaption></figure>
-        <figure class="reveal" data-src="img/galerie-2.webp"><img src="img/galerie-2.webp" alt="Řídicí panel s moduly a vodiči" loading="lazy"><figcaption>Řídicí panel</figcaption></figure>
-        <figure class="reveal" data-src="img/galerie-3.webp"><img src="img/galerie-3.webp" alt="Svazek vodičů zapojený do rozvodné krabice" loading="lazy"><figcaption>Zapojení vodičů</figcaption></figure>
-        <figure class="reveal" data-src="img/galerie-4.webp"><img src="img/galerie-4.webp" alt="Jistící prvky v rozvodnici" loading="lazy"><figcaption>Jistící prvky</figcaption></figure>
-        <figure class="reveal" data-src="img/galerie-5.webp"><img src="img/galerie-5.webp" alt="Technik u serverového zařízení" loading="lazy"><figcaption>Servis sítí</figcaption></figure>
-        <figure class="reveal" data-src="img/galerie-6.webp"><img src="img/galerie-6.webp" alt="Kabeláž při montáži" loading="lazy"><figcaption>Montáž kabeláže</figcaption></figure>
-        <figure class="reveal" data-src="img/galerie-7.webp"><img src="img/galerie-7.webp" alt="Vedení a stožár" loading="lazy"><figcaption>Venkovní vedení</figcaption></figure>
-        <figure class="reveal" data-src="img/galerie-8.webp"><img src="img/galerie-8.webp" alt="Ruce s nástrojem při práci s vodiči" loading="lazy"><figcaption>Práce s vodiči</figcaption></figure>
+      <div class="gal stagger">
+        <a href="img/galerie-1.webp" class="reveal" style="--i:0"><img src="img/galerie-1.webp" alt="Realizace 1" loading="lazy"></a>
+        <a href="img/galerie-2.webp" class="reveal" style="--i:1"><img src="img/galerie-2.webp" alt="Realizace 2" loading="lazy"></a>
+        <a href="img/galerie-3.webp" class="reveal" style="--i:2"><img src="img/galerie-3.webp" alt="Realizace 3" loading="lazy"></a>
+        <a href="img/galerie-4.webp" class="reveal" style="--i:3"><img src="img/galerie-4.webp" alt="Realizace 4" loading="lazy"></a>
+        <a href="img/galerie-5.webp" class="reveal" style="--i:0"><img src="img/galerie-5.webp" alt="Realizace 5" loading="lazy"></a>
+        <a href="img/galerie-6.webp" class="reveal" style="--i:1"><img src="img/galerie-6.webp" alt="Realizace 6" loading="lazy"></a>
+        <a href="img/galerie-7.webp" class="reveal" style="--i:2"><img src="img/galerie-7.webp" alt="Realizace 7" loading="lazy"></a>
+        <a href="img/galerie-8.webp" class="reveal" style="--i:3"><img src="img/galerie-8.webp" alt="Realizace 8" loading="lazy"></a>
       </div>
-      <p class="credit" style="margin-top:14px">Ilustrační fotografie: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
     </div>
   </section>
 
-  <section id="kontakt">
-    <div class="wrap contact">
-      <div class="reveal-left">
-        <span class="eyebrow">Kontakt</span>
-        <h2>Napište nebo zavolejte</h2>
-        <p style="color:var(--muted)">Stačí krátký popis práce a kontakt. Ozveme se, jakmile to bude možné.</p>
-        <div class="contact-card">
-          <a href="tel:+420724024861">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-            <div><strong>724 024 861</strong><small>Telefon, majitel Peter Štefkovič</small></div>
-          </a>
-          <a href="mailto:elstep@elstep.cz">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg>
-            <div><strong>elstep@elstep.cz</strong><small>E-mail</small></div>
-          </a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Kašparova+68+Liberec" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-            <div><strong>Kašparova 68, Liberec 25</strong><small>Otevřít v mapách</small></div>
-          </a>
-        </div>
+  <section id="dotazy" style="padding-top:0">
+    <div class="wrap" style="max-width:820px">
+      <div class="sec-head reveal">
+        <span class="kicker">Časté dotazy</span>
+        <h2>Co se nejčastěji ptáte</h2>
       </div>
+      <div class="faq reveal">
+        <details open><summary>Jaké služby děláte?</summary><p>Elektroinstalační práce a revize, prodej a montáž svítidel, elektrické topení, antény a satelity a počítačové sítě (instalace, správa, servis).</p></details>
+        <details><summary>Kde sídlíte?</summary><p>Kašparova 68, 463 12 Liberec 25 (Vesec).</p></details>
+        <details><summary>Jak se objednat?</summary><p>Zavolejte na 724 024 861 nebo napište na elstep@elstep.cz a popište, co potřebujete.</p></details>
+        <details><summary>Jaké jsou ceny?</summary><p>Ceny na webu uvedeny nejsou. Cenu práce sdělíme po telefonu nebo e-mailu podle popisu zakázky.</p></details>
+      </div>
+    </div>
+  </section>
 
-      <div class="reveal" style="--d:.15s">
-        <form class="poptavka" id="form">
-          <label>Jméno
-            <input name="jmeno" required autocomplete="name" placeholder="Jan Novák">
-          </label>
-          <label>Telefon
-            <input name="telefon" type="tel" required autocomplete="tel" placeholder="Váš telefon">
-          </label>
-          <label>E-mail
-            <input name="email" type="email" autocomplete="email" placeholder="vas@email.cz">
-          </label>
-          <label>Co potřebujete
-            <textarea name="zprava" required placeholder="Stručně, co a kde máme udělat"></textarea>
-          </label>
-          <button class="btn btn-primary" type="submit">Odeslat poptávku</button>
+  <section id="kontakt" class="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <span class="kicker">Kontakt</span>
+        <h2>Napište nebo zavolejte</h2>
+        <p>Popište, co potřebujete, a ozveme se.</p>
+        <form action="mailto:elstep@elstep.cz" method="post" enctype="text/plain">
+          <label>Jméno<input name="jmeno" type="text" autocomplete="name" required></label>
+          <label>Telefon<input name="telefon" type="tel" autocomplete="tel" required></label>
+          <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+          <label>Zpráva<textarea name="zprava" required></textarea></label>
+          <button class="btn btn-dark" type="submit">Odeslat poptávku</button>
         </form>
-        <div class="thanks" id="thanks" role="status">
-          <h3 style="font-size:30px;text-transform:uppercase;margin-bottom:8px">Poptávka je připravena</h3>
-          <p style="color:var(--muted)">Otevřel se e-mail s vaší poptávkou. Pokud se neotevřel, napište na elstep@elstep.cz nebo zavolejte na 724 024 861.</p>
-        </div>
+      </div>
+      <div class="reveal">
+        <ul class="contact-list">
+          <li><a href="tel:+420724024861">724 024 861</a></li>
+          <li><a href="mailto:elstep@elstep.cz">elstep@elstep.cz</a></li>
+          <li>Kašparova 68, 463 12 Liberec 25 (Vesec)</li>
+        </ul>
+        <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Kašparova+68+Liberec+25" target="_blank" rel="noopener">Otevřít v Mapách</a>
       </div>
     </div>
   </section>
@@ -466,119 +375,78 @@
 
 <footer>
   <div class="wrap">
-    <div class="foot">
+    <div class="cols">
       <div>
-        <a class="wordmark" href="#top" style="color:#fff">Elstep<span>.</span></a>
-        <p style="margin-top:12px;max-width:380px">Elektrikář v Liberci a okolí. Elektroinstalace, revize, osvětlení, topení, antény a sítě.</p>
+        <h3>Elstep elektrikář Liberec</h3>
+        <p>Elektroinstalace, revize, osvětlení, elektrické topení, antény a počítačové sítě.</p>
+        <p>Majitel: Peter Štefkovič. IČO 72652217.</p>
       </div>
       <div>
-        <h4>Kontakt</h4>
-        <ul>
-          <li><a href="tel:+420724024861">724 024 861</a></li>
-          <li><a href="mailto:elstep@elstep.cz">elstep@elstep.cz</a></li>
-          <li>Kašparova 68, 463 12 Liberec 25</li>
-        </ul>
+        <h3>Kontakt</h3>
+        <p><a href="tel:+420724024861">724 024 861</a><br><a href="mailto:elstep@elstep.cz">elstep@elstep.cz</a></p>
+        <p>Kašparova 68, 463 12 Liberec 25</p>
       </div>
       <div>
-        <h4>Firma</h4>
-        <ul>
-          <li>Peter Štefkovič</li>
-          <li>IČO 72652217</li>
-          <li><a href="#sluzby">Služby</a></li>
-          <li><a href="#galerie">Galerie</a></li>
-        </ul>
+        <h3>Služby</h3>
+        <p><a href="#sluzby">Elektroinstalace a revize</a><br><a href="#sluzby">Osvětlení</a><br><a href="#sluzby">Elektrické topení</a><br><a href="#sluzby">Antény a satelity</a><br><a href="#sluzby">Počítačové sítě</a></p>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© Elstep, Liberec. Všechna práva vyhrazena.</span>
-      <span class="credit">Ilustrační fotografie: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
-    </div>
+    <div class="credit">Ilustrační fotografie: Unsplash.</div>
   </div>
 </footer>
 
-<div class="mobile-bar" aria-label="Kontakt">
-  <a href="tel:+420724024861">Zavolat</a>
-  <a href="#poptavka">Poptávka</a>
-</div>
-
-<button class="to-top" id="toTop" aria-label="Nahoru">↑</button>
-
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Náhled fotky">
-  <button type="button" id="lbClose" aria-label="Zavřít">×</button>
+<a class="wa" href="https://wa.me/420724024861?text=Dobr%C3%BD%20den%2C%20cht%C4%9Bl%20bych%20popt%C3%A1t%20elektrik%C3%A1%C5%99e." aria-label="Napsat na WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c2.2.9 2.7.7 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+</a>
+<div class="bubble" id="bubble" role="status">Napište nám na WhatsApp
+  <button type="button" aria-label="Zavřít" id="bubble-close">&times;</button>
 </div>
 
 <script>
-(function () {
-  // Hero obrázek jen přes CSS, zde nic.
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function(){
+  var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Scroll reveal: prvky s třídou reveal, reveal-left, reveal-zoom
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.reveal, .reveal-left, .reveal-zoom').forEach((el) => io.observe(el));
+  // scroll reveal
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold: 0.15});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
 
-  // Počítadla
-  const counters = document.querySelectorAll('[data-count]');
-  const cio = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
+  // counters
+  var counters = document.querySelectorAll('[data-count]');
+  var cio = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
       if (!e.isIntersecting) return;
-      const el = e.target, end = parseInt(el.dataset.count, 10);
-      if (reduce) { el.textContent = end; } else {
-        let n = 0; const step = () => { n += 1; el.textContent = n; if (n < end) setTimeout(step, 180); };
-        step();
-      }
+      var el = e.target, end = parseInt(el.getAttribute('data-count'), 10), start = 0, t0 = null;
+      function step(ts){ if (!t0) t0 = ts; var p = Math.min((ts - t0) / 900, 1); el.textContent = Math.round(start + (end - start) * p); if (p < 1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
       cio.unobserve(el);
     });
-  }, { threshold: 0.6 });
-  counters.forEach((c) => cio.observe(c));
+  }, {threshold: 0.5});
+  counters.forEach(function(el){ cio.observe(el); });
 
-  // Parallax pás a hero
-  const pBg = document.getElementById('parallaxBg');
-  const onScroll = () => {
-    const y = window.scrollY;
-    if (!reduce) {
-      const p = document.getElementById('parallax');
-      const r = p.getBoundingClientRect();
-      if (r.bottom > 0 && r.top < window.innerHeight) {
-        pBg.style.transform = 'translate3d(0,' + (-(r.top * 0.25)) + 'px,0)';
-      }
-    }
-    document.getElementById('top').classList.toggle('scrolled', y > 10);
-    document.getElementById('toTop').classList.toggle('show', y > 600);
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  // parallax band
+  var pbg = document.querySelector('.parallax-bg');
+  if (pbg && !prefersReduced) {
+    window.addEventListener('scroll', function(){
+      var band = pbg.parentElement.getBoundingClientRect();
+      if (band.bottom < 0 || band.top > window.innerHeight) return;
+      var shift = (band.top - window.innerHeight / 2) * parseFloat(pbg.getAttribute('data-speed'));
+      pbg.style.transform = 'translate3d(0,' + shift.toFixed(1) + 'px,0)';
+    }, {passive: true});
+  }
 
-
-  document.getElementById('toTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
-
-  // Galerie: lightbox
-  const lb = document.getElementById('lightbox');
-  document.querySelectorAll('#gallery figure').forEach((f) => {
-    f.addEventListener('click', () => {
-      let img = lb.querySelector('img');
-      if (!img) { img = document.createElement('img'); lb.insertBefore(img, lb.firstChild); }
-      img.src = f.dataset.src;
-      img.alt = f.querySelector('img').alt;
-      lb.classList.add('open');
-    });
-  });
-  const closeLb = () => lb.classList.remove('open');
-  document.getElementById('lbClose').addEventListener('click', closeLb);
-  lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
-
-  // Poptávka: mailto s předvyplněným textem, potvrzení na obrazovce
-  document.getElementById('form').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const f = new FormData(e.target);
-    const body = 'Jméno: ' + f.get('jmeno') + '\nTelefon: ' + f.get('telefon') + '\nE-mail: ' + (f.get('email') || '-') + '\n\n' + f.get('zprava');
-    const url = 'mailto:elstep@elstep.cz?subject=' + encodeURIComponent('Poptávka z webu, ' + f.get('jmeno')) + '&body=' + encodeURIComponent(body);
-    window.location.href = url;
-    document.getElementById('thanks').classList.add('show');
-    e.target.style.display = 'none';
-  });
+  // WhatsApp bubble after 6 s, dismissible
+  var bubble = document.getElementById('bubble');
+  var closed = false;
+  document.getElementById('bubble-close').addEventListener('click', function(){ closed = true; bubble.classList.remove('show'); });
+  setTimeout(function(){ if (!closed) bubble.classList.add('show'); }, 6000);
+  setTimeout(function(){ bubble.classList.remove('show'); }, 16000);
 })();
 </script>
 </body>
