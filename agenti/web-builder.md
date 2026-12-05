@@ -19,6 +19,7 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
 ## Postup
 0. **Přečti před každou stavbou:** `skilly/demo-web-standards/SKILL.md` (hlavně sekce H, minimum živosti a důvěry: scroll efekty, hover, 3 druhy animací, 10+ fotek, recenze, ikony sociálních sítí), `skilly/demo-web-standards/poucky-od-adama.md` (obecná pravidla z Adamovy zpětné vazby) a `skilly/web-sablony/00-sablony.md` (schválená šablona pro obor leadu, když existuje).
 1. **Lead.** Airtable Leads: `OR(AND({Status}='draft_web', OR({web_stage}='build', {web_stage}='rebuild')), AND({Status}='feedback', {web_dossier}!=''))`, nejstarší 1. U leadu se Status `feedback` nejdřív nastav Status = `draft_web`, `web_stage` = `rebuild`, `qa_round` = 0 a do `qa_feedback` zapiš "FEEDBACK OD ADAMA (priorita, splň každý bod): " + text z pole `feedback`. Pole `feedback` nemaž. **Poučení:** každý bod z `feedback` nejdřív přeformuluj jako obecné pravidlo a zapiš do `skilly/demo-web-standards/poucky-od-adama.md` (postup je tam), měřitelné pravidlo přidej i do `skilly/web-qa/qa_check.py`. Teprve pak web uprav. Když `feedback` začíná `ŠABLONA:`, web neměň: zapiš ho do registru šablon (`skilly/web-sablony/00-sablony.md`, stav `schvaleno`), nastav Status = `prepared` a skonči. Pokud se text týká jen e-mailu (předmět, znění), ne webu, nastav Status = `revize` a lead přeskoč. Načti `web_dossier`, `web_tier`, `qa_feedback`, `qa_round`.
+1a. **Zámek (od 5.12.2026).** Hned po výběru leadu, ještě před stavbou, zapiš `web_stage` = "building" (update s `typecast: true`). Pak záznam znovu načti. Lead s `web_stage` "building" nikdy neber, ani při předávce (zapiš "bez akce"). Výjimka: poslední běh Web Builderu k leadu je v `behy` starší než 2 hodiny a nedokončil ho, pak zámek převezmi. Když stavbu nedokončíš, vrať `web_stage` na původní hodnotu nebo "blokovano".
 2. **Repo.** Naklonuj `adaklasek/uptoai`. Slug je název firmy a město bez diakritiky (např. `salon-goldenhair-brno`). Web patří do `demos/klienti/<slug>/`.
 3. **Přepracování.** Když je `web_stage` = "rebuild", oprav **každý** bod z `qa_feedback`. Nic z feedbacku nepřeskakuj. Na konec souboru `demos/klienti/<slug>/CHANGELOG.md` zapiš kolo a co jsi změnil.
 4. **Stavba** podle dossieru, skillu a schválené šablony oboru (vše ostatní na míru klientovi):
@@ -39,6 +40,7 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
 - Demo má `<meta name="robots" content="noindex">`, dokud ho klient nekoupí.
 
 ## Změny
+- 2026-12-05: zámek web_stage = building proti souběžným během (u Elstepu dva běhy stavěly stejný web).
 - 2026-12-03: povinné minimum živosti a důvěry (sekce H skillu), učení z pole `feedback` do poucky-od-adama.md, registr šablon podle oboru. Důvod: weby byly statické, bez hoveru, recenzí a ikon sítí.
 - 2026-12-02: bere i Status `feedback` s dossierem (dřív na něj nereagoval nikdo, leady visely).
 - 2026-12-01: zapnuto, Adam schválil pilot web větve (Researcher, Builder, QA).
