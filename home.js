@@ -113,6 +113,94 @@
     rv.forEach(function (el) { io.observe(el); });
   }
 
+  // Odkazy na garanci otevřou odpověď ve FAQ
+  var faqG = document.getElementById('garance');
+  if (faqG) {
+    document.querySelectorAll('a[href="#garance"]').forEach(function (a) {
+      a.addEventListener('click', function () { faqG.open = true; faqG.parentNode.classList.add('in'); });
+    });
+    var openHash = function () { if (location.hash === '#garance') { faqG.open = true; faqG.scrollIntoView(); } };
+    window.addEventListener('hashchange', openHash);
+    openHash();
+  }
+
+  // Psací efekt v hlavním nadpisu
+  var typed = document.getElementById('typed');
+  if (typed && !reduce) {
+    var h1 = typed.closest('h1');
+    var plain = typed.querySelector('.type-plain');
+    var col = typed.querySelector('.em');
+    var phrases = [['práce, ', 'za kterou vás platí.'], ['', 'více volného času.'], ['', 'čas na to podstatné.'], ['', 'prostor pro další projekty.']];
+    var idx = 0, n = (phrases[0][0] + phrases[0][1]).length, del = true;
+    var put = function (p, c) { plain.textContent = p[0].slice(0, c); col.textContent = p[1].slice(0, Math.max(0, c - p[0].length)); };
+    var reserve = function () {
+      h1.style.minHeight = '';
+      var max = 0;
+      phrases.forEach(function (p) { put(p, 99); max = Math.max(max, h1.offsetHeight); });
+      put(phrases[idx], n);
+      h1.style.minHeight = max + 'px';
+    };
+    var caret = document.createElement('span');
+    caret.className = 'type-caret';
+    caret.setAttribute('aria-hidden', 'true');
+    typed.appendChild(caret);
+    reserve();
+    if (document.fonts) document.fonts.ready.then(reserve);
+    window.addEventListener('resize', reserve);
+    var tick = function () {
+      var wait;
+      if (del) {
+        n--; put(phrases[idx], n); wait = 35;
+        if (n <= 0) { del = false; idx = (idx + 1) % phrases.length; wait = 350; }
+      } else {
+        var len = (phrases[idx][0] + phrases[idx][1]).length;
+        n++; put(phrases[idx], n); wait = 70;
+        if (n >= len) { del = true; wait = 2400; }
+      }
+      setTimeout(tick, wait);
+    };
+    setTimeout(tick, 2800);
+  }
+
+  // Kroky jako kartičky
+  var deck = document.querySelector('.steps[data-deck]');
+  if (deck) {
+    var steps = [].slice.call(deck.querySelectorAll('.step'));
+    var base = steps.length - 1, pos = 0, busy = false;
+    var nav = deck.nextElementSibling;
+    var count = nav.querySelector('.deck-count');
+    deck.classList.add('deck');
+    nav.hidden = false;
+    var layout = function () {
+      var total = pos === base ? steps.length : base;
+      deck.classList.toggle('egg-on', pos === base);
+      steps.forEach(function (s, i) {
+        var p = i < total ? (i - pos + total) % total : 4;
+        s.setAttribute('data-pos', p);
+        s.setAttribute('aria-hidden', p === 0 ? 'false' : 'true');
+        s.inert = p !== 0;
+      });
+      count.textContent = (pos + 1) + ' / ' + total;
+    };
+    var go = function (dir) {
+      if (busy) return;
+      var next = dir > 0 ? (pos === base ? 0 : pos + 1) : (pos === 0 ? base - 1 : pos - 1);
+      if (reduce) { pos = next; layout(); return; }
+      busy = true;
+      var moving = steps[dir > 0 ? pos : next];
+      moving.classList.add('out');
+      setTimeout(function () {
+        pos = next; layout();
+        moving.classList.remove('out');
+        setTimeout(function () { busy = false; }, 250);
+      }, 380);
+    };
+    nav.querySelector('.deck-prev').addEventListener('click', function () { go(-1); });
+    nav.querySelector('.deck-next').addEventListener('click', function () { go(1); });
+    deck.addEventListener('click', function (e) { if (!e.target.closest('a')) go(1); });
+    layout();
+  }
+
   // Calculator
   var p = document.getElementById('c-people');
   var h = document.getElementById('c-hours');

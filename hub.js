@@ -19,7 +19,7 @@
     p.style.strokeDasharray = seg + ' ' + (len + seg);
     function step(t) {
       if (start === null) start = t;
-      var k = Math.min((t - start) / 1100, 1);
+      var k = Math.min((t - start) / 2200, 1);
       var head = k * (len + seg);
       p.style.strokeDashoffset = inward ? seg - head : head - len - seg;
       if (inward && !p.hit && head >= len) { p.hit = true; bounce(); if (done) done(); }
@@ -31,7 +31,7 @@
   function run(i) {
     if (reduce) return;
     var out = (i + 3 + Math.floor(Math.random() * 5)) % nodes.length;
-    pulse(i, true, function () { setTimeout(function () { pulse(out, false); }, 150); });
+    pulse(i, true, function () { setTimeout(function () { pulse(out, false); }, 300); });
   }
   var active = -1;
   function show(i) {
@@ -52,6 +52,6 @@
   var order = [0, 7, 2, 5, 4, 9, 1, 6, 3, 8], k = 0;
   if (!reduce) {
     run(order[0]);
-    setInterval(function () { if (!document.hidden && active < 0) run(order[++k % order.length]); }, 1300);
+    setInterval(function () { if (!document.hidden && active < 0) run(order[++k % order.length]); }, 2600);
   }
 })();

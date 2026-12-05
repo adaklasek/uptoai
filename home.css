@@ -88,9 +88,9 @@ p { margin: 0; }
 }
 .btn-primary { background: var(--accent-gradient); color: var(--accent-ink); }
 .btn-primary:hover { filter: brightness(0.9); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(31,111,74,.3); }
-@keyframes voltShift { from { background-position: 0% 0; } to { background-position: 100% 0; } }
+@keyframes voltShift { from { background-position: 0% 0; } to { background-position: 66.6667% 0; } }
 /* dvě stejné poloviny gradientu = smyčka bez skoku */
-.btn-volt { background: linear-gradient(90deg, #2DBF4A 0%, #0BCB91 10%, #0B8ACB 20%, #5B3FD4 30%, #0B8ACB 40%, #2DBF4A 50%, #0BCB91 60%, #0B8ACB 70%, #5B3FD4 80%, #0B8ACB 90%, #2DBF4A 100%) border-box; background-size: 200% 100%; animation: voltShift 6s linear infinite; color: #fff; }
+.btn-volt { background: linear-gradient(90deg,#2DBF4A 0%,#0BCB91 8.333%,#0B8ACB 16.667%,#5B3FD4 25%,#0B8ACB 33.333%,#0BCB91 41.667%,#2DBF4A 50%,#0BCB91 58.333%,#0B8ACB 66.667%,#5B3FD4 75%,#0B8ACB 83.333%,#0BCB91 91.667%,#2DBF4A 100%) border-box; background-size: 400% 100%; animation: voltShift 10s linear infinite; color: #fff; }
 .btn-volt:hover { filter: brightness(1.15); transform: translateY(-1px); }
 .btn-ghost { border-color: var(--line); color: var(--ink); background: transparent; }
 .btn-ghost:hover { border-color: var(--ink); }
@@ -503,3 +503,43 @@ a.port-item:hover { border-color: var(--accent); transform: translateY(-2px); }
   .burger { display: block; }
   .faq-item summary { font-size: 19px; }
 }
+
+/* Odkaz na garanci */
+.g-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.g-link:hover { color: var(--volt); }
+.em .g-link:hover { color: inherit; text-decoration-thickness: 3px; }
+#garance { scroll-margin-top: 96px; }
+
+/* Psací efekt v nadpisu */
+.type-caret { display: inline-block; width: .06em; height: .9em; margin-left: .04em; vertical-align: -.08em; background: var(--volt); animation: caret 1s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
+
+/* Kroky jako balíček kartiček */
+.steps.deck { display: grid; grid-template-columns: minmax(0, 1fr); width: min(560px, calc(100% - 28px)); margin: 0 auto; padding: 8px 0 26px; isolation: isolate; }
+.deck .step { grid-area: 1 / 1; display: flex; flex-direction: column; align-items: flex-start; min-height: 320px; padding: 36px 36px 32px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 18px 40px rgba(14,17,22,.14), 0 2px 6px rgba(14,17,22,.08); transform-origin: 50% 80%; transition: transform .5s cubic-bezier(.3,.7,.3,1), opacity .3s, filter .4s; }
+.deck .step .n { font-size: 44px; line-height: 1; color: var(--accent); }
+.deck .step h3 { font-size: 30px; margin-top: 22px; }
+.deck .step p { font-size: 17px; }
+.deck .step .when { margin-top: auto; }
+.deck .step p + .when, .deck .step p + .btn { position: relative; top: 8px; }
+.deck .step[data-pos="0"] { z-index: 5; transform: none; }
+.deck .step[data-pos="1"] { z-index: 4; transform: translate(12px, 12px) rotate(3deg); filter: brightness(.95); }
+.deck .step[data-pos="2"] { z-index: 3; transform: translate(-10px, 18px) rotate(-2.6deg); filter: brightness(.9); }
+.deck .step[data-pos="3"], .deck .step[data-pos="4"] { z-index: 2; transform: translate(0, 16px) rotate(1deg); filter: brightness(.86); }
+.deck .step:not([data-pos="0"]) { pointer-events: none; user-select: none; }
+.deck .step:not([data-pos="0"]) > * { opacity: 0; }
+.deck .step > * { transition: opacity .3s; }
+.deck .step.out { z-index: 6; transform: translateX(78%) rotate(12deg); filter: none; }
+.deck .step.out > * { opacity: 1; }
+.deck .step.egg { display: none; }
+.deck.egg-on .step.egg { display: flex; background: var(--dark); border-color: var(--volt); color: var(--dark-text); }
+.deck .step.egg p { color: #C3C8CF; }
+.deck .step.egg .btn { margin-top: auto; }
+.step.egg { display: none; }
+.deck-nav { display: flex; justify-content: center; align-items: center; gap: 22px; margin-top: 14px; }
+.deck-nav button { width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--ink); background: transparent; color: var(--ink); font-size: 22px; cursor: pointer; transition: background .2s, color .2s, transform .2s; }
+.deck-nav button:hover { background: var(--ink); color: #fff; transform: scale(1.06); }
+.deck-count { font-family: var(--mono); font-size: 14px; color: var(--ink-3); min-width: 56px; text-align: center; }
+#jak { overflow: hidden; }
+@media (max-width: 600px) { .deck .step { padding: 28px 22px 26px; min-height: 340px; } }
+@media (prefers-reduced-motion: reduce) { .deck .step { transition: none; } .type-caret { display: none; } }
