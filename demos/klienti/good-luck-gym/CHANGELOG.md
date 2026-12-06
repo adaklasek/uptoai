@@ -1,5 +1,14 @@
 # Changelog: Good Luck Gym
 
+## Oprava podle QA (qa_round 2), 2026-12-06 (Web Builder)
+- Pavel Hvězda: fotka z jeho profilu na goodluckgym.com (img/pavel-hvezda.webp), karta už není prázdná.
+- Mapová karta v kontaktu: overlay ztmavený na 60 % nahoře, text a tlačítko čitelné.
+- Mobil: tečky slideshow v hero posunuté nad plovoucí WhatsApp tlačítko.
+- Parallax: fotky v hero se posouvají pomaleji než text při scrollu (respektuje prefers-reduced-motion).
+- Hero slideshow ze tří fotek přepíná po 5 s (ověřeno v kódu, interval 5000 ms).
+- Recenze zůstávají nahrazené odkazy na profily (dossier: recenze nenalezeny).
+
+
 ## Kolo 1, 2026-12-06 (Web Builder, předání z Researcheru, přestavba mimo Lovable)
 - Nový web v repu, starý demo na lovable.app se nepoužívá.
 - Fotky: 17 fotek klienta z goodluckgym.com (převedeny do WebP), logo klienta v hlavičce a patičce. Unsplash se nepoužil, protože klíč v prostředí úlohy chybí.
