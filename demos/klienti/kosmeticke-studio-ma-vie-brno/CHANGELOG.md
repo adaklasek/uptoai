@@ -64,3 +64,10 @@
 - Opraveno: H2 hover efekty (6 z 8 minim) - přidáno 8 nových hover pravidel (karty, tlačítka, menu s podtržením, zoom galerie, filtr fotek, logo).
 - Opraveno: H1 parallax - přidána pásová sekce s fotkou interiéru a parallax posun při scrollu (respektuje prefers-reduced-motion).
 - Stále otevřené: fotky Unsplash (UNSPLASH_ACCESS_KEY v prostředí této úlohy není, na webu je 6 fotek klienta a 1 pozadí, minimum 10), ceny služeb a provozní doba (klient neuvedl), 3D prvek (premium, bez podkladu).
+
+## Kolo 9, 2026-12-06 (Web Builder, lock build, QA kolo 1 body 1 až 5 podle qa_feedback)
+- Opraveno: bod 2 (sociální sítě): ikony Facebook a Instagram ve footeru, všechny tři Instagram profily z dossieru (@mavie_kosmetickestudio, @maya_beauty.brno, @cesalena_) plus Facebook.
+- Opraveno: bod 3 (Tým): odkaz na Instagram u Marie-Anna Havránkové a Lenky Urbánkové, hover efekt na kartách specialistek. Další specialistky nemají v dossieru ověřený profil, odkaz nepřidán.
+- Opraveno: bod 4 (mobil): plovoucí WhatsApp tlačítko menší a s odsazením patičky, aby nepřekrývalo obsah.
+- Ponecháno: bod 1 (mapa jako karta s tlačítkem, iframe zakázán standardem A7) a bod 5 (u služeb už samostatné tlačítko Objednat).
+- Stále otevřené: fotky Unsplash (UNSPLASH_ACCESS_KEY v prostředí úlohy chybí, nelze dodržet download endpoint), ceny služeb, provozní doba, recenze (NENALEZENY), 3D prvek (premium).
