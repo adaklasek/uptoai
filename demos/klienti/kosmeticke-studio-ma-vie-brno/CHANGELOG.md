@@ -58,3 +58,9 @@
 - Ověřeno v Playwrightu: horizontální scroll 0 na 390 px a 1440 px, formulář poptávky je vykreslen, hero je slideshow z fotek klienta.
 - Mapa zůstává jako karta s tlačítkem "Otevřít v Mapách" (standard A7 zakazuje iframe).
 - Stále otevřené: ceny, provozní doba, recenze, 3D prvek (premium).
+
+## Kolo 8, 2026-12-06 (Web Builder, lock build, oprava podle automatické brány qa_check.py)
+- Zadání Adama (PŘESTAVBA MIMO LOVABLE): web je v repu, demo_url ukazuje na uptoai.cz, žádná stopa Lovable.
+- Opraveno: H2 hover efekty (6 z 8 minim) - přidáno 8 nových hover pravidel (karty, tlačítka, menu s podtržením, zoom galerie, filtr fotek, logo).
+- Opraveno: H1 parallax - přidána pásová sekce s fotkou interiéru a parallax posun při scrollu (respektuje prefers-reduced-motion).
+- Stále otevřené: fotky Unsplash (UNSPLASH_ACCESS_KEY v prostředí této úlohy není, na webu je 6 fotek klienta a 1 pozadí, minimum 10), ceny služeb a provozní doba (klient neuvedl), 3D prvek (premium, bez podkladu).
