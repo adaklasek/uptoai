@@ -42,7 +42,7 @@
   "mainEntity": [
     {"@type": "Question", "name": "Kde najdu studio?", "acceptedAnswer": {"@type": "Answer", "text": "Na Palackého třídě 105, 612 00 Brno, Královo Pole."}},
     {"@type": "Question", "name": "Je u studia parkování?", "acceptedAnswer": {"@type": "Answer", "text": "Pro klientky je parkování v parkovacím dvoře."}},
-    {"@type": "Question", "name": "Jak se objednám?", "acceptedAnswer": {"@type": "Answer", "text": "Telefonicky na čísle +420 737 157 006, nebo přes rezervační systém na webu studia."}},
+    {"@type": "Question", "name": "Jak se objednám?", "acceptedAnswer": {"@type": "Answer", "text": "Telefonicky na čísle +420 737 157 006, nebo formulářem v sekci Kontakt (tlačítko Objednat). Potvrzení přijde telefonicky nebo e-mailem."}},
     {"@type": "Question", "name": "Kolik služby stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Ceník je na dotaz. Ceny ošetření vám sdělíme telefonicky."}}
   ]
 }
@@ -168,8 +168,9 @@
   footer.foot a:hover { color: var(--paper); }
   footer.foot .small { margin-top: 52px; padding-top: 22px; border-top: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); font-size: .85rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 
-  .reveal { opacity: 0; transform: translateY(22px); transition: opacity 1s ease, transform 1s ease; }
-  .reveal.in { opacity: 1; transform: none; }
+  .reveal { transition: opacity 1s ease, transform 1s ease; }
+  .js .reveal { opacity: 0; transform: translateY(22px); }
+  .js .reveal.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .reveal { opacity: 1; transform: none; transition: none; }
@@ -263,6 +264,7 @@
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add("js");</script>
 
 <header class="top">
   <div class="wrap">
@@ -292,7 +294,7 @@
         <div class="reveal">
           <p class="lead">Kosmetika, péče o řasy a obočí, účesy a líčení na jednom místě. Parkování pro klientky v parkovacím dvoře.</p>
           <div class="hero-cta">
-            <a class="btn solid" href="https://studio-ma-vie.myfox.cz/" target="_blank" rel="noopener">Objednat</a>
+            <a class="btn solid" href="#ma-req">Objednat</a>
             <a class="btn ghost" href="tel:+420737157006">Zavolat +420 737 157 006</a>
           </div>
         </div>
@@ -307,7 +309,7 @@
           <p class="eyebrow">Služby</p>
           <h2>Co u nás najdete</h2>
         </div>
-        <p>Ceny jednotlivých služeb jsou na dotaz. Objednání telefonicky nebo přes rezervační systém na webu studia.</p>
+        <p>Ceny jednotlivých služeb jsou na dotaz. Objednání telefonicky nebo formulářem na webu.</p>
       </div>
       <div class="cards">
         <article class="card reveal">
@@ -321,7 +323,7 @@
             <li>Epilace</li>
           </ul>
           <p class="note">Cena na vyžádání: <a href="tel:+420737157006">+420 737 157 006</a></p>
-        </article>
+        <a class="btn ghost" href="#ma-req" style="margin-top:14px">Objednat</a></article>
         <article class="card reveal">
           <span class="idx">02</span>
           <h3>Kosmetika Janssen</h3>
@@ -331,7 +333,7 @@
             <li>Ošetření s anti-aging komplexy</li>
           </ul>
           <p class="note">Cena na vyžádání: <a href="tel:+420737157006">+420 737 157 006</a></p>
-        </article>
+        <a class="btn ghost" href="#ma-req" style="margin-top:14px">Objednat</a></article>
         <article class="card reveal">
           <span class="idx">03</span>
           <h3>Řasy a obočí</h3>
@@ -342,7 +344,7 @@
             <li>Laminace obočí</li>
           </ul>
           <p class="note">Cena na vyžádání: <a href="tel:+420737157006">+420 737 157 006</a></p>
-        </article>
+        <a class="btn ghost" href="#ma-req" style="margin-top:14px">Objednat</a></article>
         <article class="card reveal">
           <span class="idx">04</span>
           <h3>Účesy a líčení</h3>
@@ -354,7 +356,7 @@
             <li>Líčení</li>
           </ul>
           <p class="note">Cena na vyžádání: <a href="tel:+420737157006">+420 737 157 006</a></p>
-        </article>
+        <a class="btn ghost" href="#ma-req" style="margin-top:14px">Objednat</a></article>
       </div>
     </div>
   </section>
@@ -455,7 +457,7 @@
       <div class="faq reveal">
         <details open><summary>Kde najdu studio?</summary><p>Na Palackého třídě 105, 612 00 Brno, Královo Pole.</p></details>
         <details><summary>Je u studia parkování?</summary><p>Pro klientky je parkování v parkovacím dvoře.</p></details>
-        <details><summary>Jak se objednám?</summary><p>Telefonicky na čísle +420 737 157 006, nebo přes rezervační systém na webu studia.</p></details>
+        <details><summary>Jak se objednám?</summary><p>Telefonicky na čísle +420 737 157 006, nebo formulářem v sekci Kontakt (tlačítko Objednat). Potvrzení přijde telefonicky nebo e-mailem.</p></details>
         <details><summary>Kolik služby stojí?</summary><p>Ceník je na dotaz. Ceny ošetření vám sdělíme telefonicky.</p></details>
       </div>
     </div>
@@ -472,7 +474,7 @@
           <a href="mailto:info@studiomavie.cz">info@studiomavie.cz</a>
         </div>
         <div class="hero-cta">
-          <a class="btn solid" href="https://studio-ma-vie.myfox.cz/" target="_blank" rel="noopener">Objednat</a>
+          <a class="btn solid" href="#ma-req">Objednat</a>
           <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Palack%C3%A9ho+t%C5%99%C3%ADda+105+Brno" target="_blank" rel="noopener">Otevřít v Mapách</a>
           <a class="btn wa-cta" href="https://wa.me/420737157006" target="_blank" rel="noopener">WhatsApp</a>
         </div>
@@ -557,6 +559,7 @@
         entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
       }, { threshold: 0.12 });
       els.forEach(function (el) { io.observe(el); });
+      setTimeout(function () { els.forEach(function (el) { el.classList.add('in'); }); }, 4000);
     } else {
       els.forEach(function (el) { el.classList.add('in'); });
     }

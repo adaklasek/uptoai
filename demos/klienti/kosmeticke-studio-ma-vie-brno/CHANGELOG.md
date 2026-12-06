@@ -71,3 +71,11 @@
 - Opraveno: bod 4 (mobil): plovoucí WhatsApp tlačítko menší a s odsazením patičky, aby nepřekrývalo obsah.
 - Ponecháno: bod 1 (mapa jako karta s tlačítkem, iframe zakázán standardem A7) a bod 5 (u služeb už samostatné tlačítko Objednat).
 - Stále otevřené: fotky Unsplash (UNSPLASH_ACCESS_KEY v prostředí úlohy chybí, nelze dodržet download endpoint), ceny služeb, provozní doba, recenze (NENALEZENY), 3D prvek (premium).
+
+## Kolo 10, 2026-12-06 (Web Builder, lock build, QA kolo 1 body 1 až 6 podle qa_feedback)
+- Opraveno: bod 5 (Objednat): všechna tlačítka Objednat vedou na formulář v sekci Kontakt s potvrzením "Děkujeme, poptávku jsme přijali". Odkaz na externí rezervační systém (myfox) odstraněn, protože jeho napojení nebylo ověřeno. U každé služby přidáno tlačítko Objednat.
+- Opraveno: bod 2 (prázdné bloky): reveal animace se skrývá jen v režimu s JavaScriptem (třída js na html) a po 4 s se všechny bloky zobrazí i bez scrollu. Kontakt, adresa a mapová karta jsou viditelné bez animace.
+- Opraveno: bod 4 (otevírací doba): sekce ani text o otevírací době na webu nejsou (ověřeno v HTML).
+- Ponecháno: bod 1 (adresa, parkování, mapa) je v sekci Kontakt jako karta s odkazem Otevřít v Mapách (iframe zakázán standardem A7). Bod 6 (ikony sítí a rozcestník na Instagram profily) splněn z kola 9.
+- Stále otevřené: bod 3 (galerie 10 a více fotek). UNSPLASH_ACCESS_KEY není v prostředí úlohy, takže doplňkové fotky nelze stáhnout ani zavolat download endpoint. Na webu je 6 fotek klienta a pozadí. Potřeba: nastavit UNSPLASH_ACCESS_KEY, nebo Adam dodá fotky studia.
+- Stále otevřené: ceny služeb (klient neuvedl), recenze (NENALEZENY), IČO (nedohledáno).
