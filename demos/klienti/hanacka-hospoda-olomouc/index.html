@@ -335,7 +335,7 @@
       <p>IČO: 62284703</p>
     </div>
     <div class="footer-social">
-      <a class="hover-lift" href="https://www.facebook.com/hanackahospoda/" target="_blank" rel="noopener">Facebook</a>
+      <a class="hover-lift" href="https://www.facebook.com/hanackahospoda/" target="_blank" rel="noopener" aria-label="Facebook Hanácké hospody"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>Facebook</a>
       <a class="hover-lift" href="#top">Nahoru</a>
     </div>
   </div>
@@ -373,15 +373,21 @@
       if (idx === 2) el.classList.add('stagger-3');
     }
   });
+  function showAll() { reveals.forEach(function (el) { el.classList.add('in'); }); }
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.02, rootMargin: '0px 0px 120px 0px' });
     reveals.forEach(function (el) { io.observe(el); });
+    // Pojistka: prvky, které se nestihnou odhalit při scrollu (např. při rychlém scrollu nebo tisku), se ukážou po chvíli, ať nezůstanou prázdné bloky.
+    setTimeout(showAll, 6000);
+    window.addEventListener('scroll', function () {
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) showAll();
+    }, { passive: true });
   } else {
-    reveals.forEach(function (el) { el.classList.add('in'); });
+    showAll();
   }
 
   // Counters
