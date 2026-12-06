@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Good Luck Gym Hradec Králové | MMA, Muay Thai, box, BJJ</title>
+<meta name="description" content="Bojová akademie Good Luck Gym v Hradci Králové: MMA, Muay Thai, box, BJJ a wrestling. První trénink zdarma, rozvrh a ceník na jednom místě.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsActivityLocation",
+  "name": "Good Luck Gym",
+  "description": "Bojová akademie v Hradci Králové: MMA, Muay Thai, box, BJJ, wrestling a kondiční trénink.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jiřího Purkyně 322/22",
+    "postalCode": "500 02",
+    "addressLocality": "Hradec Králové",
+    "addressCountry": "CZ"
+  },
+  "geo": {"@type": "GeoCoordinates", "latitude": 50.2070561, "longitude": 15.8111894},
+  "telephone": "+420 773 648 922",
+  "email": "goodluckgymhk@gmail.com",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "08:00",
+    "closes": "20:00"
+  },
+  "sameAs": [
+    "https://www.facebook.com/GoodLuckGymHK/",
+    "https://www.instagram.com/goodluckgym_/",
+    "https://www.youtube.com/channel/UCNSErHLIvjIOHgn32jxJOSw"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Mohu přijít na zkušební trénink zdarma?", "acceptedAnswer": {"@type": "Answer", "text": "Ano, první trénink je zdarma. Termín si můžete rezervovat na webu nebo zavolat na +420 773 648 922."}},
+    {"@type": "Question", "name": "Jsou tréninky vhodné pro začátečníky?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Tréninky jsou pro začátečníky i pokročilé. Basic tréninky MMA, Muay Thai a boxu jsou určené pro začátek."}},
+    {"@type": "Question", "name": "Jaké jsou ceny členství?", "acceptedAnswer": {"@type": "Answer", "text": "Členství na jeden sport stojí od 1 600 Kč měsíčně, členství na všechny sporty od 1 800 Kč měsíčně. Studenti mají slevu 10 % po prokázání průkazem."}},
+    {"@type": "Question", "name": "Dají se koupit jednotlivé vstupy?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Vstupovka na 10 tréninků všech sportů stojí 1 800 Kč, na 20 tréninků 3 200 Kč. Vstup bez trenéra na celou tělocvičnu stojí 120 Kč."}}
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #0F0F10;
+    --bg-2: #17171A;
+    --bg-3: #1F1F23;
+    --ink: #F4F2EE;
+    --muted: #A9A7A2;
+    --accent: #F2C200;
+    --accent-ink: #141414;
+    --line: rgba(244, 242, 238, 0.12);
+    --radius: 6px;
+    --wa: #25D366;
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+      --bg: #0F0F10;
+    }
+  }
+  :root[data-theme="dark"] { --bg: #0F0F10; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+  h1, h2, h3 {
+    font-family: "Barlow Condensed", "Inter", sans-serif;
+    font-weight: 800;
+    line-height: 1.02;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+  h1 { font-size: clamp(44px, 8vw, 96px); }
+  h2 { font-size: clamp(34px, 5vw, 60px); }
+  h3 { font-size: 26px; }
+  p { margin: 0 0 1em; }
+  .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+  section { padding: 96px 0; position: relative; }
+  .eyebrow {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+    display: block;
+  }
+  .lead { color: var(--muted); max-width: 620px; font-size: 18px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 15px 26px;
+    border-radius: var(--radius);
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+  }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(242, 194, 0, 0.35); }
+  .btn-ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
+  .btn-ghost:hover { background: var(--ink); color: var(--bg); transform: translateY(-3px); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+  /* Header */
+  .site-header {
+    position: fixed; inset: 0 0 auto 0; z-index: 50;
+    background: rgba(15, 15, 16, 0.78);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+    transition: padding 0.3s ease;
+  }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+  .brand img { height: 46px; width: auto; transition: transform 0.3s ease; }
+  .brand:hover img { transform: scale(1.04); }
+  .nav { display: flex; gap: 26px; }
+  .nav a {
+    text-decoration: none; font-family: "Barlow Condensed", sans-serif;
+    font-weight: 600; font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase;
+    position: relative; padding: 4px 0;
+  }
+  .nav a::after {
+    content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 0;
+    background: var(--accent); transition: width 0.3s ease;
+  }
+  .nav a:hover::after { width: 100%; }
+  .header-cta { display: flex; align-items: center; gap: 12px; }
+  .header-cta .btn { padding: 10px 18px; font-size: 16px; }
+  .menu-toggle { display: none; background: none; border: 0; color: var(--ink); font-size: 16px; cursor: pointer; font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 0.06em; }
+  @media (max-width: 860px) {
+    .nav { display: none; }
+    .nav.open { display: flex; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0; background: var(--bg-2); padding: 20px 16px; border-bottom: 1px solid var(--line); gap: 16px; }
+    .menu-toggle { display: block; }
+    .header-cta .btn-label { display: none; }
+  }
+
+  /* Hero */
+  .hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end; position: relative; overflow: hidden; padding: 140px 0 72px; }
+  .slides { position: absolute; inset: 0; z-index: 0; }
+  .slide {
+    position: absolute; inset: 0; opacity: 0;
+    background-size: cover; background-position: center;
+    transition: opacity 1.2s ease;
+  }
+  .slide.active { opacity: 1; }
+  .slide.active img { animation: kenburns 9s ease-out forwards; }
+  .slide img { width: 100%; height: 100%; object-fit: cover; transform-origin: center; }
+  @keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.12); } }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(180deg, rgba(15,15,16,0.55) 0%, rgba(15,15,16,0.25) 35%, rgba(15,15,16,0.92) 100%);
+  }
+  .hero .wrap { position: relative; z-index: 2; }
+  .hero h1 .word { display: inline-block; opacity: 0; transform: translateY(40px); animation: wordIn 0.8s ease forwards; }
+  @keyframes wordIn { to { opacity: 1; transform: translateY(0); } }
+  .hero .sub { font-size: clamp(18px, 2.2vw, 22px); max-width: 640px; color: #E7E4DE; margin: 22px 0 34px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .hero-badge {
+    display: inline-block; margin-bottom: 22px; padding: 6px 14px;
+    background: var(--accent); color: var(--accent-ink);
+    font-family: "Barlow Condensed", sans-serif; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 16px;
+  }
+  .hero-dots { position: absolute; right: 16px; bottom: 28px; z-index: 3; display: flex; gap: 8px; }
+  .hero-dots button { width: 28px; height: 4px; border: 0; background: rgba(255,255,255,0.35); cursor: pointer; transition: background 0.3s ease, width 0.3s ease; padding: 0; }
+  .hero-dots button.on { background: var(--accent); width: 44px; }
+
+  /* Marquee */
+  .marquee { background: var(--accent); color: var(--accent-ink); overflow: hidden; white-space: nowrap; padding: 14px 0; }
+  .marquee-track { display: inline-flex; gap: 48px; animation: marquee 28s linear infinite; font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; letter-spacing: 0.04em; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* Stats counters */
+  .stats { background: var(--bg-2); }
+  .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .stat { border-left: 3px solid var(--accent); padding: 8px 0 8px 22px; transition: transform 0.3s ease, background-color 0.3s ease; }
+  .stat:hover { transform: translateX(6px); background: var(--bg-3); }
+  .stat .num { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: clamp(56px, 8vw, 88px); line-height: 1; color: var(--ink); }
+  .stat .label { color: var(--muted); font-size: 16px; }
+  @media (max-width: 700px) { .stats-grid { grid-template-columns: 1fr; } }
+
+  /* Reveal animations */
+  .reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.8s ease, transform 0.8s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  .stagger > * { transition-delay: 0s; }
+  .stagger.in > *:nth-child(1) { transition-delay: 0.05s; }
+  .stagger.in > *:nth-child(2) { transition-delay: 0.15s; }
+  .stagger.in > *:nth-child(3) { transition-delay: 0.25s; }
+  .stagger.in > *:nth-child(4) { transition-delay: 0.35s; }
+  .stagger.in > *:nth-child(5) { transition-delay: 0.45s; }
+  .stagger.in > *:nth-child(6) { transition-delay: 0.55s; }
+  .reveal-words span { display: inline-block; opacity: 0; transform: translateY(18px); transition: opacity 0.5s ease, transform 0.5s ease; }
+  .reveal-words.in span { opacity: 1; transform: none; }
+
+  /* Sports cards */
+  .sports-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
+  .card {
+    background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px; transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 18px 36px rgba(0,0,0,0.45); border-color: var(--accent); }
+  .card .num { font-family: "Barlow Condensed", sans-serif; font-weight: 700; color: var(--accent); font-size: 18px; letter-spacing: 0.1em; }
+  .card h3 { margin: 10px 0 12px; }
+  .card p { color: var(--muted); font-size: 15px; }
+  .card .when { font-size: 14px; color: var(--ink); border-top: 1px solid var(--line); padding-top: 14px; margin-top: 16px; }
+  @media (max-width: 900px) { .sports-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .sports-grid { grid-template-columns: 1fr; } }
+
+  /* Gallery */
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 48px; }
+  .gallery a { overflow: hidden; border-radius: var(--radius); aspect-ratio: 4 / 3; display: block; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease, filter 0.4s ease; }
+  .gallery a:hover img { transform: scale(1.08); filter: brightness(1.08) saturate(1.1); }
+  .gallery a.tall { grid-row: span 2; aspect-ratio: auto; }
+  .gallery a.wide { grid-column: span 2; }
+  .wide-band { width: 100%; height: clamp(260px, 42vw, 520px); overflow: hidden; position: relative; }
+  .wide-band img { width: 100%; height: 100%; object-fit: cover; }
+  .wide-band .caption {
+    position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 16px;
+    background: linear-gradient(0deg, rgba(15,15,16,0.85), transparent);
+    font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: clamp(28px, 4vw, 48px); text-transform: uppercase;
+  }
+  @media (max-width: 800px) { .gallery { grid-template-columns: 1fr 1fr; } .gallery a.wide { grid-column: span 2; } .gallery a.tall { grid-row: auto; aspect-ratio: 4 / 3; } }
+
+  /* Schedule */
+  .schedule-wrap { overflow-x: auto; margin-top: 40px; border: 1px solid var(--line); border-radius: var(--radius); }
+  table { width: 100%; border-collapse: collapse; min-width: 640px; }
+  th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: 15px; vertical-align: top; }
+  th { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: 0.08em; font-size: 16px; color: var(--accent); background: var(--bg-2); }
+  tr:last-child td { border-bottom: 0; }
+  td.day { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 18px; text-transform: uppercase; width: 110px; }
+  .slot { display: inline-block; margin: 0 6px 6px 0; padding: 8px 12px; background: var(--bg-3); border-radius: 4px; cursor: pointer; border: 1px solid transparent; color: var(--ink); font: inherit; transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease; text-align: left; }
+  .slot:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .slot small { display: block; color: var(--muted); font-size: 13px; }
+  .schedule-note { color: var(--muted); font-size: 14px; margin-top: 14px; }
+
+  /* Prices */
+  .toggle-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 36px 0 20px; }
+  .tab {
+    background: transparent; color: var(--ink); border: 1px solid var(--line);
+    padding: 11px 18px; border-radius: 999px; cursor: pointer; font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700; font-size: 17px; text-transform: uppercase; letter-spacing: 0.04em;
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  }
+  .tab:hover { border-color: var(--accent); }
+  .tab.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .price-table { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .price-table table { min-width: 0; }
+  .price-table td.amount { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 24px; text-align: right; white-space: nowrap; }
+  .price-table tr { transition: background-color 0.25s ease; }
+  .price-table tbody tr:hover { background: var(--bg-3); }
+  .price-note { color: var(--muted); font-size: 14px; margin-top: 14px; }
+  .price-cols { display: none; }
+  .price-cols.on { display: table-cell; }
+  @media (max-width: 600px) { td.amount { font-size: 20px; } th, td { padding: 12px 10px; font-size: 14px; } }
+
+  /* Coaches */
+  .coaches { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 48px; }
+  .coach { display: grid; grid-template-columns: 220px 1fr; gap: 0; background: var(--bg-2); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); transition: border-color 0.3s ease; }
+  .coach:hover { border-color: var(--accent); }
+  .coach.no-photo { grid-template-columns: 1fr; }
+  .coach .ph { overflow: hidden; background: var(--bg-3); }
+  .coach .ph img { width: 100%; height: 100%; object-fit: cover; min-height: 220px; transition: transform 0.6s ease; }
+  .coach:hover .ph img { transform: scale(1.06); }
+  .coach .txt { padding: 26px; display: flex; flex-direction: column; justify-content: center; }
+  .coach .role { color: var(--accent); font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: 15px; }
+  .coach h3 { margin: 6px 0 10px; }
+  .coach p { color: var(--muted); font-size: 15px; }
+  @media (max-width: 760px) { .coaches { grid-template-columns: 1fr; } .coach { grid-template-columns: 1fr; } .coach .ph img { min-height: 200px; max-height: 240px; } }
+
+  /* Reviews block */
+  .reviews { background: var(--bg-2); }
+  .review-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; }
+  .review-link { display: flex; flex-direction: column; gap: 8px; padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; background: var(--bg); transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease; }
+  .review-link:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 14px 30px rgba(0,0,0,0.35); }
+  .review-link strong { font-family: "Barlow Condensed", sans-serif; font-size: 24px; text-transform: uppercase; }
+  .review-link span { color: var(--muted); font-size: 15px; }
+  .stars { color: var(--accent); letter-spacing: 3px; }
+  @media (max-width: 760px) { .review-links { grid-template-columns: 1fr; } }
+
+  /* FAQ */
+  details { border-bottom: 1px solid var(--line); padding: 20px 0; }
+  details summary { cursor: pointer; list-style: none; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 22px; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; gap: 16px; transition: color 0.2s ease; }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after { content: "+"; color: var(--accent); font-size: 28px; line-height: 1; transition: transform 0.3s ease; }
+  details[open] summary::after { transform: rotate(45deg); }
+  details summary:hover { color: var(--accent); }
+  details p { color: var(--muted); margin: 14px 0 0; max-width: 760px; }
+
+  /* Contact and form */
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  form { display: grid; gap: 14px; margin-top: 28px; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  label { display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
+  input, select, textarea {
+    font: inherit; color: var(--ink); background: var(--bg-2);
+    border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 13px 14px; width: 100%;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(242,194,0,0.2); }
+  textarea { min-height: 96px; resize: vertical; }
+  .form-ok { display: none; padding: 24px; border: 1px solid var(--accent); border-radius: var(--radius); background: var(--bg-2); margin-top: 28px; }
+  .form-ok.on { display: block; }
+  .form-ok h3 { color: var(--accent); }
+  .contact-list { display: grid; gap: 18px; margin-top: 28px; }
+  .contact-list div { border-left: 3px solid var(--accent); padding-left: 16px; }
+  .contact-list b { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; font-size: 15px; letter-spacing: 0.08em; color: var(--muted); display: block; font-weight: 600; }
+  .contact-list a { text-decoration: none; font-size: 19px; transition: color 0.2s ease; }
+  .contact-list a:hover { color: var(--accent); }
+  .map-card { position: relative; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); min-height: 340px; }
+  .map-card img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; transition: transform 0.6s ease; }
+  .map-card:hover img { transform: scale(1.05); }
+  .map-card .overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,15,16,0.2), rgba(15,15,16,0.85)); display: flex; flex-direction: column; justify-content: flex-end; padding: 26px; }
+  .map-card .overlay p { color: #E7E4DE; margin-bottom: 14px; }
+  @media (max-width: 860px) { .split { grid-template-columns: 1fr; gap: 36px; } .row2 { grid-template-columns: 1fr; } }
+
+  /* Footer */
+  footer { background: #0A0A0B; border-top: 1px solid var(--line); padding: 56px 0 36px; }
+  .footer-grid { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 28px; }
+  .footer-grid img { height: 52px; width: auto; }
+  .footer-grid p { color: var(--muted); font-size: 14px; margin: 8px 0 0; }
+  .socials { display: flex; gap: 12px; }
+  .socials a { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); color: var(--ink); transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease, border-color 0.25s ease; }
+  .socials a:hover { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); transform: translateY(-3px) rotate(-6deg); }
+  .socials svg { width: 20px; height: 20px; }
+  .copy { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  .photo-credit { font-size: 12px; }
+
+  /* WhatsApp floating button */
+  .wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 60; display: flex; align-items: flex-end; gap: 10px; }
+  .wa-btn {
+    width: 60px; height: 60px; border-radius: 50%; background: var(--wa); color: #fff;
+    display: grid; place-items: center; text-decoration: none; position: relative;
+    box-shadow: 0 8px 22px rgba(37, 211, 102, 0.45);
+    animation: pulse 2.4s ease-in-out infinite;
+    transition: transform 0.25s ease;
+  }
+  .wa-btn:hover { transform: scale(1.08); }
+  .wa-btn svg { width: 32px; height: 32px; }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.55); }
+    70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); }
+    100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+  }
+  .wa-bubble {
+    background: #fff; color: #111; font-size: 14px; padding: 10px 30px 10px 14px; border-radius: 12px;
+    max-width: 230px; position: relative; box-shadow: 0 8px 22px rgba(0,0,0,0.3);
+    opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity 0.4s ease, transform 0.4s ease;
+  }
+  .wa-bubble.on { opacity: 1; transform: none; pointer-events: auto; }
+  .wa-bubble button { position: absolute; top: 4px; right: 6px; background: none; border: 0; font-size: 18px; cursor: pointer; color: #555; line-height: 1; padding: 2px 4px; }
+
+  /* Mobile tweaks */
+  @media (max-width: 600px) {
+    section { padding: 72px 0; }
+    .header-cta .btn { padding: 9px 12px; }
+    .hero-actions .btn { width: 100%; justify-content: center; }
+    .wa-float { right: 12px; bottom: 12px; }
+    .wa-bubble { display: none; }
+  }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .reveal, .reveal-words span, .stagger > * { opacity: 1; transform: none; }
+    .hero h1 .word { opacity: 1; transform: none; }
+    .slide { transition: none; }
+  }
+  @media (hover: none) {
+    .card:hover, .stat:hover, .btn-primary:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Good Luck Gym, úvod"><img src="img/logo.webp" alt="Good Luck Gym"></a>
+    <nav class="nav" id="nav" aria-label="Hlavní menu">
+      <a href="#sporty">Sporty</a>
+      <a href="#rozvrh">Rozvrh</a>
+      <a href="#cenik">Ceník</a>
+      <a href="#trenéri">Trenéři</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-ghost" href="tel:+420773648922" aria-label="Zavolat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span class="btn-label">773 648 922</span></a>
+      <a class="btn btn-primary" href="#rezervace">Zkušební trénink</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" aria-label="Úvod">
+  <div class="slides" aria-hidden="true">
+    <div class="slide active"><img src="img/f13.webp" alt=""></div>
+    <div class="slide"><img src="img/f11.webp" alt=""></div>
+    <div class="slide"><img src="img/f07.webp" alt=""></div>
+  </div>
+  <div class="wrap">
+    <span class="hero-badge">První trénink zdarma</span>
+    <h1 id="heroTitle">Bojová akademie v Hradci Králové</h1>
+    <p class="sub">MMA, Muay Thai, box, BJJ a wrestling na jednom místě. Začátečníci i závodníci, Jiřího Purkyně 322/22.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#rezervace">Rezervovat zkušební trénink</a>
+      <a class="btn btn-ghost" href="tel:+420773648922">Zavolat 773 648 922</a>
+    </div>
+  </div>
+  <div class="hero-dots" id="heroDots" aria-hidden="true">
+    <button class="on" aria-label="Fotka 1"></button>
+    <button aria-label="Fotka 2"></button>
+    <button aria-label="Fotka 3"></button>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Your friendly fighting academy</span><span>MMA</span><span>Muay Thai</span><span>Box</span><span>BJJ</span><span>Wrestling</span><span>Kondiční trénink</span>
+    <span>Your friendly fighting academy</span><span>MMA</span><span>Muay Thai</span><span>Box</span><span>BJJ</span><span>Wrestling</span><span>Kondiční trénink</span>
+  </div>
+</div>
+
+<section class="stats" aria-label="Čísla">
+  <div class="wrap">
+    <div class="stats-grid stagger reveal" id="statsGrid">
+      <div class="stat"><div class="num" data-count="5">5</div><div class="label">bojových sportů v jedné akademii</div></div>
+      <div class="stat"><div class="num" data-count="6">6</div><div class="label">dní v týdnu otevřeno, od 8:00 do 20:00</div></div>
+      <div class="stat"><div class="num" data-count="1800">1 800</div><div class="label">Kč měsíčně za členství na všechny sporty</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="sporty">
+  <div class="wrap">
+    <span class="eyebrow reveal">Sporty</span>
+    <h2 class="reveal reveal-words" data-split>Vyberte si svůj sport</h2>
+    <p class="lead reveal">Každý trénink má vlastní rozvrh. Basic tréninky jsou pro ty, kdo začínají.</p>
+    <div class="sports-grid stagger reveal">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>MMA</h3>
+        <p>Jeden z nejvíce se rozvíjejících bojových sportů současnosti. Pro začátečníky i pokročilé.</p>
+        <div class="when">Po 17:30 (Basic), Čt 19:00 (Basic)</div>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>Muay Thai</h3>
+        <p>Všestranný úder v postoji, vhodný i jako příprava na MMA.</p>
+        <div class="when">Po 16:30 (Basic), Út 17:30, St 17:30 (Basic), Čt 17:30</div>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>Box</h3>
+        <p>Jeden z nejstarších a stále jeden z nejpopulárnějších bojových sportů na světě. Pro začátečníky i pokročilé, vhodný i pro budoucí MMA zápasníky.</p>
+        <div class="when">Út 16:00 (Basic), Čt 16:00</div>
+      </article>
+      <article class="card">
+        <span class="num">04</span>
+        <h3>BJJ</h3>
+        <p>Brazilské jiu-jitsu, zápas v zemi.</p>
+        <div class="when">Po 19:00, St 19:00</div>
+      </article>
+      <article class="card">
+        <span class="num">05</span>
+        <h3>Wrestling</h3>
+        <p>Zápasnický trénink, pátek odpoledne.</p>
+        <div class="when">Pá 16:00</div>
+      </article>
+      <article class="card">
+        <span class="num">06</span>
+        <h3>Kondiční trénink</h3>
+        <p>Kondiční trénink v tělocvičně.</p>
+        <div class="when">Út 8:30, Čt 8:30</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="wide-band reveal" aria-hidden="true">
+  <img src="img/f12.webp" alt="" loading="lazy">
+  <div class="caption">Trénink v kleci i na podložce</div>
+</div>
+
+<section id="rozvrh">
+  <div class="wrap">
+    <span class="eyebrow reveal">Rozvrh</span>
+    <h2 class="reveal reveal-words" data-split>Týdenní rozvrh</h2>
+    <p class="lead reveal">Klikněte na trénink, formulář se předvyplní. Rozvrh platí pro veřejné tréninky.</p>
+    <div class="schedule-wrap reveal">
+      <table>
+        <thead>
+          <tr><th>Den</th><th>Čas a trénink</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="day">Po</td><td>
+            <button class="slot" data-sport="Muay Thai Basic" data-day="Pondělí">16:30<small>Muay Thai Basic, 60 min</small></button>
+            <button class="slot" data-sport="MMA Basic" data-day="Pondělí">17:30<small>MMA Basic, 90 min</small></button>
+            <button class="slot" data-sport="BJJ" data-day="Pondělí">19:00<small>BJJ, 90 min</small></button>
+          </td></tr>
+          <tr><td class="day">Út</td><td>
+            <button class="slot" data-sport="Kondiční trénink" data-day="Úterý">8:30<small>Kondiční trénink</small></button>
+            <button class="slot" data-sport="Box Basic" data-day="Úterý">16:00<small>Box Basic, 60 min</small></button>
+            <button class="slot" data-sport="Muay Thai" data-day="Úterý">17:30<small>Muay Thai, 90 min</small></button>
+          </td></tr>
+          <tr><td class="day">St</td><td>
+            <button class="slot" data-sport="Muay Thai Basic" data-day="Středa">17:30<small>Muay Thai Basic, 90 min</small></button>
+            <button class="slot" data-sport="BJJ" data-day="Středa">19:00<small>BJJ, 90 min</small></button>
+          </td></tr>
+          <tr><td class="day">Čt</td><td>
+            <button class="slot" data-sport="Kondiční trénink" data-day="Čtvrtek">8:30<small>Kondiční trénink</small></button>
+            <button class="slot" data-sport="Box" data-day="Čtvrtek">16:00<small>Box, 60 min</small></button>
+            <button class="slot" data-sport="Muay Thai" data-day="Čtvrtek">17:30<small>Muay Thai, 90 min</small></button>
+            <button class="slot" data-sport="MMA Basic" data-day="Čtvrtek">19:00<small>MMA Basic, 90 min</small></button>
+          </td></tr>
+          <tr><td class="day">Pá</td><td>
+            <button class="slot" data-sport="Wrestling" data-day="Pátek">16:00<small>Wrestling, 60 min</small></button>
+          </td></tr>
+          <tr><td class="day">So</td><td>Pevný trénink není vypsán. Tělocvična je otevřena od 8:00 do 20:00 pro vlastní trénink a soukromé tréninky.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="schedule-note">Rozvrh se může změnit. Aktuální termín potvrdíme telefonicky nebo e-mailem.</p>
+  </div>
+</section>
+
+<section id="cenik" style="background: var(--bg-2);">
+  <div class="wrap">
+    <span class="eyebrow reveal">Ceník</span>
+    <h2 class="reveal reveal-words" data-split>Členství a vstupy</h2>
+    <p class="lead reveal">Ceny v Kč vč. DPH. Studenti mají slevu po prokázání průkazem.</p>
+    <div class="toggle-row reveal" role="tablist" aria-label="Typ ceny">
+      <button class="tab on" data-tab="jeden" role="tab" aria-selected="true">Jeden sport</button>
+      <button class="tab" data-tab="vse" role="tab" aria-selected="false">Všechny sporty</button>
+      <button class="tab" data-tab="vstupy" role="tab" aria-selected="false">Vstupovky</button>
+    </div>
+    <div class="toggle-row reveal" style="margin-top:0" role="group" aria-label="Plátce">
+      <button class="tab on" data-price="bezna" aria-pressed="true">Běžná cena</button>
+      <button class="tab" data-price="student" aria-pressed="false">Student</button>
+    </div>
+    <div class="price-table reveal" id="priceTable">
+      <table>
+        <thead><tr><th>Položka</th><th style="text-align:right">Cena</th></tr></thead>
+        <tbody id="priceBody"></tbody>
+      </table>
+    </div>
+    <p class="price-note">První trénink je zdarma. Vstup bez trenéra na celou tělocvičnu stojí 120 Kč. Vstup na společný trénink 200 Kč.</p>
+  </div>
+</section>
+
+<section id="trenéri">
+  <div class="wrap">
+    <span class="eyebrow reveal">Trenéři</span>
+    <h2 class="reveal reveal-words" data-split>Kdo vás bude trénovat</h2>
+    <div class="coaches stagger reveal">
+      <article class="coach">
+        <div class="ph"><img src="img/f17.webp" alt="Matěj Hudák v tréninkovém tričku GLG" loading="lazy"></div>
+        <div class="txt">
+          <span class="role">Trenér boxu</span>
+          <h3>Matěj Hudák</h3>
+          <p>Zkušený zápasník a trenér boxu.</p>
+        </div>
+      </article>
+      <article class="coach no-photo">
+        <div class="txt">
+          <span class="role">Trenér Muay Thai</span>
+          <h3>Pavel Hvězda</h3>
+          <p>Mistr republiky v Muay Thai i K1.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <span class="eyebrow reveal">Galerie</span>
+    <h2 class="reveal reveal-words" data-split>Uvnitř akademie</h2>
+    <div class="gallery stagger reveal">
+      <a class="tall" href="img/f03.webp" target="_blank" rel="noopener"><img src="img/f03.webp" alt="Trénink v tělocvičně, muži v tréninkových tričkách" loading="lazy"></a>
+      <a href="img/f10.webp" target="_blank" rel="noopener"><img src="img/f10.webp" alt="Box, sparring v rukavicích" loading="lazy"></a>
+      <a href="img/f01.webp" target="_blank" rel="noopener"><img src="img/f01.webp" alt="Prostor s pytlem a ringem" loading="lazy"></a>
+      <a href="img/f11.webp" target="_blank" rel="noopener"><img src="img/f11.webp" alt="Zápas v klinči na podložce" loading="lazy"></a>
+      <a class="wide" href="img/f02.webp" target="_blank" rel="noopener"><img src="img/f02.webp" alt="Ring a tréninkový prostor GLG" loading="lazy"></a>
+      <a href="img/f04.webp" target="_blank" rel="noopener"><img src="img/f04.webp" alt="Pytle a schody v tělocvičně" loading="lazy"></a>
+      <a href="img/f14.webp" target="_blank" rel="noopener"><img src="img/f14.webp" alt="Grappling na podložce" loading="lazy"></a>
+      <a href="img/f15.webp" target="_blank" rel="noopener"><img src="img/f15.webp" alt="Zemní technika, BJJ" loading="lazy"></a>
+      <a href="img/f05.webp" target="_blank" rel="noopener"><img src="img/f05.webp" alt="Prostor s logem GLG" loading="lazy"></a>
+      <a href="img/f16.webp" target="_blank" rel="noopener"><img src="img/f16.webp" alt="Kondiční trénink s pneumatikou" loading="lazy"></a>
+      <a href="img/f06.webp" target="_blank" rel="noopener"><img src="img/f06.webp" alt="Posilovací koutek" loading="lazy"></a>
+      <a href="img/f08.webp" target="_blank" rel="noopener"><img src="img/f08.webp" alt="Tyče a závěsy na kondici" loading="lazy"></a>
+      <a href="img/f07.webp" target="_blank" rel="noopener"><img src="img/f07.webp" alt="Zápasová klec Good Luck Gym" loading="lazy"></a>
+      <a href="img/f09.webp" target="_blank" rel="noopener"><img src="img/f09.webp" alt="Závodník si obvazuje ruce žlutou páskou" loading="lazy"></a>
+      <a href="img/f12.webp" target="_blank" rel="noopener"><img src="img/f12.webp" alt="Trénink shozu na podložce" loading="lazy"></a>
+      <a href="img/f13.webp" target="_blank" rel="noopener"><img src="img/f13.webp" alt="Hod na tréninku na podložce" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="hodnoceni">
+  <div class="wrap">
+    <span class="eyebrow reveal">Hodnocení</span>
+    <h2 class="reveal reveal-words" data-split>Co říkají o akademii</h2>
+    <p class="lead reveal">Hodnocení najdete na Googlu a Facebooku. Odkazy vedou přímo na profily akademie.</p>
+    <div class="review-links stagger reveal">
+      <a class="review-link" href="https://www.facebook.com/GoodLuckGymHK/" target="_blank" rel="noopener">
+        <strong>Facebook</strong>
+        <span>Profil Good Luck Gym na Facebooku.</span>
+      </a>
+      <a class="review-link" href="https://www.instagram.com/goodluckgym_/" target="_blank" rel="noopener">
+        <strong>Instagram</strong>
+        <span>Profil Good Luck Gym na Instagramu.</span>
+      </a>
+      <a class="review-link" href="https://www.youtube.com/channel/UCNSErHLIvjIOHgn32jxJOSw" target="_blank" rel="noopener">
+        <strong>YouTube</strong>
+        <span>Kanál Good Luck Gym.</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow reveal">Časté dotazy</span>
+    <h2 class="reveal reveal-words" data-split>Na co se ptáte nejčastěji</h2>
+    <div class="reveal" style="margin-top: 36px;">
+      <details>
+        <summary>Mohu přijít na zkušební trénink zdarma?</summary>
+        <p>Ano, první trénink je zdarma. Vyberte den v rozvrhu a rezervujte si ho přes formulář nebo zavolejte na 773 648 922.</p>
+      </details>
+      <details>
+        <summary>Jsou tréninky vhodné pro začátečníky?</summary>
+        <p>Ano. Tréninky jsou pro začátečníky i pokročilé. Basic tréninky MMA, Muay Thai a boxu jsou určené pro začátek.</p>
+      </details>
+      <details>
+        <summary>Kolik stojí členství?</summary>
+        <p>Členství na jeden sport stojí od 1 600 Kč měsíčně, členství na všechny sporty od 1 800 Kč měsíčně. Podrobný ceník je výše.</p>
+      </details>
+      <details>
+        <summary>Mají studenti slevu?</summary>
+        <p>Ano, studenti mají slevu 10 % po prokázání průkazem. Ceny pro studenty najdete v ceníku.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="rezervace" style="background: var(--bg-2);">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow reveal">Zkušební trénink</span>
+      <h2 class="reveal reveal-words" data-split>Rezervujte první trénink</h2>
+      <p class="lead reveal">Vyberte sport a den. Ozveme se vám s potvrzením termínu.</p>
+      <form id="bookingForm" class="reveal" novalidate>
+        <div class="row2">
+          <label>Jméno a příjmení
+            <input name="jmeno" required autocomplete="name">
+          </label>
+          <label>Telefon
+            <input name="telefon" type="tel" required autocomplete="tel">
+          </label>
+        </div>
+        <label>E-mail
+          <input name="email" type="email" autocomplete="email">
+        </label>
+        <div class="row2">
+          <label>Sport
+            <select name="sport" id="sportSelect" required>
+              <option value="">Vyberte sport</option>
+              <option>MMA</option>
+              <option>Muay Thai</option>
+              <option>Box</option>
+              <option>BJJ</option>
+              <option>Wrestling</option>
+              <option>Kondiční trénink</option>
+            </select>
+          </label>
+          <label>Preferovaný den
+            <select name="den" id="daySelect">
+              <option value="">Vyberte den</option>
+              <option>Pondělí</option>
+              <option>Úterý</option>
+              <option>Středa</option>
+              <option>Čtvrtek</option>
+              <option>Pátek</option>
+              <option>Sobota</option>
+            </select>
+          </label>
+        </div>
+        <label>Poznámka
+          <textarea name="poznamka" placeholder="Například zkušenosti nebo na co se zaměřit"></textarea>
+        </label>
+        <div><button class="btn btn-primary" type="submit">Odeslat poptávku</button></div>
+      </form>
+      <div class="form-ok" id="formOk" role="status" aria-live="polite">
+        <h3>Děkujeme, ozveme se</h3>
+        <p>Přijali jsme vaši poptávku na zkušební trénink. Ozveme se telefonicky nebo e-mailem s potvrzením termínu.</p>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Kontakt</span>
+      <div class="contact-list">
+        <div><b>Adresa</b><a href="https://www.google.com/maps/search/?api=1&query=50.2070561,15.8111894" target="_blank" rel="noopener">Jiřího Purkyně 322/22, 500 02 Hradec Králové</a></div>
+        <div><b>Telefon</b><a href="tel:+420773648922">+420 773 648 922</a></div>
+        <div><b>E-mail</b><a href="mailto:goodluckgymhk@gmail.com">goodluckgymhk@gmail.com</a></div>
+        <div><b>Otevírací doba</b><span>Po až So 8:00 až 20:00</span></div>
+      </div>
+      <div class="map-card" style="margin-top: 32px;">
+        <img src="img/f01.webp" alt="Interiér Good Luck Gym" loading="lazy">
+        <div class="overlay">
+          <p>Jiřího Purkyně 322/22, Hradec Králové. Mapu otevřete v aplikaci, která vás dovede přímo k akademii.</p>
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=50.2070561,15.8111894" target="_blank" rel="noopener">Otevřít v Mapách</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="img/logo.webp" alt="Good Luck Gym">
+        <p>Your friendly fighting academy<br>Jiřího Purkyně 322/22, 500 02 Hradec Králové</p>
+      </div>
+      <div class="socials" aria-label="Sociální sítě">
+        <a href="https://www.facebook.com/GoodLuckGymHK/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8V6.2c0-.9.6-1.2 1-1.2h2.4V1h-3.3C10.9 1 10 3.4 10 5.4V8H7.5v4H10v11h4V12h2.9l.5-4z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/goodluckgym_/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.youtube.com/channel/UCNSErHLIvjIOHgn32jxJOSw" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.9.5-4.8.5-4.8s0-2.9-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg>
+        </a>
+        <a href="https://wa.me/420773648922" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>IČO 22890769. Good Luck Gym, Hradec Králové.</span>
+      <span class="photo-credit">Fotky: Good Luck Gym</span>
+    </div>
+  </div>
+</footer>
+
+<div class="wa-float">
+  <div class="wa-bubble" id="waBubble">
+    <button aria-label="Zavřít" id="waClose">&times;</button>
+    Napište nám na WhatsApp, odpovídáme v pracovní době.
+  </div>
+  <a class="wa-btn" id="waBtn" href="https://wa.me/420773648922?text=Dobr%C3%BD%20den%2C%20m%C3%A1m%20z%C3%A1jem%20o%20zku%C5%A1ebn%C3%AD%20tr%C3%A9nink." target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+</div>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Hero slideshow, 5 s per photo
+  var slides = document.querySelectorAll('.slide');
+  var dots = document.querySelectorAll('#heroDots button');
+  var idx = 0;
+  function show(i) {
+    slides.forEach(function (s, k) { s.classList.toggle('active', k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+    idx = i;
+  }
+  dots.forEach(function (d, k) { d.addEventListener('click', function () { show(k); }); });
+  if (!reduce && slides.length > 1) setInterval(function () { show((idx + 1) % slides.length); }, 5000);
+
+  // Hero title word animation
+  var h1 = document.getElementById('heroTitle');
+  if (h1) {
+    var words = h1.textContent.split(' ');
+    h1.innerHTML = words.map(function (w, i) { return '<span class="word" style="animation-delay:' + (0.1 * i) + 's">' + w + '</span>'; }).join(' ');
+  }
+
+  // Split headings into word spans
+  document.querySelectorAll('[data-split]').forEach(function (h) {
+    var words = h.textContent.trim().split(' ');
+    h.innerHTML = words.map(function (w) { return '<span>' + w + '</span>'; }).join(' ');
+  });
+
+  // Reveal on scroll
+  var targets = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+    targets.forEach(function (t) { io.observe(t); });
+  } else {
+    targets.forEach(function (t) { t.classList.add('in'); });
+  }
+
+  // Count-up numbers
+  var counted = false;
+  var stats = document.getElementById('statsGrid');
+  function countUp() {
+    if (counted) return; counted = true;
+    document.querySelectorAll('[data-count]').forEach(function (el) {
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      if (reduce) { el.textContent = target.toLocaleString('cs-CZ'); return; }
+      var start = null, dur = 1200;
+      function step(ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        el.textContent = Math.round(target * p).toLocaleString('cs-CZ');
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if (stats && 'IntersectionObserver' in window) {
+    var co = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { countUp(); co.disconnect(); } }); }, { threshold: 0.4 });
+    co.observe(stats);
+  } else { countUp(); }
+
+  // Mobile menu
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('nav');
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); }); });
+
+  // Prices
+  var prices = {
+    jeden: {
+      bezna: [
+        ['Členství jeden sport, 1 měsíc', '1 600 Kč'],
+        ['Členství jeden sport, 3 měsíce', '4 500 Kč'],
+        ['Členství jeden sport, 6 měsíců', '8 600 Kč'],
+        ['Členství jeden sport, 12 měsíců', '16 200 Kč']
+      ],
+      student: [
+        ['Členství jeden sport, 1 měsíc', '1 440 Kč'],
+        ['Členství jeden sport, 3 měsíce', '4 050 Kč'],
+        ['Členství jeden sport, 6 měsíců', '7 740 Kč'],
+        ['Členství jeden sport, 12 měsíců', '14 580 Kč']
+      ]
+    },
+    vse: {
+      bezna: [
+        ['Členství všechny sporty, 1 měsíc', '1 800 Kč'],
+        ['Permanentka všechny sporty, 3 měsíce', '5 000 Kč'],
+        ['Permanentka všechny sporty, 6 měsíců', '9 600 Kč'],
+        ['Permanentka všechny sporty, 12 měsíců', '19 000 Kč']
+      ],
+      student: [
+        ['Členství všechny sporty, 1 měsíc', '1 620 Kč'],
+        ['Permanentka všechny sporty, 3 měsíce', '4 500 Kč'],
+        ['Permanentka všechny sporty, 6 měsíců', '8 640 Kč'],
+        ['Permanentka všechny sporty, 12 měsíců', '17 100 Kč']
+      ]
+    },
+    vstupy: {
+      bezna: [
+        ['Vstupovka všechny sporty, 10 vstupů', '1 800 Kč'],
+        ['Vstupovka všechny sporty, 20 vstupů', '3 200 Kč'],
+        ['Vstupovka bez trenéra, 10 vstupů', '1 100 Kč']
+      ],
+      student: [
+        ['Vstupovka všechny sporty, 10 vstupů', '1 620 Kč'],
+        ['Vstupovka všechny sporty, 20 vstupů', '2 880 Kč'],
+        ['Vstupovka bez trenéra, 10 vstupů', '990 Kč']
+      ]
+    }
+  };
+  var currentTab = 'jeden', currentPrice = 'bezna';
+  function renderPrices() {
+    var rows = prices[currentTab][currentPrice];
+    document.getElementById('priceBody').innerHTML = rows.map(function (r) {
+      return '<tr><td>' + r[0] + '</td><td class="amount">' + r[1] + '</td></tr>';
+    }).join('');
+  }
+  document.querySelectorAll('[data-tab]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      currentTab = b.getAttribute('data-tab');
+      document.querySelectorAll('[data-tab]').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-selected', on ? 'true' : 'false'); });
+      renderPrices();
+    });
+  });
+  document.querySelectorAll('[data-price]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      currentPrice = b.getAttribute('data-price');
+      document.querySelectorAll('[data-price]').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      renderPrices();
+    });
+  });
+  renderPrices();
+
+  // Schedule slots prefill the booking form
+  var sportSel = document.getElementById('sportSelect');
+  var daySel = document.getElementById('daySelect');
+  document.querySelectorAll('.slot').forEach(function (s) {
+    s.addEventListener('click', function () {
+      var sport = s.getAttribute('data-sport');
+      var day = s.getAttribute('data-day');
+      var map = { 'Muay Thai Basic': 'Muay Thai', 'MMA Basic': 'MMA', 'Box Basic': 'Box', 'Box': 'Box', 'BJJ': 'BJJ', 'Wrestling': 'Wrestling', 'Kondiční trénink': 'Kondiční trénink', 'Muay Thai': 'Muay Thai' };
+      sportSel.value = map[sport] || '';
+      daySel.value = day;
+      document.getElementById('rezervace').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+    });
+  });
+
+  // Booking form: confirmation screen only
+  var form = document.getElementById('bookingForm');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ok = true;
+    form.querySelectorAll('[required]').forEach(function (f) {
+      if (!f.value.trim()) { ok = false; f.style.borderColor = '#E5484D'; } else { f.style.borderColor = ''; }
+    });
+    if (!ok) return;
+    form.style.display = 'none';
+    document.getElementById('formOk').classList.add('on');
+  });
+
+  // WhatsApp bubble after 6 s, closes on click
+  var bubble = document.getElementById('waBubble');
+  var closed = false;
+  setTimeout(function () { if (!closed && window.innerWidth > 600) bubble.classList.add('on'); }, 6000);
+  document.getElementById('waClose').addEventListener('click', function () { closed = true; bubble.classList.remove('on'); });
+})();
+</script>
+</body>
+</html>
