@@ -30,7 +30,7 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); }
 p { margin: 0 0 1em; }
 .section { padding: clamp(64px, 9vw, 110px) 16px; max-width: 1180px; margin: 0 auto; }
 .eyebrow {
-  font-size: .8rem; letter-spacing: .18em; text-transform: uppercase;
+  font-size: .85rem; letter-spacing: .18em; text-transform: uppercase;
   color: var(--olive); font-weight: 600; margin-bottom: .6em;
 }
 .section-head { max-width: 680px; margin-bottom: 40px; }
