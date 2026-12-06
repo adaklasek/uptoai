@@ -26,7 +26,7 @@ Každá Adamova připomínka k webu se tu stane obecným pravidlem pro všechny 
 | 2026-11-29 | tenisová hala | 3D prvek vypadá jako skutečný předmět (textura, švy, světlo) a nepřekrývá text ani CTA | ne | 1 |
 | 2026-12-04 | Steinsland Jordbær | Žádný 3D model ovoce ani organických předmětů, 3D jen u tvrdých předmětů nebo vůbec, nahradit živými fotkami a parallaxem | ne | 1 |
 | 2026-12-05 | obecně, BUDvet | Nové demo weby se staví v repu demos/klienti/<slug>/, ne v Lovable. Stávající lovable.app demo se přestaví do repa a demo_url se nahradí (zadání Adama 5.12.2026) | ne | 3 |
-| 2026-12-05 | Elstep, Studio Crystal, BUDvet, Ma Vie | Přestavba mimo Lovable: nový web do repa demos/klienti/<slug>/, nahradit demo_url, Lovable se nepoužívá (zadal Adam) | ne | 4 |
+| 2026-12-05 | Elstep, Studio Crystal, BUDvet, Ma Vie, Hanácká hospoda | Přestavba mimo Lovable: nový web do repa demos/klienti/<slug>/, nahradit demo_url, Lovable se nepoužívá (zadal Adam) | ne | 5 |
 | 2026-12-05 | AUTO ROBERT | Hero s rotující slideshow: 3 fotky, pomalý zoom, přepínání po 5 s, aby hero působil jako prezentační video | ne | 1 |
 | 2026-12-05 | AUTO ROBERT | Online rezervace termínu musí být v demu funkční (formulář s potvrzením), protože ji Adam klientovi nabízí | ne | 1 |
 | 2026-12-05 | Elstep | Na mobilu nesmí sekce přesahovat přes obrázek ani pás s parallaxem: oříznout pozadí (overflow hidden) a omezit posun, nadpis sekce musí mít odsazení (měří se vizuálně) | ne | 1 |
