@@ -35,3 +35,11 @@
 - Úprava 2 (bod 2 QA): banner nad galerií změněn na "Podlahové topení a rozvody: zavolejte a domluvíme prohlídku."
 - Úprava 3 (bod 3 QA, ČÁSTEČNĚ): fotky hal a provozoven zůstávají v galerii, protože nahrazení přes Unsplash vyžaduje UNSPLASH_ACCESS_KEY (API vrací 401, klíč v prostředí chybí). Zdroj fotek z webu klienta z dossieru nelze ověřit (dossier uvádí prázdnou fotogalerii). TODO: Adam nebo Web QA potvrdí zdroj, nebo doplní klíč a fotky se vymění.
 - Ostatní body QA kola 2 (prodejní CTA, sekce Jak to probíhá) byly splněny v kolech 2 až 4.
+
+## Kolo 6 (Web Builder 7. 12. 2026, podle QA kola 3 z pole qa_feedback, skóre 6)
+- Bod 1 (sekce Jak to probíhá prázdná): kroky mají třídu `rev`, observer se spouští už při 2 % viditelnosti a prvky ve výřezu při načtení se odhalí hned.
+- Bod 2 (fotky hal a provozoven bez dokladu): 4 fotky hal odstraněny z galerie i z filtru "Provozovny". Galerie má 10 fotek z podkladů klienta. Náhrada z Unsplash není možná: v běhu chybí UNSPLASH_ACCESS_KEY (kolo 5 ověřilo 401). Až klíč přibude, doplnit 2 až 4 fotky s atribucí "Foto: Jméno / Unsplash".
+- Bod 3 (hero): tmavá fotka s červenými liniemi nahrazena fotkou kotle z podkladů (kotel-bojler). Overlay zesvětlen (střed cca 45 %, spodní gradient 85 %).
+- Bod 4: nad galerií přidán blok s CTA "Zavolat +420 605 381 209" a "Napište nám" s důvodem (jedna firma na vodu, topení, plyn a kanalizaci).
+- Bod 5 (mobil, hero): větší odsazení mezi nadpisem, podnadpisem a tlačítky.
+- Nejlepší na webu (kontaktní blok s formulářem a potvrzením, čisté služby v kartách) beze změny.
