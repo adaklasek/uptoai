@@ -18,3 +18,9 @@
 - Úprava 4: věta pod tlačítky v hero je "Termín podle domluvy, i mimo běžnou pracovní dobu."
 - Úprava 5: pod pás tří oborů přidán řádek důvěry "Od roku 2016 · Plátce DPH, fakturujeme i firmám · Plzeň a okolí" (ARES a dossier). Na mobilu tři krátké řádky s oranžovou linkou.
 - Zachováno: animovaná červená linka trubky v hero a galerie s filtrem.
+
+## Kolo 3 (Web Builder 7. 12. 2026, oprava H1 podle standardu, zadání Adama: přestavba mimo Lovable)
+- Úprava 1 (H1 scroll efekty, QA hledá třídu reveal): 13 prvků (služby, kroky, blok o firmě) má třídu `reveal` vedle `rev`. Pohyb zůstává stejný.
+- Úprava 2 (H1 parallax): pás podlahového topení se při scrollu posouvá pomaleji než text (`data-speed`, JS). Vypne se při `prefers-reduced-motion`.
+- Recenze: dossier má `RECENZE: NENALEZENY`, sekce zůstává vynechaná (H5 splněno výjimkou ze skillu).
+- Stav: stavba v repu, Lovable se nepoužívá. Lead drží `demo_url` na https://uptoai.cz/demos/klienti/kk-instal-plzen/.
