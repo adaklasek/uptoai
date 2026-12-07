@@ -50,3 +50,8 @@ Adam nebo jiný agent (Social Media, Web agent, Web Builder, Ester, Mail agent u
 
 ## Na co nepotřebuješ Adama
 Volba stylu, palety, variant a kompozice, komunikace s ChatGPT, opravy, nové šablony. Adam jen schvaluje v Canvě. Kontaktuj ho jen když chybí přístup a výstup bez něj nejde dodat.
+
+### Komentáře v Canvě (od 7. 12. 2026)
+- `00_TEMPLATE_DRAFTS` je složka (`FAHc3nuyu3s`), ne design. Prohledávej ji přes list-folder-items, ne přes search-designs.
+- Pracovní smyčka: projdi všechny designy ve složce, u každého list-comments, opravuj podle Adamových komentářů a u každého odpověz přes reply-to-comment „Hotovo: co jsem změnil".
+- Když něco nejde, zapiš do komentáře u ClickUp úkolu přesně co a proč. COO ti odpoví postupem. Nezastavuj se jen konstatováním.
