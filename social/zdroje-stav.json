@@ -1,1 +1,65 @@
-{"zdroje":{}}
+{
+ "zdroje": {
+  "thedeepview.com": {
+   "naposledy": "2026-12-07",
+   "pouzito": []
+  },
+  "therundown.ai": {
+   "naposledy": "2026-12-07",
+   "pouzito": []
+  },
+  "tldr.tech/ai": {
+   "naposledy": "2026-12-07",
+   "pouzito": []
+  },
+  "bensbites.com": {
+   "naposledy": "2026-12-07",
+   "pouzito": []
+  },
+  "openai.com blog": {
+   "naposledy": "2026-12-07",
+   "pouzito": [],
+   "poznamka": "ChatGPT dots pro Plus (2.12.), dostupnost EEA nejasná, zatím nepoužito"
+  },
+  "notion.com/releases": {
+   "naposledy": "2026-12-07",
+   "pouzito": [
+    "Notetaker 1.12.2026 -> podklad 2026-12-07-notion-notetaker"
+   ]
+  },
+  "workspace.google.com/blog": {
+   "naposledy": "2026-12-07",
+   "pouzito": [],
+   "poznamka": "prosincové novinky 3.12. (Vids, Slides jedním promptem), EU dostupnost neuvedena"
+  },
+  "fakturoid.cz/blog": {
+   "naposledy": "2026-12-07",
+   "pouzito": [
+    "eFaktúra Peppol SK 30.11.2026 -> podklad 2026-12-07-fakturoid-efaktura-sk"
+   ]
+  },
+  "make.com/whats-new": {
+   "naposledy": "2026-12-07",
+   "pouzito": [],
+   "poznamka": "poslední záznam 24.9."
+  },
+  "n8n blog": {
+   "naposledy": "2026-12-07",
+   "pouzito": []
+  },
+  "czech-gpt.cz": {
+   "naposledy": "2026-12-07",
+   "pouzito": []
+  },
+  "instagram ucty (matthgray, olli.rasmussen, justyn.ai, getripping, arin_darcan, uijonah, jerrythewebdev)": {
+   "naposledy": "2026-12-07",
+   "pouzito": [],
+   "poznamka": "bez přihlášení nenačteno, jen obecné vzorce"
+  },
+  "instagram.com/p/DfyXs71ivWK": {
+   "naposledy": "2026-12-07",
+   "pouzito": [],
+   "poznamka": "nenačteno bez přihlášení, potřeba screenshot od Adama"
+  }
+ }
+}

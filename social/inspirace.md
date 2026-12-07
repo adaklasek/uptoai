@@ -18,6 +18,13 @@ agent: "[[social-media]]"
 ## Vzorce týdne
 (agent zapisuje v pondělí, starší než 4 týdny maže)
 
+### 2026-12-07
+- Sdílení do DM je podle Mosseriho (11/2026) hlavní signál dosahu mimo sledující: karusel užitečný pro třetí osobu a výslovné „pošli to kolegovi, který…“.
+- Silné první tři slidy: IG ukazuje karusel znovu od 2. slidu, takže i slide 2 musí fungovat jako háček.
+- Signature série s číslem (např. „AI novinka týdne #N“): poznatelná do 2 sekund, vrací diváky.
+- Háček nástroj + konkrétní výsledek, jedna myšlenka na slide, CTA na konci (Matt Gray, justyn.ai).
+- Reels: oslovení cílovky („Jestli jsi freelancer a…“), 3 různé úhly háčku, max 5 testovacích reelů na jedno téma.
+
 ### 2026-11-30
 - Česká novinka v nástroji, který cílovka už platí (Fakturoid MCP), je silnější háček než obecná AI novinka ze světa: lokální relevance, málo kdo o ní píše.
 - „Jedna věta místo X kliknutí“: kontrast ruční práce vs. jeden prompt, doložený skutečným příkladem z dokumentace.
