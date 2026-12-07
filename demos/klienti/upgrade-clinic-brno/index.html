@@ -239,7 +239,7 @@
   .gallery__item figcaption {
     position: absolute; left: 14px; bottom: 14px; right: 14px; color: #FFFDFA; font-size: .9rem; font-weight: 600;
     background: rgba(20,18,16,.45); padding: 6px 12px; border-radius: 999px; width: fit-content;
-    opacity: 0; transform: translateY(8px); transition: opacity .4s ease, transform .4s ease;
+    opacity: 1; transform: none; transition: opacity .4s ease, transform .4s ease;
   }
   .gallery__item:hover figcaption { opacity: 1; transform: translateY(0); }
 
@@ -617,14 +617,7 @@
       <p class="reveal">Fotografie zákroků a přístrojů z naší nabídky. Výsledek se liší podle pleti, cíle a doporučení lékaře.</p>
     </div>
     <div class="gallery reveal-stagger">
-      <figure class="gallery__item reveal reveal-stagger" style="--i:0; margin:0"><img src="img/vrasky.webp" alt="Vyhlazení mimických vrásek" loading="lazy"><figcaption>Vrásky</figcaption></figure>
-      <figure class="gallery__item reveal reveal-stagger" style="--i:1; margin:0"><img src="img/vyplne.webp" alt="Výplně rtů a kontur" loading="lazy"><figcaption>Výplně</figcaption></figure>
-      <figure class="gallery__item reveal reveal-stagger" style="--i:2; margin:0"><img src="img/ultraformer.webp" alt="Ultraformer lifting" loading="lazy"><figcaption>Ultraformer</figcaption></figure>
-      <figure class="gallery__item reveal reveal-stagger" style="--i:3; margin:0"><img src="img/lumecca.webp" alt="IPL Lumecca pigmentace" loading="lazy"><figcaption>IPL</figcaption></figure>
-      <figure class="gallery__item reveal reveal-stagger" style="--i:4; margin:0"><img src="img/telo.webp" alt="Tvarování těla" loading="lazy"><figcaption>Tělo</figcaption></figure>
-      <figure class="gallery__item reveal reveal-stagger" style="--i:5; margin:0"><img src="img/tetovani.webp" alt="Odstranění tetování" loading="lazy"><figcaption>Tetování</figcaption></figure>
-      <figure class="gallery__item reveal reveal-stagger" style="--i:6; margin:0"><img src="img/muze.webp" alt="Ošetření pro muže" loading="lazy"><figcaption>Pro muže</figcaption></figure>
-      <figure class="gallery__item reveal reveal-stagger" style="--i:7; margin:0"><img src="img/lumecca.webp" alt="Laserová epilace" loading="lazy"><figcaption>Epilace</figcaption></figure>
+      <figure class="gallery__item reveal reveal-stagger" style="--i:0; margin:0"><img src="img/vrasky.webp" alt="Vyhlazení mimických vrásek botoxem" loading="lazy"><figcaption>Vyhlazení vrásek</figcaption></figure><figure class="gallery__item reveal reveal-stagger" style="--i:1; margin:0"><img src="img/vyplne.webp" alt="Výplně rtů kyselinou hyaluronovou" loading="lazy"><figcaption>Výplně rtů</figcaption></figure><figure class="gallery__item reveal reveal-stagger" style="--i:2; margin:0"><img src="img/ultraformer.webp" alt="Ultraformer III, lifting obličeje" loading="lazy"><figcaption>Ultraformer III</figcaption></figure><figure class="gallery__item reveal reveal-stagger" style="--i:3; margin:0"><img src="img/lumecca.webp" alt="IPL Lumecca, pigmentace a cévky" loading="lazy"><figcaption>IPL Lumecca</figcaption></figure><figure class="gallery__item reveal reveal-stagger" style="--i:4; margin:0"><img src="img/telo.webp" alt="Tvarování těla a břicha" loading="lazy"><figcaption>Tvarování těla</figcaption></figure><figure class="gallery__item reveal reveal-stagger" style="--i:5; margin:0"><img src="img/tetovani.webp" alt="Odstranění tetování laserem PicoWay" loading="lazy"><figcaption>Odstranění tetování</figcaption></figure><figure class="gallery__item reveal reveal-stagger" style="--i:6; margin:0"><img src="img/mikrojehlickovani.webp" alt="Mikrojehličkování pleti" loading="lazy"><figcaption>Mikrojehličkování</figcaption></figure><figure class="gallery__item reveal reveal-stagger" style="--i:7; margin:0"><img src="img/pristrojova.webp" alt="Přístrojová kosmetologie v Brně" loading="lazy"><figcaption>Přístrojová kosmetologie</figcaption></figure>
     </div>
   </div>
 </section>
@@ -640,7 +633,6 @@
       <p class="reveal">Tým podle webu značky Upgrade Clinic. Konzultaci vede lékař a zákrok následuje po jejím doporučení.</p>
     </div>
     <div class="team reveal-stagger">
-      <div class="member reveal reveal-stagger" style="--i:0"><div class="member__photo" style="background-image:url('img/marada.webp')"></div><h3>MUDr. Sachajaana Marada</h3><span>Zakladatelka</span></div>
       <div class="member reveal reveal-stagger" style="--i:1"><div class="member__photo" style="background-image:url('img/gribkova.webp')"></div><h3>MUDr. Kseniia Gribková</h3><span>Lékařka</span></div>
       <div class="member reveal reveal-stagger" style="--i:2"><div class="member__photo" style="background-image:url('img/barabasova.webp')"></div><h3>MUDr. Simona Barabasová</h3><span>Lékařka</span></div>
       <div class="member reveal reveal-stagger" style="--i:3"><div class="member__photo" style="background-image:url('img/svejdova.webp')"></div><h3>MUDr. Tereza Švejdová</h3><span>Lékařka</span></div>
@@ -648,6 +640,7 @@
       <div class="member reveal reveal-stagger" style="--i:5"><div class="member__photo" style="background-image:url('img/biniova.webp')"></div><h3>Petra Biniová</h3><span>Provozní ředitelka a terapeutka</span></div>
       <div class="member reveal reveal-stagger" style="--i:6"><div class="member__photo" style="background-image:url('img/reznickova.webp')"></div><h3>Ing. Tereza Benda Řezníčková</h3><span>Terapeutka</span></div>
       <div class="member reveal reveal-stagger" style="--i:7"><div class="member__photo" style="background-image:url('img/brizlakova.webp')"></div><h3>Sofia Brizláková</h3><span>Terapeutka</span></div>
+      <div class="member reveal reveal-stagger" style="--i:7"><div class="member__photo" style="background-image:url('img/marada.webp')"></div><h3>MUDr. Sachajaana Marada</h3><span>Zakladatelka, aktuálně nepřijímá nové klientky</span></div>
     </div>
   </div>
 </section>
@@ -694,11 +687,11 @@
 <!-- MEN -->
 <section style="padding:0" id="pro-muze">
   <div class="men">
-    <div class="men__img" style="background-image:url('img/muze.webp')" role="img" aria-label="Ošetření pro muže"></div>
+    <div class="men__img" style="background-image:url('img/epilace-muzi.webp')" role="img" aria-label="Laserová epilace pro muže"></div>
     <div class="men__text">
       <span class="eyebrow reveal">Pro muže</span>
       <h2 class="split" data-split>Ošetření pro muže</h2>
-      <p class="reveal">Pro muže nabízíme zákroky z ceníku, například vrásky, pigmentaci, epilaci nebo odstranění tetování. Vhodnost zákroku posoudí lékař při konzultaci.</p>
+      <p class="reveal">Pro muže nabízíme zákroky z ceníku: laserovou epilaci (horní ret 500 Kč, celý obličej 1 500 Kč), IPL na obličej (5 500 Kč), odstranění tetování PicoWay (od 2 000 Kč) a vyhlazení vrásek (glabella 4 000 Kč). Vhodnost zákroku posoudí lékař při konzultaci.</p>
       <p class="reveal"><a class="link-arrow" href="#zakroky">Zákroky a ceny <svg width="16" height="16"><use href="#i-arrow"/></svg></a></p>
     </div>
   </div>
