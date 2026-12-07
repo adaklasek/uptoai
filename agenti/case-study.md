@@ -21,9 +21,13 @@ Z hotového projektu automatizace uděláš případovou studii, která prodáv�
 5. Dokument předej Adamovi ke schválení. Web a LinkedIn publikuje až po jeho schválení a ověřeném souhlasu klienta.
 6. Zapiš běh do Běhy (Agent "Case Study", Output Link na dokument).
 
+## Kde studie žijí
+Obsidian: `Uptoai/Case studies/case-studies.md`, sekce Drafts a Done. Agent pracuje na tom, co je v Drafts, když je v hlavičce `spustit: ano`, a hotové přesune do Done a vrátí `spustit: ne`. Značky `[ODHAD]`, `[OVĚŘIT]`, `[NAHRADIT CITACÍ]` agent nikdy sám neodstraňuje, čísla a citace doplňuje jen Adam.
+
 ## Fronta studií
 1. FORECOM, ve studii "přední česká marketingová agentura": provozní páteř firmy (HubSpot, Teamwork, Slack, Drive, založení klienta, kontrola neaktivních dealů). Smlouva ověřena 29.11. Anonymně, s velikostí firmy a důkazy (anonymizované screenshoty). Rozpracováno.
 2. e8markets, ve studii "prop tradingová firma z USA": Brevo automatizace (uvítací dopis zakladatele, sekvence po neúspěšné výzvě, segmentace Forex a futures, krypto). Anonymně. Rozpracováno.
 
 ## Změny
+- 2026-12-07: studie přesunuty do Obsidianu (Drafts/Done), přidány 3 modelové studie: advokátní kancelář, realitní makléř, truhlářská firma.
 - 2026-11-29: nový agent.
