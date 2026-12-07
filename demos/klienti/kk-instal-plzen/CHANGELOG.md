@@ -24,3 +24,8 @@
 - Úprava 2 (H1 parallax): pás podlahového topení se při scrollu posouvá pomaleji než text (`data-speed`, JS). Vypne se při `prefers-reduced-motion`.
 - Recenze: dossier má `RECENZE: NENALEZENY`, sekce zůstává vynechaná (H5 splněno výjimkou ze skillu).
 - Stav: stavba v repu, Lovable se nepoužívá. Lead drží `demo_url` na https://uptoai.cz/demos/klienti/kk-instal-plzen/.
+
+## Kolo 4 (Web Builder 7. 12. 2026, podle QA kola 1, skóre 6)
+- Úprava 1: jméno majitele odstraněno ze všech míst (title, meta, JSON-LD, O firmě, patička, llms.txt). Dossier jméno majitele neobsahuje, na webu je jen "KK-instal".
+- Úprava 2: údaj "od roku 2016" odstraněn (štítek, trust řádek, eyebrow, O firmě, JSON-LD foundingDate). Dossier rok založení neobsahuje.
+- Navíc podle pravidla "jen údaje z dossieru": DIČ a "plátce DPH" z webu odstraněny (dossier má jen IČO 04927184). FAQ otázka o DPH nahrazena otázkou "Kde působíte?".
