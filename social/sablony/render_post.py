@@ -109,7 +109,7 @@ body{background:#ccc;font-variant-ligatures:none}
 .box{background:var(--box);border:2px solid var(--line);border-radius:28px;padding:42px 50px;display:flex;align-items:center;justify-content:center;text-align:center}
 .box.lime{background:%(HL)s;border-color:%(HL)s;color:%(INK)s}
 .tma .box.lime{background:rgba(45,191,74,.18);border-color:%(GRN)s;color:#fff}
-.code{font-family:'JetBrains Mono',monospace;font-size:38px;line-height:1.55;width:100%%}
+.code{font-family:'Inter',sans-serif;font-weight:500;font-size:38px;line-height:1.55;width:100%%}
 .tile{display:flex;flex-direction:column;align-items:center;gap:14px}
 .tilebox{width:150px;height:150px;border-radius:34px;background:#fff;display:flex;align-items:center;justify-content:center}
 .tilelab{font-size:30px;font-weight:600;white-space:nowrap}
@@ -117,9 +117,9 @@ body{background:#ccc;font-variant-ligatures:none}
 .arrow{width:70px;height:150px;display:flex;align-items:center;justify-content:center}
 .brand{position:absolute;left:80px;bottom:62px;display:flex;align-items:center;gap:18px;font-size:46px;color:var(--mut);letter-spacing:-.01em}
 .brand img{width:88px;height:88px}.brand b{font-weight:800;color:var(--line)}.brand span{font-weight:500}
-.next{position:absolute;right:80px;bottom:60px;background:%(INK)s;color:%(PAPER)s;border-radius:60px;padding:22px 30px 22px 44px;font-size:36px;font-weight:700;display:flex;align-items:center;gap:20px}
+.next{position:absolute;right:80px;bottom:60px;background:%(INK)s;color:%(PAPER)s;border-radius:60px;padding:26px 34px 26px 52px;font-size:44px;font-weight:700;display:flex;align-items:center;gap:20px}
 .tma .next{background:%(GRN)s;color:%(DARK)s}
-.next i{width:56px;height:56px;border-radius:50%%;background:%(HL)s;display:flex;align-items:center;justify-content:center;font-style:normal;color:%(INK)s;font-size:38px;font-weight:700;padding-bottom:4px}
+.next i{width:68px;height:68px;border-radius:50%%;background:%(HL)s;display:flex;align-items:center;justify-content:center;font-style:normal;color:%(INK)s;font-size:46px;font-weight:700;padding-bottom:4px}
 """ % dict(PAPER=PAPER, INK=INK, HL=HL, PT=PT, DARK=DARK, GRN=GRN)
 
 
