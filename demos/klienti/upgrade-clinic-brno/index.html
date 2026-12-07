@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Upgrade Clinic Brno | Estetická medicína a dermatologie</title>
+<meta name="description" content="Upgrade Clinic, pobočka Brno, Trnitá 543/16. Estetická medicína, výplně, botox, Ultraformer, laser a IPL. Nezávazná konzultace s lékařem 1 000 Kč.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "Upgrade Clinic Brno",
+  "url": "https://uptoai.cz/demos/klienti/upgrade-clinic-brno/",
+  "telephone": "+420 730 111 613",
+  "email": "info@upgradeclinic.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Trnitá 543/16",
+    "addressLocality": "Brno",
+    "postalCode": "602 00",
+    "addressCountry": "CZ"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "10:00",
+    "closes": "19:00"
+  },
+  "sameAs": [
+    "https://www.facebook.com/p/Upgrade-Clinic-100022001302453/",
+    "https://www.instagram.com/upgrade_clinic/"
+  ],
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Upgrade Karlín s.r.o.",
+    "vatID": "CZ09598120"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Kolik stojí konzultace s lékařem?", "acceptedAnswer": {"@type": "Answer", "text": "Konzultace s lékařem stojí 1 000 Kč."}},
+    {"@type": "Question", "name": "Kolik stojí botox na vrásky?", "acceptedAnswer": {"@type": "Answer", "text": "Vyhlazení glabelly stojí 4 000 Kč, glabella a čelo 5 500 až 6 000 Kč, celý obličej 8 000 až 13 500 Kč."}},
+    {"@type": "Question", "name": "Kde se pobočka nachází?", "acceptedAnswer": {"@type": "Answer", "text": "Pobočka Brno je na adrese Trnitá 543/16, 602 00 Brno."}}
+  ]
+}
+</script>
+<style>
+  :root {
+    --ink: #2B2B2B;
+    --ink-soft: #5C5752;
+    --cream: #F7F3EE;
+    --paper: #FFFDFA;
+    --accent: #B89A7A;
+    --accent-deep: #8F7356;
+    --line: rgba(43, 43, 43, 0.14);
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #F3EEE8;
+      --ink-soft: #C9C1B8;
+      --cream: #1C1A18;
+      --paper: #24211E;
+      --accent: #CDB292;
+      --accent-deep: #E2CDB0;
+      --line: rgba(243, 238, 232, 0.16);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #F3EEE8;
+    --ink-soft: #C9C1B8;
+    --cream: #1C1A18;
+    --paper: #24211E;
+    --accent: #CDB292;
+    --accent-deep: #E2CDB0;
+    --line: rgba(243, 238, 232, 0.16);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.08; margin: 0 0 .5em; letter-spacing: -.01em; }
+  h1 { font-size: clamp(2.6rem, 6vw, 5.2rem); }
+  h2 { font-size: clamp(2.1rem, 4.2vw, 3.4rem); }
+  h3 { font-size: 1.55rem; }
+  p { margin: 0 0 1em; }
+  .wrap { width: min(1160px, calc(100% - 32px)); margin: 0 auto; }
+  .eyebrow { font-size: .85rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--accent-deep); margin-bottom: 1rem; display: block; }
+  section { padding: clamp(72px, 10vw, 128px) 0; position: relative; }
+  .btn {
+    display: inline-flex; align-items: center; gap: .6rem;
+    padding: .95rem 1.5rem; border-radius: 999px; border: 1px solid var(--ink);
+    background: var(--ink); color: var(--cream); text-decoration: none;
+    font-weight: 600; font-size: .95rem; cursor: pointer;
+    transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease, color .3s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px -12px rgba(0,0,0,.45); background: var(--accent-deep); border-color: var(--accent-deep); color: var(--paper); }
+  .btn--ghost { background: transparent; color: var(--ink); }
+  .btn--ghost:hover { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+  .btn svg { width: 18px; height: 18px; transition: transform .3s ease; }
+  .btn:hover svg { transform: translateX(3px); }
+
+  /* Header */
+  .top {
+    position: fixed; inset: 0 0 auto 0; z-index: 50;
+    background: color-mix(in srgb, var(--cream) 86%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+    transition: box-shadow .3s ease;
+  }
+  .top.is-scrolled { box-shadow: 0 8px 24px -18px rgba(0,0,0,.4); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+  .brand { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; text-decoration: none; letter-spacing: .01em; }
+  .brand span { color: var(--accent-deep); font-style: italic; font-weight: 500; }
+  .nav { display: flex; gap: 28px; align-items: center; }
+  .nav a { text-decoration: none; font-size: .92rem; font-weight: 500; position: relative; padding: 4px 0; }
+  .nav a::after {
+    content: ""; position: absolute; left: 0; bottom: 0; height: 1px; width: 100%;
+    background: currentColor; transform: scaleX(0); transform-origin: right;
+    transition: transform .4s ease;
+  }
+  .nav a:hover::after { transform: scaleX(1); transform-origin: left; }
+  .top__right { display: flex; align-items: center; gap: 14px; }
+  .social { display: inline-flex; width: 36px; height: 36px; border-radius: 50%; align-items: center; justify-content: center; border: 1px solid var(--line); color: var(--ink); transition: transform .3s ease, background-color .3s ease, color .3s ease, border-color .3s ease; }
+  .social:hover { transform: translateY(-3px) rotate(-6deg); background: var(--ink); color: var(--cream); border-color: var(--ink); }
+  .social svg { width: 16px; height: 16px; }
+  .phone-link { font-weight: 700; text-decoration: none; font-size: .95rem; white-space: nowrap; }
+  .phone-link:hover { color: var(--accent-deep); }
+  .menu-toggle { display: none; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font: inherit; color: var(--ink); cursor: pointer; }
+
+  /* Hero: slideshow of client photos, crossfade + Ken Burns */
+  .hero { min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end; color: #FFFDFA; padding: 0; overflow: hidden; background: #1a1714; }
+  .hero__slides { position: absolute; inset: 0; z-index: 0; }
+  .hero__slide {
+    position: absolute; inset: 0; background-size: cover; background-position: center;
+    opacity: 0; transition: opacity 1.6s ease;
+  }
+  .hero__slide.is-active { opacity: 1; }
+  .hero__slide.is-active::after { animation: kenburns 6s ease-out forwards; }
+  .hero__slide::after { content: ""; position: absolute; inset: -4%; background: inherit; background-size: cover; background-position: center; transform: scale(1); }
+  @keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.08); } }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(180deg, rgba(20,18,16,.45) 0%, rgba(20,18,16,.25) 40%, rgba(20,18,16,.85) 100%);
+  }
+  .hero__content { position: relative; z-index: 2; padding: 140px 0 88px; width: 100%; }
+  .hero .eyebrow { color: #E6D3BC; }
+  .hero h1 { max-width: 14ch; color: #FFFDFA; }
+  .hero__sub { max-width: 52ch; font-size: 1.08rem; color: rgba(255,253,250,.9); margin-bottom: 2rem; }
+  .hero__actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero .btn { background: #FFFDFA; color: var(--ink); border-color: #FFFDFA; }
+  .hero .btn:hover { background: var(--accent); border-color: var(--accent); color: #1a1714; }
+  .hero .btn--ghost { background: transparent; color: #FFFDFA; border-color: rgba(255,253,250,.6); }
+  .hero .btn--ghost:hover { background: #FFFDFA; color: var(--ink); border-color: #FFFDFA; }
+  .hero__dots { position: absolute; right: 16px; bottom: 28px; z-index: 2; display: flex; gap: 8px; }
+  .hero__dots span { width: 26px; height: 3px; background: rgba(255,253,250,.4); border-radius: 3px; transition: background .4s ease, width .4s ease; }
+  .hero__dots span.is-active { background: #FFFDFA; width: 44px; }
+
+  /* Proof strip with counters */
+  .proof { background: var(--ink); color: var(--cream); padding: 34px 0; }
+  .proof__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+  .proof__num { font-family: var(--serif); font-size: clamp(2.2rem, 4vw, 3rem); line-height: 1; color: var(--accent); }
+  .proof__label { font-size: .9rem; letter-spacing: .06em; text-transform: uppercase; font-size: .9rem; opacity: .85; margin-top: 6px; }
+
+  /* Marquee */
+  .marquee { overflow: hidden; border-bottom: 1px solid var(--line); padding: 18px 0; background: var(--cream); }
+  .marquee__track { display: flex; gap: 48px; width: max-content; animation: marquee 38s linear infinite; font-family: var(--serif); font-size: 1.35rem; font-style: italic; color: var(--ink-soft); }
+  .marquee__track span { white-space: nowrap; }
+  .marquee__track span::before { content: "\2022"; color: var(--accent); margin-right: 48px; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* Services */
+  .section-head { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; margin-bottom: 56px; }
+  .section-head p { color: var(--ink-soft); max-width: 46ch; justify-self: end; }
+  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card {
+    background: var(--paper); border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+    display: flex; flex-direction: column; transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+  }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 24px 40px -28px rgba(0,0,0,.45); border-color: var(--accent); }
+  .card__img { aspect-ratio: 4 / 3; background-size: cover; background-position: center; transition: transform .8s ease; }
+  .card:hover .card__img { transform: scale(1.05); }
+  .card__body { padding: 26px 26px 30px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card__price { font-family: var(--serif); font-size: 1.6rem; color: var(--accent-deep); }
+  .card p { color: var(--ink-soft); font-size: .96rem; margin: 0; }
+  .card ul { margin: 6px 0 0; padding: 0; list-style: none; }
+  .card li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; font-size: .95rem; border-top: 1px solid var(--line); }
+  .card li b { font-weight: 600; white-space: nowrap; }
+  .link-arrow { margin-top: auto; text-decoration: none; font-weight: 600; font-size: .92rem; display: inline-flex; gap: 8px; align-items: center; padding-top: 10px; transition: gap .3s ease, color .3s ease; }
+  .link-arrow:hover { gap: 14px; color: var(--accent-deep); }
+
+  /* Why */
+  .why { background: var(--paper); }
+  .why__grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(40px, 7vw, 96px); align-items: start; }
+  .why__sticky { position: sticky; top: 120px; }
+  .why__sticky p { color: var(--ink-soft); max-width: 40ch; }
+  .why__list { display: grid; gap: 0; }
+  .why__item { padding: 30px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 56px 1fr; gap: 18px; }
+  .why__item:last-child { border-bottom: 1px solid var(--line); }
+  .why__index { font-family: var(--serif); font-size: 1.6rem; color: var(--accent); }
+  .why__item h3 { margin-bottom: .3em; }
+  .why__item p { color: var(--ink-soft); margin: 0; }
+  .why__item:hover h3 { color: var(--accent-deep); }
+  .why__item h3 { transition: color .3s ease; }
+
+  /* Wide photo band with parallax */
+  .band { height: min(72vh, 620px); background-size: cover; background-position: center; position: relative; overflow: hidden; }
+  .band__inner { position: absolute; inset: 0; background-size: cover; background-position: center; will-change: transform; transform: translateY(0); }
+  .band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,18,16,.55), transparent 60%); }
+  .band__text { position: absolute; z-index: 2; left: 0; right: 0; top: 50%; transform: translateY(-50%); color: #FFFDFA; }
+  .band__text h2 { max-width: 16ch; color: #FFFDFA; }
+
+  /* Gallery */
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 240px; gap: 14px; }
+  .gallery__item { position: relative; overflow: hidden; border-radius: 14px; background-size: cover; background-position: center; }
+  .gallery__item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .gallery__item:nth-child(4) { grid-row: span 2; }
+  .gallery__item img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s ease, filter .6s ease; }
+  .gallery__item:hover img { transform: scale(1.07); filter: saturate(1.1); }
+  .gallery__item figcaption {
+    position: absolute; left: 14px; bottom: 14px; right: 14px; color: #FFFDFA; font-size: .9rem; font-weight: 600;
+    background: rgba(20,18,16,.45); padding: 6px 12px; border-radius: 999px; width: fit-content;
+    opacity: 0; transform: translateY(8px); transition: opacity .4s ease, transform .4s ease;
+  }
+  .gallery__item:hover figcaption { opacity: 1; transform: translateY(0); }
+
+  /* Team */
+  .team { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px 20px; }
+  .member { text-align: left; }
+  .member__photo { aspect-ratio: 3 / 4; border-radius: 16px; background-size: cover; background-position: center top; margin-bottom: 14px; transition: transform .4s ease, box-shadow .4s ease; filter: grayscale(.15); }
+  .member:hover .member__photo { transform: translateY(-6px); box-shadow: 0 22px 36px -24px rgba(0,0,0,.5); filter: grayscale(0); }
+  .member h3 { font-size: 1.3rem; margin-bottom: 2px; }
+  .member span { font-size: .95rem; color: var(--ink-soft); }
+
+  /* Reviews */
+  .reviews { background: var(--ink); color: var(--cream); }
+  .reviews .eyebrow { color: var(--accent); }
+  .reviews__top { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; flex-wrap: wrap; margin-bottom: 48px; }
+  .score { display: flex; align-items: baseline; gap: 14px; }
+  .score__num { font-family: var(--serif); font-size: clamp(3.4rem, 7vw, 5rem); line-height: 1; color: var(--accent); }
+  .score small { font-size: .98rem; opacity: .75; }
+  .stars { display: inline-flex; gap: 3px; color: var(--accent); }
+  .stars svg { width: 18px; height: 18px; }
+  .reviews__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .quote { border: 1px solid rgba(247,243,238,.18); border-radius: 18px; padding: 30px 28px; transition: transform .35s ease, background-color .35s ease, border-color .35s ease; }
+  .quote:hover { transform: translateY(-5px); background: rgba(247,243,238,.06); border-color: var(--accent); }
+  .quote p { font-family: var(--serif); font-size: 1.32rem; line-height: 1.45; font-style: italic; margin-bottom: 18px; }
+  .quote cite { font-style: normal; font-size: .92rem; opacity: .75; }
+  .reviews__note { margin-top: 28px; font-size: .92rem; opacity: .7; }
+
+  /* Booking */
+  .book { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(40px, 6vw, 80px); align-items: start; }
+  .book__info p { color: var(--ink-soft); }
+  .facts { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 14px; }
+  .facts li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start; padding-bottom: 14px; border-bottom: 1px solid var(--line); transition: transform .3s ease; }
+  .facts li:hover { transform: translateX(6px); }
+  .facts svg { width: 22px; height: 22px; color: var(--accent-deep); margin-top: 3px; }
+  .facts a { text-decoration: none; font-weight: 600; }
+  .facts a:hover { color: var(--accent-deep); text-decoration: underline; }
+  form.form { background: var(--paper); border: 1px solid var(--line); border-radius: 22px; padding: clamp(24px, 4vw, 40px); display: grid; gap: 16px; }
+  .field { display: grid; gap: 6px; }
+  .field label { font-size: .9rem; font-weight: 600; }
+  .field input, .field select {
+    font: inherit; padding: 13px 14px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--cream); color: var(--ink); transition: border-color .25s ease, box-shadow .25s ease;
+  }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--accent-deep); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent); }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .form .btn { justify-content: center; border: 0; width: 100%; }
+  .form__ok { display: none; text-align: center; padding: 30px 10px; }
+  .form__ok.is-visible { display: block; animation: fadeUp .6s ease both; }
+  .form__ok h3 { color: var(--ink); }
+  .form__ok p { color: var(--ink-soft); }
+  .form__small { font-size: .9rem; color: var(--ink-soft); margin: 0; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+  /* Men band */
+  .men { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; }
+  .men__img { background-size: cover; background-position: center; min-height: 340px; }
+  .men__text { padding: clamp(40px, 7vw, 90px); display: flex; flex-direction: column; justify-content: center; background: var(--paper); }
+  .men__text p { color: var(--ink-soft); max-width: 46ch; }
+
+  /* FAQ */
+  .faq { max-width: 860px; margin: 0 auto; }
+  details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+  details:first-of-type { border-top: 1px solid var(--line); }
+  summary { cursor: pointer; font-family: var(--serif); font-size: 1.5rem; list-style: none; display: flex; justify-content: space-between; gap: 20px; align-items: center; transition: color .3s ease; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-family: var(--sans); font-size: 1.4rem; color: var(--accent-deep); transition: transform .3s ease; }
+  details[open] summary::after { transform: rotate(45deg); }
+  summary:hover { color: var(--accent-deep); }
+  details p { color: var(--ink-soft); margin: 14px 0 0; max-width: 62ch; }
+
+  /* Footer */
+  footer { background: var(--ink); color: var(--cream); padding: 72px 0 36px; }
+  .foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; }
+  .foot .brand { color: var(--cream); font-size: 2rem; }
+  .foot p, .foot li { font-size: .95rem; opacity: .85; }
+  .foot ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .foot a { text-decoration: none; transition: color .3s ease, letter-spacing .3s ease; }
+  .foot a:hover { color: var(--accent); letter-spacing: .02em; }
+  .foot h4 { font-size: .88rem; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; font-family: var(--sans); }
+  .foot .socials { display: flex; gap: 10px; margin-top: 18px; }
+  .foot .social { border-color: rgba(247,243,238,.3); color: var(--cream); }
+  .foot .social:hover { background: var(--cream); color: var(--ink); border-color: var(--cream); }
+  .legal { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(247,243,238,.16); font-size: .9rem; opacity: .75; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .photo-credit { font-size: .875rem; opacity: .7; margin-top: 10px; }
+
+  /* Sticky mobile CTA + WhatsApp */
+  .sticky-cta { display: none; }
+  .wa {
+    position: fixed; right: 20px; bottom: 22px; z-index: 60; width: 60px; height: 60px; border-radius: 50%;
+    background: #25D366; color: #fff; display: grid; place-items: center; box-shadow: 0 10px 24px -10px rgba(0,0,0,.5);
+    transition: transform .3s ease, box-shadow .3s ease; animation: pulse 2.8s ease-out infinite;
+  }
+  .wa:hover { transform: scale(1.08); box-shadow: 0 16px 30px -12px rgba(0,0,0,.55); }
+  .wa svg { width: 30px; height: 30px; }
+  .wa__bubble {
+    position: absolute; right: 74px; bottom: 14px; background: var(--paper); color: var(--ink); border: 1px solid var(--line);
+    padding: 10px 14px; border-radius: 14px; font-size: .88rem; white-space: nowrap; box-shadow: 0 10px 22px -14px rgba(0,0,0,.5);
+    opacity: 0; transform: translateX(10px); pointer-events: none; transition: opacity .4s ease, transform .4s ease;
+  }
+  .wa__bubble.is-visible { opacity: 1; transform: translateX(0); pointer-events: auto; }
+  .wa__bubble button { background: none; border: 0; color: var(--ink-soft); margin-left: 8px; cursor: pointer; font: inherit; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.5); } 70% { box-shadow: 0 0 0 18px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  .reveal.is-in { opacity: 1; transform: none; }
+  .reveal-stagger > * { transition-delay: calc(var(--i, 0) * 110ms); }
+  .split-line { display: inline-block; overflow: hidden; vertical-align: top; }
+  .split-line > span { display: inline-block; transform: translateY(105%); transition: transform .9s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--w, 0) * 90ms); }
+  .is-in .split-line > span, .split-line.is-in > span { transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .reveal, .split-line > span { opacity: 1; transform: none; }
+    .hero__slide { transition: none; }
+    .hero__slide:first-child { opacity: 1; }
+  }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .nav { display: none; }
+    .menu-toggle { display: inline-block; }
+    .nav.is-open { display: flex; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0; background: var(--cream); padding: 20px 16px; border-bottom: 1px solid var(--line); gap: 16px; }
+    .proof__grid { grid-template-columns: repeat(2, 1fr); }
+    .section-head { grid-template-columns: 1fr; }
+    .section-head p { justify-self: start; }
+    .services { grid-template-columns: 1fr 1fr; }
+    .why__grid, .book, .men { grid-template-columns: 1fr; }
+    .why__sticky { position: static; }
+    .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 200px; }
+    .gallery__item:nth-child(1) { grid-column: span 2; grid-row: span 1; }
+    .gallery__item:nth-child(4) { grid-row: span 1; }
+    .team { grid-template-columns: 1fr 1fr; }
+    .reviews__grid { grid-template-columns: 1fr; }
+    .foot { grid-template-columns: 1fr; }
+    .men__img { min-height: 280px; }
+  }
+  @media (max-width: 640px) {
+    .phone-link { display: none; }
+    .top .btn { display: none; }
+    .services { grid-template-columns: 1fr; }
+    .team { grid-template-columns: 1fr 1fr; gap: 20px 14px; }
+    .row2 { grid-template-columns: 1fr; }
+    .gallery { grid-template-columns: 1fr; grid-auto-rows: 240px; }
+    .gallery__item:nth-child(1), .gallery__item:nth-child(4) { grid-column: auto; grid-row: auto; }
+    .hero__content { padding-top: 120px; padding-bottom: 110px; }
+    .hero__actions .btn { width: 100%; justify-content: center; }
+    .band { height: 60vh; }
+    .sticky-cta {
+      display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; gap: 10px; padding: 12px 16px;
+      background: var(--paper); border-top: 1px solid var(--line); box-shadow: 0 -12px 24px -18px rgba(0,0,0,.4);
+    }
+    .sticky-cta .btn { flex: 1; justify-content: center; padding: .85rem 1rem; }
+    .wa { bottom: 90px; right: 14px; width: 54px; height: 54px; }
+    .wa__bubble { display: none; }
+    body { padding-bottom: 72px; }
+  }
+  @media (hover: none) {
+    .card:hover, .quote:hover, .member:hover .member__photo { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Icons (inline SVG, no emoji) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6H17V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.6V14h2.7v8z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c2.3.9 2.3.6 2.7.6a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.5-.3z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#hero" class="brand">Upgrade <span>Clinic</span></a>
+    <nav class="nav" id="nav" aria-label="Hlavní menu">
+      <a href="#zakroky">Zákroky a ceny</a>
+      <a href="#tym">Náš tým</a>
+      <a href="#pro-muze">Pro muže</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="top__right">
+      <a class="phone-link" href="tel:+420730111613">+420 730 111 613</a>
+      <a class="btn" href="#rezervace">Objednat konzultaci</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__slides" aria-hidden="true">
+    <div class="hero__slide is-active" style="background-image:url('img/vrasky.webp')"></div>
+    <div class="hero__slide" style="background-image:url('img/vyplne.webp')"></div>
+    <div class="hero__slide" style="background-image:url('img/ultraformer.webp')"></div>
+  </div>
+  <div class="wrap hero__content">
+    <span class="eyebrow reveal">Estetická medicína a dermatologie, Brno</span>
+    <h1 class="split" data-split>Přirozená krása s respektem k vaší osobnosti</h1>
+    <p class="hero__sub reveal">Pobočka Brno, Trnitá 543/16. Konzultace s lékařem před zákrokem a ceny z veřejného ceníku.</p>
+    <div class="hero__actions reveal">
+      <a class="btn" href="#rezervace">Objednat nezávaznou konzultaci <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="#zakroky">Zákroky a ceny</a>
+    </div>
+  </div>
+  <div class="hero__dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span></div>
+</section>
+
+<!-- PROOF + COUNTERS -->
+<div class="proof">
+  <div class="wrap proof__grid">
+    <div class="reveal reveal-stagger" style="--i:0"><div class="proof__num" data-count="4.8" data-decimals="1">0</div><div class="proof__label">Hodnocení na Google z 5</div></div>
+    <div class="reveal reveal-stagger" style="--i:1"><div class="proof__num" data-count="267">0</div><div class="proof__label">Recenzí na Google</div></div>
+    <div class="reveal reveal-stagger" style="--i:2"><div class="proof__num" data-count="1000">0</div><div class="proof__label">Kč konzultace s lékařem</div></div>
+    <div class="reveal reveal-stagger" style="--i:3"><div class="proof__num" data-count="5">0</div><div class="proof__label">Dní v týdnu otevřeno, Po až Pá</div></div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Ultraformer III</span><span>Morpheus8</span><span>Volnewmer</span><span>Výplně kyselinou hyaluronovou</span><span>Botox</span><span>IPL Lumecca</span><span>Laserová epilace</span><span>Odstranění tetování PicoWay</span>
+    <span>Ultraformer III</span><span>Morpheus8</span><span>Volnewmer</span><span>Výplně kyselinou hyaluronovou</span><span>Botox</span><span>IPL Lumecca</span><span>Laserová epilace</span><span>Odstranění tetování PicoWay</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="zakroky">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow reveal">Zákroky a ceny</span>
+        <h2 class="split" data-split>Vybrané zákroky</h2>
+      </div>
+      <p class="reveal">Ceny jsou z ceníku značky Upgrade Clinic. Konzultace s lékařem stojí 1 000 Kč.</p>
+    </div>
+    <div class="services reveal-stagger">
+      <article class="card reveal reveal-stagger" style="--i:0">
+        <div class="card__img" style="background-image:url('img/vrasky.webp')"></div>
+        <div class="card__body">
+          <span class="card__price">od 4 000 Kč</span>
+          <h3>Vyhlazení mimických vrásek</h3>
+          <p>Botox podle domluvy s lékařem. Glabella, čelo nebo celý obličej.</p>
+          <ul>
+            <li><span>Glabella</span><b>4 000 Kč</b></li>
+            <li><span>Glabella a čelo</span><b>5 500 až 6 000 Kč</b></li>
+            <li><span>Celý obličej</span><b>8 000 až 13 500 Kč</b></li>
+          </ul>
+          <a class="link-arrow" href="#rezervace">Objednat konzultaci <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="card reveal reveal-stagger" style="--i:1">
+        <div class="card__img" style="background-image:url('img/vyplne.webp')"></div>
+        <div class="card__body">
+          <span class="card__price">od 7 000 Kč</span>
+          <h3>Výplně rtů a objem</h3>
+          <p>Kyselina hyaluronová pro rty, kontury a objemovou modelaci.</p>
+          <ul>
+            <li><span>Rty 0,5 ml</span><b>7 000 Kč</b></li>
+            <li><span>Rty 0,7 až 1 ml</span><b>9 000 Kč</b></li>
+            <li><span>Objemová modelace 1 ml</span><b>8 000 Kč</b></li>
+          </ul>
+          <a class="link-arrow" href="#rezervace">Objednat konzultaci <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="card reveal reveal-stagger" style="--i:2">
+        <div class="card__img" style="background-image:url('img/ultraformer.webp')"></div>
+        <div class="card__body">
+          <span class="card__price">od 10 000 Kč</span>
+          <h3>Lifting a zpevnění pleti</h3>
+          <p>Ultraformer III (HIFU) a Morpheus8 pro zpevnění pleti a kontury obličeje.</p>
+          <ul>
+            <li><span>Ultraformer III, 300 až 400 impulzů</span><b>10 000 Kč</b></li>
+            <li><span>Morpheus8, celý obličej</span><b>11 000 Kč</b></li>
+            <li><span>Mezoroller s exozomy a PDRN</span><b>7 000 Kč</b></li>
+          </ul>
+          <a class="link-arrow" href="#rezervace">Objednat konzultaci <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="card reveal reveal-stagger" style="--i:3">
+        <div class="card__img" style="background-image:url('img/lumecca.webp')"></div>
+        <div class="card__body">
+          <span class="card__price">od 3 000 Kč</span>
+          <h3>IPL a pigmentace</h3>
+          <p>IPL Lumecca v Brně pro obličej, krk, dekolt a ruce.</p>
+          <ul>
+            <li><span>Obličej</span><b>5 500 Kč</b></li>
+            <li><span>Krk nebo dekolt</span><b>3 000 Kč</b></li>
+            <li><span>Ruce</span><b>3 000 Kč</b></li>
+          </ul>
+          <a class="link-arrow" href="#rezervace">Objednat konzultaci <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="card reveal reveal-stagger" style="--i:4">
+        <div class="card__img" style="background-image:url('img/telo.webp')"></div>
+        <div class="card__body">
+          <span class="card__price">od 500 Kč</span>
+          <h3>Laserová epilace</h3>
+          <p>Epilace v Brně pro obličej i tělo.</p>
+          <ul>
+            <li><span>Horní ret</span><b>500 Kč</b></li>
+            <li><span>Celý obličej</span><b>1 500 Kč</b></li>
+            <li><span>Celé nohy</span><b>5 000 až 8 000 Kč</b></li>
+          </ul>
+          <a class="link-arrow" href="#rezervace">Objednat konzultaci <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="card reveal reveal-stagger" style="--i:5">
+        <div class="card__img" style="background-image:url('img/tetovani.webp')"></div>
+        <div class="card__body">
+          <span class="card__price">od 2 000 Kč</span>
+          <h3>Odstranění tetování</h3>
+          <p>Laser PicoWay. Konzultace s lékařem před prvním sezením.</p>
+          <ul>
+            <li><span>Odstranění tetování PicoWay</span><b>od 2 000 Kč</b></li>
+            <li><span>Konzultace s lékařem</span><b>1 000 Kč</b></li>
+            <li><span>Chemický peeling obličej</span><b>2 500 Kč</b></li>
+          </ul>
+          <a class="link-arrow" href="#rezervace">Objednat konzultaci <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="proc">
+  <div class="wrap why__grid">
+    <div class="why__sticky">
+      <span class="eyebrow reveal">Proč Upgrade</span>
+      <h2 class="split" data-split>Lékař rozhoduje, co je pro vás vhodné</h2>
+      <p class="reveal">Dermatologie a estetická medicína jsou v jedné klinice. Konzultace s lékařem předchází každému zákroku.</p>
+    </div>
+    <div class="why__list">
+      <div class="why__item reveal reveal-stagger" style="--i:0">
+        <div class="why__index">01</div>
+        <div><h3>Lékař a terapeutka v jedné klinice</h3><p>Zákroky z lékařské části (výplně, botox, lasery) i péči terapeutek ve stejném místě.</p></div>
+      </div>
+      <div class="why__item reveal reveal-stagger" style="--i:1">
+        <div class="why__index">02</div>
+        <div><h3>Přístroje podle cíle</h3><p>Ultraformer III, Morpheus8, Volnewmer, Fotona, IPL Lumecca a PicoWay. Přístroje pro lifting, pigmentaci, epilaci a odstranění tetování.</p></div>
+      </div>
+      <div class="why__item reveal reveal-stagger" style="--i:2">
+        <div class="why__index">03</div>
+        <div><h3>Ceny na webu, bez překvapení</h3><p>Ceník je veřejný a konzultace s lékařem stojí 1 000 Kč. Cenu zákroku znáte předem.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARALLAX BAND -->
+<div class="band" id="band" style="background-image:url('img/tetovani.webp')">
+  <div class="band__inner" id="bandInner" style="background-image:url('img/vrasky.webp')"></div>
+  <div class="wrap band__text">
+    <span class="eyebrow reveal">Brno, Trnitá 543/16</span>
+    <h2 class="split" data-split>Nejdřív konzultace, pak zákrok</h2>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section id="galerie">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow reveal">Galerie</span>
+        <h2 class="split" data-split>Zákroky a prostředí</h2>
+      </div>
+      <p class="reveal">Fotografie zákroků a přístrojů z naší nabídky. Výsledek se liší podle pleti, cíle a doporučení lékaře.</p>
+    </div>
+    <div class="gallery reveal-stagger">
+      <figure class="gallery__item reveal reveal-stagger" style="--i:0; margin:0"><img src="img/vrasky.webp" alt="Vyhlazení mimických vrásek" loading="lazy"><figcaption>Vrásky</figcaption></figure>
+      <figure class="gallery__item reveal reveal-stagger" style="--i:1; margin:0"><img src="img/vyplne.webp" alt="Výplně rtů a kontur" loading="lazy"><figcaption>Výplně</figcaption></figure>
+      <figure class="gallery__item reveal reveal-stagger" style="--i:2; margin:0"><img src="img/ultraformer.webp" alt="Ultraformer lifting" loading="lazy"><figcaption>Ultraformer</figcaption></figure>
+      <figure class="gallery__item reveal reveal-stagger" style="--i:3; margin:0"><img src="img/lumecca.webp" alt="IPL Lumecca pigmentace" loading="lazy"><figcaption>IPL</figcaption></figure>
+      <figure class="gallery__item reveal reveal-stagger" style="--i:4; margin:0"><img src="img/telo.webp" alt="Tvarování těla" loading="lazy"><figcaption>Tělo</figcaption></figure>
+      <figure class="gallery__item reveal reveal-stagger" style="--i:5; margin:0"><img src="img/tetovani.webp" alt="Odstranění tetování" loading="lazy"><figcaption>Tetování</figcaption></figure>
+      <figure class="gallery__item reveal reveal-stagger" style="--i:6; margin:0"><img src="img/muze.webp" alt="Ošetření pro muže" loading="lazy"><figcaption>Pro muže</figcaption></figure>
+      <figure class="gallery__item reveal reveal-stagger" style="--i:7; margin:0"><img src="img/lumecca.webp" alt="Laserová epilace" loading="lazy"><figcaption>Epilace</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="tym" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow reveal">Náš tým</span>
+        <h2 class="split" data-split>Lékaři a terapeutky</h2>
+      </div>
+      <p class="reveal">Tým podle webu značky Upgrade Clinic. Konzultaci vede lékař a zákrok následuje po jejím doporučení.</p>
+    </div>
+    <div class="team reveal-stagger">
+      <div class="member reveal reveal-stagger" style="--i:0"><div class="member__photo" style="background-image:url('img/marada.webp')"></div><h3>MUDr. Sachajaana Marada</h3><span>Zakladatelka</span></div>
+      <div class="member reveal reveal-stagger" style="--i:1"><div class="member__photo" style="background-image:url('img/gribkova.webp')"></div><h3>MUDr. Kseniia Gribková</h3><span>Lékařka</span></div>
+      <div class="member reveal reveal-stagger" style="--i:2"><div class="member__photo" style="background-image:url('img/barabasova.webp')"></div><h3>MUDr. Simona Barabasová</h3><span>Lékařka</span></div>
+      <div class="member reveal reveal-stagger" style="--i:3"><div class="member__photo" style="background-image:url('img/svejdova.webp')"></div><h3>MUDr. Tereza Švejdová</h3><span>Lékařka</span></div>
+      <div class="member reveal reveal-stagger" style="--i:4"><div class="member__photo" style="background-image:url('img/vaskova.webp')"></div><h3>MUDr. Denisa Vašková</h3><span>Lékařka</span></div>
+      <div class="member reveal reveal-stagger" style="--i:5"><div class="member__photo" style="background-image:url('img/biniova.webp')"></div><h3>Petra Biniová</h3><span>Provozní ředitelka a terapeutka</span></div>
+      <div class="member reveal reveal-stagger" style="--i:6"><div class="member__photo" style="background-image:url('img/reznickova.webp')"></div><h3>Ing. Tereza Benda Řezníčková</h3><span>Terapeutka</span></div>
+      <div class="member reveal reveal-stagger" style="--i:7"><div class="member__photo" style="background-image:url('img/brizlakova.webp')"></div><h3>Sofia Brizláková</h3><span>Terapeutka</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="recenze">
+  <div class="wrap">
+    <div class="reviews__top">
+      <div>
+        <span class="eyebrow reveal">Recenze</span>
+        <h2 class="split" data-split>Co říkají klientky</h2>
+      </div>
+      <div class="score reveal">
+        <span class="score__num" data-count="4.8" data-decimals="1">0</span>
+        <div>
+          <div class="stars" aria-label="4,8 z 5 hvězdiček">
+            <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+          </div>
+          <small>z 5, 267 recenzí na Google</small>
+        </div>
+      </div>
+    </div>
+    <div class="reviews__grid reveal-stagger">
+      <blockquote class="quote reveal reveal-stagger" style="--i:0; margin:0">
+        <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <p style="margin-top:14px">Příjemné prostředí a odborná péče. Přesně to každý potřebujeme. Paní doktorka Barabasová je moc milá a profesionální.</p>
+        <cite>Adéla Lukosz, kayla.cz</cite>
+      </blockquote>
+      <blockquote class="quote reveal reveal-stagger" style="--i:1; margin:0">
+        <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <p style="margin-top:14px">S Upgrade Clinic mám opravdu jen ty nejlepší zkušenosti. Velké poděkování patří především paní doktorce Gribkové.</p>
+        <cite>Linda, kayla.cz</cite>
+      </blockquote>
+      <blockquote class="quote reveal reveal-stagger" style="--i:2; margin:0">
+        <div class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+        <p style="margin-top:14px">Příjemné a profesionální nejen prostředí, ale přístup jak slečny na recepci, tak samotné paní doktorky.</p>
+        <cite>Kateřina Jánská, kayla.cz</cite>
+      </blockquote>
+    </div>
+    <p class="reviews__note reveal">Hodnocení se týká značky Upgrade Clinic (profil Praha 8). Recenze z brněnské pobočky zatím nejsou na veřejných profilech dohledatelné.</p>
+  </div>
+</section>
+
+<!-- MEN -->
+<section style="padding:0" id="pro-muze">
+  <div class="men">
+    <div class="men__img" style="background-image:url('img/muze.webp')" role="img" aria-label="Ošetření pro muže"></div>
+    <div class="men__text">
+      <span class="eyebrow reveal">Pro muže</span>
+      <h2 class="split" data-split>Ošetření pro muže</h2>
+      <p class="reveal">Pro muže nabízíme zákroky z ceníku, například vrásky, pigmentaci, epilaci nebo odstranění tetování. Vhodnost zákroku posoudí lékař při konzultaci.</p>
+      <p class="reveal"><a class="link-arrow" href="#zakroky">Zákroky a ceny <svg width="16" height="16"><use href="#i-arrow"/></svg></a></p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING / CONTACT -->
+<section id="rezervace">
+  <div class="wrap book">
+    <div class="book__info">
+      <span class="eyebrow reveal">Rezervace</span>
+      <h2 class="split" data-split>Nezávazná konzultace</h2>
+      <p class="reveal">Vyplňte formulář a ozveme se vám s termínem. Konzultace s lékařem stojí 1 000 Kč. Pokud chcete rezervovat rovnou, použijte online průvodce.</p>
+      <ul class="facts" id="kontakt">
+        <li class="reveal reveal-stagger" style="--i:0"><svg><use href="#i-pin"/></svg><div>Trnitá 543/16, 602 00 Brno</div></li>
+        <li class="reveal reveal-stagger" style="--i:1"><svg><use href="#i-clock"/></svg><div>Po až Pá 10:00 až 19:00</div></li>
+        <li class="reveal reveal-stagger" style="--i:2"><svg><use href="#i-phone"/></svg><div><a href="tel:+420730111613">+420 730 111 613</a></div></li>
+        <li class="reveal reveal-stagger" style="--i:3"><svg><use href="#i-mail"/></svg><div><a href="mailto:info@upgradeclinic.cz">info@upgradeclinic.cz</a></div></li>
+      </ul>
+      <p class="reveal" style="margin-top:20px"><a class="link-arrow" href="https://upgrade.xdent.cz/wizard/clinic-selection" target="_blank" rel="noopener">Online rezervace přes průvodce <svg width="16" height="16"><use href="#i-arrow"/></svg></a></p>
+    </div>
+
+    <div class="reveal">
+      <form class="form" id="bookingForm" novalidate>
+        <div id="formBody">
+          <div class="row2">
+            <div class="field"><label for="jmeno">Jméno a příjmení</label><input id="jmeno" name="jmeno" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="field">
+            <label for="zakrok">Zákrok nebo téma konzultace</label>
+            <select id="zakrok" name="zakrok" required>
+              <option value="">Vyberte zákrok</option>
+              <option>Vyhlazení vrásek</option>
+              <option>Výplně rtů a objem</option>
+              <option>Ultraformer nebo Morpheus8</option>
+              <option>IPL Lumecca</option>
+              <option>Laserová epilace</option>
+              <option>Odstranění tetování</option>
+              <option>Něco jiného</option>
+            </select>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="termin">Preferovaný termín</label><input id="termin" name="termin" type="date"></div>
+            <div class="field"><label for="cas">Preferovaný čas</label><select id="cas" name="cas"><option value="">Kdykoli</option><option>Dopoledne</option><option>Odpoledne</option></select></div>
+          </div>
+          <button class="btn" type="submit">Odeslat poptávku <svg><use href="#i-arrow"/></svg></button>
+          
+        </div>
+        <div class="form__ok" id="formOk" role="status" aria-live="polite">
+          <h3>Děkujeme, ozveme se</h3>
+          <p>Vaši poptávku jsme přijali. Domluvíme s vámi termín konzultace s lékařem.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="faq">
+      <span class="eyebrow reveal">Časté dotazy</span>
+      <h2 class="split" data-split style="margin-bottom:32px">Co se nejčastěji ptáte</h2>
+      <details class="reveal"><summary>Kolik stojí konzultace?</summary><p>Konzultace s lékařem stojí 1 000 Kč.</p></details>
+      <details class="reveal"><summary>Kolik stojí botox?</summary><p>Vyhlazení glabelly stojí 4 000 Kč, glabella a čelo 5 500 až 6 000 Kč, celý obličej 8 000 až 13 500 Kč.</p></details>
+      <details class="reveal"><summary>Jak se objednám?</summary><p>Vyplňte formulář výše, zavolejte na +420 730 111 613, nebo použijte online průvodce pro výběr termínu.</p></details>
+      <details class="reveal"><summary>Kde najdu pobočku?</summary><p>Brno, Trnitá 543/16, 602 00 Brno. Otevřeno od pondělí do pátku od 10:00 do 19:00.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#hero" class="brand">Upgrade <span>Clinic</span></a>
+        <p style="margin-top:14px">Estetická medicína a dermatologie. Pobočka Brno.</p>
+        <div class="socials">
+          <a class="social" href="https://www.facebook.com/p/Upgrade-Clinic-100022001302453/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+          <a class="social" href="https://www.instagram.com/upgrade_clinic/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Trnit%C3%A1+543%2F16+Brno" target="_blank" rel="noopener">Trnitá 543/16, 602 00 Brno</a></li>
+          <li><a href="tel:+420730111613">+420 730 111 613</a></li>
+          <li><a href="mailto:info@upgradeclinic.cz">info@upgradeclinic.cz</a></li>
+          <li>Po až Pá 10:00 až 19:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#zakroky">Zákroky a ceny</a></li>
+          <li><a href="#tym">Náš tým</a></li>
+          <li><a href="#pro-muze">Pro muže</a></li>
+          <li><a href="#rezervace">Rezervace</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>Provozovatel: Upgrade Karlín s.r.o., IČO 09598120</span>
+      <span>Foto: Upgrade Clinic (zdroj upgradeclinic.cz)</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta" aria-label="Rychlý kontakt">
+  <a class="btn btn--ghost" href="tel:+420730111613">Zavolat</a>
+  <a class="btn" href="#rezervace">Objednat konzultaci</a>
+</div>
+
+<div class="wa__bubble" id="waBubble">Ozvěte se nám na WhatsApp. <button type="button" id="waClose" aria-label="Zavřít">x</button></div>
+<a class="wa" id="waBtn" href="https://wa.me/420730111613?text=Dobr%C3%BD%20den%2C%20m%C3%A1m%20z%C3%A1jem%20o%20konzultaci." target="_blank" rel="noopener" aria-label="Napsat na WhatsApp">
+  <svg><use href="#i-wa"/></svg>
+</a>
+
+<script>
+(function () {
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Header state and mobile menu
+  var top = document.getElementById("top");
+  var onScroll = function () { top.classList.toggle("is-scrolled", window.scrollY > 10); };
+  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  var toggle = document.getElementById("menuToggle"), nav = document.getElementById("nav");
+  toggle.addEventListener("click", function () {
+    var open = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  nav.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { nav.classList.remove("is-open"); toggle.setAttribute("aria-expanded", "false"); }); });
+
+  // Split headings into words for line reveal
+  document.querySelectorAll("[data-split]").forEach(function (h) {
+    var words = h.textContent.trim().split(/\s+/);
+    h.textContent = "";
+    h.classList.add("split-line-wrap");
+    words.forEach(function (w, i) {
+      var s = document.createElement("span"); s.className = "split-line";
+      var inner = document.createElement("span"); inner.textContent = w; inner.style.setProperty("--w", i);
+      s.appendChild(inner); h.appendChild(s); h.appendChild(document.createTextNode(" "));
+    });
+  });
+
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll(".reveal, .split-line");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+    }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("is-in"); });
+  }
+
+  // Counters
+  var counted = false;
+  var runCounters = function () {
+    if (counted) return; counted = true;
+    document.querySelectorAll("[data-count]").forEach(function (el) {
+      var target = parseFloat(el.getAttribute("data-count")), dec = parseInt(el.getAttribute("data-decimals") || "0", 10);
+      if (reduce) { el.textContent = target.toFixed(dec).replace(".", ","); return; }
+      var start = null, dur = 1400;
+      var step = function (t) {
+        if (!start) start = t;
+        var p = Math.min((t - start) / dur, 1), v = target * (1 - Math.pow(1 - p, 3));
+        el.textContent = v.toFixed(dec).replace(".", ",");
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  };
+  var proof = document.querySelector(".proof");
+  if ("IntersectionObserver" in window) {
+    var cio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { runCounters(); cio.disconnect(); } }); }, { threshold: 0.4 });
+    cio.observe(proof);
+  } else { runCounters(); }
+
+  // Hero slideshow
+  var slides = document.querySelectorAll(".hero__slide"), dots = document.querySelectorAll(".hero__dots span"), idx = 0;
+  if (!reduce && slides.length > 1) {
+    setInterval(function () {
+      slides[idx].classList.remove("is-active"); dots[idx].classList.remove("is-active");
+      idx = (idx + 1) % slides.length;
+      slides[idx].classList.add("is-active"); dots[idx].classList.add("is-active");
+    }, 5000);
+  }
+
+  // Parallax band
+  var band = document.getElementById("band"), inner = document.getElementById("bandInner");
+  var onParallax = function () {
+    if (reduce) return;
+    var r = band.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    var offset = (r.top + r.height / 2 - window.innerHeight / 2) * -0.18;
+    inner.style.transform = "translateY(" + offset.toFixed(1) + "px) scale(1.12)";
+  };
+  window.addEventListener("scroll", onParallax, { passive: true }); onParallax();
+
+  // Booking form: no backend in demo, shows confirmation after submit
+  var form = document.getElementById("bookingForm");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var ok = true;
+    form.querySelectorAll("[required]").forEach(function (f) { if (!f.value.trim()) { ok = false; f.style.borderColor = "#B05040"; } else { f.style.borderColor = ""; } });
+    if (!ok) return;
+    document.getElementById("formBody").style.display = "none";
+    document.getElementById("formOk").classList.add("is-visible");
+  });
+
+  // WhatsApp bubble after 6 s, only once the hero is scrolled past on mobile
+  var bubble = document.getElementById("waBubble");
+  var shown = false;
+  setTimeout(function () {
+    if (window.innerWidth < 641 && window.scrollY < window.innerHeight * 0.8) return;
+    if (!shown) { bubble.classList.add("is-visible"); shown = true; }
+  }, 6000);
+  document.getElementById("waClose").addEventListener("click", function () { bubble.classList.remove("is-visible"); });
+})();
+</script>
+</body>
+</html>
