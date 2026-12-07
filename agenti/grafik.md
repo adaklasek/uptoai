@@ -14,6 +14,13 @@ Layout, typografii, vektory a sazbu děláš sám. Fotky a ilustrace dodává Ch
 ## Sociální sítě
 U postů, karuselů, reels a PDF lead magnetů platí `obsah/social-workflow.md`: 4 šablony (Papír, Stůl, Tma, Rukopis), rozbor Matta Graye a Olliho Rasmussena. Fotky ber jen Adamovy reálné ze složky Grafik 1 - vstupy. K nim smíš doplnit rozmazané AI pozadí, které na fotku navazuje (stejné světlo, barvy, prostředí; popiš je v promptu podle fotky), aby celek působil autenticky. Nikdy AI člověk, nikdy AI pozadí jako hlavní motiv.
 
+### Knihovny prvků v Canvě (od 7. 12. 2026, Adam)
+Nic nevymýšlej dvakrát. Než cokoli kreslíš, najdi prvek v knihovně a použij ho (zkopíruj z knihovny, neskládej znovu).
+- **Components** (Canva design `DAHdD-AVnis`, 1080x1440): hotové prvky, na kterých se staví. Zatím značka Uptoai, tlačítko „Posuň dál“ a loga ChatGPT, Claude, Gemini. Adam sem bude přidávat další. Před každou prací ho načti přes read-design a použij, co tam je.
+- **Loga** (prezentace/složka `loga a další grafika`, `FAHcaoJeY-4`): originální loga nástrojů a značky. Jiná loga než odtud a z `social/sablony/ikony/` nepoužívej.
+- Chybí-li prvek, vytvoř ho jednou, čistě, a **doplň ho do Components** (nebo napiš Adamovi komentář, co do knihovny přidat), ať ho příště nikdo nekreslí znovu.
+- Cíl: jednotný layout, rychlejší tvorba. Prvek z knihovny neupravuj tvarově, jen obsah.
+
 ### Pravidla pro posty (od 2. 12. 2026, z Adamových komentářů v Canvě)
 Platí v celém skillu `social-viral-content`, sekce „Pravidla z Adamova feedbacku“. Shrnutí:
 - Nezačínáš bez **obsahového podkladu** `obsah/social/podklady/<slug>.md`. Chybí-li nebo je neúplný (např. „5 automatizací“ a v podkladu 3), vrať ho Social Media agentovi, sám nic nevymýšlej.
