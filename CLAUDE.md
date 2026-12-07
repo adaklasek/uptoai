@@ -282,7 +282,8 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Spouštěč: každých 15 min, Po-Pá 9-18
 - Vstup: Status `schvaleno`, vyplněný `email_draft` (1. řádek Předmět, zbytek text) a `Email`
 - Výstup: e-mail odeslán (předmět z konceptu, text z konceptu, adresa z `Email`, Adamův podpis), `thread_id`, `sent_at`, Status `sent`
-- Limit: 5 leadů za běh
+- Limit: denní limit `DAILY_CAP` v uzlu Daily cap (od 7.12.2026 1 za den podle kapacity Warmup Inbox, cíl Adama 10 za den), max `PER_RUN` za běh
+- MX kontrola (od 7.12.2026): před limitem se z MX záznamu domény příjemce zjistí poskytovatel (Cloudflare DoH). Leady na Google (Gmail, Google Workspace) a s neúspěšným dotazem zůstanou ve `schvaleno` a neodešlou se, dokud je `GOOGLE_HOLD = true` v uzlu Classify provider. Důvod: Google placement warmupu byl 29 %. Připomínka 1.1.2027: ověřit warmup, vypnout hold a zvednout limit.
 - Stav: aktivní od 2.12.2026 (přestavěn, předtím nefunkční: stav `odeslano`, neplatný update)
 
 **8. Lead follow-up**
