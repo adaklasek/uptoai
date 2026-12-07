@@ -29,3 +29,9 @@
 - Úprava 1: jméno majitele odstraněno ze všech míst (title, meta, JSON-LD, O firmě, patička, llms.txt). Dossier jméno majitele neobsahuje, na webu je jen "KK-instal".
 - Úprava 2: údaj "od roku 2016" odstraněn (štítek, trust řádek, eyebrow, O firmě, JSON-LD foundingDate). Dossier rok založení neobsahuje.
 - Navíc podle pravidla "jen údaje z dossieru": DIČ a "plátce DPH" z webu odstraněny (dossier má jen IČO 04927184). FAQ otázka o DPH nahrazena otázkou "Kde působíte?".
+
+## Kolo 5 (Web Builder 7. 12. 2026, podle QA kola 2 z pole qa_feedback, zadání Adama: přestavba mimo Lovable)
+- Úprava 1 (bod 1 QA): z textů odstraněno "prodej" (hero, O firmě) a tvrzení o práci v halách a provozovnách, které dossier nemá. FAQ "Děláte i pro firmy a provozovny?" nahrazena otázkou "Kde působíte?" (Plzeň a okolí, rodinné domy a byty).
+- Úprava 2 (bod 2 QA): banner nad galerií změněn na "Podlahové topení a rozvody: zavolejte a domluvíme prohlídku."
+- Úprava 3 (bod 3 QA, ČÁSTEČNĚ): fotky hal a provozoven zůstávají v galerii, protože nahrazení přes Unsplash vyžaduje UNSPLASH_ACCESS_KEY (API vrací 401, klíč v prostředí chybí). Zdroj fotek z webu klienta z dossieru nelze ověřit (dossier uvádí prázdnou fotogalerii). TODO: Adam nebo Web QA potvrdí zdroj, nebo doplní klíč a fotky se vymění.
+- Ostatní body QA kola 2 (prodejní CTA, sekce Jak to probíhá) byly splněny v kolech 2 až 4.
