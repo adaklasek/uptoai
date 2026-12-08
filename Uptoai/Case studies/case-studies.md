@@ -18,12 +18,12 @@ Značky v textu:
 
 ## Jak jsme v marketingové agentuře zkrátili proces založení klienta z 18 minut na 2?
 
-stav: hotovo, anonymně. Na webu už je kratší verze: `reference/marketingova-agentura-obchodni-proces/`. Je potřeba verzi na webu nahradit touto verzí tady v obsidianu
+stav: **hotovo**, anonymně. Na webu už je kratší verze: `reference/marketingova-agentura-obchodni-proces/`. Je potřeba verzi na webu nahradit touto verzí tady v obsidianu
 Klient: přední česká marketingová agentura, přibližně 30 lidí
 Nástroje: HubSpot, Make, Slack, Google Drive, Claude, Teamwork, 
 
 **Úvod:**
-Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy začnete zakládat deal v Hubspotu nebo jiném CRM, vyplňovat veškeré potřebné údaje a vytvářet sl?
+Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy začnete zakládat deal v Hubspotu nebo jiném CRM, vyplňovat veškeré potřebné údaje a vytvářet složku na gdrive s podklady?
 
 #### Nám se na tomto procesu podařilo ušetřit více než 90% času!
 
@@ -35,8 +35,14 @@ Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy za�
 **Výchozí stav**
 Každý nový klient znamenal ruční práci: Založit deal v Hubspotu, založit složku na Disku včetně příslušných podsložek, vytvořit kanál ve Slacku, přizvat lidi, nastavit podklady, vytvořit tásk v teamworku, doplnit chybějící údaje. Seniornímu obchodníkovi to v průměru zabralo 18 minut, když všechno šlo tak, jak mělo. Obchodníci si navíc před každým callem sami dohledávali informace o firmě i o lidech, kteří na call přijdou, a nabídky psali ručně.
 
-**Problém a jeho cena**
-Zhruba desetina dealů se nedopadla jen proto, že u nich nikdo včas neudělal další krok. Příprava na call a psaní nabídek zabíraly obchodníkům hodiny týdně, které jim chyběly na samotný prodej.
+**Problém**
+Zhruba desetina dealů nedopadla jen proto, že po callu nikdo včas neposlal follow-up s nabídkou. Příprava na call a psaní nabídek zabíraly obchodníkům hodiny týdně, které jim chyběly na samotný prodej.
+
+**Jak probíhala spolupráce**
+1. Nejprve jsme provedli celkový audit obchodního procesu. 
+2. Pak jsme postupně procházeli jednotlivé automatizace, kdy jsme přesně definovali, co se musí stát, aby se deal mohl posunout dále. 
+3. Na základě přesně stanovených kroků jsme vytvořili architekturu sales procesu, na jejímž základě jsme rutinní kroky automatizovali podle pravidel. 
+4. Po implementaci následovalo 14-denní zkušební období, kdy jsme dané automatizace sledovali a zkontrolovali, jestli všechno běží tak, jak má.
 
 **Řešení**
 Sada automatizací v Make s napojením na HubSpot, Slack, Google Drive a Claude:
@@ -51,21 +57,13 @@ Sada automatizací v Make s napojením na HubSpot, Slack, Google Drive a Claude:
 | | Před | Po |
 |---|---|---|
 | Založení klienta | 18 min | 2 min |
-| Ztracené dealy | cca 10 % | hlídané automaticky |
-| Příprava obchodníka | ruční | o cca 12 h týdně méně |
+| Ztracené dealy kvůli nedostatku času | cca 10 % | nyní hlídané automaticky |
+| Příprava obchodníka | manuální | automatická cca 12 h týdně méně |
 
-Feedback: Za poslední 3 týdny se toho podařilo dokončit víc než za poslední půlrok.
-
-**Jak probíhala spolupráce**
-1. Nejprve jsme provedli celkový audit obchodního procesu. 
-2. Pak jsme postupně procházeli jednotlivé automatizace, kdy jsme přesně definovali, co se musí stát, aby se deal mohl posunout dále. 
-3. Na základě přesně stanovených kroků jsme vytvořili architekturu sales procesu, na jejímž základě jsme rutinní kroky automatizovali podle pravidel. 
-4. Po implementaci následovalo 14-denní zkušební období, kdy jsme dané automatizace sledovali a zkontrolovali, jestli všechno běží tak, jak má.
-
-**Důkazy:** anonymizované screenshoty scénářů z Make (založení klienta, navazující scénář pro schůzky, mapa propojených automatizací).
+**Feedback:** "Za poslední 3 týdny se toho podařilo dokončit víc než za poslední půlrok."
 
 **Výsledek:**
-V této konkrétní marketingové agentuře jsme dokázali zkrátit proces vytvoření klienta a navazujících kroků o 90%, konkrétně z 18 minut na dvě. Pokud vás zajímá úspora na obchodním procesu, dosaďte si fixní hodinovou mzdu obchodníka a jejich počet v týmu. 
+V marketingové agentuře jsme dokázali zkrátit proces vytvoření klienta a navazujících kroků o 90%, konkrétně z 18 minut na dvě. Pokud vás zajímá úspora na obchodním procesu, dosaďte si fixní hodinovou mzdu obchodníka a jejich počet v týmu. 
 
 **Zaujalo vás to?** 
 Pokud byste měli zájem o něco podobného, neváhete se nám ozvat, nebo si s námi rovnou zarezervujte bezplatnou konzultaci, kde se podíváme na to, co by šlo automatizovat u vás. 
@@ -76,7 +74,7 @@ Pokud byste měli zájem o něco podobného, neváhete se nám ozvat, nebo si s 
 
 ## 1.2 Prop tradingová firma s 60 lidmi zvýšila open rate e-mailů ze 4 % na 21 %
 
-stav: koncept, anonymně. Na webu už je kratší verze: `reference/prop-trading-emailova-kampan/`.
+stav: **koncept**, anonymně. Na webu už je kratší verze: `reference/prop-trading-emailova-kampan/`.
 Klient: prop tradingová firma z USA, přibližně 60 lidí
 Nástroje: Brevo
 
