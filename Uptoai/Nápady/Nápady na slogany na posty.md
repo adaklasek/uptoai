@@ -3,7 +3,7 @@
 
 - Zautomatizujeme vaše podnikání
 - Zapojte prvního svého AI agenta!
-- Vemte k sobě toho správného kolegu
+- Pořiďte si k sobě toho správného kolegu! Vyvoříme Vám AI agenta na míru!
 - Ulehčíme vašemu podnikání!
 - 
 
@@ -11,8 +11,11 @@
 Přestaňte dělat práci, kterou zvládne váš agent!
 	Navrhneme vám AI asistenta na míru, který převezme e-maily, tabulky i fakturaci.  
 
-Trávíte 3 hodiny denně rutinou? Právě jste našli řešení!
-	Postavíme vám digitálního kolegu, který pracuje 24/7 a nikdy si neřekne o dovolenou.  
+Trávíte 3 hodiny denně rutinou? Možná jste právě našli řešení!
+	Postavíme vám digitálního kolegu, který pracuje 24/7 a nikdy si neřekne o dovolenou.
+
+Máte pocit, že Vám s AI ujíždí vlak?
+	Dostaneme vás na špičku produktivity!
 
 Topí se vaše firma v procesech?
 	Automatizujte opakující se úkoly a získejte zpět 15 hodin týdně na byznys, který vás živí.  
@@ -93,23 +96,8 @@ Praktické využití AI pro freelancery a malé týmy s okamžitou návratností
 Návratnost investice v řádu týdnů, ne let.  
 Podívejte se, kolik hodin a peněz vám ušetří první nasazený AI agent.  
 
-Chcete využívat AI naplno, ale nevíte, kde u vás začít?  
-Zarezervujte si nezávaznou konzultaci a odhalte místa, kde vám utíká nejvíce času.  
+Chcete využívat AI naplno, ale nevíte, kde začít?  
+Zarezervujte si konzultaci zdarma a odhalte, kde vám utíká nejvíce času.  
 
-Technologie mají sloužit vám, ne vy jim.  
-V Up to AI stavíme srozumitelné automatizace, které vám každý den ulehčí život.
-
-
-
-
-Komentář 1: ![[Pasted image 20261203115301.png]]
-
-
-
-Koméntář 2:![[Pasted image 20261203115325.png]]
-
-
-Komentář 3: ![[Pasted image 20261203115333.png]]
-
-
-
+Technologie mají sloužit vám, ne vy jí.  
+	V Uptoai.cz stavíme automatizace, které vám ulehčí život!
