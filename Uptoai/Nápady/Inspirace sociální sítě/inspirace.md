@@ -20,15 +20,31 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - fakturoid.cz/blog [agent: nástroj naší cílovky, měsíční souhrny novinek = zdroj témat]
 
 ## Příspěvky k replikaci
-- [] https://www.instagram.com/p/DfyXs71ivWK/?img_index=7 [z dashboardu 3.12. agent 7.12.: Instagram bez přihlášení nenačte, prosím přetáhni sem screenshot]
-- [] Tady příspěvek o tom, že používáš claude správně?![[Pasted image 20261208114942.png]]
-- []
-- 
 
-
+- [ ] https://www.instagram.com/p/DfyXs71ivWK/?img_index=7 [z dashboardu 3.12. agent 7.12.: Instagram bez přihlášení nenačte, prosím přetáhni sem screenshot]
+- [ ] Tady příspěvek o tom, že "používáš claude modely správně?" Toto ti pomůže zvýšit tvou efektivitu a vyhnout se vyčerpanému limitu![[Pasted image 20261208114942.png]]
+- [ ] A
+- [ ] s
+- [ ] s
+- [ ] s
+- [ ] f
+- [ ] s
+- [ ] sfs
+- [ ] fsf
+- [ ] sf
+- [ ] sfs
+- [ ] fs
+- [ ] fs
+- [ ] 
 # Mé vlastní nápady
 
 (přesunuto: vlastní nápady a hlasovky piš do `Nápady na posty.md`)
 
 # Hotovo
 - 
+- `- [ ] Napsat poznámky`
+
+- 
+
+- [ ] Napsat poznámky
+- [ ] 
