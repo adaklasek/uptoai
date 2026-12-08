@@ -21,7 +21,9 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 
 ## Příspěvky k replikaci
 - [] https://www.instagram.com/p/DfyXs71ivWK/?img_index=7 [z dashboardu 3.12. agent 7.12.: Instagram bez přihlášení nenačte, prosím přetáhni sem screenshot]
+- [] Tady příspěvek o tom, že používáš claude správně?![[Pasted image 20261208114942.png]]
 - []
+- 
 
 
 # Mé vlastní nápady
