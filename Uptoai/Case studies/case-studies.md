@@ -45,21 +45,26 @@ Sada automatizací v Make s napojením na HubSpot, Slack, Google Drive a Claude:
 3. Analýza klienta: podklady z veřejných rejstříků a webu firmy připravené před callem, včetně toho, na co je potřeba se doptat.
 4. Příprava na call: otázky na schůzku, profil člověka, který se callu účastní, a na co si dát pozor.
 5. Pravděpodobnost dealu: odhad šance na uzavření podle dostupných dat.
-6. Nabídka: Vyšperkovaná a osobní prezentace s nabídkou je připravena automaticky jen pár minut po callu. Obchodník ji jen zkontroluje a pošle.
+6. Nabídka: Vyšperkovaná a osobní prezentace s nabídkou je připravena automaticky jen pár minut po callu. Obchodník ji jen zkontroluje s připraveným follow-up emailem a pošle.
 
 **Výsledky**
 | | Před | Po |
 |---|---|---|
-| Založení klienta | 43 min | 6 min |
+| Založení klienta | 18 min | 2 min |
 | Ztracené dealy | cca 10 % | hlídané automaticky |
-| Příprava obchodníka | ruční | o cca 15 h týdně méně |
+| Příprava obchodníka | ruční | o cca 12 h týdně méně |
 
-Feedback týmu: za poslední 3 týdny stihli víc práce než za posledních půl roku.
+Feedback: Za poslední 3 týdny se toho podařilo dokončit víc než za poslední půlrok.
 
 **Jak probíhala spolupráce**
-Audit obchodního procesu, pak postupně jednotlivé automatizace, každá hned předaná do provozu. Údržba a další automatizace běží průběžně.
+1. Nejprve jsme provedli celkový audit obchodního procesu. 
+2. Pak jsme postupně procházeli jednotlivé automatizace, kdy jsme přesně definovali, co se musí stát, aby se deal mohl posunout dále. 
+3. Na základě přesně stanovených kroků jsme vytvořili architekturu sales procesu, na jejímž základě jsme rutinní kroky automatizovali podle pravidel. 
+4. Po implementaci následovalo 14-denní zkušební období, kdy jsme dané automatizace sledovali a zkontrolovali, jestli všechno běží tak, jak má.
 
 **Důkazy:** anonymizované screenshoty scénářů z Make (založení klienta, navazující scénář pro schůzky, mapa propojených automatizací).
+
+
 
 **K doplnění (aby byla studie silnější)**
 - Kolik obchodníků a kolik dealů měsíčně, ať jde spočítat Kč za ušetřený čas.
