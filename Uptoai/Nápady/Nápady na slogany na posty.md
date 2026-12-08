@@ -78,26 +78,26 @@ Získejte svého vlastního digitálního asistenta dřív, než vás předběhn
 Nejtěžší na automatizaci je začít. Zbytek už uděláme za vás.  
 Nemusíte rozumět kódu ani nástrojům. Dodáme vám funkční řešení na klíč.  
 
-Kolik vás stojí jedna hodina vašeho času? A proč ji trávíte v administrativě?  
-Předajte rutinu umělé inteligenci a věnujte se tomu, co umíte nejlépe.  
+Kolik vás stojí hodina vašeho času? A proč ji trávíte v administrativě?  
+Předejte rutinu umělé inteligenci a věnujte se tomu, co umíte nejlépe.  
 
-Přestaňte být otrokem vlastního podnikání.  
-Chytré systémy a AI asistenti vám vrátí svobodu, kvůli které jste začali podnikat.  
+Jste otrokem vlastního podnikání? 
+	Chytré systémy a AI agenti vám vrátí svobodu, kvůli které jste začali podnikat.  
 
-Nemusíte být ajťák, abyste měli firmu poháněnou umělou inteligencí.  
-Zanalyzujeme vaše procesy, navrhneme AI asistenta a vše spustíme za vás.  
+Nemusíte být ajťák, abyste měli firmu poháněnou AI.  
+	Mrkneme na vaše procesy, navrhneme AI agenta a spustíme za vás!
 
-Žádné složité kurzy. Hotoví AI agenti rovnou do vašeho byznysu.  
-Ušetřete měsíce zkoušení a získejte ověřené automatizace od specialistů z Up to AI.  
+Custom AI agenti rovnou do vašeho byznysu!
+	Přeskočte měsíce terstování a získejte ověřené automatizace od Uptoai.  
 
-Řekněte nám, co vás v práci nebaví nejvíc. My to zautomatizujeme.  
-Praktické využití AI pro freelancery a malé týmy s okamžitou návratností.  
+V práci vás něco nebaví? Nevadí! My to zautomatizujeme.  
+	AI agenti na míru pro freelancery a malé týmy.  
 
-Návratnost investice v řádu týdnů, ne let.  
-Podívejte se, kolik hodin a peněz vám ušetří první nasazený AI agent.  
+Hledáte investici s nejvyšším ROI?
+	Podívejte se, kolik času a peněz vám ušetří náš první AI agent.  
 
 Chcete využívat AI naplno, ale nevíte, kde začít?  
-Zarezervujte si konzultaci zdarma a odhalte, kde vám utíká nejvíce času.  
+	Zarezervujte si konzultaci zdarma a odhalte, kde vám utíká nejvíce času!
 
 Technologie mají sloužit vám, ne vy jí.  
 	V Uptoai.cz stavíme automatizace, které vám ulehčí život!
