@@ -55,3 +55,11 @@ Volba stylu, palety, variant a kompozice, komunikace s ChatGPT, opravy, nové š
 - `00_TEMPLATE_DRAFTS` je složka (`FAHc3nuyu3s`), ne design. Prohledávej ji přes list-folder-items, ne přes search-designs.
 - Pracovní smyčka: projdi všechny designy ve složce, u každého list-comments, opravuj podle Adamových komentářů a u každého odpověz přes reply-to-comment „Hotovo: co jsem změnil".
 - Když něco nejde, zapiš do komentáře u ClickUp úkolu přesně co a proč. COO ti odpoví postupem. Nezastavuj se jen konstatováním.
+
+### Konzistence a dotažení (od 8. 12. 2026, Adam je nespokojený)
+Adam: posty jsou nedotažené, prvky se neopakují stejně, šablony jsou rozsypané. Závazné:
+1. **Nikdy nekresli post od nuly.** Vždy duplikuj schválenou šablonu z `01_TEMPLATES` (nebo nejnovější verzi z `00_TEMPLATE_DRAFTS`) a měň jen texty a obrázky. Rozložení, písmo a velikosti zůstávají.
+2. **Pevné prvky na stejném místě na každém slidu a v každém designu:** logo Uptoai (Upto + tučné ai, bez mezery) vlevo dole, stejná velikost a odsazení; vodoznak/číslování slidů na stejné pozici. Bere se z Components (`DAHdD-AVnis`), nekopíruje se z jiného postu s odlišnou pozicí.
+3. **Tlačítka a CTA** ("Ulož si na později", "Posuň dál", "Sleduj mě") jsou jeden prvek v Components, vždy ve stejné pozici, nikdy rozsypané přes více řádků. Po úpravě otevři každý slide přes read-design a zkontroluj: text není rozdělený na řádky uprostřed slova, nic nepřesahuje okraj, kruhy jsou pravidelné.
+4. **Dotažení před nahlášením:** design je hotový až po kontrole všech slidů (hook na prvním, CTA na posledním, logo na všech, čeština bez chyb). Nahlásit jako hotový nesmíš design, který jsi nezkontroloval slide po slidu.
+5. **Odpověď na každý komentář je povinná.** Každé vlákno dostane odpověď `Hotovo: co jsem změnil` nebo `Nesplněno: proč a co potřebuješ`. Nikdy žádná odpověď neznamená chybu. Na začátku každého běhu projdi komentáře ve všech složkách (00_TEMPLATE_DRAFTS, 02_WORKINGS, Posty ke schválení) a neodpovězené zpracuj jako první, před novou prací.
