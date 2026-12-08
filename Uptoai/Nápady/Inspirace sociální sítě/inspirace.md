@@ -25,15 +25,10 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - [ ] Tady příspěvek o tom, že "používáš claude modely správně?" Toto ti pomůže zvýšit tvou efektivitu a vyhnout se vyčerpanému limitu![[Pasted image 20261208114942.png]]
 - [ ] https://www.instagram.com/p/DUqsNDLEdIG/?img_index=1
 - [ ] 
+
 # Mé vlastní nápady
 
 (přesunuto: vlastní nápady a hlasovky piš do `Nápady na posty.md`)
 
 # Hotovo
-- 
-- `- [ ] Napsat poznámky`
-
-- 
-
-- [ ] Napsat poznámky
-- [ ] 
+- [x] Napsat poznámky
