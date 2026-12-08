@@ -11,6 +11,9 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - https://x.com/EXM7777
 - https://x.com/emilkowalski
 - https://x.com/vasuman
+- https://x.com/hectorserrranoo
+- https://x.com/bensbitesdaily
+- https://x.com/kunchenguid
 - instagram.com/matthgray [Adam: hlavní vzor stylu. agent: styl „white and paper“, jedna myšlenka na slide, číslo v háčku, CTA na konci]
 - instagram.com/olli.rasmussen [Adam: druhý hlavní vzor. agent: AI a side hustle, hlavně reels]
 - instagram.com/getripping
