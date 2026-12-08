@@ -27,6 +27,8 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - [ ] https://www.instagram.com/p/Df8UWuSDCm8/?img_index=12
 - [ ] https://www.instagram.com/p/Df3D7r_D6R-/?img_index=11
 - [ ] https://www.instagram.com/p/Df3D7r_D6R-/?img_index=11
+- [ ] https://www.instagram.com/p/DeP2JoCS237/
+- [ ] https://www.instagram.com/p/Ddq7mqsoN2F/
 - [ ] 
 
 # Mé vlastní nápady
