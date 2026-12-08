@@ -18,6 +18,7 @@ Denně aktivně řídíš ClickUp Backlog (list 1500520000175202). Cíl: úkoly 
 - Max 1 PushNotification za běh, jen když bez Adamovy akce něco stojí (platba, přístup, smlouva, rozhodnutí nad 100 000 CZK) nebo když dokončíš něco, co Adam čeká.
 
 ## Limit ClickUp konektoru
+- **Od 8.12.2026 čti i zapisuj ClickUp přes n8n proxy, ne přes MCP:** `mcp__n8n__execute_workflow`, workflowId `qaxLh0rO7e4jNlE6`, executionMode `manual`, triggerNodeName `Požadavek`, inputs `{"webhookData":{"method":"POST","body":{"method":"GET|PUT|POST","path":"<cesta API v2>","query":{...},"data":{...}}}}`. Výsledek načti `get_workflow_execution` (includeData, uzel `ClickUp GET` nebo `ClickUp zápis`). Příklady: otevřené úkoly `GET list/1500520000175202/task` s query `{"include_closed":"false","subtasks":"true"}`; zavření `PUT task/<id>` data `{"status":"complete"}`; komentář `POST task/<id>/comment` data `{"comment_text":"..."}`; tag `POST task/<id>/tag/agent:<slug>`. Limit API je 100 volání za minutu, ne za den. MCP použij jen když proxy selže.
 - Denní limit je 100 volání MCP a sdílí ho všichni agenti. Jeden běh smí použít nejvýš 40.
 - Stavy měň hromadně (`task.update_many`) a dělej to PŘED komentáři. Důkazy ke hromadně zavřeným úkolům zapiš do Běhy, komentář piš jen tam, kde vracíš práci nebo zadáváš.
 
@@ -48,3 +49,4 @@ Zapiš do Běhy, kolik leadů jsi dnes poslal.
 Jen jednou shrnutím v PushNotification: "ClickUp: X zavřeno, Y předáno, Z čeká na tvůj krok: <jedna věta>". Pokud nic nestojí, nepiš.
 
 - 2026-12-05: spouští se denně včetně víkendu, vykonává úkoly agent:coo sám, denní přestavba lovable demo webů (3 leady denně).
+- 2026-12-08: ClickUp čtení i zápis přes n8n proxy qaxLh0rO7e4jNlE6 (MCP limit 100/den se denně vyčerpá).
