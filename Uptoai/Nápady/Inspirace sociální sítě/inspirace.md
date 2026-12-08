@@ -8,6 +8,9 @@ agent: "[[social-media]]"
 Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, agent je při každém běhu projde a hledá v nich nové věci), B) Příspěvky k replikaci (virální posty, často anglické, z každého vznikne český podklad), C) tvoje hlasovky v `Nápady na posty.md`. Sem házej odkazy, každý na vlastní řádek s pomlčkou. Poznámka je dobrovolná, stačí jen odkaz (screenshot přetáhni pod odkaz, Instagram a LinkedIn agent bez přihlášení často nenačte). Social Media agent si sám zjistí, co to je, a doplní za odkaz krátký popis v hranatých závorkách. Řádky mezi nadpisy přesouváš ty.
 
 ## Účty na inspiraci
+- https://x.com/EXM7777
+- https://x.com/emilkowalski
+- https://x.com/vasuman
 - instagram.com/matthgray [Adam: hlavní vzor stylu. agent: styl „white and paper“, jedna myšlenka na slide, číslo v háčku, CTA na konci]
 - instagram.com/olli.rasmussen [Adam: druhý hlavní vzor. agent: AI a side hustle, hlavně reels]
 - instagram.com/getripping
