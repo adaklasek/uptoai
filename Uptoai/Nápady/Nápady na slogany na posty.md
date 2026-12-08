@@ -75,11 +75,11 @@ Děláte v dnešní době věci ručně? Platíte za to svým časem!
 AI vám práci nevezme. Vezme vám ji někdo, kdo ji umí lépe zapojit.  
 Získejte svého vlastního digitálního asistenta dřív, než vás předběhnou ostatní.  
 
-Nejtěžší na automatizaci je začít. Zbytek už uděláme za vás.  
-Nemusíte rozumět kódu ani nástrojům. Dodáme vám funkční řešení na klíč.  
+Nejtěžší na automatizaci je začít. Zbytek uděláme za vás!
+	Nemusíte rozumět kódu ani nástrojům. Dodáme vám řešení na klíč.  
 
 Kolik vás stojí hodina vašeho času? A proč ji trávíte v administrativě?  
-Předejte rutinu umělé inteligenci a věnujte se tomu, co umíte nejlépe.  
+	Předejte rutinu AI agentovi a věnujte se tomu, co umíte nejlépe! 
 
 Jste otrokem vlastního podnikání? 
 	Chytré systémy a AI agenti vám vrátí svobodu, kvůli které jste začali podnikat.  
