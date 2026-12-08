@@ -16,14 +16,14 @@ Značky v textu:
 
 # 1. Drafts
 
-## Jak jsme v marketingové agentuře zkrátili založení klienta v Hubspotu ze čtvrthodiny na 2 minuty?
+## Jak jsme v marketingové agentuře zkrátili proces založení klienta z 18 minut na 2?
 
-stav: koncept, anonymně (smlouva s FORECOM ověřena 29.11.2026). Na webu už je kratší verze: `reference/marketingova-agentura-obchodni-proces/`.
+stav: hotovo, anonymně. Na webu už je kratší verze: `reference/marketingova-agentura-obchodni-proces/`. Je potřeba verzi na webu nahradit touto verzí tady v obsidianu
 Klient: přední česká marketingová agentura, přibližně 30 lidí
-Nástroje: HubSpot, Make, Slack, Google Drive, Claude
+Nástroje: HubSpot, Make, Slack, Google Drive, Claude, Teamwork, 
 
-Jak jsme v marketingové agentuře zkrátili založení klienta v Hubspotu z 18 na 2 minuty?
-Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy ztrácíte čas zakládáním dealu v Hubspotu nebo jiném CRM, začtete vyplňovat veškeré potřebné údaje a navazujete na to příslušný tásk pro trackování času?
+**Úvod:**
+Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy začnete zakládat deal v Hubspotu nebo jiném CRM, vyplňovat veškeré potřebné údaje a vytvářet sl?
 
 #### Nám se na tomto procesu podařilo ušetřit více než 90% času!
 
@@ -68,12 +68,9 @@ Feedback: Za poslední 3 týdny se toho podařilo dokončit víc než za posledn
 V této konkrétní marketingové agentuře jsme dokázali zkrátit proces vytvoření klienta a navazujících kroků o 90%, konkrétně z 18 minut na dvě. Pokud vás zajímá úspora na obchodním procesu, dosaďte si fixní hodinovou mzdu obchodníka a jejich počet v týmu. 
 
 **Zaujalo vás to?** 
-Pokud byste měli zájem o něco podobného, neváhete se nám ozvat, nebo si s námi rovnou zarezervujte bezplatnou konzultaci, kde se podíváme na to, co by šlo automatizovat 
+Pokud byste měli zájem o něco podobného, neváhete se nám ozvat, nebo si s námi rovnou zarezervujte bezplatnou konzultaci, kde se podíváme na to, co by šlo automatizovat u vás. 
 
-**K doplnění (aby byla studie silnější)**
-- Kolik obchodníků a kolik dealů měsíčně, ať jde spočítat Kč za ušetřený čas.
-- Rozměr "ztracené dealy": kolik Kč ročně znamenalo těch 10 %.
-- Citace zadavatele (doslovně, se souhlasem).
+(tady je potřeba hodit tlačítko na rezervaci schůzky)
 
 ---
 
