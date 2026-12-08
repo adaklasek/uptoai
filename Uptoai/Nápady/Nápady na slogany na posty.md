@@ -46,28 +46,25 @@ Další zaměstnanec není jediné řešení, jak stíhat zakázky.
 Nechte opakující se procesy na AI a uvolněte ruce sobě i svému stávajícímu týmu.  
 
 Váš nejvýkonnější zaměstnanec nepotřebuje kávu ani kancelář.  
-Seznamte se s AI asistenty, kteří běží na pozadí vašeho podnikání ve dne v noci.  
+Seznamte se s vlastními AI agenty, kteří pro Vás pracují v noci.  
 
-Vlastní AI asistent, který zná vaši firmu do posledního detailu.  
-Žádné obecné odpovědi. Natrénujeme ho na vašich datech, procesech a tónu komunikace.  
+Váš vlastní AI agent, který zná vaši firmu do posledního detailu.  
+	Rozumí vašim datům, procesům i tónu komunikace.  
 
-Představte si ráno, kdy máte vyčištěnou schránku a připravené podklady.  
-S našimi AI agenty na míru je to běžný začátek vašeho pracovního dne.  
+Představte si ráno bez emailu a s připravenými podklady.  
+	S našimi AI agenty na míru je to běžný začátek vašeho pracovního dne.  
 
 Máte v hlavě chaos z desítek rozdělaných úkolů?  
-Postavíme vám automatizovaný systém, který za vás hlídá termíny, leady i follow-upy.  
+	Nechte je vašemu vlastnímu AI agentovi, který za vás hlídá termíny, leady i follow-upy.  
 
 Zatímco spíte, váš AI agent kvalifikuje nové poptávky.  
-Nepřicházejte o zakázky jen proto, že nestíháte odepsat do pěti minut.  
+	Nepřicházejte o zakázky jen proto, že nestíháte odepsat do pěti minut.
 
-Přestaňte kopírovat texty do ChatGPT. Nechte AI pracovat přímo ve vašich appkách.  
+Přestaňte kopírovat texty do AI. Nechte AI pracovat samostatně přímo ve vašich appkách.  
 Propojíme váš e-mail, kalendář, fakturaci i CRM do jednoho chytrého celku.  
 
-Od prvního kontaktu po vystavenou fakturu. Zcela na autopilota.  
-Navrhneme vám automatizace, které zkrátí cestu k penězům na minimum.  
-
 Vaše konkurence už rutinu nedělá. A co vy?  
-Zjistěte, jak malé firmy a freelanceři využívají AI agenty k náskoku na trhu.  
+	Zjistěte, jak malé firmy a živnostníci využívají AI agenty k náskoku na trhu.  
 
 Děláte v dnešní době věci ručně? Platíte za to svým časem!
 	Zautomatizujte svůj byznys a vraťte se k práci, která má smysl.
