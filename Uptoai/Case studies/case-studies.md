@@ -64,7 +64,11 @@ Feedback: Za poslední 3 týdny se toho podařilo dokončit víc než za posledn
 
 **Důkazy:** anonymizované screenshoty scénářů z Make (založení klienta, navazující scénář pro schůzky, mapa propojených automatizací).
 
+**Výsledek:**
+V této konkrétní marketingové agentuře jsme dokázali zkrátit proces vytvoření klienta a navazujících kroků o 90%, konkrétně z 18 minut na dvě. Pokud vás zajímá úspora na obchodním procesu, dosaďte si fixní hodinovou mzdu obchodníka a jejich počet v týmu. 
 
+**Zaujalo vás to?** 
+Pokud byste měli zájem o něco podobného, neváhete se nám ozvat, nebo si s námi rovnou zarezervujte bezplatnou konzultaci, kde se podíváme na to, co by šlo automatizovat 
 
 **K doplnění (aby byla studie silnější)**
 - Kolik obchodníků a kolik dealů měsíčně, ať jde spočítat Kč za ušetřený čas.
