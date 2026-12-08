@@ -25,27 +25,27 @@ Nástroje: HubSpot, Make, Slack, Google Drive, Claude
 Jak jsme v marketingové agentuře zkrátili založení klienta v Hubspotu z 18 na 2 minuty?
 Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy ztrácíte čas zakládáním dealu v Hubspotu nebo jiném CRM, začtete vyplňovat veškeré potřebné údaje a navazujete na to příslušný tásk pro trackování času?
 
-Nám se na tomto proces podařilo 
+#### Nám se na tomto procesu podařilo ušetřit více než 90% času!
 
 **Souhrn v číslech**
-- Založení klienta: 43 minut na 6 minut
+- Založení klienta: z 18 minut na 2 minuty
 - Čas obchodníka: o cca 15 hodin týdně méně
 - Ztracené dealy: cca 10 % ztrát, dnes hlídané automaticky
 
 **Výchozí stav**
-Každý nový klient znamenal ruční práci: založit složku na Disku, vytvořit kanál ve Slacku, přizvat lidi, nastavit podklady. Trvalo to v průměru 43 minut. Obchodníci si před každým callem sami dohledávali informace o firmě i o lidech, kteří na call přijdou, a nabídky psali ručně.
+Každý nový klient znamenal ruční práci: Založit deal v Hubspotu, založit složku na Disku včetně příslušných podsložek, vytvořit kanál ve Slacku, přizvat lidi, nastavit podklady, vytvořit tásk v teamworku, doplnit chybějící údaje. Seniornímu obchodníkovi to v průměru zabralo 18 minut, když všechno šlo tak, jak mělo. Obchodníci si navíc před každým callem sami dohledávali informace o firmě i o lidech, kteří na call přijdou, a nabídky psali ručně.
 
 **Problém a jeho cena**
-Zhruba desetina dealů se ztratila, protože u nich nikdo včas neudělal další krok. Příprava na call a psaní nabídek zabíraly obchodníkům hodiny týdně, které jim chyběly na samotný prodej.
+Zhruba desetina dealů se nedopadla jen proto, že u nich nikdo včas neudělal další krok. Příprava na call a psaní nabídek zabíraly obchodníkům hodiny týdně, které jim chyběly na samotný prodej.
 
 **Řešení**
 Sada automatizací v Make s napojením na HubSpot, Slack, Google Drive a Claude:
-1. Založení klienta: po uzavření dealu vznikne složka na Disku a kanál ve Slacku pro klienta i pro obchodní tým.
+1. Založení klienta: po vytvoření dealu v Hubspotu vznikne složka na gDrive a kanál ve Slacku pro klienta i pro obchodní tým.
 2. Hlídání neaktivních dealů: deal bez pohybu dostane upozornění dřív, než vychladne.
-3. Analýza klienta: podklady z veřejných rejstříků a webu firmy připravené před callem.
+3. Analýza klienta: podklady z veřejných rejstříků a webu firmy připravené před callem, včetně toho, na co je potřeba se doptat.
 4. Příprava na call: otázky na schůzku, profil člověka, který se callu účastní, a na co si dát pozor.
 5. Pravděpodobnost dealu: odhad šance na uzavření podle dostupných dat.
-6. Nabídka: koncept připravený automaticky, obchodník ho jen upraví.
+6. Nabídka: Vyšperkovaná a osobní prezentace s nabídkou je připravena automaticky jen pár minut po callu. Obchodník ji jen zkontroluje a pošle.
 
 **Výsledky**
 | | Před | Po |
