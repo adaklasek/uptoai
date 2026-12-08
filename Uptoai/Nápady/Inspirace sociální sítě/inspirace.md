@@ -7,7 +7,7 @@ agent: "[[social-media]]"
 
 Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, agent je při každém běhu projde a hledá v nich nové věci), B) Příspěvky k replikaci (virální posty, často anglické, z každého vznikne český podklad), C) tvoje hlasovky v `Nápady na posty.md`. Sem házej odkazy, každý na vlastní řádek s pomlčkou. Poznámka je dobrovolná, stačí jen odkaz (screenshot přetáhni pod odkaz, Instagram a LinkedIn agent bez přihlášení často nenačte). Social Media agent si sám zjistí, co to je, a doplní za odkaz krátký popis v hranatých závorkách. Řádky mezi nadpisy přesouváš ty.
 
-## Účty na inspiraci
+## 1. Účty na inspiraci
 - https://x.com/EXM7777
 - https://x.com/emilkowalski
 - https://x.com/vasuman
@@ -25,7 +25,7 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - konzultantlinkedin.cz [agent: CZ konzultant na LinkedIn + AI, formáty postů]
 - fakturoid.cz/blog [agent: nástroj naší cílovky, měsíční souhrny novinek = zdroj témat]
 
-## Příspěvky k replikaci
+## 2. Příspěvky k replikaci
 
 - [ ] https://www.instagram.com/p/DfyXs71ivWK/?img_index=7 [z dashboardu 3.12. agent 7.12.: Instagram bez přihlášení nenačte, prosím přetáhni sem screenshot]
 - [ ] Tady příspěvek o tom, že "používáš claude modely správně?" Toto ti pomůže zvýšit tvou efektivitu a vyhnout se vyčerpanému limitu![[Pasted image 20261208114942.png]]
@@ -37,9 +37,9 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - [ ] https://www.instagram.com/p/Ddq7mqsoN2F/
 - [ ] 
 
-# Mé vlastní nápady
+## 3. Mé vlastní nápady
 
-(přesunuto: vlastní nápady a hlasovky piš do `Nápady na posty.md`)
+- [ ] 
 
 # Hotovo
 - [x] Napsat poznámky
