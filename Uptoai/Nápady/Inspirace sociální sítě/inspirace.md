@@ -24,6 +24,9 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - [ ] https://www.instagram.com/p/DfyXs71ivWK/?img_index=7 [z dashboardu 3.12. agent 7.12.: Instagram bez přihlášení nenačte, prosím přetáhni sem screenshot]
 - [ ] Tady příspěvek o tom, že "používáš claude modely správně?" Toto ti pomůže zvýšit tvou efektivitu a vyhnout se vyčerpanému limitu![[Pasted image 20261208114942.png]]
 - [ ] https://www.instagram.com/p/DUqsNDLEdIG/?img_index=1
+- [ ] https://www.instagram.com/p/Df8UWuSDCm8/?img_index=12
+- [ ] https://www.instagram.com/p/Df3D7r_D6R-/?img_index=11
+- [ ] https://www.instagram.com/p/Df3D7r_D6R-/?img_index=11
 - [ ] 
 
 # Mé vlastní nápady
