@@ -32,7 +32,7 @@ Víte, kolik hodin spálíte na úkolech, které vám nevydělají ani korunu?
 Potřebujete posilu, ale nechcete platit další lidi?  
 	Najměte si AI agenta na míru za zlomek ceny jednoho juniora.  
 
-Škálujte své příjmy, ne počet odpracovaných hodin.  
+Škálujte své příjmy za méně odpracovaných hodin.  
 	AI agent na míru od nás vám umožní odbavit stovky klientů bez vyhoření.  
 
 Jste na všechno sami? Pořiďte si tým AI specialistů.  
@@ -40,13 +40,13 @@ Jste na všechno sami? Pořiďte si tým AI specialistů.
 
 Firma na steroidech!
 	Náš vlastní AI agent vám dodá drive.
-Chytré automatizace srovnají krok s konkurencí, zatímco vy se soustředíte na strategii.  
+	Chytré automatizace srovnají krok s konkurencí, zatímco vy se soustředíte na strategii.  
 
 Další zaměstnanec není jediné řešení, jak stíhat zakázky.  
-Nechte opakující se procesy na AI a uvolněte ruce sobě i svému stávajícímu týmu.  
+	Přenechte opakující se procesy AI a uvolněte ruce sobě i svému týmu.  
 
 Váš nejvýkonnější zaměstnanec nepotřebuje kávu ani kancelář.  
-Seznamte se s vlastními AI agenty, kteří pro Vás pracují v noci.  
+	Seznamte se s vlastními AI agenty, kteří pro Vás pracují i v noci.  
 
 Váš vlastní AI agent, který zná vaši firmu do posledního detailu.  
 	Rozumí vašim datům, procesům i tónu komunikace.  
@@ -60,8 +60,8 @@ Máte v hlavě chaos z desítek rozdělaných úkolů?
 Zatímco spíte, váš AI agent kvalifikuje nové poptávky.  
 	Nepřicházejte o zakázky jen proto, že nestíháte odepsat do pěti minut.
 
-Přestaňte kopírovat texty do AI. Nechte AI pracovat samostatně přímo ve vašich appkách.  
-Propojíme váš e-mail, kalendář, fakturaci i CRM do jednoho chytrého celku.  
+Přestaňte kopírovat texty do AI. Nechte AI pracovat samostatně ve vašich appkách.
+	Propojíme váš e-mail, kalendář, fakturaci i CRM. 
 
 Vaše konkurence už rutinu nedělá. A co vy?  
 	Zjistěte, jak malé firmy a živnostníci využívají AI agenty k náskoku na trhu.  
@@ -69,8 +69,8 @@ Vaše konkurence už rutinu nedělá. A co vy?
 Děláte v dnešní době věci ručně? Platíte za to svým časem!
 	Zautomatizujte svůj byznys a vraťte se k práci, která má smysl.
 
-AI vám práci nevezme. Vezme vám ji někdo, kdo ji umí lépe zapojit.  
-Získejte svého vlastního digitálního asistenta dřív, než vás předběhnou ostatní.  
+AI vám práci nevezme. Někdo, kdo ji umí lépe využít, ano.  
+	Získejte svého vlastního AI agenta dřív, než vás předběhnou ostatní.  
 
 Nejtěžší na automatizaci je začít. Zbytek uděláme za vás!
 	Nemusíte rozumět kódu ani nástrojům. Dodáme vám řešení na klíč.  
