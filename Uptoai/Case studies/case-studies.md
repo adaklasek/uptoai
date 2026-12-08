@@ -16,11 +16,16 @@ Značky v textu:
 
 # 1. Drafts
 
-## 1.1 Marketingová agentura s 30 lidmi zkrátila založení klienta ze 43 na 6 minut
+## Jak jsme v marketingové agentuře zkrátili založení klienta v Hubspotu ze čtvrthodiny na 2 minuty?
 
 stav: koncept, anonymně (smlouva s FORECOM ověřena 29.11.2026). Na webu už je kratší verze: `reference/marketingova-agentura-obchodni-proces/`.
 Klient: přední česká marketingová agentura, přibližně 30 lidí
 Nástroje: HubSpot, Make, Slack, Google Drive, Claude
+
+Jak jsme v marketingové agentuře zkrátili založení klienta v Hubspotu z 18 na 2 minuty?
+Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy ztrácíte čas zakládáním dealu v Hubspotu nebo jiném CRM, začtete vyplňovat veškeré potřebné údaje a navazujete na to příslušný tásk pro trackování času?
+
+Nám se na tomto proces podařilo 
 
 **Souhrn v číslech**
 - Založení klienta: 43 minut na 6 minut
