@@ -15,7 +15,8 @@ Podklad je soubor v `obsah/social/podklady/`, můžeš ho otevřít a upravit. S
 Přehled vede agent (po každém běhu):
 
 ## K sazbě (ke-grafice)
-(čekají, až se uvolní místo v 02_WORKINGS, limit 6 rozpracovaných designů; stav 7. 12.)
+(čekají, až se uvolní místo v 02_WORKINGS, limit 6 rozpracovaných designů; stav 8. 12.)
+- [[2026-12-08-chatgpt-dots]] ChatGPT dots nově v EU na Plus (inspirace, nové 8. 12.)
 - [[2026-12-07-notion-notetaker]] Notion Notetaker: z callu rovnou úkoly (inspirace, nové 7. 12.)
 - [[2026-12-07-fakturoid-efaktura-sk]] eFaktúra na Slovensku od ledna 2027 (inspirace, nové 7. 12.)
 - [[2026-12-01-fakturace-z-chatu]]
