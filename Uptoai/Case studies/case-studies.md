@@ -74,14 +74,18 @@ Pokud byste měli zájem o něco podobného, neváhete se nám ozvat, nebo si s 
 
 ## 1.2 Prop tradingová firma s 60 lidmi zvýšila open rate e-mailů ze 4 % na 21 %
 
-stav: **koncept**, anonymně. Na webu už je kratší verze: `reference/prop-trading-emailova-kampan/`.
-Klient: prop tradingová firma z USA, přibližně 60 lidí
-Nástroje: Brevo
+stav: **koncept**, anonymně. Na webu už je kratší verze: `reference/prop-trading-emailova-kampan/`. Tu je potřeba nahradit tady touto studií. 
+Klient: prop tradingová firma z USA, 60 lidí
+Nástroje: Brevo, Make, Intercom, Custom API
 
 **Souhrn v číslech**
 - Open rate e-mailů: 4 % na 21 %
 - Tržby: přibližně +15 %
-- Čas risk týmu: o 65 % méně (100 % na 35 %)
+- O 65 % méně času risk týmu na komunikaci
+
+**Úvod**
+I když se může zdát, že všechno jede tak, jak má a vlastně je všechno v pořádku, nemusí to tak vždy být. Na první pohled to vypadá dobře. Kampaň běží, tržby jsou, noví klienti taky, tak co by se mělo řešit? 
+Problém je v tom, že na stole necháváte spoustu peněz, které jen stačí sebrat a od kterých vás dělí jen správné nastavení kampaní. Toto konkrétně byl případ našeho klienta, kterému jsme pomohli z
 
 **Výchozí stav**
 Firma získává přibližně 15 000 nových kontaktů měsíčně. Kampaně se posílaly ručně a všichni dostávali stejné sdělení bez ohledu na to, v jaké fázi zákazník je a o jaký produkt se zajímá.
