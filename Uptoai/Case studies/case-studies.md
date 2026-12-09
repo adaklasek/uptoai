@@ -104,6 +104,9 @@ Celá e-mailová kampaň zautomatizovaná v Brevu:
 
 Vedle toho jsme pomohli postavit vlastního AI agenta trénovaného pro zákaznickou podporu a zautomatizovali část práce risk teamu.
 
+**Jak probíhala spolupráce**
+Nejprve jsme provedli detailní zmapování všech procesů, spolupracujících teamů. Vedle toho jsme definovali zákaznickou cestu, navrhli ideální cestu zákazníka a k cestě přiřadili lifecycle stages. Na základě toho jsme pak vydefinovali situace, kdy se zákazník v lifecycle stages přesouvá. K těmto bodům jsme pak přiřadili triggery, které spouští automatickou komunikaci. Na systému dál pracujeme.
+
 **Výsledky**
 | | Před | Po |
 |---|---|---|
@@ -112,13 +115,9 @@ Vedle toho jsme pomohli postavit vlastního AI agenta trénovaného pro zákazni
 | Čas risk týmu | 100 % | 35 % |
 | Odesílání kampaní | ručně | automaticky |
 
-**Jak probíhala spolupráce**
-Návrh zákaznické cesty, definice spouštěčů a e-mailů, postupné spouštění. Na systému se dál pracuje průběžně.
+**Feedback:** "Za poslední 3 týdny se toho podařilo dokončit víc než za poslední půlrok."
 
-**K doplnění**
-- Kolik Kč měsíčně představuje +15 % tržeb (anonymně jako rozsah).
-- Konverze z kontaktu na platícího zákazníka před a po.
-- Citace zadavatele.
+
 
 ---
 
