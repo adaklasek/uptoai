@@ -85,23 +85,24 @@ Nástroje: Brevo, Make, Intercom, Custom API
 
 **Úvod**
 I když se může zdát, že všechno jede tak, jak má a vlastně je všechno v pořádku, nemusí to tak vždy být. Na první pohled to vypadá dobře. Kampaň běží, tržby jsou, noví klienti taky, tak co by se mělo řešit? 
-Problém je v tom, že na stole necháváte spoustu peněz, které jen stačí sebrat a od kterých vás dělí jen správné nastavení kampaní. Toto konkrétně byl případ našeho klienta, kterému jsme pomohli z
+Problém je v tom, že na stole necháváte spoustu peněz, které jen stačí sebrat a od kterých vás dělí jen správné nastavení kampaní. Toto konkrétně byl případ našeho klienta, kterému jsme pomohli zvýšit open rate kampaní ze 4% na 21% a pomocí správné optimalizace snížít čas risk teamu strávený na komunikaci přibližně o 65%.
 
 **Výchozí stav**
 Firma získává přibližně 15 000 nových kontaktů měsíčně. Kampaně se posílaly ručně a všichni dostávali stejné sdělení bez ohledu na to, v jaké fázi zákazník je a o jaký produkt se zajímá.
 
 **Problém a jeho cena**
-Při 15 000 nových kontaktech měsíčně nešlo ručně oslovit každého ve správný moment. Open rate se držel kolem 4 %, většina e-mailů zůstala nepřečtená a kontakty se nezměnily v platící zákazníky.
+Při 15 000 nových kontaktech měsíčně nešlo ručně oslovit každého ve správný moment. Open rate se držel kolem 4 %, většina e-mailů zůstala nepřečtená a kontakty se nezměnily v platící zákazníky. Firma neměla správně nastavené pokročilé filtry, neměla definované lifecycle stages, segmenty zákazníků a všechny házela do jednoho pytle. 
 
 **Řešení**
 Celá e-mailová kampaň zautomatizovaná v Brevu:
 1. Zákaznická cesta: návrh životního cyklu od registrace po opakovaný nákup.
-2. Spouštěče podle vlastností kontaktu: e-mail odchází ve chvíli, kdy se u kontaktu něco změní, ne podle kalendáře.
-3. Uvítací dopis od zakladatele pro každý nový kontakt.
-4. Sekvence po neúspěšné výzvě: trader, který neuspěl, dostane navazující sérii místo ticha.
-5. Segmentace podle produktu: jiný obsah pro zájemce o Forex a jiný pro futures a krypto, celkem 4 segmenty.
+2. Rozdělení zákazníku na segmenty podle toho, jaký produkt využívají. 
+3. Nastavení triggerů podle vlastností kontaktu: e-mail odchází ve chvíli, kdy se u kontaktu něco změní, ne podle kalendáře.
+4. Osobní uvítací dopis od CEO pro každý nový kontakt.
+5. Emailová personalizovaná sekvence pro zákazníky, kteří by jinak nepřišli. 
+6. Segmentace podle produktu. Automatické zařazení do segmentu podle předem stanovených kritérií. 
 
-Vedle toho jsme pomohli postavit agenta pro zákaznickou podporu a zautomatizovali část práce risk týmu.
+Vedle toho jsme pomohli postavit vlastního AI agenta trénovaného pro zákaznickou podporu a zautomatizovali část práce risk teamu.
 
 **Výsledky**
 | | Před | Po |
