@@ -16,7 +16,7 @@ Značky v textu:
 
 # 1. Drafts
 
-## Jak jsme v marketingové agentuře zkrátili proces založení klienta z 18 minut na 2?
+## V marketingové agentuře jsme zkrátili proces založení klienta z 18 minut na 2
 
 stav: **hotovo**, anonymně. Na webu už je kratší verze: `reference/marketingova-agentura-obchodni-proces/`. Je potřeba verzi na webu nahradit touto verzí tady v obsidianu
 Klient: přední česká marketingová agentura, přibližně 30 lidí
@@ -72,7 +72,7 @@ Pokud byste měli zájem o něco podobného, neváhete se nám ozvat, nebo si s 
 
 ---
 
-## 1.2 Prop tradingová firma s 60 lidmi zvýšila open rate e-mailů ze 4 % na 21 %
+## Prop tradingové firmě jsme zvýšili open rate ze 4 % na 21 % a ušetřili 65% času na komunikaci
 
 stav: **koncept**, anonymně. Na webu už je kratší verze: `reference/prop-trading-emailova-kampan/`. Tu je potřeba nahradit tady touto studií. 
 Klient: prop tradingová firma z USA, 60 lidí
@@ -81,11 +81,11 @@ Nástroje: Brevo, Make, Intercom, Custom API
 **Souhrn v číslech**
 - Open rate e-mailů: 4 % na 21 %
 - Tržby: přibližně +15 %
-- O 65 % méně času risk týmu na komunikaci
+- O 65 % méně času na komunikaci
 
 **Úvod**
 I když se může zdát, že všechno jede tak, jak má a vlastně je všechno v pořádku, nemusí to tak vždy být. Na první pohled to vypadá dobře. Kampaň běží, tržby jsou, noví klienti taky, tak co by se mělo řešit? 
-Problém je v tom, že na stole necháváte spoustu peněz, které jen stačí sebrat a od kterých vás dělí jen správné nastavení kampaní. Toto konkrétně byl případ našeho klienta, kterému jsme pomohli zvýšit open rate kampaní ze 4% na 21% a pomocí správné optimalizace snížít čas risk teamu strávený na komunikaci přibližně o 65%.
+Problém je v tom, že na stole necháváte spoustu peněz, které jen stačí sebrat a od kterých vás dělí jen správné nastavení kampaní. Toto konkrétně byl případ našeho klienta, kterému jsme pomohli zvýšit open rate kampaní ze 4% na 21% a pomocí správné optimalizace snížít čas supportu strávený na komunikaci přibližně o 65%.
 
 **Výchozí stav**
 Firma získává přibližně 15 000 nových kontaktů měsíčně. Kampaně se posílaly ručně a všichni dostávali stejné sdělení bez ohledu na to, v jaké fázi zákazník je a o jaký produkt se zajímá.
@@ -117,7 +117,7 @@ Nejprve jsme provedli detailní zmapování všech procesů, spolupracujících 
 
 U klienta jsme dosáhli nejen snížení nároků na manuální zákaznickou péči, ale postavili jsme systém a pravidla, díky kterým je možné automaticky reagovat na to, v jaké fázi se zákazník nachází. Dokázali jsme tak zvýšit prodeje a vylepšit zkušenost zákazníků s podporou a komunikací. Ke káždému zákazníkovi tak systém přistupuje individuálně podle jeho stage a toho, kde se nachází, aniž by byl potřeba lidský zásah. Vedle toho jsme více než 4x zvedli open rate u emailových kampaní na základě personalizace, doručení ve správnou chvíli a s ohledem na aktuální situaci u zákazníků našeho klienta. 
 
-**Feedback:** "V emailové schránce u nás v risk teamu je zhruba třetina toho, co tam bylo předtím"
+**Feedback:** "V emailové schránce u nás v supportu je zhruba třetina toho, co tam bylo předtím"
 
 ---
 
@@ -191,7 +191,7 @@ Jméno a role: majitel advokátní kanceláře, anonymně `[OVĚŘIT souhlas]`
 
 ---
 
-## 1.4 Realitní makléř má osobního AI agenta místo asistentky: poptávky vyřízené do 5 minut, nic nezapomenuto
+## Osobní AI agent pro realitního makléře místo asistentky: poptávky vyřízené do 5 minut, automatická emailová schránka
 
 stav: koncept k doladění. Čísla jsou modelová `[ODHAD]`, nahraď skutečnými.
 Klient: samostatný realitní makléř, region ČR
