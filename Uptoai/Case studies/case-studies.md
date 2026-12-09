@@ -115,9 +115,9 @@ Nejprve jsme provedli detailní zmapování všech procesů, spolupracujících 
 | Čas risk týmu | 100 % | 35 % |
 | Odesílání kampaní | ručně | automaticky |
 
-**Feedback:** "Za poslední 3 týdny se toho podařilo dokončit víc než za poslední půlrok."
+U klienta jsme dosáhli nejen snížení nároků na manuální zákaznickou péči, ale postavili jsme systém a pravidla, díky kterým je možné automaticky reagovat na to, v jaké fázi se zákazník nachází. Dokázali jsme tak zvýšit prodeje a vylepšit zkušenost zákazníků s podporou a komunikací. Ke káždému zákazníkovi tak systém přistupuje individuálně podle jeho stage a toho, kde se nachází, aniž by byl potřeba lidský zásah. Vedle toho jsme více než 4x zvedli open rate u emailových kampaní na základě personalizace, doručení ve správnou chvíli a s ohledem na aktuální situaci u zákazníků našeho klienta. 
 
-
+**Feedback:** "V emailové schránce u nás v risk teamu je zhruba třetina toho, co tam bylo předtím"
 
 ---
 
