@@ -26,6 +26,8 @@ Adam sám dopsal finální znění dvou postů. Piš podle nich:
 - **Každý LinkedIn post končí výzvou k akci podle obsahu.** Výchozí: "Chtěli byste toto řešení automatizovat, abyste se o X vůbec nemuseli starat? Domluvte si zdarma schůzku, kde vám poradíme, co s tím!" (X podle tématu: faktury, reporty, e-maily…).
 - Instagram končí: "Chceš další prompty k vyzkoušení? Ulož si příspěvek, sleduj mě a napiš do komentáře AI, a já ti pošlu celý prompt."
 - Texty bez hashtagů, pokud Adam žádné nedal. Žádné em dashes.
+- **Hlavní cíl: dát lidem co nejvíc hodnoty zdarma a naučit je pracovat s AI.** Nenuť lidi dělat rutinu ručně (každý týden kopírovat data do chatu), když si to mohou napojit přes konektory a zautomatizovat. Návod i prompt píšu tak, aby AI četla data sama (konektory) a běžela pravidelně (naplánovaná úloha). Ruční vkládání dat jen jako záložní varianta. Když si s tím nebudou vědět rady, nabídni pomoc nebo řešení na míru (výzva na zdarma schůzku).
+- **Když Adam vloží svůj text do chatu, je to vzor k učení, ne pokyn k přepsání.** Neupravuj kvůli tomu hotové posty v Bufferu, pokud o to výslovně nepožádá. Poučení použij až u dalších postů.
 - Prompt na webu k postu musí odpovídat tomu, co post slibuje (u Prompt na pátek: naplánovaná úloha a automatický týdenní report a plán).
 
 ## Pravidla z Adamova feedbacku (1. 12. 2026), PLATÍ PRO KAŽDÝ POST

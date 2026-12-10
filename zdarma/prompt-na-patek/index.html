@@ -46,12 +46,50 @@ a{color:#14812D}
     </div>
   </header><main>
 <div class="k">Zdarma · Uptoai</div>
-<h1>Prompt na pátek: přehled týdne za pět minut</h1>
-<p>Pondělí často začíná hledáním v e-mailech a kalendáři a data, podle kterých by ses mohl strategicky rozhodovat, nejsou na jednom místě. Tenhle prompt ti každý týden sám připraví report i plán na další týden. Funguje v ChatGPT, Claude i Gemini.</p>
-<div class="box"><b>Jak to funguje:</b> nejdřív prompt vyzkoušíš ručně (kroky 1 až 3), pak ho nastavíš jako naplánovanou úlohu (krok 4) a report s plánem ti začne chodit každý týden sám, bez toho, abys hnul prstem.</div>
+<h1>Prompt na pátek: týdenní report a plán, který se napíše sám</h1>
+<p>Pondělí často začíná hledáním v e-mailech a kalendáři a data, podle kterých by ses mohl strategicky rozhodovat, nejsou na jednom místě. Řešení není kopírovat si každý týden data do chatu. Napojíš AI na poštu a kalendář a ona si report i plán připraví sama, každý týden. Funguje v ChatGPT, Claude i Gemini.</p>
+<div class="box"><b>Jak to funguje:</b> jednou napojíš poštu a kalendář (konektory), jednou vyzkoušíš prompt a pak ho naplánuješ na každý pátek. Report a plán na příští týden ti začnou chodit samy a ty nemusíš hnout prstem.</div>
 
-<h2>Krok 1: Připrav data (a odstraň jména)</h2>
-<p>Potřebuješ tři věci: předměty e-mailů za týden s odesílatelem a datem, termíny z kalendáře a svoje poznámky. <b>Jména klientů a částky nahraď písmeny</b> (klient A, klient B), ať v chatu nic citlivého nezůstane.</p>
+<h2>Krok 1: Napoj poštu a kalendář</h2>
+<p>V nastavení svého AI nástroje najdi sekci s konektory nebo aplikacemi (názvy se liší podle nástroje a verze) a připoj e-mail (Gmail nebo Outlook) a kalendář. Ať AI vidí jen to, co potřebuje, nejlépe jen pro čtení. Co všechno nástroj s daty dělá, zkontroluj v jeho nastavení soukromí, zvlášť u firemní pošty a dat klientů.</p>
+
+<h2>Krok 2: Vyzkoušej prompt jednou</h2>
+<p>Vlož ho do nového chatu. AI si data za posledních sedm dní načte sama přes konektory.</p>
+<div class="q">Připrav mi týdenní report a plán na příští týden. Pracuj jen s daty z mé pošty a kalendáře za posledních 7 dní. Nic si nedomýšlej.
+
+REPORT
+1. Co je hotové (stručně).
+2. Na co čekám na odpověď (kdo, od kdy, kolik dní).
+3. Co se v týdnu opakovalo a mohl bych to zautomatizovat.
+4. Týden v číslech: počet odeslaných e-mailů, počet schůzek, počet otevřených úkolů.
+
+PLÁN NA PŘÍŠTÍ TÝDEN
+Tabulka po dnech (po až pá): úkol | termín | priorita (vysoká, střední, nízká) | další krok. Úkoly seřaď podle termínu a důležitosti.
+
+PRAVIDLA
+- Chybí-li datum, napiš "datum chybí", nehádej.
+- Co si nejsi jistý, označ otazníkem.
+- Nepřidávej úkoly, které v datech nejsou.
+- U každé položky napiš, ze kterého e-mailu nebo události vychází.</div>
+
+<h2>Krok 3: Zkontroluj první výstup</h2>
+<p>Při prvním spuštění projdi tři věci, než tomu začneš věřit:</p>
+<div class="box">1. Je tu všechno, na co čekám?<br>2. Sedí termíny s mým kalendářem?<br>3. Nepřibylo něco, co v datech nebylo?</div>
+<p>Slabá místa ti ukáže i tohle:</p>
+<div class="q">Projdi svůj výstup ještě jednou. Vypiš všechno, co vychází z domněnky a ne z dat. U každé věci napiš, kterou informaci mi chybí doplnit.</div>
+
+<h2>Krok 4: Ať se to děje samo (naplánovaná úloha)</h2>
+<p>Teď přijde to hlavní. Stejný prompt nastav jako opakovanou úlohu, která se spustí každý týden sama. Naplánovat jde v ChatGPT (úlohy), v Claude (naplánované úlohy) i v Gemini (naplánované akce), hledej v nastavení funkci pro opakované nebo naplánované úlohy. Jako čas nastav <b>pátek 15:00, opakovat každý týden</b>, vlož prompt z kroku 2 a na konec přidej:</p>
+<div class="q">Výsledek mi pošli e-mailem s předmětem "Týdenní report a plán".</div>
+<p>Od teď ti report s plánem na další týden přijde každý pátek sám. V pondělí jen otevřeš e-mail.</p>
+
+<h2>Úpravy podle toho, co děláš</h2>
+<div class="q">Pro práci s klienty: Seskup úkoly podle klienta a u každého napiš, co čeká na mě a co na klienta.</div>
+<div class="q">Pro týmovou práci: Přidej sloupec "kdo je odpovědný" a označ úkoly, které mám přeposlat dál.</div>
+<div class="q">Na konec měsíce: Z posledních čtyř týdenních reportů vypiš, co se opakuje a co bych mohl zautomatizovat.</div>
+
+<h2>Když konektory nemáš nebo nechceš</h2>
+<p>Nejde-li pošta napojit (firemní omezení, jiný program), můžeš data vložit ručně a použít stejný prompt. Pro ochranu klientů <b>nahraď jména a částky písmeny</b> (klient A, klient B). Ručně to ale půjde jen občas, není to řešení na každý týden.</p>
 <div class="q">E-maily za týden (předmět | od koho | datum | stav):
 [vlož seznam]
 
@@ -61,64 +99,9 @@ Termíny z kalendáře (datum | událost):
 Moje poznámky:
 [vlož poznámky]</div>
 
-<h2>Krok 2: Vlož celý prompt</h2>
-<p>Zkopíruj ho a vlož pod svoje data. Hranaté závorky nenechávej.</p>
-<div class="q">Jsi můj asistent pro týdenní přehled. Pracuj jen s daty, která jsem vložil výše. Nic si nedomýšlej.
-
-ÚKOL
-1. Shrň, co je hotové.
-2. Vypiš, na co čekám na odpověď (kdo, od kdy, kolik dní).
-3. Seřaď úkoly na pondělí podle termínu a důležitosti.
-4. Navrhni jednu věc, kterou můžu přestat dělat ručně.
-5. Připrav plán na příští týden po dnech.
-
-VÝSTUP
-Tabulka se sloupci: úkol | kdo | termín | priorita (vysoká, střední, nízká) | další krok.
-Pod tabulkou tři věty shrnutí týdne a plán na příští týden po dnech (po až pá).
-
-PRAVIDLA
-- Chybí-li datum, napiš "datum chybí", nehádej.
-- Co si nejsi jistý, označ otazníkem.
-- Nepřidávej úkoly, které ve vstupu nejsou.
-- Zkratky místo jmen (A, B, C) ponech, nepokoušej se je rozkrývat.</div>
-
-<h2>Krok 3: Zkontroluj výstup</h2>
-<p>Než tabulce uvěříš, projdi tři věci:</p>
-<div class="box">1. Je tu všechno, na co čekám?<br>2. Sedí termíny s mým kalendářem?<br>3. Nepřibylo něco, co jsem nezadal?</div>
-
-<h2>Krok 4: Ať se to děje samo (naplánovaná úloha)</h2>
-<p>Tohle je ta část, která ti ušetří práci. Prompt nastavíš jako opakovanou úlohu, která se spustí každý týden sama. Naplánovat jde v ChatGPT (úlohy), v Claude (naplánované úlohy) i v Gemini (naplánované akce). Názvy v menu se mezi verzemi liší, hledej v nastavení funkci pro opakované nebo naplánované úlohy. Aby úloha uměla číst e-maily a kalendář sama, musíš jí v nástroji povolit přístup k poště a kalendáři. Chybí-li ti přístup, vkládej data ručně jako v kroku 1.</p>
-<p>Jako čas spuštění nastav <b>pátek 15:00, opakovat každý týden</b>. Do úlohy vlož tohle:</p>
-<div class="q">Každý pátek v 15:00 pro mě připrav týdenní report a plán na příští týden. Pracuj jen s daty z mé pošty, kalendáře a poznámek za posledních 7 dní. Nic si nedomýšlej.
-
-REPORT
-1. Co je hotové (stručně).
-2. Na co čekám na odpověď (kdo, od kdy, kolik dní).
-3. Co se v týdnu opakovalo a mohl bych to zautomatizovat.
-4. Přehled týdne v číslech: počet odeslaných e-mailů, počet schůzek, počet otevřených úkolů.
-
-PLÁN NA PŘÍŠTÍ TÝDEN
-Tabulka po dnech (po až pá): úkol | termín | priorita | další krok. Úkoly seřaď podle termínu a důležitosti.
-
-PRAVIDLA
-- Chybí-li datum, napiš "datum chybí", nehádej.
-- Co si nejsi jistý, označ otazníkem.
-- Nepřidávej úkoly, které v datech nejsou.
-- Výsledek mi pošli e-mailem s předmětem "Týdenní report a plán".</div>
-<p>Po prvním spuštění výsledek zkontroluj podle kroku 3. Pokud sedí, nech úlohu běžet.</p>
-
-<h2>Bonus: druhé kolo kontroly</h2>
-<p>Pošli ještě tohle a chat ti sám ukáže slabá místa:</p>
-<div class="q">Projdi svůj výstup ještě jednou. Vypiš všechno, co vychází z domněnky a ne z vložených dat. U každé věci napiš, kterou informaci mi chybí doplnit.</div>
-
-<h2>Úpravy podle toho, co děláš</h2>
-<div class="q">Pro práci s klienty: Seskup úkoly podle klienta (A, B, C) a u každého napiš, co čeká na mě a co na klienta.</div>
-<div class="q">Pro týmovou práci: Přidej sloupec "kdo je odpovědný" a označ úkoly, které mám přeposlat dál.</div>
-<div class="q">Na konec měsíce: Z posledních čtyř týdenních přehledů vypiš, co se opakuje a co bych mohl zautomatizovat.</div>
-
-<div class="box warn"><b>Odhad úspory:</b> 15 minut hledání v pondělí × 4 týdny je zhruba hodina měsíčně. Prompt ti zabere pět minut v pátek. Je to odhad, u tebe to může vyjít jinak.</div>
-<div class="box warn"><b>Jedno pravidlo:</b> prompt zrychlí přehled, ale nekontroluje fakta. Co jde ke klientovi, si vždycky přečti.</div>
-<div class="box"><b>Chcete to mít automatizované, ať se o to nemusíte starat?</b><br>Domluvte si zdarma schůzku a poradíme, co s tím: <a href="https://calendly.com/adaklasek/meet">calendly.com/adaklasek/meet</a></div>
+<div class="box warn"><b>Odhad úspory:</b> 15 minut hledání v pondělí × 4 týdny je zhruba hodina měsíčně. Po nastavení tě to stojí nula minut týdně. Je to odhad, u tebe to může vyjít jinak.</div>
+<div class="box warn"><b>Jedno pravidlo:</b> report zrychlí přehled, ale nekontroluje fakta. Co jde ke klientovi, si vždycky přečti.</div>
+<div class="box"><b>Nepodařilo se ti to napojit, nebo chceš reporty z víc zdrojů (CRM, fakturace, tabulky)?</b><br>Pomůžeme ti to nastavit, nebo postavíme řešení na míru. Domluv si zdarma schůzku: <a href="https://calendly.com/adaklasek/meet">calendly.com/adaklasek/meet</a></div>
 <h2>Další návody</h2>
 <p>Každý týden jedna AI funkce v nástroji, který už používáš. Sleduj <b>Adam | Uptoai</b> na Instagramu a další návody zdarma najdeš na <a href="/zdarma/">uptoai.cz/zdarma</a>.</p>
 </main>
