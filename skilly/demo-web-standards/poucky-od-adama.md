@@ -34,3 +34,5 @@ Každá Adamova připomínka k webu se tu stane obecným pravidlem pro všechny 
 | 2026-12-03 | Zezula | Když klient web už má, nový web musí nabídnout konkrétní benefit (online rezervace, čitelnost pro AI vyhledávače, úspora času), ne jen hezčí vzhled | ne | 1 |
 | 2026-12-03 | Zezula | Když klient rezervaci už vede u třetí strany (doktor.cz, Reservio apod.), nový web ji musí obsahovat: odkaz nebo formulář viditelný z hlavní stránky, s potvrzením odeslání | ne | 1 |
 | 2026-12-03 | obecně | Každý web musí být čitelný pro AI vyhledávače: jeden H1 s oborem a městem, strukturovaná data (JSON-LD), unikátní meta description, FAQ jako text v HTML, sitemap (doplnit do qa_check.py) | ne | 1 |
+| 2026-12-10 | Autoservis Šabatka | Když je na doméně klienta cizí nebo napadený obsah (kasíno, malware), nový web nevychází z jeho obsahu a nepropojuje se s ním. Stavbu přestavby hlásí Adam klientovi, Builder jen zapíše poznámku do předávky | ne | 1 |
+| 2026-12-10 | Autoservis Šabatka | Služby na webu jsou karty s názvem, jednou větou a ikonou nebo fotkou (ne jen seznam v textu), bez vymyšlených cen | ne | 1 |
