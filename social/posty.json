@@ -191,8 +191,8 @@
   "lead_magnet": "https://uptoai.cz/zdarma/efaktura-slovensko/",
   "cta": "uložit + sledovat + AI",
   "podklad": "obsah/social/podklady/2026-12-07-fakturoid-efaktura-sk.md",
-  "buffer_ig": null,
-  "buffer_li": null,
+  "buffer_ig": "6b1a78c465cd15da0356f715",
+  "buffer_li": "6b1a78c4ededef7c06f2404e",
   "poznamka": "Schváleno Adamem 10. 12. 2026. Čeká na zařazení do fronty Bufferu (konektor Buffer musí mít oprávnění k nahrání médií). LinkedIn jako dokument (PDF export z Canvy), IG jako 6 PNG."
  },
  {
@@ -205,8 +205,8 @@
   "lead_magnet": "https://uptoai.cz/zdarma/prompt-na-patek/",
   "cta": "uložit + sledovat + AI",
   "podklad": "obsah/social/podklady/2026-12-04-prompt-na-patek.md",
-  "buffer_ig": null,
-  "buffer_li": null,
+  "buffer_ig": "6b1a78c5f8bdb4a1b1c93ef8",
+  "buffer_li": "6b1a78c59e60d6d5f696a42a",
   "poznamka": "Schváleno Adamem 10. 12. 2026, nahrazuje staré drafty 6b11034fd3dcc50e951be988 (IG) a 6b11034fd3dcc50e951be9c0 (LI) z renderu, které mají staré obrázky. Čeká na zařazení do fronty Bufferu. IG 8 PNG, LinkedIn PDF."
  }
 ]
