@@ -1,0 +1,113 @@
+{
+ "slug": "marketingova-agentura-obchodni-proces",
+ "order": 1,
+ "title": "V marketingové agentuře jsme zkrátili proces založení klienta z 18 minut na 2",
+ "short": "Marketingová agentura zkrátila založení klienta z 18 minut na 2",
+ "client": "Přední česká marketingová agentura, přibližně 30 lidí",
+ "tools": "HubSpot, Make, Slack, Google Drive, Claude, Teamwork",
+ "description": "Automatizace obchodního procesu od založení klienta po nabídku po callu. Založení klienta z 18 minut na 2, obchodníci o cca 15 hodin týdně méně na rutině.",
+ "intro": [
+  "Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy začnete zakládat deal v HubSpotu nebo jiném CRM, vyplňovat veškeré potřebné údaje a vytvářet složku na Google Disku s podklady?"
+ ],
+ "callout": "Na tomto procesu se nám podařilo ušetřit více než 90 % času.",
+ "stats": [
+  [
+   "18 → 2 min",
+   "založení klienta"
+  ],
+  [
+   "cca 15 h",
+   "týdně méně práce obchodníka"
+  ],
+  [
+   "cca 10 %",
+   "ztracených dealů, dnes hlídané automaticky"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "Výchozí stav",
+   "p": [
+    "Každý nový klient znamenal ruční práci: založit deal v HubSpotu, založit složku na Disku včetně příslušných podsložek, vytvořit kanál ve Slacku, přizvat lidi, nastavit podklady, vytvořit úkol v Teamworku a doplnit chybějící údaje. Seniornímu obchodníkovi to v průměru zabralo 18 minut, když všechno šlo tak, jak mělo.",
+    "Obchodníci si navíc před každým callem sami dohledávali informace o firmě i o lidech, kteří na call přijdou, a nabídky psali ručně."
+   ]
+  },
+  {
+   "h": "Problém",
+   "p": [
+    "Zhruba desetina dealů nedopadla jen proto, že po callu nikdo včas neposlal follow-up s nabídkou. Příprava na call a psaní nabídek zabíraly obchodníkům hodiny týdně, které jim chyběly na samotný prodej."
+   ]
+  },
+  {
+   "h": "Jak probíhala spolupráce",
+   "steps": [
+    "Nejprve jsme provedli celkový audit obchodního procesu.",
+    "Pak jsme postupně procházeli jednotlivé automatizace a přesně definovali, co se musí stát, aby se deal mohl posunout dále.",
+    "Na základě přesně stanovených kroků jsme vytvořili architekturu sales procesu a rutinní kroky automatizovali podle pravidel.",
+    "Po implementaci následovalo 14denní zkušební období, kdy jsme automatizace sledovali a kontrolovali, jestli všechno běží, jak má."
+   ]
+  },
+  {
+   "h": "Řešení",
+   "p": [
+    "Sada automatizací v Make s napojením na HubSpot, Slack, Google Drive a Claude:"
+   ],
+   "items": [
+    [
+     "Založení klienta",
+     "po vytvoření dealu v HubSpotu vznikne složka na Google Disku a kanál ve Slacku pro klienta i pro obchodní tým."
+    ],
+    [
+     "Hlídání neaktivních dealů",
+     "deal bez pohybu dostane upozornění dřív, než vychladne."
+    ],
+    [
+     "Analýza klienta",
+     "podklady z veřejných rejstříků a webu firmy připravené před callem, včetně toho, na co je potřeba se doptat."
+    ],
+    [
+     "Příprava na call",
+     "otázky na schůzku, profil člověka, který se callu účastní, a na co si dát pozor."
+    ],
+    [
+     "Pravděpodobnost dealu",
+     "odhad šance na uzavření podle dostupných dat."
+    ],
+    [
+     "Nabídka",
+     "osobní prezentace s nabídkou je připravena automaticky pár minut po callu. Obchodník ji jen zkontroluje spolu s připraveným follow-up e-mailem a pošle."
+    ]
+   ]
+  },
+  {
+   "shots": true
+  },
+  {
+   "h": "Výsledky",
+   "table": [
+    [
+     "Založení klienta",
+     "18 min",
+     "2 min"
+    ],
+    [
+     "Ztracené dealy kvůli nedostatku času",
+     "cca 10 %",
+     "nyní hlídané automaticky"
+    ],
+    [
+     "Příprava obchodníka",
+     "manuální",
+     "automatická"
+    ]
+   ]
+  }
+ ],
+ "quote": "Za poslední 3 týdny se toho podařilo dokončit víc než za poslední půlrok.",
+ "quote_by": "Feedback týmu klienta",
+ "result": "V marketingové agentuře jsme zkrátili vytvoření klienta a navazujících kroků o 90 %, konkrétně z 18 minut na dvě. Pokud vás zajímá úspora na obchodním procesu, dosaďte si fixní hodinovou mzdu obchodníka a jejich počet v týmu.",
+ "cta_h": "Zaujalo vás to?",
+ "cta_p": "Pokud byste měli zájem o něco podobného, ozvěte se nám, nebo si rovnou zarezervujte bezplatnou konzultaci. Podíváme se na to, co by šlo automatizovat u vás.",
+ "cta_btn": "Rezervovat bezplatnou konzultaci",
+ "date": "2026-11-29"
+}

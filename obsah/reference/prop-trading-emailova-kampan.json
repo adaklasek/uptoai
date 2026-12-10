@@ -1,0 +1,110 @@
+{
+ "slug": "prop-trading-emailova-kampan",
+ "order": 2,
+ "title": "Prop tradingové firmě jsme zvýšili open rate ze 4 % na 21 % a ušetřili 65 % času na komunikaci",
+ "short": "Prop trading: open rate ze 4 % na 21 %, o 65 % méně času na komunikaci",
+ "client": "Prop tradingová firma z USA, 60 lidí",
+ "tools": "Brevo, Make, Intercom, vlastní API",
+ "description": "Automatizace e-mailové komunikace pro 15 000 nových kontaktů měsíčně. Open rate ze 4 % na 21 %, tržby přibližně o 15 % výš a o 65 % méně času na komunikaci.",
+ "intro": [
+  "I když se může zdát, že všechno jede, jak má, nemusí to tak vždy být. Kampaň běží, tržby jsou, noví klienti taky, tak co by se mělo řešit?",
+  "Problém je v tom, že na stole necháváte spoustu peněz, které stačí sebrat a od kterých vás dělí jen správné nastavení kampaní. Přesně to byl případ našeho klienta. Pomohli jsme mu zvýšit open rate kampaní ze 4 % na 21 % a správnou optimalizací snížit čas supportu strávený komunikací přibližně o 65 %."
+ ],
+ "callout": null,
+ "stats": [
+  [
+   "4 % → 21 %",
+   "open rate e-mailů"
+  ],
+  [
+   "cca +15 %",
+   "tržby"
+  ],
+  [
+   "−65 %",
+   "času na komunikaci"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "Výchozí stav",
+   "p": [
+    "Firma získává přibližně 15 000 nových kontaktů měsíčně. Kampaně se posílaly ručně a všichni dostávali stejné sdělení bez ohledu na to, v jaké fázi zákazník je a o jaký produkt se zajímá."
+   ]
+  },
+  {
+   "h": "Problém a jeho cena",
+   "p": [
+    "Při 15 000 nových kontaktech měsíčně nešlo ručně oslovit každého ve správný moment. Open rate se držel kolem 4 %, většina e-mailů zůstala nepřečtená a kontakty se nezměnily v platící zákazníky.",
+    "Firma neměla správně nastavené pokročilé filtry, neměla definované lifecycle stages ani segmenty zákazníků a všechny házela do jednoho pytle."
+   ]
+  },
+  {
+   "h": "Jak probíhala spolupráce",
+   "p": [
+    "Nejprve jsme detailně zmapovali všechny procesy a spolupracující týmy. Definovali jsme zákaznickou cestu, navrhli ideální cestu zákazníka a k ní přiřadili lifecycle stages. Pak jsme určili situace, kdy se zákazník mezi stages přesouvá, a k těmto bodům přiřadili triggery, které spouští automatickou komunikaci. Na systému dál pracujeme."
+   ]
+  },
+  {
+   "h": "Řešení",
+   "p": [
+    "Celá e-mailová kampaň zautomatizovaná v Brevu:"
+   ],
+   "items": [
+    [
+     "Zákaznická cesta",
+     "návrh životního cyklu od registrace po opakovaný nákup."
+    ],
+    [
+     "Segmenty podle produktu",
+     "automatické zařazení zákazníka podle předem stanovených kritérií."
+    ],
+    [
+     "Triggery podle vlastností kontaktu",
+     "e-mail odchází ve chvíli, kdy se u kontaktu něco změní, ne podle kalendáře."
+    ],
+    [
+     "Uvítací dopis od CEO",
+     "osobní dopis pro každý nový kontakt."
+    ],
+    [
+     "Personalizovaná sekvence",
+     "e-maily pro zákazníky, kteří by jinak nepřišli."
+    ]
+   ],
+   "after": "Vedle toho jsme pomohli postavit vlastního AI agenta trénovaného pro zákaznickou podporu a zautomatizovali část práce risk týmu."
+  },
+  {
+   "h": "Výsledky",
+   "table": [
+    [
+     "Open rate",
+     "4 %",
+     "21 %"
+    ],
+    [
+     "Tržby",
+     "výchozí stav",
+     "přibližně +15 %"
+    ],
+    [
+     "Čas risk týmu",
+     "100 %",
+     "35 %"
+    ],
+    [
+     "Odesílání kampaní",
+     "ručně",
+     "automaticky"
+    ]
+   ]
+  }
+ ],
+ "quote": "V e-mailové schránce u nás v supportu je zhruba třetina toho, co tam bylo předtím.",
+ "quote_by": "Feedback týmu klienta",
+ "result": "U klienta jsme nesnížili jen nároky na manuální zákaznickou péči. Postavili jsme systém a pravidla, díky kterým firma automaticky reaguje na to, v jaké fázi se zákazník nachází, bez lidského zásahu. Díky personalizaci, doručení ve správnou chvíli a ohledu na aktuální situaci zákazníka jsme open rate zvedli více než čtyřnásobně a zároveň zvýšili prodeje a zlepšili zkušenost zákazníků s podporou.",
+ "cta_h": "Chcete podobný výsledek u sebe?",
+ "cta_p": "Za 30 minut projdeme vaše procesy a řekneme, co automatizovat jako první a kolik to může ušetřit nebo přinést.",
+ "cta_btn": "Rezervovat bezplatnou konzultaci",
+ "date": "2026-11-29"
+}
