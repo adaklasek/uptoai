@@ -5,7 +5,7 @@
  "short": "Marketingová agentura zkrátila založení klienta z 18 minut na 2",
  "client": "Přední česká marketingová agentura, přibližně 30 lidí",
  "tools": "HubSpot, Make, Slack, Google Drive, Claude, Teamwork",
- "description": "Automatizace obchodního procesu od založení klienta po nabídku po callu. Založení klienta z 18 minut na 2, obchodníci o cca 15 hodin týdně méně na rutině.",
+ "description": "Automatizace obchodního procesu od založení klienta po nabídku po callu. Založení klienta z 18 minut na 2, obchodníci o cca 13 hodin týdně méně na rutině.",
  "intro": [
   "Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy začnete zakládat deal v HubSpotu nebo jiném CRM, vyplňovat veškeré potřebné údaje a vytvářet složku na Google Disku s podklady?"
  ],
@@ -16,7 +16,7 @@
    "založení klienta"
   ],
   [
-   "cca 15 h",
+   "cca 13 h",
    "týdně méně práce obchodníka"
   ],
   [

@@ -29,7 +29,7 @@ Znáte to? Zavolá vám klient. Pošle vám poptávku s otázkou na cenu. Vy za�
 
 **Souhrn v číslech**
 - Založení klienta: z 18 minut na 2 minuty
-- Čas obchodníka: o cca 15 hodin týdně méně
+- Čas obchodníka: o cca 13 hodin týdně méně
 - Ztracené dealy: cca 10 % ztrát, dnes hlídané automaticky
 
 **Výchozí stav**
@@ -58,7 +58,7 @@ Sada automatizací v Make s napojením na HubSpot, Slack, Google Drive a Claude:
 |---|---|---|
 | Založení klienta | 18 min | 2 min |
 | Ztracené dealy kvůli nedostatku času | cca 10 % | nyní hlídané automaticky |
-| Příprava obchodníka | manuální | automatická cca 12 h týdně méně |
+| Příprava obchodníka | manuální | automatická cca 13 h týdně méně |
 
 **Feedback:** "Za poslední 3 týdny se toho podařilo dokončit víc než za poslední půlrok."
 
