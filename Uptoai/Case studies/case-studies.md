@@ -74,7 +74,7 @@ Pokud byste měli zájem o něco podobného, neváhete se nám ozvat, nebo si s 
 
 ## Prop tradingové firmě jsme zvýšili open rate ze 4 % na 21 % a ušetřili 65% času na komunikaci
 
-stav: **koncept**, anonymně. Na webu už je kratší verze: `reference/prop-trading-emailova-kampan/`. Tu je potřeba nahradit tady touto studií. 
+stav: **hotovo**, anonymně. Na webu už je kratší verze: `reference/prop-trading-emailova-kampan/`. Tu je potřeba nahradit tady touto vylepšenou studií. 
 Klient: prop tradingová firma z USA, 60 lidí
 Nástroje: Brevo, Make, Intercom, Custom API
 
