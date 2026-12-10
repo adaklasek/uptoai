@@ -58,8 +58,14 @@ Volba stylu, palety, variant a kompozice, komunikace s ChatGPT, opravy, nové š
 
 ### Konzistence a dotažení (od 8. 12. 2026, Adam je nespokojený)
 Adam: posty jsou nedotažené, prvky se neopakují stejně, šablony jsou rozsypané. Závazné:
-1. **Nikdy nekresli post od nuly.** Vždy duplikuj schválenou šablonu z `01_TEMPLATES` (nebo nejnovější verzi z `00_TEMPLATE_DRAFTS`) a měň jen texty a obrázky. Rozložení, písmo a velikosti zůstávají.
+1. **Nikdy nekresli post od nuly.** Vždy duplikuj šablonu z `01_TEMPLATES` (`FAHcagru7ec`) a měň jen texty a obrázky. Rozložení, písmo a velikosti zůstávají.
 2. **Pevné prvky na stejném místě na každém slidu a v každém designu:** logo Uptoai (Upto + tučné ai, bez mezery) vlevo dole, stejná velikost a odsazení; vodoznak/číslování slidů na stejné pozici. Bere se z Components (`DAHdD-AVnis`), nekopíruje se z jiného postu s odlišnou pozicí.
 3. **Tlačítka a CTA** ("Ulož si na později", "Posuň dál", "Sleduj mě") jsou jeden prvek v Components, vždy ve stejné pozici, nikdy rozsypané přes více řádků. Po úpravě otevři každý slide přes read-design a zkontroluj: text není rozdělený na řádky uprostřed slova, nic nepřesahuje okraj, kruhy jsou pravidelné.
 4. **Dotažení před nahlášením:** design je hotový až po kontrole všech slidů (hook na prvním, CTA na posledním, logo na všech, čeština bez chyb). Nahlásit jako hotový nesmíš design, který jsi nezkontroloval slide po slidu.
 5. **Odpověď na každý komentář je povinná.** Každé vlákno dostane odpověď `Hotovo: co jsem změnil` nebo `Nesplněno: proč a co potřebuješ`. Nikdy žádná odpověď neznamená chybu. Na začátku každého běhu projdi komentáře ve všech složkách (00_TEMPLATE_DRAFTS, 02_WORKINGS, Posty ke schválení) a neodpovězené zpracuj jako první, před novou prací.
+
+### Šablony jen z 01_TEMPLATES (od 8. 12. 2026, Adam, závazné)
+- **Nové šablony netvoř.** Do `00_TEMPLATE_DRAFTS` (`FAHc3nuyu3s`) nezakládej nic nového (ani kopie, ani pokusy). Adam ji považuje za nepoužitelný odpad: rozházený layout, žádné obrázky a systematické bloky, vše musel předělávat. Starý obsah složky nepoužívej jako předlohu.
+- **Každý post = kopie šablony z `01_TEMPLATES`** do `02_WORKINGS` jako `NNN název`. Šablona má: úvodní slide, očíslované slidy obsahu, poslední slide s výzvou ke sledování profilu a „napiš AI do komentáře“ (poslíš dokument), na každém slidu logo Uptoai na pevném místě, tlačítko „Posuň dál“ a na posledním slidu „Ulož si na později“. Vše je v šabloně hotové, **zkopíruj to beze změny** (loga, tlačítka, pozice), měň jen texty a obsahové prvky.
+- Chybí-li šabloně něco pro daný obsah (další slide, infografika), přidej nový prvek na kopii v 02_WORKINGS podle vzhledu šablony. Šablonu v 01 nikdy nepřepisuj.
+- Když by dobrý výsledek vyžadoval novou šablonu, napiš to Adamovi do komentáře u designu a nic netvoř.

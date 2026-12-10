@@ -5,7 +5,9 @@ agent: "[[social-media]]"
 
 # Inspirace na sociální sítě
 
-Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, agent je při každém běhu projde a hledá v nich nové věci), B) Příspěvky k replikaci (virální posty, často anglické, z každého vznikne český podklad), C) tvoje hlasovky v `Nápady na posty.md`. Sem házej odkazy, každý na vlastní řádek s pomlčkou. Poznámka je dobrovolná, stačí jen odkaz (screenshot přetáhni pod odkaz, Instagram a LinkedIn agent bez přihlášení často nenačte). Social Media agent si sám zjistí, co to je, a doplní za odkaz krátký popis v hranatých závorkách. Řádky mezi nadpisy přesouváš ty.
+Jeden funnel na tvorbu postů. Sekce 1 až 3 jsou vstupy, sekce 4 je to, co z nich agent rozpracoval. Sem házej odkazy, každý na vlastní řádek s pomlčkou. Poznámka je dobrovolná, stačí jen odkaz (screenshot přetáhni pod odkaz, Instagram a LinkedIn agent bez přihlášení často nenačte). Social Media agent si sám zjistí, co to je, a doplní za odkaz krátký popis v hranatých závorkách. Řádky mezi nadpisy přesouváš ty.
+
+Tok: **1 + 2 + 3** (účty, příspěvky k replikaci, tvoje nápady) → agent z každého rozpracuje podklad do vícestránkového karuselu (hook, očíslované slidy, hodnota, silné CTA, popisky IG a LinkedIn) → **4. Rozpracované posty** → sazba v Canvě podle šablon z `01_TEMPLATES`.
 
 ## 1. Účty na inspiraci
 - https://x.com/EXM7777
@@ -38,8 +40,36 @@ Tři zdroje podkladů: A) účty a weby v sekci Účty na inspiraci (statické, 
 - [ ] 
 
 ## 3. Mé vlastní nápady
+Piš cokoli: větu, přepis hlasovky, odkaz. Detaily odsazeně pod bod, screenshot přes Ctrl+V. Agent při každém běhu (Po-Pá 6:47 a 15:47) vezme všechny nezaškrtnuté body, rozpracuje je do sekce 4 a bod zaškrtne s odkazem na podklad. Když něčemu nerozumí, připíše pod bod `> Otázka: ...`, odpověz pod to a bod nech nezaškrtnutý. Nebo napiš do chatu "zpracuj nápady na posty".
 
+- [ ] Příspěvek o tom, jak díky Obsidianu můžu pro AI držet kontext a řídit agenty
 - [ ] 
+
+## 4. Rozpracované posty
+Přehled vede agent po každém běhu. Každý post má podklad v `obsah/social/podklady/` (hook, slidy doslova, CTA, popisek IG a LinkedIn zvlášť), který můžeš otevřít a upravit. Zdroj podkladu: `adam` (sekce 3), `inspirace` (sekce 1), `replikace` (sekce 2). Stav v hlavičce podkladu: `koncept`, `ke-grafice`, `v-canve`, `ke-schvaleni`, `schvaleno`, `publikovano`, `pozastaveno` (agent ho nechá být, dokud to nezměníš). Schválíš přesunem designu do 03_APPROVED, agent pak naplánuje v Bufferu.
+
+### K sazbě (ke-grafice)
+(čekají, až se uvolní místo v 02_WORKINGS, limit 6 rozpracovaných designů; stav 8. 12.)
+- [[2026-12-08-chatgpt-dots]] ChatGPT dots nově v EU na Plus (inspirace, nové 8. 12.)
+- [[2026-12-07-notion-notetaker]] Notion Notetaker: z callu rovnou úkoly (inspirace, nové 7. 12.)
+- [[2026-12-07-fakturoid-efaktura-sk]] eFaktúra na Slovensku od ledna 2027 (inspirace, nové 7. 12.)
+- [[2026-12-01-fakturace-z-chatu]]
+- [[2026-12-01-gemini-gmail-cesky]]
+- [[2026-12-03-chatgpt-vlastni-instrukce]]
+- [[2026-12-04-prompt-na-patek]]
+- [[pet-automatizaci-pro-freelancera]]
+- [[reel-emaily-tridi-ai]]
+- [[profil-pripnuty-1-kdo-jsem]], [[profil-pripnuty-3-zdarma]], [[profil-highlights-stories]]
+
+### Koncepty (agent dopisuje)
+
+### V Canvě (v-canve, ke-schvaleni)
+- 001 až 003 Reklamy ze sloganů, 02_WORKINGS
+- 004 [[2026-12-07-gmail-odpoved-na-poptavku]] Gmail: automatická odpověď na poptávku, 02_WORKINGS
+- 005 [[reklama-005]], 006 [[reklama-006]], 02_WORKINGS
+(schválíš přesunem do 03_APPROVED, agent pak naplánuje v Bufferu)
+
+### Publikováno
 
 # Hotovo
 - [x] Napsat poznámky

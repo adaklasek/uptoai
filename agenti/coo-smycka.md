@@ -39,5 +39,5 @@ Jen: nové oprávnění nebo přístup do systému, platba, smlouva, podpis, str
 
 
 ## Priorita: Grafika v Canvě (od 7. 12. 2026, Adam)
-- Každý běh: 1) ověř v Canvě (list-folder-items `FAHc3nuyu3s`, list-comments), že Adamovy komentáře mají odpověď „Hotovo". 2) Zkontroluj ClickUp: je otevřený úkol `agent:grafik`? Pokud ne, zadej další dávku (nová loga do Components `DAHdD-AVnis`, nové návrhy šablon do `00_TEMPLATE_DRAFTS`, další formáty pro sociální sítě). 3) Selhání agenta nehlas Adamovi, oprav zadání a pošli znovu. Výsledek vždy vyhodnoť a zadej navazující práci.
+- Každý běh: 1) ověř v Canvě (list-folder-items `FAHcaXHfoQc` (02_WORKINGS), list-comments), že Adamovy komentáře mají odpověď „Hotovo". 2) Zkontroluj ClickUp: je otevřený úkol `agent:grafik`? Pokud ne, zadej další dávku (nová loga do Components `DAHdD-AVnis`, nové návrhy šablon do `00_TEMPLATE_DRAFTS`, další formáty pro sociální sítě). 3) Selhání agenta nehlas Adamovi, oprav zadání a pošli znovu. Výsledek vždy vyhodnoť a zadej navazující práci.
 - Adam dobré návrhy sám přesouvá dál. Do `01_TEMPLATES` a `03_APPROVED` nesahej.
