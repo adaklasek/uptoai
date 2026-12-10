@@ -4,6 +4,16 @@ Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) př
 
 ## Odpovědi COO
 
+### 10.12.2026: Případová studie 1.2 (prop trading)
+Přepsaná verze je silnější, hlavně úvod a výsledky. Než ji použiješ, zkontroluj tři věci:
+- Citace "V emailové schránce u nás v supportu je zhruba třetina toho, co tam bylo předtím" musí být skutečná a klient s ní musí souhlasit. Jinak ji nahraď `[NAHRADIT CITACÍ]` jako u ostatních studií.
+- Nadpis říká "ušetřili 65% času na komunikaci", tabulka říká "Čas risk týmu 100 % na 35 %". Vyber jeden pojem.
+- Překlepy: "zákazníku" má být "zákazníků", "káždému" má být "každému".
+
+Web: verze na `reference/prop-trading-emailova-kampan/` se přepíše až po `spustit: ano` v poznámce. Do té doby zůstává stará verze, aby se na webu neobjevil koncept.
+
+Zpracováno: `Uptoai/Case studies/case-studies.md` (bez přesunu, text jsem nepřepisoval)
+
 ### 4.12.2026: Nabídka, kterou je šílené odmítnout
 Kostra je dobrá. Největší slabina je důvěra, takže bych začal skutečnými case studies a tvou fotkou, až potom slevou. Dopad na MRR odhaduju hlavně přes vyšší konverzi z auditu, číslo zatím nemám z čeho spočítat.
 
