@@ -65,6 +65,7 @@ Adam: posty jsou nedotažené, prvky se neopakují stejně, šablony jsou rozsyp
 5. **Odpověď na každý komentář je povinná.** Každé vlákno dostane odpověď `Hotovo: co jsem změnil` nebo `Nesplněno: proč a co potřebuješ`. Nikdy žádná odpověď neznamená chybu. Na začátku každého běhu projdi komentáře ve všech složkách (00_TEMPLATE_DRAFTS, 02_WORKINGS, Posty ke schválení) a neodpovězené zpracuj jako první, před novou prací.
 
 ### Šablony jen z 01_TEMPLATES (od 8. 12. 2026, Adam, závazné)
+- **Staré drafty jsou od 10. 12. 2026 v Canvě ve složce `99_ARCHIV` (`FAHdUTVb3IE`), nepoužívej je.** `00_TEMPLATE_DRAFTS` obsahuje jen Components a 4 nové návrhy založené COO podle `01_TEMPLATES` (10. 12.).
 - **Nové šablony netvoř.** Do `00_TEMPLATE_DRAFTS` (`FAHc3nuyu3s`) nezakládej nic nového (ani kopie, ani pokusy). Adam ji považuje za nepoužitelný odpad: rozházený layout, žádné obrázky a systematické bloky, vše musel předělávat. Starý obsah složky nepoužívej jako předlohu.
 - **Každý post = kopie šablony z `01_TEMPLATES`** do `02_WORKINGS` jako `NNN název`. Šablona má: úvodní slide, očíslované slidy obsahu, poslední slide s výzvou ke sledování profilu a „napiš AI do komentáře“ (poslíš dokument), na každém slidu logo Uptoai na pevném místě, tlačítko „Posuň dál“ a na posledním slidu „Ulož si na později“. Vše je v šabloně hotové, **zkopíruj to beze změny** (loga, tlačítka, pozice), měň jen texty a obsahové prvky.
 - Chybí-li šabloně něco pro daný obsah (další slide, infografika), přidej nový prvek na kopii v 02_WORKINGS podle vzhledu šablony. Šablonu v 01 nikdy nepřepisuj.
