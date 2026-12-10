@@ -80,3 +80,7 @@ Máte na Slovensku vyřešeno, nebo to necháváte na prosinec?
 {"type":"cta","title":"Pošli to kolegovi ze Slovenska","items":["Ulož si příspěvek","Sleduj profil, tenhle profil už možná nikdy neuvidíš","Napiš AI do komentáře"]}
 ]}
 ```
+
+
+## FINÁLNÍ LinkedIn (Adam, 10. 12. 2026, ve frontě v Buffer `6b1a78c4ededef7c06f2404e`)
+Fakturujete Slovenským odběratelům? Pak máte do ledna 2027 poslední týdny na změnu, kterou nejde odložit: povinnou eFaktúru. (celé znění je v Bufferu a vzor je v `skilly/social-viral-content/SKILL.md`, sekce Vzor Adamových finálních textů)

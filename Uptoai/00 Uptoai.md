@@ -8,6 +8,7 @@ Jediný vstup do vaultu. Když chceš něco napsat, najdeš to tady.
 | `Web Feedback/` | [[Web Points to Improve]]: co zlepšit na uptoai.cz | ty, Web agent |
 | `Nápady/` | slogany na posty, inspirace na sociální sítě | ty, Social Media agent |
 | `Case studies/` | [[case-studies]]: studie v Drafts a Done, z nich vznikají reference na webu | ty, Case Study agent |
+| `Know-how/` | [[automatizace efaktury]]: příležitosti a balíčky, které bychom mohli prodávat | ty, COO |
 | `Archiv/` | co nepoužíváš (staré návody, zkratky) | nikdo |
 
 ## Mimo složku Uptoai (zůstává v rootu, agenti to čtou podle cesty)

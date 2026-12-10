@@ -104,3 +104,7 @@ Všechna čísla jsou odhad s výpočtem (15 min × 4 týdny = 60 min). Názvy n
  ]
 }
 ```
+
+
+## FINÁLNÍ Instagram (Adam, 10. 12. 2026, ve frontě v Buffer `6b1a78c5f8bdb4a1b1c93ef8`)
+Automatické reporty a dashboardy bez toho, aniž byste museli hnout prstem? Tenhle prompt vám je bude nosit na zlatém podnose! (celé znění je v Bufferu). LinkedIn verze `6b1a78c59e60d6d5f696a42a` je napsaná podle stejného vzoru a končí výzvou na zdarma schůzku. Prompt na webu má krok 4 s naplánovanou úlohou (týdenní report a plán).

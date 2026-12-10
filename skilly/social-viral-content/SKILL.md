@@ -17,6 +17,17 @@ Co chce slyšet: "tohle si nastavíš za 15 minut a ušetří ti to X hodin týd
 - Lehký humor a nadsázka OK, ironie na úkor čtenáře ne.
 - Česky přirozeně: "faktura", "e-mail", "nástroj". Anglické názvy jen u produktů a tlačítek tak, jak je uživatel vidí.
 
+## Vzor Adamových finálních textů (10. 12. 2026), PLATÍ PRO KAŽDÝ POST
+Adam sám dopsal finální znění dvou postů. Piš podle nich:
+- **LinkedIn mluví na firmy, vykání množného čísla** ("Fakturujete…", "Chtěli byste…"). Instagram tyká ("Chceš…", "Ulož si příspěvek").
+- Začátek: přímá otázka nebo tvrzení s důsledkem ("Fakturujete Slovenským odběratelům? Pak máte do ledna 2027 poslední týdny…"), ne obecný úvod.
+- Střed: co se mění, koho se to týká, co z toho firma má. Jedna věta o tom, že to vím z praxe u klientů ("Z automatizací u klientů vím…"), jen obecně a pravdivě.
+- Pak věta o tom, co jsem zdarma připravil ("Zdarma jsem připravil prompt, který stačí vložit do vašeho AI").
+- **Každý LinkedIn post končí výzvou k akci podle obsahu.** Výchozí: "Chtěli byste toto řešení automatizovat, abyste se o X vůbec nemuseli starat? Domluvte si zdarma schůzku, kde vám poradíme, co s tím!" (X podle tématu: faktury, reporty, e-maily…).
+- Instagram končí: "Chceš další prompty k vyzkoušení? Ulož si příspěvek, sleduj mě a napiš do komentáře AI, a já ti pošlu celý prompt."
+- Texty bez hashtagů, pokud Adam žádné nedal. Žádné em dashes.
+- Prompt na webu k postu musí odpovídat tomu, co post slibuje (u Prompt na pátek: naplánovaná úloha a automatický týdenní report a plán).
+
 ## Pravidla z Adamova feedbacku (1. 12. 2026), PLATÍ PRO KAŽDÝ POST
 Platí pro karusel, reel i jeden obrázek. Zdroj: komentáře Adama v Canvě. Přednost před vším níže. Než post odevzdáš, projdi je jedno po druhém.
 

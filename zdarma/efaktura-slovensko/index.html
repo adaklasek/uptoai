@@ -72,9 +72,32 @@ Fakturu vystav jako obvykle a odešli ji přes Peppol z jejího detailu, nebo si
 ☐ Tarif není Zdarma (e-fakturace je od tarifu Na lehko)
 ☐ Údaje na faktuře jsou zkontrolované, po odeslání nejdou měnit</div>
 
+<h2>Prompt do AI: kontrola faktur před eFaktúrou</h2>
+<p>Vlož ho do ChatGPT, Claude nebo Gemini spolu s ukázkou svých faktur nebo seznamem odběratelů. <b>Před vložením nahraď jména, DIČ a částky písmeny a čísly</b> (odběratel A, DIČ XXXX), ať v chatu nic citlivého nezůstane.</p>
+<div class="q">Jsi můj asistent pro přípravu na slovenskou eFaktúru od 1. 1. 2027. Pracuj jen s údaji, které jsem vložil níže. Nic si nedomýšlej a nevymýšlej si pravidla, která neznáš.
+
+ÚKOL
+1. Projdi seznam odběratelů a ukázkové faktury. U každého odběratele označ, jestli chybí údaj, který budu pro e-fakturu potřebovat (název firmy, adresa, IČO, DIČ nebo IČ DPH, e-mail).
+2. Rozděl odběratele do tří skupin: slovenský plátce DPH, slovenský neplátce, ostatní. U skupiny "ostatní" napiš, že je potřeba ověřit, jestli se jich povinnost týká.
+3. Sestav mi pořadí kroků do konce prosince: co udělat, kdo to udělá a do kdy.
+4. Napiš krátký e-mail pro odběratele, kterým je upozorním na změnu a požádám o doplnění chybějících údajů.
+
+VÝSTUP
+Tabulka: odběratel | skupina | co chybí | další krok.
+Pod ní seznam kroků do konce prosince a text e-mailu.
+
+PRAVIDLA
+- Co si nejsi jistý, označ otazníkem a napiš, kde to mám ověřit (finanční správa, můj účetní, nápověda mého fakturačního programu).
+- Nepřidávej odběratele, kteří ve vstupu nejsou.
+- Nejde o právní ani daňové poradenství.
+
+MOJE DATA
+[vlož seznam odběratelů a ukázku faktury]</div>
+
 <h2>Kolik to stojí</h2>
 <p>V placených tarifech máš každý měsíc 5 odeslaných a 5 přijatých e-faktur zdarma, každý další doklad stojí 2 Kč bez DPH. Na tarifu Zdarma e-fakturaci použít nejde.</p>
 
+<div class="box"><b>Chcete to mít automatizované, ať se o to nemusíte starat?</b><br>Domluvte si zdarma schůzku a poradíme, co s tím: <a href="https://calendly.com/adaklasek/meet">calendly.com/adaklasek/meet</a></div>
 <h2>Pošli to dál</h2>
 <p>Znáš někoho ze Slovenska, kdo fakturuje sám? Pošli mu tuhle stránku. Nastav to teď, ne 31. prosince.</p>
 
