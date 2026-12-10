@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="cs"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prompt na pátek: přehled týdne za pět minut | Uptoai</title>
+<meta name="description" content="Hotový prompt do ChatGPT, Claude nebo Gemini, který z e-mailů, kalendáře a poznámek sepíše, co je hotové a co čeká na pondělí.">
+<meta property="og:image" content="https://uptoai.cz/og-image.png">
+<link rel="icon" href="/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/zdarma/zdarma.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QZL82EMB1N"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-QZL82EMB1N');</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;background:#F7F5F0;color:#0E1116;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+.k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#2DBF4A;font-weight:600}
+h1{font-family:Fraunces,serif;font-size:clamp(30px,6vw,46px);line-height:1.08;margin:10px 0 14px}
+h2{font-family:Fraunces,serif;font-size:24px;margin:34px 0 12px}
+p{margin-bottom:12px}
+.box{background:#fff;border:1px solid #DEDAD1;border-radius:12px;padding:18px 20px;margin:14px 0}
+.q{position:relative;font-family:'JetBrains Mono',monospace;font-size:14.5px;background:#fff;border:1px solid #DEDAD1;border-left:5px solid #2DBF4A;border-radius:10px;padding:14px 92px 14px 16px;margin-bottom:10px;white-space:pre-wrap}
+.q button{position:absolute;right:10px;top:10px;font:600 13px Inter,sans-serif;background:#E4F6E8;color:#14812D;border:0;border-radius:8px;padding:6px 10px;cursor:pointer}
+.warn{border-left:5px solid #F2B544}
+small,.s{color:#6B7079;font-size:14px}
+a{color:#14812D}
+</style><link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/nav.css?v=20261205c">
+</head><body>
+<header class="un" id="unNav">
+    <div class="un-in">
+      <a href="/" class="un-logo" aria-label="uptoai domů"><img src="/logo.svg" alt="" width="34" height="34"><span>upto<b>ai</b></span></a>
+      <ul class="un-links" id="unLinks">
+        <li><a class="un-a" href="/#co-stavime">Co stavíme</a></li>
+        <li><a class="un-a" href="/#cenik">Ceník</a></li>
+        <li><a class="un-a" href="/#jak">Jak to probíhá</a></li>
+        <li><a class="un-a" href="/#faq">FAQ</a></li>
+        <li><a class="un-a" href="/reference/">Reference</a></li>
+        <li><a class="un-a" href="/reseni/">Řešení</a></li>
+        <li><a class="un-a" href="/portfolio/">Weby</a></li>
+        <li><a class="un-a" href="/blog/">Blog</a></li>
+        <li><a class="un-cta" href="/#audit">Audit zdarma</a></li>
+        <li><a class="un-flag" href="/en/" hreflang="en" aria-label="English version" title="English version"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7"/></svg></a></li>
+      </ul>
+      <button class="un-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="unLinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </header><main>
+<div class="k">Zdarma · Uptoai</div>
+<h1>Prompt na pátek: přehled týdne za pět minut</h1>
+<p>Pondělí často začíná hledáním: co jsi slíbil, komu máš odpovědět a kdy je termín. Tenhle prompt to udělá za tebe v pátek. Funguje v ChatGPT, Claude i Gemini.</p>
+<div class="box"><b>Jak to funguje:</b> vložíš do chatu data za týden (e-maily, kalendář, poznámky) a pod ně celý prompt. Výstup je tabulka úkolů na pondělí a krátké shrnutí. Zabere to kolem pěti minut.</div>
+
+<h2>Krok 1: Připrav data (a odstraň jména)</h2>
+<p>Potřebuješ tři věci: předměty e-mailů za týden s odesílatelem a datem, termíny z kalendáře a svoje poznámky. <b>Jména klientů a částky nahraď písmeny</b> (klient A, klient B), ať v chatu nic citlivého nezůstane.</p>
+<div class="q">E-maily za týden (předmět | od koho | datum | stav):
+[vlož seznam]
+
+Termíny z kalendáře (datum | událost):
+[vlož seznam]
+
+Moje poznámky:
+[vlož poznámky]</div>
+
+<h2>Krok 2: Vlož celý prompt</h2>
+<p>Zkopíruj ho a vlož pod svoje data. Hranaté závorky nenechávej.</p>
+<div class="q">Jsi můj asistent pro týdenní přehled. Pracuj jen s daty, která jsem vložil výše. Nic si nedomýšlej.
+
+ÚKOL
+1. Shrň, co je hotové.
+2. Vypiš, na co čekám na odpověď (kdo, od kdy, kolik dní).
+3. Seřaď úkoly na pondělí podle termínu a důležitosti.
+4. Navrhni jednu věc, kterou můžu přestat dělat ručně.
+
+VÝSTUP
+Tabulka se sloupci: úkol | kdo | termín | priorita (vysoká, střední, nízká) | další krok.
+Pod tabulkou tři věty shrnutí týdne.
+
+PRAVIDLA
+- Chybí-li datum, napiš "datum chybí", nehádej.
+- Co si nejsi jistý, označ otazníkem.
+- Nepřidávej úkoly, které ve vstupu nejsou.
+- Zkratky místo jmen (A, B, C) ponech, nepokoušej se je rozkrývat.</div>
+
+<h2>Krok 3: Zkontroluj výstup</h2>
+<p>Než tabulce uvěříš, projdi tři věci:</p>
+<div class="box">1. Je tu všechno, na co čekám?<br>2. Sedí termíny s mým kalendářem?<br>3. Nepřibylo něco, co jsem nezadal?</div>
+
+<h2>Bonus: druhé kolo kontroly</h2>
+<p>Pošli ještě tohle a chat ti sám ukáže slabá místa:</p>
+<div class="q">Projdi svůj výstup ještě jednou. Vypiš všechno, co vychází z domněnky a ne z vložených dat. U každé věci napiš, kterou informaci mi chybí doplnit.</div>
+
+<h2>Úpravy podle toho, co děláš</h2>
+<div class="q">Pro práci s klienty: Seskup úkoly podle klienta (A, B, C) a u každého napiš, co čeká na mě a co na klienta.</div>
+<div class="q">Pro týmovou práci: Přidej sloupec "kdo je odpovědný" a označ úkoly, které mám přeposlat dál.</div>
+<div class="q">Na konec měsíce: Z posledních čtyř týdenních přehledů vypiš, co se opakuje a co bych mohl zautomatizovat.</div>
+
+<div class="box warn"><b>Odhad úspory:</b> 15 minut hledání v pondělí × 4 týdny je zhruba hodina měsíčně. Prompt ti zabere pět minut v pátek. Je to odhad, u tebe to může vyjít jinak.</div>
+<div class="box warn"><b>Jedno pravidlo:</b> prompt zrychlí přehled, ale nekontroluje fakta. Co jde ke klientovi, si vždycky přečti.</div>
+<h2>Další návody</h2>
+<p>Každý týden jedna AI funkce v nástroji, který už používáš. Sleduj <b>Adam | Uptoai</b> na Instagramu a další návody zdarma najdeš na <a href="/zdarma/">uptoai.cz/zdarma</a>.</p>
+</main>
+<footer class="zf"><span>© Uptoai · AI automatizace pro firmy a freelancery</span><span><a href="/">uptoai.cz</a> · <a href="/zdarma/">Návody zdarma</a> · <a href="/ochrana-osobnich-udaju/">Ochrana osobních údajů</a></span></footer>
+<script>
+document.querySelectorAll('.q').forEach(q=>{const b=document.createElement('button');b.textContent='Kopírovat';b.onclick=()=>{navigator.clipboard.writeText(q.firstChild.textContent.trim()).then(()=>{b.textContent='Zkopírováno';setTimeout(()=>b.textContent='Kopírovat',1500)}).catch(()=>{})};q.appendChild(b)});
+</script>
+  <script src="/nav.js?v=20261205c" defer></script>
+</body></html>
