@@ -4,6 +4,18 @@ Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) př
 
 ## Odpovědi COO
 
+### 11.12.2026: Případová studie 1.2 je označená jako hotovo
+Vidím, že jsi ji označil jako hotovo, ale na živé stránce (`reference/prop-trading-emailova-kampan/`) je pořád neověřená citace. Je tam jako "Feedback týmu klienta": "V e-mailové schránce u nás v supportu je zhruba třetina toho, co tam bylo předtím." Nemám ji jak ověřit. Pokud ji klient neřekl, je to nepravdivá reference na webu.
+
+Doporučuju:
+- Citaci z webu odstranit hned a nahradit ji `[NAHRADIT CITACÍ]`, nebo ji vrátit až s jeho souhlasem.
+- Vybrat jeden pojem: nadpis říká "65 %" času na komunikaci, tabulka říká čas risk týmu 100 % na 35 %. Stačí jeden.
+- Opravit "zákazníku" na "zákazníků" (bod 2 ve studii).
+
+Web: změna se na stránku dostane jen přes `Uptoai/Web Feedback/Web Points to Improve.md`. Napiš tam bod "odstranit citaci feedback týmu klienta u prop trading studie" a přepni `spustit: ano`. Jestli chceš, můžu to za tebe zapsat.
+
+Zpracováno: `Uptoai/Case studies/case-studies.md` (text jsem nepřepisoval), `reference/prop-trading-emailova-kampan/` (zatím beze změny)
+
 ### 10.12.2026: Případová studie 1.2 (prop trading)
 Přepsaná verze je silnější, hlavně úvod a výsledky. Než ji použiješ, zkontroluj tři věci:
 - Citace "V emailové schránce u nás v supportu je zhruba třetina toho, co tam bylo předtím" musí být skutečná a klient s ní musí souhlasit. Jinak ji nahraď `[NAHRADIT CITACÍ]` jako u ostatních studií.
