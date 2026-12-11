@@ -346,6 +346,12 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 
 ### Řízení a kontrola
 
+**Projektový manažer** (od 11.12.2026)
+- Účel: drží plán k 230 000 Kč MRR do 30. 6. 2027 (`docs/plan-10k.md`), týdně vyhodnocuje skutečnost proti cíli (Google Sheets `plan_kpi`), hledá úzké hrdlo, zadává práci agentům a Adamovi denně píše max 3 věci, které musí udělat sám (Obsidian Dashboard, sekce Plán a fokus (PM)).
+- Platforma: Claude úloha `trig_01QXjrxhofbxLMHVKa1s9pnU`, pracovní list `agenti/projektovy-manazer.md`
+- Spouštěč: Po-Pá 8:07, v pondělí týdenní review
+- Stav: aktivní
+
 **COO smyčka** (od 5.12.2026)
 - Účel: řídicí vrstva. Měří pipeline podle Status, hlídá agenty v `behy`, předává práci přes `fire_trigger` (nahrazuje chybějící n8n tokeny), denně hledá příležitosti k růstu MRR, zakládá úkoly `agent:coo` bez limitu počtu.
 - Platforma: Claude úloha `trig_01BxQFm96QpPRWbXeU7XM3bu`, pracovní list `agenti/coo-smycka.md`, Sonnet
