@@ -34,6 +34,16 @@ QA Score a Output Link dopiš do `Co udělal` ("QA 8/10, https://...").
 Zápis je povinný při chybě a když jsi něco zpracoval. Při Status Error nebo QA pod 7 pošli Adamovi PushNotification.
 Nikdy nezapisuj Běhy do Airtable tabulky Běhy (je prázdná a nepoužívá se).
 
+### Metriky a stropy běhu (od 11.12.2026, povinné)
+Do `behy` přibyly čtyři sloupce za Průběh (M až P). Zapisuj je u každého zapsaného běhu:
+- **M Trvání (min)**: kolik minut běh trval (od začátku do zápisu), zaokrouhleně.
+- **N Kroků (volání nástrojů)**: kolikrát jsi za běh volal nástroje, odhad na desítky stačí.
+- **O Kvalita**: `prošlo` (výstup je hotový a nic se nemuselo opravovat), `opraveno` (hotovo až po opravě, vlastní nebo po QA), `zamítnuto` (výstup se nepoužil), `bez hodnocení` (nešlo posoudit).
+- **P Strop**: `ok`, nebo `překročen kroky` či `překročen čas`.
+
+**Stropy:** jeden běh má nejvýš 60 volání nástrojů a 25 minut. Při dosažení stropu práci bezpečně uzavři (ulož, co je hotové, stav nech konzistentní), zapiš běh se Status `Warning` a ve sloupci P uveď, který strop jsi překročil. Nepokračuj bez limitu a nezačínej další záznam. Zbytek práce převezme další běh.
+Náklady na běh v rutinách nejsou dostupné. Měsíční náklady (předplatné, hosting) sleduje COO z faktur, ne agenti.
+
 ## Práce s repem (víc agentů najednou)
 Do `adaklasek/uptoai` píše víc agentů současně. Každý běh si repo naklonuje čerstvě, pracuje jen ve svých souborech a před pushem udělá `git pull --rebase origin main`. Když push selže, zopakuj pull a push (max 3x). Nikdy `git push --force`. Když rebase skončí konfliktem v cizím souboru, vezmi verzi z `main` a do `Průběh` napiš, co se stalo.
 

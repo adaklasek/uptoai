@@ -1,0 +1,156 @@
+{
+ "slug": "jak-uptoai-provozuje-sama-sebe-agenty",
+ "order": 1,
+ "title": "Jak Uptoai provozuje sama sebe agenty: 415 běhů za 9 dní a zhruba 100 hodin týdně práce navíc",
+ "short": "Vlastní provoz Uptoai: 415 běhů agentů za 9 dní, cca 100 h týdně ušetřené práce",
+ "client": "Uptoai, vlastní provoz agentury (data z vlastního provozu)",
+ "tools": "Claude, n8n, Airtable, ClickUp, Canva, Buffer, Google Sheets, GitHub",
+ "description": "Agentura, která se z velké části řídí sama agenty. 415 běhů za 9 dní, 13 agentů, cca 100 hodin týdně práce, kterou by jinak dělali lidé, a asi 10 hodin dohledu týdně. Včetně toho, co selhalo.",
+ "intro": [
+  "Často slyšíme otázku, jestli AI agenti fungují i mimo ukázky. Proto jsme to zkusili na sobě. Uptoai je malá agentura a velkou část provozu řídí agenti: hledají a obohacují leady, píšou koncepty e-mailů, stavějí a kontrolují demo weby, připravují grafiku, obsah na sociální sítě a hlídají pipeline.",
+  "Tahle studie je z vlastního provozu. Čísla jsou skutečná, z logu běhů za 3. až 11. prosince 2026. Kde jde o odhad, je to výslovně uvedené."
+ ],
+ "callout": "Za 9 dní odběhlo 415 běhů agentů. Naše práce dohledu zabrala odhadem 10 hodin týdně, práce, kterou by jinak dělali lidé, je podle konzervativního odhadu aspoň 100 hodin týdně.",
+ "stats": [
+  [
+   "415",
+   "běhů agentů za 9 dní (13 agentů)"
+  ],
+  [
+   "cca 100 h",
+   "týdně práce, kterou by jinak dělali lidé (dolní odhad)"
+  ],
+  [
+   "cca 10 h",
+   "týdně naše práce dohledu (odhad)"
+  ]
+ ],
+ "sections": [
+  {
+   "h": "Výchozí stav",
+   "p": [
+    "Agentura je malá a chce nabízet provozní automatizaci firmám s 10 až 100 lidmi. Aby to bylo důvěryhodné, musí ji sama používat. Chtěli jsme proto ověřit, kolik práce za nás agenti opravdu udělají a kolik času stojí jejich dohled."
+   ]
+  },
+  {
+   "h": "Problém",
+   "p": [
+    "Bez lidí by tentýž provoz vyžadoval několik pozic naráz: výzkumníka firem, webdesignéra a vývojáře, kontrolora kvality, grafika, tvůrce obsahu a koordinátora, který hlídá, co se kdy má stát. U malé agentury to není reálné. Zároveň u agentů hrozí, že ztratíte přehled, co dělají a jak dobře."
+   ]
+  },
+  {
+   "h": "Jak to funguje",
+   "steps": [
+    "Každý agent má pracovní list s jasným úkolem, vstupem, výstupem a limitem počtu záznamů za běh.",
+    "Agenti si práci předávají přes jednoduché stavy v Airtable (nový lead, rozpracovaný web, připraveno ke schválení).",
+    "Každý běh se zapisuje do tabulky běhů: kdo běžel, co udělal, jak to dopadlo a případná chyba.",
+    "Web a e-maily prochází kontrolou kvality dřív, než je uvidí člověk. Nic se nikomu neodesílá bez schválení.",
+    "Koordinátor (další agent) hlídá pipeline, předává práci dál a zakládá úkoly. Člověk rozhoduje o odeslání, platbách a strategii."
+   ]
+  },
+  {
+   "h": "Co za 9 dní agenti udělali",
+   "p": [
+    "Za 3. až 11. prosince 2026 zapsali agenti 415 běhů. Velkou část práce tvořily weby: 67 běhů rešerše firem, 132 běhů stavby a přepracování webů a 84 kontrol kvality. K tomu přibylo 35 běhů grafiky v Canvě, 40 běhů koordinátora a řada menších úloh."
+   ],
+   "items": [
+    [
+     "Hotová práce",
+     "121 běhů skončilo úspěšně, 150 částečně (výsledek vznikl, ale část se musela dokončit nebo opravit), 117 běhů nemělo co dělat, protože fronta byla prázdná."
+    ],
+    [
+     "Chyby",
+     "26 běhů (6 %) skončilo chybou. Hlavní příčiny: chybějící přístup ke zdroji fotek pro weby a odmítnutá oprávnění v běhu, u kterého nebyl nikdo, kdo by je potvrdil."
+    ],
+    [
+     "Výstupy v provozu",
+     "491 leadů v CRM, 266 konceptů e-mailů, 70 leadů s hotovým demo webem, 13 příspěvků na sociální sítě a 6 návodů zdarma na webu."
+    ],
+    [
+     "Kontrola kvality",
+     "Kontrola webů vrátila práci k přepracování v několika kolech. U jednoho webu se Builder s kontrolou potkal šestkrát, než byl výsledek v pořádku."
+    ]
+   ]
+  },
+  {
+   "h": "Kolik práce to ušetřilo (odhad)",
+   "p": [
+    "Do hodin jsme to přepočítali konzervativně. U každé činnosti jsme odhadli, kolik by jedna produktivní dávka trvala člověku, a započítali jen běhy, které něco vytvořily (úspěšné a částečné). Rešerše firmy 40 minut, kolo stavby nebo přepracování webu 2 hodiny, kontrola webu 30 minut, grafika v Canvě 1,5 hodiny, podklad pro příspěvek 1,5 hodiny, koordinace půl hodiny.",
+    "Vyšlo cca 270 hodin za 9 dní, tedy zhruba 210 hodin týdně. Je to horní odhad, protože jednotkové časy jsou jen naše odhady. Proto pro další výpočty bereme polovinu, tedy asi 100 hodin týdne. Naše práce dohledu (zadávání, zpětná vazba, schvalování) je odhadem 10 hodin týdně."
+   ]
+  },
+  {
+   "h": "Výsledky",
+   "table": [
+    [
+     "Rešerše firem pro web",
+     "cca 39 h",
+     "58 běhů agentů"
+    ],
+    [
+     "Stavba a přepracování webů",
+     "cca 100 h",
+     "50 běhů agentů"
+    ],
+    [
+     "Kontrola kvality webů",
+     "cca 26 h",
+     "52 běhů agentů"
+    ],
+    [
+     "Grafika v Canvě",
+     "cca 47 h",
+     "31 běhů agentů"
+    ],
+    [
+     "Koordinace, obsah, ostatní",
+     "cca 58 h",
+     "80 běhů agentů"
+    ],
+    [
+     "Celkem za 9 dní (horní odhad)",
+     "cca 270 h",
+     "415 běhů, dohled cca 13 h"
+    ]
+   ]
+  },
+  {
+   "h": "Co nefunguje a co jsme se naučili",
+   "p": [
+    "Agenti nejsou kouzelná hůlka a ukazuje to i tahle studie. Naučili jsme se hlavně tohle:"
+   ],
+   "items": [
+    [
+     "Bez přístupu agent nepracuje",
+     "Když chybí klíč nebo oprávnění, agent práci nedokončí. Proto kontrolujeme předpoklady na začátku každého běhu a chyby opravujeme u příčiny, ne u následku."
+    ],
+    [
+     "Kontrola kvality je nutná",
+     "Výstup agenta je dobrý začátek, ne hotový produkt. Bez druhé kontroly by část webů vypadala hůř, než chceme ukázat klientovi."
+    ],
+    [
+     "Člověk zůstává u rozhodnutí",
+     "Odesílání e-mailů, platby a strategie schvaluje člověk. Agenti práci připraví."
+    ],
+    [
+     "Měřit musíte od začátku",
+     "Až při zpětném vyhodnocení jsme zjistili, že zápisy běhů neobsahují čas, počet kroků ani hodnocení kvality. Od 11. prosince je u každého běhu zapisujeme a každý běh má strop kroků a času."
+    ]
+   ],
+   "after": "Přesné měsíční náklady na provoz zveřejníme po prvním celém měsíci měření."
+  },
+  {
+   "h": "Jak to přenést do vaší firmy",
+   "p": [
+    "Stejný postup funguje i u klienta: popsat proces, rozdělit ho na malé kroky s jasným vstupem a výstupem, zapisovat každý běh, dát automatizaci strop a nechat člověka u schvalování. Přehled běhů a kvality je zároveň dobrý základ pro dohled nad AI agenty. Podobný panel s přehledem běhů a chyb umíme postavit i pro vaše agenty."
+   ]
+  }
+ ],
+ "quote": null,
+ "quote_by": null,
+ "result": "Vlastní agenti nám za 9 dní odvedli práci, kterou by jinak dělalo několik lidí. Při dolním odhadu je to zhruba 100 hodin týdně proti zhruba 10 hodinám dohledu. Při hodinové sazbě 500 Kč to odpovídá úspoře kolem 45 000 Kč týdně. Dosazením vlastní sazby a počtu lidí si spočítáte, co by to znamenalo u vás.",
+ "cta_h": "Chcete provoz s agenty i u sebe?",
+ "cta_p": "Za 30 minut projdeme vaše procesy a řekneme, co automatizovat jako první a jak si hlídat, co agenti dělají.",
+ "cta_btn": "Rezervovat bezplatnou konzultaci",
+ "date": "2026-12-11"
+}
