@@ -3,7 +3,7 @@
 Verze 1 ze 11. 12. 2026. Nahrazuje roadmapu ze `strategy-10k.md` (ta je z října a už neplatí). Plán drží Projektový manažer (`agenti/projektovy-manazer.md`), skutečná čísla se zapisují do Google Sheets `plan_kpi` (spreadsheet 1qS0Ei6yWnXFchSrfPabpHKJdICUGZ4ZCoM6y9rD-q0o).
 
 ## Výchozí stav (11. 12. 2026)
-- 0 platících klientů, 0 MRR.
+- 1 platící klient na paušálu (ordinace MUDr. Taraby, Opava). Výše měsíčního paušálu čeká na potvrzení od Adama, do té doby se do `plan_kpi` MRR nezapisuje. Cíle níže počítají s 230 000 Kč celkem, Taraba se do nich započte.
 - V CRM 491 leadů, odesláno 4 e-maily, odpovědi 0. Odesílání omezuje warmup domény (1 e-mail denně, Google adresy drženy).
 - Hotovo: demo weby (70 leadů), 3 případové studie, 2 lead magnety, sociální sítě (IG, LinkedIn), provoz agentů.
 - Nejdůležitější zjištění: **úzké hrdlo není výroba, ale oslovování.** Pipeline vyrábí weby a koncepty rychleji, než je kdo posílá.
@@ -30,7 +30,7 @@ Předpoklady: odpověď na oslovení 4 %, z odpovědi hovor 40 %, z hovoru klien
 Důsledek: samotný studený e-mail (10 denně) by trval téměř rok. Plán proto stojí na víc kanálech současně:
 1. **Studené e-maily s demo webem** (Sender, cíl 10 denně po zahřátí domény).
 2. **LinkedIn a Instagram** (Ester, DM návrhy, 10 denně v součtu).
-3. **Vlastní síť a reference** (Adam: bývalí klienti, kolegové, FORECOM a e8 kontakty). Nejlevnější a nejrychlejší cesta k 1. klientovi.
+3. **Vlastní síť a reference** (Adam: stávající klienti a jejich doporučení, kolegové z FORECOM, kontakty z e8 po ověření). Nejlevnější a nejrychlejší cesta k 1. klientovi.
 4. **Partnerství** (účetní, HR agentury, IT firmy): 10 % provize za doporučení.
 5. **Inbound**: případové studie, lead magnety, SEO blog.
 Cíl oslovení: 50 týdně do konce roku, 100 týdně od ledna napříč kanály.
