@@ -75,7 +75,7 @@
   {
    "h": "Kolik práce to ušetřilo",
    "p": [
-    "Do hodin jsme to přepočítali opatrně. Z 415 běhů jsme započítali 271, tedy jen ty, které něco vytvořily, a ke každému typu práce přiřadili čas člověka. U každé činnosti jsme odhadli, kolik by jedna produktivní dávka trvala člověku, a započítali jen běhy, které něco vytvořily (úspěšné a částečné). Rešerše firmy 40 minut, kolo stavby nebo přepracování webu 2 hodiny, kontrola webu 30 minut, grafika v Canvě 1,5 hodiny, podklad pro příspěvek 1,5 hodiny, koordinace půl hodiny.",
+    "Do hodin jsme to přepočítali opatrně. Z 415 běhů jsme započítali 271, tedy jen ty, které něco vytvořily. U každé činnosti jsme stanovili, kolik by jedna dávka trvala člověku. Rešerše firmy 40 minut, kolo stavby nebo přepracování webu 2 hodiny, kontrola webu 30 minut, grafika v Canvě 1,5 hodiny, podklad pro příspěvek 1,5 hodiny, koordinace půl hodiny.",
     "Vyšlo 270 hodin za 9 dní, tedy 210 hodin týdně. Jednotkové časy jsou naše normativy, ne stopky. Dohled člověka (zadávání, zpětná vazba, schvalování) zabere 10 hodin týdně, to je naměřená hodnota."
    ]
   },
