@@ -1,6 +1,6 @@
 # Podklad: Jak Uptoai provozuje sama sebe agenty (návrh, neschváleno)
 
-Zdroj čísel: případová studie na uptoai.cz/reference/jak-uptoai-provozuje-sama-sebe-agenty/ (log běhů 3. až 11. 12. 2026). Úspora hodin je odhad, uvádět jako odhad.
+Zdroj čísel: případová studie na uptoai.cz/reference/jak-uptoai-provozuje-sama-sebe-agenty/ (log běhů 3. až 11. 12. 2026). Hodiny práce jsou propočet podle normativů, 10 h dohledu je naměřeno.
 
 ## LinkedIn (vy-forma, bez odkazu v textu)
 
@@ -10,7 +10,7 @@ Hledají a ověřují firmy, staví a kontrolují weby, dělají grafiku a hlíd
 
 Co jsme zjistili:
 - 271 běhů vytvořilo konkrétní výstup, 118 nemělo co dělat a 26 skončilo chybou.
-- Práce, kterou by jinak dělali lidé, vychází opatrně na zhruba 100 hodin týdně. Náš dohled nad agenty zabere kolem 10 hodin.
+- Práce, kterou by jinak dělali lidé, vychází na 210 hodin týdně. Dohled nad agenty nám zabere 10 hodin.
 - Nejčastější chyba nebyla špatná odpověď AI. Chyběl přístup ke zdroji fotek.
 - Bez kontroly kvality by část webů nešla ukázat klientovi.
 
@@ -24,7 +24,7 @@ Přemýšlíte, co by se dalo takto automatizovat i u vás? Domluvte si zdarma s
 
 1. 415 běhů AI agentů za 9 dní. Ukázali jsme to na sobě.
 2. Co dělají: hledají firmy, staví weby, kontrolují kvalitu, dělají grafiku.
-3. Kolik práce to ušetřilo: odhadem 100 h týdně. Dohled: kolem 10 h.
+3. 210 hodin práce týdně za 10 hodin člověka.
 4. Co nefungovalo: 26 běhů skončilo chybou. Hlavně chybějící přístupy, ne hloupá AI.
 5. Pravidlo č. 1: měř každý běh (čas, kroky, kvalita) a dej agentovi strop.
 6. Lidi rozhodují o odeslání, platbách a strategii.

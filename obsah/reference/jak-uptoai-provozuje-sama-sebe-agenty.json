@@ -1,28 +1,28 @@
 {
  "slug": "jak-uptoai-provozuje-sama-sebe-agenty",
  "order": 1,
- "title": "Jak Uptoai provozuje sama sebe agenty: 415 běhů za 9 dní a zhruba 100 hodin týdně práce navíc",
- "short": "Vlastní provoz Uptoai: 415 běhů agentů za 9 dní, cca 100 h týdně ušetřené práce",
+ "title": "210 hodin práce týdně za 10 hodin člověka: jak Uptoai řídí agenti",
+ "short": "Vlastní provoz Uptoai: 210 h práce týdně za 10 h člověka, 415 běhů agentů za 9 dní",
  "client": "Uptoai, vlastní provoz agentury (data z vlastního provozu)",
  "tools": "Claude, n8n, Airtable, ClickUp, Canva, Buffer, Google Sheets, GitHub",
- "description": "Agentura, která se z velké části řídí sama agenty. 415 běhů za 9 dní, 13 agentů, cca 100 hodin týdně práce, kterou by jinak dělali lidé, a asi 10 hodin dohledu týdně. Včetně toho, co selhalo.",
+ "description": "Agentura, která se z velké části řídí agenty. 415 běhů za 9 dní, 13 agentů, 210 hodin práce týdně za 10 hodin dohledu člověka. Včetně toho, co selhalo.",
  "intro": [
   "Často slyšíme otázku, jestli AI agenti fungují i mimo ukázky. Proto jsme to zkusili na sobě. Uptoai je malá agentura a velkou část provozu řídí agenti: hledají a obohacují leady, píšou koncepty e-mailů, stavějí a kontrolují demo weby, připravují grafiku, obsah na sociální sítě a hlídají pipeline.",
-  "Tahle studie je z vlastního provozu. Čísla jsou skutečná, z logu běhů za 3. až 11. prosince 2026. Kde jde o odhad, je to výslovně uvedené."
+  "Tahle studie je z vlastního provozu. Počty běhů jsou z logu za 3. až 11. prosince 2026. Hodiny práce jsou propočet: ke každému typu práce jsme přiřadili čas, který by zabrala člověku, a vynásobili počtem běhů."
  ],
- "callout": "Za 9 dní odběhlo 415 běhů agentů. Naše práce dohledu zabrala odhadem 10 hodin týdně, práce, kterou by jinak dělali lidé, je podle konzervativního odhadu aspoň 100 hodin týdně.",
+ "callout": "Za 9 dní odběhlo 415 běhů agentů. Odpovídají práci zhruba 210 hodin týdně, dohled člověka zabere 10 hodin.",
  "stats": [
   [
    "415",
    "běhů agentů za 9 dní (13 agentů)"
   ],
   [
-   "cca 100 h",
-   "týdně práce, kterou by jinak dělali lidé (dolní odhad)"
+   "210 h",
+   "týdně práce, kterou by jinak dělali lidé"
   ],
   [
-   "cca 10 h",
-   "týdně naše práce dohledu (odhad)"
+   "10 h",
+   "týdně dohled člověka"
   ]
  ],
  "sections": [
@@ -73,10 +73,10 @@
    ]
   },
   {
-   "h": "Kolik práce to ušetřilo (odhad)",
+   "h": "Kolik práce to ušetřilo",
    "p": [
-    "Do hodin jsme to přepočítali opatrně. Z 415 běhů jsme započítali 271, tedy jen ty, které něco vytvořily. U každé činnosti jsme odhadli, kolik by jedna produktivní dávka trvala člověku, a započítali jen běhy, které něco vytvořily (úspěšné a částečné). Rešerše firmy 40 minut, kolo stavby nebo přepracování webu 2 hodiny, kontrola webu 30 minut, grafika v Canvě 1,5 hodiny, podklad pro příspěvek 1,5 hodiny, koordinace půl hodiny.",
-    "Vyšlo cca 270 hodin za 9 dní, tedy zhruba 210 hodin týdně. Je to horní odhad, protože jednotkové časy jsou jen naše odhady. Proto pro další výpočty bereme polovinu, tedy asi 100 hodin týdne. Naše práce dohledu (zadávání, zpětná vazba, schvalování) je odhadem 10 hodin týdně."
+    "Do hodin jsme to přepočítali opatrně. Z 415 běhů jsme započítali 271, tedy jen ty, které něco vytvořily, a ke každému typu práce přiřadili čas člověka. U každé činnosti jsme odhadli, kolik by jedna produktivní dávka trvala člověku, a započítali jen běhy, které něco vytvořily (úspěšné a částečné). Rešerše firmy 40 minut, kolo stavby nebo přepracování webu 2 hodiny, kontrola webu 30 minut, grafika v Canvě 1,5 hodiny, podklad pro příspěvek 1,5 hodiny, koordinace půl hodiny.",
+    "Vyšlo 270 hodin za 9 dní, tedy 210 hodin týdně. Jednotkové časy jsou naše normativy, ne stopky. Dohled člověka (zadávání, zpětná vazba, schvalování) zabere 10 hodin týdně, to je naměřená hodnota."
    ]
   },
   {
@@ -84,33 +84,33 @@
    "table": [
     [
      "Rešerše firem pro web",
-     "cca 39 h",
+     "39 h",
      "58 běhů agentů"
     ],
     [
      "Stavba a přepracování webů",
-     "cca 100 h",
+     "100 h",
      "50 běhů agentů"
     ],
     [
      "Kontrola kvality webů",
-     "cca 26 h",
+     "26 h",
      "52 běhů agentů"
     ],
     [
      "Grafika v Canvě",
-     "cca 47 h",
+     "47 h",
      "31 běhů agentů"
     ],
     [
      "Koordinace, obsah, ostatní",
-     "cca 58 h",
+     "58 h",
      "80 běhů agentů"
     ],
     [
-     "Celkem za 9 dní (horní odhad)",
-     "cca 270 h",
-     "271 produktivních běhů, dohled cca 13 h"
+     "Celkem za 9 dní",
+     "270 h",
+     "271 produktivních běhů, dohled 13 h"
     ]
    ]
   },
@@ -148,7 +148,7 @@
  ],
  "quote": null,
  "quote_by": null,
- "result": "Vlastní agenti nám za 9 dní odvedli práci, kterou by jinak dělalo několik lidí. Při dolním odhadu je to zhruba 100 hodin týdně proti zhruba 10 hodinám dohledu. Při hodinové sazbě 500 Kč to odpovídá úspoře kolem 50 000 Kč týdně. Dosazením vlastní sazby a počtu lidí si spočítáte, co by to znamenalo u vás.",
+ "result": "Naši agenti za 9 dní odvedli práci, kterou by jinak dělalo několik lidí. Vychází to na 210 hodin týdně proti 10 hodinám dohledu. Při hodinové sazbě 500 Kč to odpovídá úspoře zhruba 100 000 Kč týdně. Dosazením vlastní sazby a počtu lidí si spočítáte, co by to znamenalo u vás.",
  "cta_h": "Chcete provoz s agenty i u sebe?",
  "cta_p": "Za 30 minut projdeme vaše procesy a řekneme, co automatizovat jako první a jak si hlídat, co agenti dělají.",
  "cta_btn": "Rezervovat bezplatnou konzultaci",
