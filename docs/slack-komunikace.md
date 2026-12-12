@@ -8,16 +8,18 @@ Verze 1 z 12. 12. 2026. Rozhodnutí Adama: Slack, začínáme na bezplatném tar
 - Každá zpráva, která zadává práci, založí úkol v ClickUpu (pravidlo 9). Shrnutí běhů se dál zrcadlí do Google Sheets `behy`, protože Slack zdarma ukazuje jen 90 dní.
 
 ## Kanály a výchozí agent
-| Kanál | Výchozí agent (slug v `agenti/`) | Poznámka |
-|---|---|---|
-| #hlavni | coo-smycka | Adam a COO |
-| #pm | projektovy-manazer | plán, fokus dne |
-| #outreach | mail-agent | koncepty, cílové seznamy |
-| #web | web-builder | předávky na web-researcher, web-qa |
-| #grafika | grafik | |
-| #social | social-media | |
-| #alerty | žádný | píše jen PM, když je potřeba Adamova součinnost. Jediný kanál s push notifikacemi |
-| #log-agentu | žádný | strojová shrnutí běhů, pro Adama ztlumený |
+Workspace Uptoai (ID `T0CRWB5N2SW`) má od založení tři soukromé kanály, které používáme místo plánovaných #outreach, #web a #social. Ostatní jsem založil 12. 12. 2026.
+| Kanál | ID | Výchozí agent (slug v `agenti/`) | Poznámka |
+|---|---|---|---|
+| #hlavni | C0CSR1HDRRN | coo-smycka | Adam a COO |
+| #pm | C0CSR1HJ1RN | projektovy-manazer | plán, fokus dne |
+| #outreach-internal (soukromý) | C0CRQAYTVKM | mail-agent | koncepty, cílové seznamy |
+| #web-internal (soukromý) | C0CRR8KEWF7 | web-builder | předávky na web-researcher, web-qa |
+| #grafika | C0CRULYQEG6 | grafik | |
+| #socials-internal (soukromý) | C0CRUK1PXM4 | social-media | |
+| #alerty | C0CRF8PHRV5 | žádný | píše jen PM, když je potřeba Adamova součinnost. Jediný kanál s push notifikacemi |
+| #log-agentu | C0CRWELF142 | žádný | strojová shrnutí běhů, pro Adama ztlumený |
+Do soukromých kanálů se aplikace musí pozvat ručně (`/invite @aplikace`), do veřejných stačí přidání. Kanály #social, #news-general a #uptoai-general jsou šablonové, nepoužíváme je.
 
 ## Aplikace (limit 10 na bezplatném tarifu)
 1. **PM** (vlastní aplikace, `@PM`) a **Web Builder** (vlastní aplikace, `@Web Builder`): pilot.
@@ -38,4 +40,4 @@ Manifesty: `docs/slack/manifest-*.json`. Obsahují jen veřejné údaje, žádn�
 - Notifikace Adamovi: push jen #alerty a zmínky v #hlavni.
 
 ## Stav
-Čeká na: workspace „Uptoai" (Adam), vytvoření aplikací z manifestů (Chrome, Adamovo přihlášení), tokeny do n8n (Adam). Poté router, Slack post, rozšíření Runneru o `text` a pravidlo v `agenti/00-pravidla.md`.
+Hotovo 12. 12.: workspace, Slack konektor přepnut na Uptoai, kanály. Čeká na: vytvoření aplikací z manifestů (Chrome, Adamovo přihlášení), tokeny do n8n (Adam). Poté router, Slack post, rozšíření Runneru o `text` a pravidlo v `agenti/00-pravidla.md`.
