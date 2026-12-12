@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ffd09a"/>
+      <stop offset=".58" stop-color="#efa06d"/>
+      <stop offset="1" stop-color="#d97661"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#8a4058"/>
+      <stop offset=".5" stop-color="#552c43"/>
+      <stop offset="1" stop-color="#392537"/>
+    </linearGradient>
+    <linearGradient id="beard" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#744052"/>
+      <stop offset="1" stop-color="#392638"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#627f78"/>
+      <stop offset="1" stop-color="#344b50"/>
+    </linearGradient>
+    <filter id="softShadow" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <!-- Green field -->
+  <rect width="1000" height="1000" fill="#4c9854"/>
+  <circle cx="500" cy="444" r="342" fill="#59a45f"/>
+  <ellipse cx="500" cy="905" rx="340" ry="48" fill="#2e6d3c" opacity=".23" filter="url(#softShadow)"/>
+
+  <!-- Shoulders and hoodie -->
+  <path d="M150 1000c8-111 24-191 75-250 43-49 106-77 195-91l80 54 80-54c89 14 152 42 195 91 51 59 67 139 75 250z" fill="url(#hood)" stroke="#352b3b" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M265 1000c12-150 27-245 80-310l91-18 64 79 64-79 91 18c53 65 68 160 80 310z" fill="#465f61" stroke="#352b3b" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M376 693c29-25 76-40 124-40s95 15 124 40l39 307H337z" fill="#85364f" stroke="#352b3b" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M370 693c36 53 78 78 130 78s94-25 130-78" fill="none" stroke="#b34f65" stroke-width="17" stroke-linecap="round"/>
+
+  <!-- Neck -->
+  <path d="M407 534h186l22 176c-29 48-68 72-115 72s-86-24-115-72z" fill="url(#skin)" stroke="#352b3b" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M411 620c24 54 55 78 89 78s65-24 89-78" fill="none" stroke="#c96d5f" stroke-width="15" opacity=".8"/>
+
+  <!-- Ears -->
+  <path d="M324 342c-48-34-91-8-83 48 6 46 34 85 76 89l32-39zM676 342c48-34 91-8 83 48-6 46-34 85-76 89l-32-39z" fill="url(#skin)" stroke="#352b3b" stroke-width="10"/>
+  <path d="M276 379c22-14 40 4 43 27m405-27c-22-14-40 4-43 27" fill="none" stroke="#bd665b" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Face -->
+  <path d="M321 264c0-112 73-179 179-179s179 67 179 179v120c0 137-72 235-179 235s-179-98-179-235z" fill="url(#skin)" stroke="#352b3b" stroke-width="12"/>
+  <path d="M352 410c21 10 43 15 64 15m168 0c21 0 43-5 64-15" fill="none" stroke="#dc8065" stroke-width="20" opacity=".48" stroke-linecap="round"/>
+  <path d="M364 265c47-23 84-22 119 2m34 0c35-24 72-25 119-2" fill="none" stroke="#c8735f" stroke-width="9" opacity=".55"/>
+
+  <!-- Hair mass and swept locks -->
+  <path d="M305 356c-42-37-61-93-42-143 9-24 27-43 52-55-15-43 7-84 47-101 28-12 57-10 82 5 7-39 37-65 76-63 29 1 54 17 68 42 26-28 68-32 99-9 24 18 35 46 30 75 40 8 67 38 68 77 1 31-15 58-43 74 9 43 0 80-28 111-26-44-57-70-97-81-37-10-69 1-101 16-34-30-68-41-105-35-42 7-73 36-106 87z" fill="url(#hair)" stroke="#352b3b" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M300 221c26-47 75-71 127-60 25 5 45 18 62 37-7-40 13-72 48-81 28-8 56 4 73 30 19-30 52-41 81-27 28 13 41 41 35 70 27 9 45 31 48 60-37-28-70-37-106-30-32 6-57 24-81 45-31-26-68-38-106-32-37 6-67 27-99 61-28 30-47 62-62 98-30-55-40-113-20-171z" fill="url(#hair)" stroke="#352b3b" stroke-width="10" stroke-linejoin="round"/>
+  <g fill="none" stroke="#aa5967" stroke-width="12" stroke-linecap="round" opacity=".86">
+    <path d="M292 234c28-65 83-98 144-84 28 7 50 21 66 44"/>
+    <path d="M386 173c27-54 76-79 123-63 28 9 47 28 56 55"/>
+    <path d="M519 150c21-43 59-62 95-50 30 10 46 34 47 64"/>
+    <path d="M625 181c36-20 72-10 88 19"/>
+  </g>
+
+  <!-- Beard -->
+  <path d="M328 441c27-35 68-47 111-32 20 7 39 20 61 39 22-19 41-32 61-39 43-15 84-3 111 32 13 50 10 117-18 172-26 52-76 100-154 116-78-16-128-64-154-116-28-55-31-122-18-172z" fill="url(#beard)" stroke="#352b3b" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M343 461c29-34 70-41 105-18 21 13 37 31 52 50-28 18-56 27-81 25-35-3-60-22-76-57zm314 0c-29-34-70-41-105-18-21 13-37 31-52 50 28 18 56 27 81 25 35-3 60-22 76-57z" fill="#895064" stroke="#352b3b" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M466 498c12 13 23 19 34 19s22-6 34-19" fill="none" stroke="#352b3b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M468 540c21 17 43 25 66 25s45-8 66-25" fill="none" stroke="#cf7467" stroke-width="8" stroke-linecap="round"/>
+  <g fill="none" stroke="#a65d6c" stroke-width="9" stroke-linecap="round" opacity=".8">
+    <path d="M366 523c5 50 23 87 51 111"/><path d="M421 536c6 61 23 105 50 137"/>
+    <path d="M634 523c-5 50-23 87-51 111"/><path d="M579 536c-6 61-23 105-50 137"/>
+  </g>
+
+  <!-- Brows, eyes, nose -->
+  <path d="M361 346c27-22 67-25 99-7m80 0c32-18 72-15 99 7" fill="none" stroke="#573247" stroke-width="15" stroke-linecap="round"/>
+  <path d="M376 386c21-18 49-18 70 0m108 0c21-18 49-18 70 0" fill="none" stroke="#472b3c" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="411" cy="390" rx="17" ry="23" fill="#633e36"/><ellipse cx="589" cy="390" rx="17" ry="23" fill="#633e36"/>
+  <ellipse cx="416" cy="392" rx="8" ry="15" fill="#292932"/><ellipse cx="594" cy="392" rx="8" ry="15" fill="#292932"/>
+  <circle cx="420" cy="385" r="4.5" fill="#fff4dd"/><circle cx="598" cy="385" r="4.5" fill="#fff4dd"/>
+  <path d="M500 390c-2 28-15 53-25 66 11 11 27 14 45 5" fill="none" stroke="#bb685c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Round glasses -->
+  <g fill="#d5eee4" fill-opacity=".08" stroke="#29313d" stroke-width="15">
+    <circle cx="412" cy="390" r="76"/><circle cx="588" cy="390" r="76"/>
+  </g>
+  <path d="M488 382c8-8 16-8 24 0m-178-26-45-14m423 14 45-14" fill="none" stroke="#29313d" stroke-width="14" stroke-linecap="round"/>
+  <g fill="none" stroke="#d7e8df" stroke-width="6" stroke-linecap="round" opacity=".8">
+    <path d="M354 362c10-20 25-30 44-32"/><path d="M530 362c10-20 25-30 44-32"/>
+  </g>
+
+  <!-- Hoodie cords and seams -->
+  <circle cx="322" cy="778" r="12" fill="#bd5266" stroke="#352b3b" stroke-width="7"/>
+  <circle cx="678" cy="778" r="12" fill="#bd5266" stroke="#352b3b" stroke-width="7"/>
+  <path d="M323 792l26 153m328-153-26 153M246 811l76 73m432-73-76 73" fill="none" stroke="#b5c3b0" stroke-width="8" stroke-linecap="round"/>
+</svg>
