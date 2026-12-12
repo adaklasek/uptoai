@@ -40,4 +40,4 @@ Manifesty: `docs/slack/manifest-*.json`. Obsahují jen veřejné údaje, žádn�
 - Notifikace Adamovi: push jen #alerty a zmínky v #hlavni.
 
 ## Stav
-Hotovo 12. 12.: workspace, Slack konektor přepnut na Uptoai, kanály. Čeká na: vytvoření aplikací z manifestů (Chrome, Adamovo přihlášení), tokeny do n8n (Adam). Poté router, Slack post, rozšíření Runneru o `text` a pravidlo v `agenti/00-pravidla.md`.
+Hotovo 12. 12.: workspace, Slack konektor přepnut na Uptoai, kanály, aplikace vytvořené a nainstalované v Chrome: PM `A0CRRBS838D`, Web Builder `A0CRYHC34GH`, Uptoai agenti `A0CRUMXHG4W`. Čeká na: n8n webhook router (stavím), tokeny do n8n credentials (Adam), pozvání aplikací do soukromých kanálů, jména a fotky agentů.
