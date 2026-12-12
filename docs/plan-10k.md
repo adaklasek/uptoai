@@ -3,7 +3,7 @@
 Verze 1 ze 11. 12. 2026. Nahrazuje roadmapu ze `strategy-10k.md` (ta je z října a už neplatí). Plán drží Projektový manažer (`agenti/projektovy-manazer.md`), skutečná čísla se zapisují do Google Sheets `plan_kpi` (spreadsheet 1qS0Ei6yWnXFchSrfPabpHKJdICUGZ4ZCoM6y9rD-q0o).
 
 ## Výchozí stav (11. 12. 2026)
-- 1 platící klient na paušálu (ordinace MUDr. Taraby, Opava). Výše měsíčního paušálu čeká na potvrzení od Adama, do té doby se do `plan_kpi` MRR nezapisuje. Cíle níže počítají s 230 000 Kč celkem, Taraba se do nich započte.
+- 1 platící klient na paušálu (ordinace MUDr. Taraby, Opava). Paušál je 2 000 Kč měsíčně (drobná práce, potvrdil Adam 12. 12. 2026), aktuální MRR je tedy 2 000 Kč. Cíle níže počítají s 230 000 Kč celkem, Taraba se do nich započte.
 - V CRM 491 leadů, odesláno 4 e-maily, odpovědi 0. Odesílání omezuje warmup domény (1 e-mail denně, Google adresy drženy).
 - Hotovo: demo weby (70 leadů), 3 případové studie, 2 lead magnety, sociální sítě (IG, LinkedIn), provoz agentů.
 - Nejdůležitější zjištění: **úzké hrdlo není výroba, ale oslovování.** Pipeline vyrábí weby a koncepty rychleji, než je kdo posílá.
