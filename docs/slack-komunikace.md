@@ -23,7 +23,7 @@ Do soukromých kanálů se aplikace musí pozvat ručně (`/invite @aplikace`), 
 
 ## Aplikace (limit 10 na bezplatném tarifu)
 1. **PM** (vlastní aplikace, `@PM`) a **Web Builder** (vlastní aplikace, `@Web Builder`): pilot.
-2. **Uptoai agenti** (společná aplikace se `chat:write.customize`): ostatní agenti píšou s vlastním jménem a ikonou u zprávy.
+2. **Mia** (dříve Uptoai agenti, společná aplikace `A0CRUMXHG4W` se `chat:write.customize`): Mia je spojovací osoba, přes kterou komunikují všichni ostatní agenti. Zprávy nesou jméno `Mia · <agent>` a ikonu agenta (např. `Mia · Mail agent`). N8n credential `Mia-agent-connector`.
 3. Další vlastní aplikace přidáváme po ověření pilotu (cíl 8 až 9 klíčových agentů). Boti seat nezabírají (Slack fair billing policy).
 Manifesty: `docs/slack/manifest-*.json`. Obsahují jen veřejné údaje, žádné tokeny. Tokeny (Bot token, Signing secret) vkládá Adam do n8n credentialů, nikdy do gitu.
 
@@ -39,5 +39,8 @@ Manifesty: `docs/slack/manifest-*.json`. Obsahují jen veřejné údaje, žádn�
 - Denní strop spuštění na agenta, nastaví se v routeru.
 - Notifikace Adamovi: push jen #alerty a zmínky v #hlavni.
 
+## Přidělování zpráv (od 12. 12. 2026, Adam)
+Zpráva patří agentovi přidělenému kanálu (tabulka kanálů výše). Zpráva v kanálu bez přiděleného agenta (#alerty, #log-agentu, cizí kanál) jde vždy projektovému manažerovi (PM). Každý kanál zpracovává jen jedna aplikace (tabulka OWNER v routeru), aby se agent nespustil víckrát.
+
 ## Stav
-Hotovo 12. 12.: workspace, kanály, aplikace PM `A0CRRBS838D`, Web Builder `A0CRYHC34GH`, Uptoai agenti `A0CRUMXHG4W`, n8n router `EUNHkk5nkoOhH1Ml` (publikovaný, Request URL u všech tří aplikací ověřené Slackem), n8n workflow Slack post `4rDBl5KIcASvLYxS` (čeká na credentials). Čeká na: tři Header Auth credentials se Slack bot tokeny (Adam), publikace Slack post, pozvání aplikací do soukromých kanálů, env proměnná SLACK_POST_SECRET pro agenty. Podpis Slack požadavků neověřujeme, ověřujeme api_app_id a team_id.
+Hotovo 12. 12.: workspace, kanály, aplikace PM `A0CRRBS838D`, Web Builder `A0CRYHC34GH` (externí, pro klienty), Mia `A0CRUMXHG4W`; credentials v n8n; všechny tři aplikace pozvané do všech 8 kanálů; router `EUNHkk5nkoOhH1Ml` a Slack post `4rDBl5KIcASvLYxS` publikované a otestované (odesílání ze všech tří aplikací, příjem v #pm). Ověřeno z prostředí Claude: n8n.uptoai.cz je dostupný. Čeká na: env proměnná `SLACK_POST_SECRET` v prostředí rutin (Adam), poté test odpovědi agenta ve vlákně. Podpis Slack požadavků neověřujeme, ověřujeme api_app_id a team_id. Interní Web Developer (web uptoai.cz) zatím není napojený.

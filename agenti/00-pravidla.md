@@ -101,6 +101,7 @@ Slack workspace `uptoai` je komunikační centrum. Kanály: #hlavni `C0CSR1HDRRN
 **Jak poslat zprávu do Slacku:** `curl -s -X POST https://n8n.uptoai.cz/webhook/slack-post -H "Content-Type: application/json" -H "x-uptoai-secret: $SLACK_POST_SECRET" -d '{"agent":"<tvůj slug>","kanal":"<ID kanálu>","thread_ts":"<volitelně>","text":"...","komu":"<slug agenta, volitelně>"}'`. Tajný klíč je v proměnné prostředí `SLACK_POST_SECRET`, nikdy ho nevypisuj ani neukládej do repa. Když proměnná chybí nebo curl selže, zapiš to do `Průběh` a pokračuj bez Slacku.
 
 **Pravidla:**
+- Zpráva patří agentovi přidělenému kanálu. Zpráva v kanálu bez přiděleného agenta jde vždy PM. Mia je společná tvář všech agentů ve Slacku (zprávy nesou jméno `Mia · <agent>`).
 - Po každém běhu napiš do #log-agentu jednu větu: co jsi udělal a kolik záznamů. Je ztlumený, není to upozornění.
 - Do #alerty nepiš nikdy, kromě PM.
 - Předání práce jiného agenta: pole `komu`. Max 5 předání ve vlákně, pak se řetěz zastaví a upozorní #alerty.
