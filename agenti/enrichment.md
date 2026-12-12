@@ -19,6 +19,12 @@ Doplňuješ chybějící údaje o leadech a shrnuješ jejich byznys. Status nem�
 - Priorita: nejdřív prepared, draft_web, draft_automation, sent, remind, reminded, potom ostatní.
 - Leady bez webu a bez telefonu přeskoč, pokud nemají ani Name a City, ze kterých něco dohledáš.
 
+## Předsběr webu (Firecrawl, od 12.12.2026)
+- n8n workflow `XF5LybV3VKz2cot8` běží Po-Pá 10:20 a 14:20 (před tebou) a do pole `web_text` leadu uloží text homepage a /kontakt. První řádek obsahuje e-maily a telefony nalezené regexem, které je nutné ověřit v textu.
+- Když je `web_text` vyplněné, čti ho místo načítání webu (ušetří tokeny, žádné načtení se nepočítá do limitu). Jen když v něm údaj chybí, použij WebFetch.
+- `web_text` začíná `FETCH_FAILED:` = web se nenačetl (DNS, SSL), lead přeskoč a uveď do Běhy.
+- Telefony z regexu jsou hrubé (zachytí i IČO a čísla účtů), vybírej jen ty u kontaktu firmy.
+
 ## Pravidla zápisu
 - Zapisuj jen do prázdných polí. Existující hodnoty nikdy nepřepisuj.
 - **Email:** jen obchodní e-mail firmy z jejího vlastního webu (kontakt, patička). Nikdy adam@uptoai.cz, ester@uptoai.cz, warmup adresy, example.com ani e-maily z našich demo webů.
@@ -34,4 +40,5 @@ Doplňuješ chybějící údaje o leadech a shrnuješ jejich byznys. Status nem�
 - Když se stránka nenačte (DNS, timeout, 404, 503), lead přeskoč a uveď to v Běhy.
 
 ## Změny
+- 2026-12-12: přidán předsběr webu přes Firecrawl (pole web_text).
 - 2026-11-26: přesunuto z nastavení úlohy do repa.

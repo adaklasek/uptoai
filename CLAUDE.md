@@ -239,6 +239,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Vstup: leady s prázdným polem, mimo `lost` a `active`
 - Výstup: jen prázdná pole + `enriched_at`, Status nemění
 - Limit: 8 leadů za běh
+- Předsběr (od 12.12.2026): n8n `XF5LybV3VKz2cot8` Po-Pá 10:20 a 14:20, Firecrawl stáhne homepage a /kontakt do pole `web_text` (8 leadů za běh, 2 kredity na firmu)
 - Stav: aktivní
 
 **3. Analyst Agent**
