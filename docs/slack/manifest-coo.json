@@ -1,8 +1,8 @@
 {
   "display_information": {
-    "name": "Uptoai agenti",
-    "description": "Společný hlas ostatních agentů Uptoai. Každá zpráva nese jméno a ikonu konkrétního agenta.",
-    "background_color": "#444444"
+    "name": "COO",
+    "description": "COO agentury Uptoai. Řídí priority, pipeline a práci ostatních agentů.",
+    "background_color": "#1F3A5F"
   },
   "features": {
     "app_home": {
@@ -11,7 +11,7 @@
       "messages_tab_read_only_enabled": false
     },
     "bot_user": {
-      "display_name": "Uptoai agenti",
+      "display_name": "COO",
       "always_online": true
     }
   },
@@ -27,14 +27,13 @@
         "im:history",
         "im:read",
         "im:write",
-        "users:read",
-        "chat:write.customize"
+        "users:read"
       ]
     }
   },
   "settings": {
     "event_subscriptions": {
-      "request_url": "https://n8n.uptoai.cz/webhook/slack-events/agenti",
+      "request_url": "https://n8n.uptoai.cz/webhook/slack-events/coo",
       "bot_events": [
         "app_mention",
         "message.channels",

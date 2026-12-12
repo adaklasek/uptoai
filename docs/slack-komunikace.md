@@ -25,7 +25,7 @@ Do soukromých kanálů se aplikace musí pozvat ručně (`/invite @aplikace`), 
 1. **PM** (vlastní aplikace, `@PM`) a **Web Builder** (vlastní aplikace, `@Web Builder`): pilot.
 2. **Mia** (dříve Uptoai agenti, společná aplikace `A0CRUMXHG4W` se `chat:write.customize`): Mia je spojovací osoba, přes kterou komunikují všichni ostatní agenti. Zprávy nesou jméno `Mia · <agent>` a ikonu agenta (např. `Mia · Mail agent`). N8n credential `Mia-agent-connector`.
 3. Další vlastní aplikace přidáváme po ověření pilotu (cíl 8 až 9 klíčových agentů). Boti seat nezabírají (Slack fair billing policy).
-Manifesty: `docs/slack/manifest-*.json`. Obsahují jen veřejné údaje, žádné tokeny. Tokeny (Bot token, Signing secret) vkládá Adam do n8n credentialů, nikdy do gitu.
+Manifesty: `docs/slack/manifest-*.json` (pm, web-builder, mia, coo). Obsahují jen veřejné údaje, žádné tokeny. Tokeny (Bot token, Signing secret) vkládá Adam do n8n credentialů, nikdy do gitu.
 
 ## Tok zpráv
 1. Slack pošle událost na `https://n8n.uptoai.cz/webhook/slack-events/<aplikace>` (Webhook node, ověření podpisu, okamžitá odpověď 200 do 3 s, zpracování na pozadí).
@@ -40,7 +40,7 @@ Manifesty: `docs/slack/manifest-*.json`. Obsahují jen veřejné údaje, žádn�
 - Notifikace Adamovi: push jen #alerty a zmínky v #hlavni.
 
 ## Přidělování zpráv (od 12. 12. 2026, Adam)
-Zpráva patří agentovi přidělenému kanálu (tabulka kanálů výše). Zpráva v kanálu bez přiděleného agenta (#alerty, #log-agentu, cizí kanál) jde vždy projektovému manažerovi (PM). Každý kanál zpracovává jen jedna aplikace (tabulka OWNER v routeru), aby se agent nespustil víckrát.
+Zprávu dostane ten, koho Adam označí: `@PM`, `@Web Builder`, `@Mia`, po vytvoření aplikace `@COO`. Mia ji předá jakémukoliv dalšímu agentovi (pracovní list `agenti/mia.md`). Kanály se nepoužívají ke směrování, jen k třídění informací (agenti píšou do kanálu podle tématu, Adam má přehled a může kdykoliv zadat práci). Neoznačená zpráva nikoho nespustí. Výjimky: soukromá zpráva aplikaci a odpověď Adama ve vlákně, které založil bot dané aplikace. Zadání označením v kanálu bere vždy jen označená aplikace, takže se agent nespustí víckrát.
 
 ## Stav
 Hotovo 12. 12.: workspace, kanály, aplikace PM `A0CRRBS838D`, Web Builder `A0CRYHC34GH` (externí, pro klienty), Mia `A0CRUMXHG4W`; credentials v n8n; všechny tři aplikace pozvané do všech 8 kanálů; router `EUNHkk5nkoOhH1Ml` a Slack post `4rDBl5KIcASvLYxS` publikované a otestované (odesílání ze všech tří aplikací, příjem v #pm). Ověřeno z prostředí Claude: n8n.uptoai.cz je dostupný. Čeká na: env proměnná `SLACK_POST_SECRET` v prostředí rutin (Adam), poté test odpovědi agenta ve vlákně. Podpis Slack požadavků neověřujeme, ověřujeme api_app_id a team_id. Interní Web Developer (web uptoai.cz) zatím není napojený.
