@@ -92,3 +92,16 @@ Pravidla předávky:
 
 ## Když něco chybí
 Když chybí nástroj, konektor nebo podklady, nepokoušej se to obejít domněnkou. Zapiš do Běhy přesně, co chybí a co by to vyřešilo, a skonči.
+
+## Slack (od 12.12.2026)
+Slack workspace `uptoai` je komunikační centrum. Kanály: #hlavni `C0CSR1HDRRN` (COO), #pm `C0CSR1HJ1RN` (projektový manažer), #outreach-internal `C0CRQAYTVKM` (mail agent), #web-internal `C0CRR8KEWF7` (web builder), #grafika `C0CRULYQEG6` (grafik), #socials-internal `C0CRUK1PXM4` (social media), #alerty `C0CRF8PHRV5` (jediný push, píše jen PM), #log-agentu `C0CRWELF142` (strojové souhrny).
+
+**Když tě spustí zpráva ze Slacku** (za promptem je JSON `{"agent","od":"slack","text","channel","thread_ts","user","app"}`): odpověz na `text` jako na pokyn od Adama nebo kolegy. Zadání se plní, viz výše. Odpověď pošli do stejného vlákna (`channel` + `thread_ts`), krátce česky, bez em dashes.
+
+**Jak poslat zprávu do Slacku:** `curl -s -X POST https://n8n.uptoai.cz/webhook/slack-post -H "Content-Type: application/json" -H "x-uptoai-secret: $SLACK_POST_SECRET" -d '{"agent":"<tvůj slug>","kanal":"<ID kanálu>","thread_ts":"<volitelně>","text":"...","komu":"<slug agenta, volitelně>"}'`. Tajný klíč je v proměnné prostředí `SLACK_POST_SECRET`, nikdy ho nevypisuj ani neukládej do repa. Když proměnná chybí nebo curl selže, zapiš to do `Průběh` a pokračuj bez Slacku.
+
+**Pravidla:**
+- Po každém běhu napiš do #log-agentu jednu větu: co jsi udělal a kolik záznamů. Je ztlumený, není to upozornění.
+- Do #alerty nepiš nikdy, kromě PM.
+- Předání práce jiného agenta: pole `komu`. Max 5 předání ve vlákně, pak se řetěz zastaví a upozorní #alerty.
+- Slack je doplněk, ne náhrada: záznam do `behy` a stav v Airtable se píše vždy jako dřív.
