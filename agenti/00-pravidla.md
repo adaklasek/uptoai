@@ -109,3 +109,6 @@ Slack workspace `uptoai` je komunikační centrum. Kanály: #hlavni `C0CSR1HDRRN
 - Slack je doplněk, ne náhrada: záznam do `behy` a stav v Airtable se píše vždy jako dřív.
 
 - **`lost` nastavuje jen Adam** (po hovoru, kdy lead řekne, že nemá zájem). Žádný agent ho nesmí zapsat, ani pro duplicitu, chybějící e-mail nebo neúspěšné obohacení (od 13.12.2026, Adam). Duplicity se slučují: cenná data (feedback, demo_url, telefon, e-mail) se přenesou do ponechaného záznamu a dublet se smaže. Žádný stav `duplicita` neexistuje. Oslovení lidé jsou ve `sent`, `reminded` nebo `zavolat`.
+
+## Chybějící proměnná nebo přístup je Error (od 13.12.2026)
+Když agent nemůže pokračovat, protože v prostředí chybí proměnná (např. UNSPLASH_ACCESS_KEY), klíč nefunguje nebo nástroj není dostupný, zapíše do `behy` Status **Error** (ne Warning) s přesným názvem proměnné nebo nástroje v poli Chyba. Warning je jen pro věci, které práci neblokují. Blokace jednoho leadu nesmí zastavit zbytek fronty (viz web-builder.md, bod 1b).
