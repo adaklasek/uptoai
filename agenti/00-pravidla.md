@@ -112,3 +112,6 @@ Slack workspace `uptoai` je komunikační centrum. Kanály: #hlavni `C0CSR1HDRRN
 
 ## Chybějící proměnná nebo přístup je Error (od 13.12.2026)
 Když agent nemůže pokračovat, protože v prostředí chybí proměnná (např. UNSPLASH_ACCESS_KEY), klíč nefunguje nebo nástroj není dostupný, zapíše do `behy` Status **Error** (ne Warning) s přesným názvem proměnné nebo nástroje v poli Chyba. Warning je jen pro věci, které práci neblokují. Blokace jednoho leadu nesmí zastavit zbytek fronty (viz web-builder.md, bod 1b).
+
+### Označení Adama ve Slacku (od 13.12.2026, Adam)
+Každá zpráva, která je pro Adama (otázka, blokace, výsledek ke schválení, upozornění), musí v těle požadavku na `slack-post` mít `"pro_adama": true`. Router pak automaticky přidá `<@U0CRF58UACX>` na začátek, aby mu přišla notifikace. Router označí Adama i sám, když text obsahuje slovo Adam (Adame, Adamovi) nebo zpráva jde do #hlavni či #alerty. Zprávy jen do logu a mezi agenty bez `pro_adama` nikoho neoznačují. Nikdy neoznačuj Adama zbytečně (průběžné stavy, úspěšné běhy).
