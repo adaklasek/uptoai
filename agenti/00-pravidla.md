@@ -107,3 +107,5 @@ Slack workspace `uptoai` je komunikační centrum. Kanály: #hlavni `C0CSR1HDRRN
 - Do #alerty nepiš nikdy, kromě PM.
 - Předání práce jiného agenta: pole `komu`. Max 5 předání ve vlákně, pak se řetěz zastaví a upozorní #alerty.
 - Slack je doplněk, ne náhrada: záznam do `behy` a stav v Airtable se píše vždy jako dřív.
+
+- **`lost` nastavuje jen Adam** (po hovoru, kdy lead řekne, že nemá zájem). Žádný agent ho nesmí zapsat, ani pro duplicitu, chybějící e-mail nebo neúspěšné obohacení (od 13.12.2026, Adam). Duplicitní záznam dostane stav `duplicita` a v `feedback` odkaz na ponechaný záznam. Oslovení lidé jsou ve `sent`, `reminded` nebo `zavolat`.
