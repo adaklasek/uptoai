@@ -105,6 +105,8 @@ Všechno odhalit předem. 4 jednoduché kroky. - už máme, jen je potřeba upra
 Nejsme jako ostatní agentury, děláme práci jinak. Náš důvod proč, naše vize. Naší misí je automatizovat česko.
 
 ### Competition
+![[Pasted image 20261214095825.png]]
+https://dam-medizin.com/ -  Toto je docela zajímavá konkurence, která taky dělá automatizace pro doktory. 
 
 [https://www.pavelszabo.cz/tvorba-ai-agentu-na-miru/](https://www.pavelszabo.cz/tvorba-ai-agentu-na-miru/)
 
