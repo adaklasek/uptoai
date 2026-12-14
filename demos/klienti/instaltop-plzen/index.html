@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Instalatér Plzeň | INSTALTOP, Petr Kohout</title>
+<meta name="description" content="Instalatérské a topenářské práce v Plzni a okolí. Ucpaný odpad, rozvody vody, topení, radiátory, bojlery. Volejte Petru Kohoutovi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "INSTALTOP, Petr Kohout",
+  "telephone": "+420602131518",
+  "email": "instaltop@seznam.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "V Radčicích 42/12",
+    "addressLocality": "Plzeň",
+    "postalCode": "322 00",
+    "addressCountry": "CZ"
+  },
+  "areaServed": ["Plzeň", "Radčice", "Nyrany"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "4",
+    "bestRating": "5"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Kde působíte?", "acceptedAnswer": {"@type": "Answer", "text": "Plzeň, Radčice, Nyrany a okolí, dojezd do 40 km."}},
+    {"@type": "Question", "name": "Jaké práce děláte?", "acceptedAnswer": {"@type": "Answer", "text": "Instalatérské a topenářské práce od ucpaného odpadu po nové rozvody vody, topení a radiátory."}},
+    {"@type": "Question", "name": "Jak se objednat?", "acceptedAnswer": {"@type": "Answer", "text": "Telefonem na +420 602 131 518 nebo e-mailem na instaltop@seznam.cz."}},
+    {"@type": "Question", "name": "Jaké jsou ceny?", "acceptedAnswer": {"@type": "Answer", "text": "Cenu sdělíme po domluvě. Na webu ceny nejsou uvedené."}}
+  ]
+}
+</script>
+<style>
+:root {
+  --bg: #F6F8FA;
+  --primary: #0B4F8A;
+  --accent: #F2A007;
+  --text: #1B2430;
+  --muted: #5A6675;
+  --white: #ffffff;
+  --radius: 10px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Source Sans 3", system-ui, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; font-size: 17px; }
+h1, h2, h3, .logo { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; line-height: 1.1; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.container { width: min(1140px, 92%); margin: 0 auto; }
+.section { padding: 88px 0; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-weight: 700; color: var(--primary); font-size: .85rem; margin-bottom: 10px; }
+.section-title { font-size: clamp(2rem, 4vw, 2.9rem); font-weight: 800; margin-bottom: 14px; }
+.lead { color: var(--muted); max-width: 640px; }
+
+/* Tlačítka */
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 8px; font-weight: 700; text-decoration: none; border: 2px solid transparent; transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease, color .25s ease; cursor: pointer; font-size: 1rem; }
+.btn-primary { background: var(--accent); color: #1B2430; }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(242,160,7,.35); }
+.btn-ghost { border-color: rgba(255,255,255,.8); color: var(--white); }
+.btn-ghost:hover { background: var(--white); color: var(--primary); transform: translateY(-3px); }
+.btn-dark { background: var(--primary); color: var(--white); }
+.btn-dark:hover { background: #083c68; box-shadow: 0 10px 22px rgba(11,79,138,.3); transform: translateY(-2px); }
+.icon { width: 22px; height: 22px; flex: none; }
+
+/* Hlavička */
+header.site { position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: rgba(246,248,250,.92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(11,79,138,.08); transition: box-shadow .3s ease; }
+header.site.scrolled { box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.logo { font-size: 1.6rem; font-weight: 800; letter-spacing: .04em; color: var(--primary); text-decoration: none; }
+.logo span { color: var(--accent); }
+.menu { display: flex; gap: 26px; list-style: none; }
+.menu a { text-decoration: none; font-weight: 600; position: relative; padding: 4px 0; }
+.menu a::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 0; height: 2px; background: var(--accent); transition: width .3s ease; }
+.menu a:hover::after { width: 100%; }
+.nav-phone { font-weight: 700; color: var(--primary); text-decoration: none; display: flex; gap: 8px; align-items: center; transition: color .2s ease; }
+.nav-phone:hover { color: var(--accent); }
+.social { display: flex; gap: 12px; }
+.social a { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(11,79,138,.08); color: var(--primary); transition: transform .25s ease, background-color .25s ease, color .25s ease; }
+.social a:hover { transform: translateY(-3px) rotate(-6deg); background: var(--primary); color: var(--white); }
+.social svg { width: 18px; height: 18px; }
+
+/* Hero */
+.hero { position: relative; min-height: 100vh; display: flex; align-items: center; color: var(--white); overflow: hidden; padding-top: 72px; }
+.slides { position: absolute; inset: 0; z-index: 0; }
+.slide { position: absolute; inset: -5%; background-size: cover; background-position: center; opacity: 0; transition: opacity 1.4s ease; animation: kenburns 9s ease-in-out infinite alternate; }
+.slide.active { opacity: 1; }
+.slide:nth-child(2) { animation-direction: alternate-reverse; }
+.slide:nth-child(3) { animation-name: kenburns-b; }
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.08) translateX(-1.5%); } }
+@keyframes kenburns-b { from { transform: scale(1.06) translateY(1%); } to { transform: scale(1) translateY(-1%); } }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(100deg, rgba(11,40,66,.9) 0%, rgba(11,40,66,.6) 55%, rgba(11,40,66,.25) 100%); }
+.hero .container { position: relative; z-index: 2; }
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 800; max-width: 820px; margin-bottom: 18px; }
+.hero h1 .word { display: inline-block; opacity: 0; transform: translateY(24px); animation: wordIn .7s ease forwards; }
+@keyframes wordIn { to { opacity: 1; transform: none; } }
+.hero p.sub { font-size: 1.2rem; max-width: 620px; opacity: .92; margin-bottom: 30px; }
+.hero .ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+.hero-proof { margin-top: 36px; display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,.12); padding: 10px 16px; border-radius: 999px; font-weight: 600; }
+.stars { color: var(--accent); letter-spacing: 2px; }
+.stars::before { content: "\2605\2605\2605\2605\2605"; }
+.scroll-hint { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); z-index: 2; width: 26px; height: 40px; border: 2px solid rgba(255,255,255,.7); border-radius: 14px; }
+.scroll-hint::after { content: ""; position: absolute; left: 50%; top: 7px; width: 4px; height: 8px; margin-left: -2px; background: var(--white); border-radius: 2px; animation: dot 1.6s ease-in-out infinite; }
+@keyframes dot { 0% { opacity: 0; transform: translateY(0); } 50% { opacity: 1; } 100% { opacity: 0; transform: translateY(12px); } }
+
+/* Důkaz a počítadla */
+.stats { background: var(--primary); color: var(--white); padding: 34px 0; }
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: center; }
+.stat-num { font-family: "Barlow Condensed", sans-serif; font-size: 3.2rem; font-weight: 800; color: var(--accent); }
+.stat-label { font-size: .95rem; opacity: .9; }
+
+/* Marquee s citacemi */
+.marquee { overflow: hidden; background: var(--white); border-block: 1px solid rgba(11,79,138,.1); padding: 22px 0; }
+.marquee-track { display: flex; gap: 48px; width: max-content; animation: marquee 38s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-item { white-space: nowrap; font-weight: 600; color: var(--primary); }
+.marquee-item::before { content: "\2605  "; color: var(--accent); }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* Služby */
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 40px; }
+.card { background: var(--white); border-radius: var(--radius); padding: 28px; border: 1px solid rgba(11,79,138,.08); transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 18px 36px rgba(11,40,66,.12); border-color: rgba(242,160,7,.5); }
+.card .icon-wrap { width: 54px; height: 54px; border-radius: 12px; background: rgba(11,79,138,.08); display: grid; place-items: center; color: var(--primary); margin-bottom: 18px; transition: transform .35s ease, background-color .35s ease, color .35s ease; }
+.card:hover .icon-wrap { transform: rotate(-8deg) scale(1.08); background: var(--primary); color: var(--white); }
+.card h3 { font-size: 1.5rem; font-weight: 700; margin-bottom: 8px; }
+.card p { color: var(--muted); }
+
+/* Galerie */
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 40px; }
+.gallery figure { overflow: hidden; border-radius: var(--radius); aspect-ratio: 4 / 3; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease, filter .6s ease; }
+.gallery figure:hover img { transform: scale(1.08); filter: saturate(1.15); }
+.gallery figure.wide { grid-column: span 2; }
+.band { position: relative; height: 380px; overflow: hidden; margin: 14px 0; }
+.band-img { position: absolute; inset: -12% 0; background: url("img/foto-2.webp") center/cover no-repeat; will-change: transform; }
+.band-text { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(11,40,66,.45); color: var(--white); font-family: "Barlow Condensed", sans-serif; font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; text-align: center; padding: 0 20px; }
+
+/* Recenze */
+.reviews-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 40px; }
+.review { background: var(--white); border-radius: var(--radius); padding: 26px 28px; border-left: 4px solid var(--accent); transition: transform .3s ease, box-shadow .3s ease; }
+.review:hover { transform: translateX(6px); box-shadow: 0 12px 26px rgba(11,40,66,.1); }
+.review p { font-size: 1.05rem; margin: 10px 0; }
+.review cite { font-style: normal; font-size: .9rem; color: var(--muted); }
+.review-source { margin-top: 26px; text-align: center; }
+.review-source a { font-weight: 700; color: var(--primary); text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 2px; transition: color .2s ease; }
+.review-source a:hover { color: var(--accent); }
+
+/* Oblast a kontakt */
+.area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.area-list { list-style: none; display: grid; gap: 10px; margin-top: 20px; }
+.area-list li { padding: 12px 16px; background: var(--white); border-radius: 8px; border-left: 3px solid var(--primary); font-weight: 600; transition: transform .25s ease; }
+.area-list li:hover { transform: translateX(6px); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; }
+.contact-info { display: grid; gap: 18px; margin-top: 24px; }
+.contact-info a, .contact-info div { display: flex; gap: 14px; align-items: flex-start; text-decoration: none; }
+.contact-info .icon-wrap { width: 44px; height: 44px; border-radius: 10px; background: var(--primary); color: var(--white); display: grid; place-items: center; flex: none; transition: transform .3s ease, background-color .3s ease; }
+.contact-info a:hover .icon-wrap { transform: scale(1.1); background: var(--accent); color: var(--text); }
+.contact-info a:hover strong { color: var(--primary); }
+form.contact { background: var(--white); padding: 30px; border-radius: var(--radius); box-shadow: 0 14px 34px rgba(11,40,66,.08); display: grid; gap: 14px; }
+form.contact label { display: grid; gap: 6px; font-weight: 600; font-size: .95rem; }
+form.contact input, form.contact textarea { font: inherit; padding: 12px 14px; border: 1px solid #cfd7e0; border-radius: 8px; background: #fbfcfd; transition: border-color .2s ease, box-shadow .2s ease; }
+form.contact input:focus, form.contact textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(11,79,138,.15); }
+form.contact textarea { min-height: 120px; resize: vertical; }
+form.contact .btn { justify-self: start; }
+.form-thanks { display: none; background: #e7f5ec; color: #1b5e34; padding: 16px 18px; border-radius: 8px; font-weight: 700; }
+.form-thanks.show { display: block; animation: wordIn .5s ease forwards; opacity: 0; transform: translateY(10px); }
+
+/* FAQ */
+details { background: var(--white); border-radius: 8px; padding: 18px 22px; margin-bottom: 12px; border: 1px solid rgba(11,79,138,.08); transition: box-shadow .25s ease; }
+details:hover { box-shadow: 0 8px 18px rgba(11,40,66,.08); }
+summary { font-weight: 700; cursor: pointer; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+summary::after { content: "+"; font-size: 1.5rem; color: var(--primary); transition: transform .3s ease; }
+details[open] summary::after { transform: rotate(45deg); }
+details p { margin-top: 10px; color: var(--muted); }
+
+/* Patička */
+footer { background: #0B2842; color: rgba(255,255,255,.85); padding: 56px 0 28px; }
+.foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 30px; }
+footer .logo { color: var(--white); }
+footer a { text-decoration: none; transition: color .2s ease; }
+footer a:hover { color: var(--accent); }
+.foot-bottom { margin-top: 36px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.12); font-size: .85rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.foot-bottom a { color: rgba(255,255,255,.85); }
+
+/* Plovoucí tlačítko Zavolat na mobilu */
+.sticky-call { display: none; position: fixed; bottom: 14px; left: 14px; right: 14px; z-index: 60; }
+
+/* Scroll reveal */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s ease; }
+.reveal.in { opacity: 1; transform: none; }
+.reveal-left { opacity: 0; transform: translateX(-32px); transition: opacity .8s ease, transform .8s ease; }
+.reveal-left.in { opacity: 1; transform: none; }
+.reveal-right { opacity: 0; transform: translateX(32px); transition: opacity .8s ease, transform .8s ease; }
+.reveal-right.in { opacity: 1; transform: none; }
+.delay-1 { transition-delay: .1s; } .delay-2 { transition-delay: .2s; } .delay-3 { transition-delay: .3s; }
+
+@media (max-width: 900px) {
+  .menu { display: none; }
+  .services-grid, .reviews-grid, .area-grid, .contact-grid, .foot-grid { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  .gallery figure.wide { grid-column: span 2; }
+  .stats-grid { grid-template-columns: 1fr; gap: 14px; }
+  .section { padding: 64px 0; }
+  .sticky-call { display: block; }
+  .nav-phone .phone-text { display: none; }
+}
+@media (max-width: 560px) {
+  .hero .ctas .btn { width: 100%; justify-content: center; }
+  .gallery { grid-template-columns: 1fr; }
+  .gallery figure.wide { grid-column: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal, .reveal-left, .reveal-right, .hero h1 .word { opacity: 1; transform: none; }
+  .slide:first-child { opacity: 1; }
+}
+</style>
+</head>
+<body>
+
+<header class="site" id="top">
+  <div class="container nav">
+    <a href="#top" class="logo">INSTAL<span>TOP</span></a>
+    <ul class="menu">
+      <li><a href="#sluzby">Služby</a></li>
+      <li><a href="#oblast">Oblast</a></li>
+      <li><a href="#recenze">Recenze</a></li>
+      <li><a href="#faq">Dotazy</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <div style="display:flex;gap:18px;align-items:center;">
+      <div class="social">
+        <a href="https://www.nejremeslnici.cz" target="_blank" rel="noopener" aria-label="Profil na Nejřemeslnících" title="Nejřemeslníci">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.9L22 9.8l-5.5 4.8L18.2 22 12 18.3 5.8 22l1.7-7.4L2 9.8l7.1-.9z"/></svg>
+        </a>
+      </div>
+      <a href="tel:+420602131518" class="nav-phone"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="phone-text">+420 602 131 518</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" aria-label="Úvod">
+  <div class="slides" aria-hidden="true">
+    <div class="slide active" style="background-image:url('img/foto-1.webp')"></div>
+    <div class="slide" style="background-image:url('img/foto-2.webp')"></div>
+    <div class="slide" style="background-image:url('img/foto-7.webp')"></div>
+  </div>
+  <div class="container">
+    <p class="eyebrow" style="color:var(--accent)">Plzeň a okolí</p>
+    <h1>
+      <span class="word">Instalatérské</span> <span class="word">a</span> <span class="word">topenářské</span> <span class="word">práce</span> <span class="word">v</span> <span class="word">Plzni</span>
+    </h1>
+    <p class="sub">Od ucpaného odpadu po nové rozvody a výměnu radiátorů. Volejte nebo napište, ozveme se rychle.</p>
+    <div class="ctas">
+      <a href="tel:+420602131518" class="btn btn-primary">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        Zavolejte
+      </a>
+      <a href="#kontakt" class="btn btn-ghost">Napište nám</a>
+    </div>
+    <div class="hero-proof reveal"><span class="stars" aria-label="5 z 5"></span> 5,0 z 5 na Nejřemeslnících, 4 recenze</div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"></div>
+</section>
+
+<section class="stats" aria-label="Hodnocení">
+  <div class="container stats-grid">
+    <div class="reveal"><div class="stat-num"><span class="count" data-to="5">0</span>,0</div><div class="stat-label">hodnocení na Nejřemeslnících</div></div>
+    <div class="reveal delay-1"><div class="stat-num"><span class="count" data-to="4">0</span></div><div class="stat-label">zveřejněné recenze zákazníků</div></div>
+    <div class="reveal delay-2"><div class="stat-num"><span class="count" data-to="7">0</span></div><div class="stat-label">referencí na profilu firmy</div></div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="Citace zákazníků">
+  <div class="marquee-track">
+    <span class="marquee-item">Rychlé jednání a seriózní přístup</span>
+    <span class="marquee-item">Vše super, od zavolání po realizaci</span>
+    <span class="marquee-item">Pan Kohout nám měnil radiátory a vše si změřil</span>
+    <span class="marquee-item">Rychlé jednání a seriózní přístup</span>
+    <span class="marquee-item">Vše super, od zavolání po realizaci</span>
+    <span class="marquee-item">Pan Kohout nám měnil radiátory a vše si změřil</span>
+  </div>
+</div>
+
+<section class="section" id="sluzby">
+  <div class="container">
+    <p class="eyebrow reveal">Služby</p>
+    <h2 class="section-title reveal">Co pro vás uděláme</h2>
+    <p class="lead reveal delay-1">Instalatérské a topenářské práce pro domácnosti a menší firmy. Ceny sdělíme po domluvě.</p>
+    <div class="services-grid">
+      <article class="card reveal delay-1">
+        <div class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M7 6v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V6M10 2h4"/></svg></div>
+        <h3>Ucpaný odpad</h3>
+        <p>Odpad v dřezu, vaně i na toaletě. Výměna sifonu a kontrola odpadního potrubí.</p>
+      </article>
+      <article class="card reveal delay-2">
+        <div class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v6H4zM8 10v10M16 10v10M6 20h4M14 20h4"/></svg></div>
+        <h3>Instalace dřezu a spotřebičů</h3>
+        <p>Připojení pračky, myčky a dřezu, výměna baterie a instalace nového dřezu.</p>
+      </article>
+      <article class="card reveal delay-3">
+        <div class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h16v10H4zM8 9V5h8v4"/></svg></div>
+        <h3>Radiátory a topení</h3>
+        <p>Výměna radiátorů a topných těles, včetně výpočtu velikosti a nákupu materiálu.</p>
+      </article>
+      <article class="card reveal">
+        <div class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Bojlery</h3>
+        <p>Instalace a výměna ohřívače vody, připojení k rozvodu a kontrola funkce.</p>
+      </article>
+      <article class="card reveal delay-1">
+        <div class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18h18M5 14h14M7 10h10M9 6h6"/></svg></div>
+        <h3>Podlahové topení</h3>
+        <p>Rozvody podlahového topení pro nové stavby i rekonstrukce bytů a domů.</p>
+      </article>
+      <article class="card reveal delay-2">
+        <div class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6M8 8h8v4H8zM12 12v10"/></svg></div>
+        <h3>Vodovodní přípojka a rozvody</h3>
+        <p>Přípojka vody, vodoměr a nové rozvody vody v bytě nebo domě.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<figure class="gallery-wrap" style="margin:0">
+  <div class="band reveal">
+    <div class="band-img" data-parallax></div>
+    <div class="band-text">Rozvody, topení, odpady. Vše na jednom místě.</div>
+  </div>
+</figure>
+
+<section class="section" id="galerie">
+  <div class="container">
+    <p class="eyebrow reveal">Práce</p>
+    <h2 class="section-title reveal">Ukázky z realizací</h2>
+    <div class="gallery">
+      <figure class="reveal"><img src="img/foto-1.webp" alt="Instalatér pracuje na spojích potrubí" loading="lazy"></figure>
+      <figure class="reveal delay-1"><img src="img/foto-3.webp" alt="Detail vodovodní baterie" loading="lazy"></figure>
+      <figure class="reveal delay-2"><img src="img/foto-5.webp" alt="Radiátor u okna v obývacím pokoji" loading="lazy"></figure>
+      <figure class="reveal delay-3"><img src="img/foto-7.webp" alt="Moderní koupelna s velkým oknem" loading="lazy"></figure>
+      <figure class="reveal wide"><img src="img/foto-2.webp" alt="Potrubí na zdi" loading="lazy"></figure>
+      <figure class="reveal delay-1"><img src="img/foto-4.webp" alt="Kuchyňský dřez s baterií" loading="lazy"></figure>
+      <figure class="reveal delay-2"><img src="img/foto-6.webp" alt="Kuchyňská baterie detail" loading="lazy"></figure>
+      <figure class="reveal delay-3"><img src="img/foto-8.webp" alt="Kovové potrubí v technické místnosti" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/foto-9.webp" alt="Nářadí instalatéra" loading="lazy"></figure>
+      <figure class="reveal delay-1"><img src="img/foto-10.webp" alt="Topení a radiátory v bytě" loading="lazy"></figure>
+    </div>
+    <p class="reveal" style="margin-top:18px;font-size:.8rem;color:var(--muted)">Foto: Unsplash, autoři v patičce.</p>
+  </div>
+</section>
+
+<section class="section" id="recenze" style="background:#eef3f7">
+  <div class="container">
+    <p class="eyebrow reveal">Recenze</p>
+    <h2 class="section-title reveal">Co říkají zákazníci</h2>
+    <p class="lead reveal delay-1">Hodnocení 5,0 z 5 na Nejřemeslnících, 4 recenze, všechny 5,0.</p>
+    <div class="reviews-grid">
+      <article class="review reveal">
+        <span class="stars" aria-label="5 z 5 hvězdiček"></span>
+        <p>„Pan Kohout nám měnil radiátory, vše si změřil, vypočítal, jak velké potřebujeme, zajistil nákup.“</p>
+        <cite>Výměna radiátorů a záchodů, Nejřemeslníci</cite>
+      </article>
+      <article class="review reveal delay-1">
+        <span class="stars" aria-label="5 z 5 hvězdiček"></span>
+        <p>„Vše super. Od zavolání, přes domluvu, cenového návrhu a realizace. Opravdu nemám co vytknout a doporučuji.“</p>
+        <cite>Instalatérské práce, Nejřemeslníci</cite>
+      </article>
+      <article class="review reveal">
+        <span class="stars" aria-label="5 z 5 hvězdiček"></span>
+        <p>„V době kdy je problém sehnat řemeslníka, mne mile překvapilo rychlé jednání p. Kohouta.“</p>
+        <cite>Připojení pračky, myčky a dřezu, Nejřemeslníci</cite>
+      </article>
+      <article class="review reveal delay-1">
+        <span class="stars" aria-label="5 z 5 hvězdiček"></span>
+        <p>„Rychlé jednání a seriózní přístup. Snaha vyřešit problém co nejefektivněji.“</p>
+        <cite>Výměna sifonu, Nejřemeslníci</cite>
+      </article>
+    </div>
+    <div class="review-source reveal"><a href="https://www.nejremeslnici.cz" target="_blank" rel="noopener">Všechny recenze na Nejřemeslnících</a></div>
+  </div>
+</section>
+
+<section class="section" id="oblast">
+  <div class="container area-grid">
+    <div class="reveal-left">
+      <p class="eyebrow">Oblast působení</p>
+      <h2 class="section-title">Plzeň a okolí</h2>
+      <p class="lead">Přijedeme do Plzně, Radčic, Nyran a okolí. Dojezd do 40 km od základny.</p>
+      <ul class="area-list">
+        <li>Plzeň</li>
+        <li>Radčice</li>
+        <li>Nyrany</li>
+        <li>Okolí do 40 km</li>
+      </ul>
+    </div>
+    <div class="reveal-right">
+      <div class="card" style="padding:0;overflow:hidden">
+        <div class="gallery" style="margin:0;gap:0;grid-template-columns:1fr">
+          <figure style="aspect-ratio:16/10;border-radius:0"><img src="img/foto-7.webp" alt="Koupelna, ilustrace instalace" loading="lazy"></figure>
+        </div>
+        <div style="padding:22px">
+          <p style="font-weight:700;margin-bottom:6px">V Radčicích 42/12, Plzeň, 322 00</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=V+Radcicich+42%2F12+Plzen" target="_blank" rel="noopener" class="btn btn-dark" style="margin-top:8px">Otevřít v Mapách</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" style="background:#eef3f7">
+  <div class="container" style="max-width:820px">
+    <p class="eyebrow reveal">Dotazy</p>
+    <h2 class="section-title reveal">Časté otázky</h2>
+    <details class="reveal"><summary>Kde působíte?</summary><p>Plzeň, Radčice, Nyrany a okolí, dojezd do 40 km.</p></details>
+    <details class="reveal"><summary>Jaké práce děláte?</summary><p>Instalatérské a topenářské práce od ucpaného odpadu po nové rozvody vody, topení a radiátory.</p></details>
+    <details class="reveal"><summary>Jak se objednat?</summary><p>Zavolejte na +420 602 131 518 nebo napište na instaltop@seznam.cz. Nebo použijte formulář níže.</p></details>
+    <details class="reveal"><summary>Jaké jsou ceny?</summary><p>Cenu sdělíme po domluvě, podle rozsahu práce. Na webu ceny nejsou uvedené.</p></details>
+  </div>
+</section>
+
+<section class="section" id="kontakt">
+  <div class="container contact-grid">
+    <div class="reveal-left">
+      <p class="eyebrow">Kontakt</p>
+      <h2 class="section-title">Napište nebo zavolejte</h2>
+      <p class="lead">Ozveme se co nejdříve. Popište problém, nebo nám rovnou řekněte, co potřebujete.</p>
+      <div class="contact-info">
+        <a href="tel:+420602131518">
+          <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <span><strong>+420 602 131 518</strong><br><span style="color:var(--muted)">Petr Kohout, mobil</span></span>
+        </a>
+        <a href="mailto:instaltop@seznam.cz">
+          <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+          <span><strong>instaltop@seznam.cz</strong><br><span style="color:var(--muted)">E-mail</span></span>
+        </a>
+        <div>
+          <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><strong>V Radčicích 42/12, Plzeň, 322 00</strong><br><span style="color:var(--muted)">Základna firmy</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <form class="contact" id="contactForm">
+        <label>Jméno
+          <input type="text" name="jmeno" required autocomplete="name">
+        </label>
+        <label>Telefon
+          <input type="tel" name="telefon" required autocomplete="tel">
+        </label>
+        <label>E-mail
+          <input type="email" name="email" autocomplete="email">
+        </label>
+        <label>Co potřebujete opravit nebo nainstalovat
+          <textarea name="zprava" required></textarea>
+        </label>
+        <button class="btn btn-dark" type="submit">Odeslat poptávku</button>
+        <div class="form-thanks" id="formThanks" role="status">Děkujeme, ozveme se.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo">INSTAL<span>TOP</span></a>
+        <p style="margin-top:10px;max-width:340px">Instalatérské a topenářské práce v Plzni a okolí. Petr Kohout.</p>
+      </div>
+      <div>
+        <p style="font-weight:700;color:var(--white);margin-bottom:10px">Kontakt</p>
+        <p><a href="tel:+420602131518">+420 602 131 518</a></p>
+        <p><a href="mailto:instaltop@seznam.cz">instaltop@seznam.cz</a></p>
+        <p>V Radčicích 42/12, Plzeň</p>
+      </div>
+      <div>
+        <p style="font-weight:700;color:var(--white);margin-bottom:10px">Profily</p>
+        <p><a href="https://www.nejremeslnici.cz" target="_blank" rel="noopener">Nejřemeslníci</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Foto: Unsplash, autoři: Tekton, Compagnons, hessam nabavi, Sasikan Ulevik, Julian Hochgesang, Steven Ungermann, Murad Kerimli, Peter Herrmann, Marian Florinel Condruz, e24.</span>
+      <span>&copy; 2026 INSTALTOP</span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+420602131518" class="btn btn-primary sticky-call" aria-label="Zavolat">Zavolat: +420 602 131 518</a>
+
+<script>
+// Hlavička se po scrollu zvýrazní
+const header = document.querySelector('header.site');
+window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 10), { passive: true });
+
+// Scroll reveal
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach((el) => io.observe(el));
+
+// Počítadla
+const counters = document.querySelectorAll('.count');
+const cio = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    const el = e.target; const to = +el.dataset.to; const start = performance.now(); const dur = 1200;
+    const step = (t) => { const p = Math.min((t - start) / dur, 1); el.textContent = Math.round(to * p); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step); cio.unobserve(el);
+  });
+}, { threshold: 0.5 });
+counters.forEach((c) => cio.observe(c));
+
+// Parallax pásu
+const band = document.querySelector('[data-parallax]');
+window.addEventListener('scroll', () => {
+  if (!band || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const r = band.parentElement.getBoundingClientRect();
+  const offset = (r.top / window.innerHeight) * -40;
+  band.style.transform = `translateY(${offset}px)`;
+}, { passive: true });
+
+// Střídání hero fotek
+const slides = document.querySelectorAll('.slide');
+let current = 0;
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  setInterval(() => {
+    slides[current].classList.remove('active');
+    current = (current + 1) % slides.length;
+    slides[current].classList.add('active');
+  }, 3000);
+}
+
+// Úvodní animace nadpisu
+document.querySelectorAll('.hero h1 .word').forEach((w, i) => { w.style.animationDelay = (i * 0.08) + 's'; });
+
+// Formulář (bez odeslání na server, potvrzení se ukáže hned)
+document.getElementById('contactForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  document.getElementById('formThanks').classList.add('show');
+  e.target.reset();
+});
+</script>
+</body>
+</html>
