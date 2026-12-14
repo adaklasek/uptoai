@@ -98,3 +98,7 @@ Chcete využívat AI naplno, ale nevíte, kde začít?
 
 Technologie mají sloužit vám, ne vy jí.  
 	V Uptoai.cz stavíme automatizace, které vám ulehčí život!
+
+# Inspirace Dan Koe (viz [[Dan Koe]])
+Princip: prodávat výsledek, ne technologii (více času, více klientů, méně administrativy).
+Náměty na směr: "Méně administrativy, více času na klienty." a "Vy děláte řemeslo, rutinu převezme agent." Jen směr, finální znění dopíše Social Media agent podle brand pravidel.

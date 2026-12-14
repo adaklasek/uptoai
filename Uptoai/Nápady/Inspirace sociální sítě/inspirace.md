@@ -23,6 +23,7 @@ Tok: **1 + 2 + 3** (účty, příspěvky k replikaci, tvoje nápady) → agent z
 - instagram.com/justyn.ai
 - instagram.com/uijonah
 - instagram.com/jerrythewebdev
+- thedankoe.com, YouTube Dan Koe [Adam: inspirace pro jednoosobový byznys a obsah. agent: shrnutí a návrhy formátů viz [[Dan Koe]]. Použitelné: jeden hlavní kus týdně a z něj odvozené posty, krátký post jako test nápadu, 20 variant háčků]
 - czech-gpt.cz [agent: CzechGPT, český AI nástroj a akademie pro marketing a sociální sítě, stejné publikum]
 - konzultantlinkedin.cz [agent: CZ konzultant na LinkedIn + AI, formáty postů]
 - fakturoid.cz/blog [agent: nástroj naší cílovky, měsíční souhrny novinek = zdroj témat]
