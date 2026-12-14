@@ -29,8 +29,12 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
    - Fotky klienta stáhni do `demos/klienti/<slug>/img/` a převeď na WebP.
    - Všechny údaje (telefon, adresa, hodiny, ceny, jména, recenze) jen z dossieru. Co v dossieru není, na web nepiš.
 5. **Vlastní kontrola** před odevzdáním: projdi checklist ve skillu [[demo-web-standards]] (emoji, placeholdery, rezervace, schema.org, mobil).
-6. **Publikace.** Commit a push do `main` (GitHub Pages). Počkej, až `https://uptoai.cz/demos/klienti/<slug>/` vrátí 200 (max 5 minut).
-7. **Zápis.** `demo_url` = ta URL, `web_stage` = "qa". Status neměň. Adamovi nic neposílej, web ještě neprošel kontrolou.
+6. **Publikace (povinné, od 14.12.2026).** `demo_url` je vždy veřejná publikovaná adresa, nikdy `id-preview--*.lovable.app` (anonymní návštěvník dostane 401, příjemce e-mailu demo neuvidí; audit 14.12.: 23 z 27 konceptů mělo takový odkaz).
+   - Web v repu: commit a push do `main` (GitHub Pages). Počkej, až `https://uptoai.cz/demos/klienti/<slug>/` vrátí 200 (max 5 minut).
+   - Web, který je projekt v Lovable (starší demo, přepracování): nejdřív ho PUBLIKUJ (Lovable MCP `deploy_project`), počkej na dokončení (nasazení je asynchronní, výsledek `pending` ani URL neznamená, že web běží) a jako `demo_url` použij publikovanou adresu projektu.
+   - **Ověření bez přihlášení:** `curl -s -o /dev/null -w '%{http_code}' -L <demo_url>` musí vrátit 200. Jiný kód = `demo_url` nezapisuj, `web_stage` vrať na původní hodnotu nebo "blokovano", do `behy` zapiš Warning s kódem.
+   - Placeholdery (sken, blokující): v hotovém webu nesmí zůstat `XXX`, `123`, `00000000`, `Lorem`, "Sem patří", poznámky o ukázkových recenzích, `example.com`. Nalezené opravit před zápisem.
+7. **Zápis.** `demo_url` = ta ověřená URL (200 bez přihlášení), `web_stage` = "qa". Status neměň. Adamovi nic neposílej, web ještě neprošel kontrolou.
 
 ## Předání
 - Po publikaci a zápisu `web_stage` = "qa" předej **Web QA** (důvod "web hotový, kolo N, URL").
@@ -41,6 +45,7 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
 - Demo má `<meta name="robots" content="noindex">`, dokud ho klient nekoupí.
 
 ## Změny
+- 2026-12-14: povinná publikace dema a ověření HTTP 200 bez přihlášení před zápisem `demo_url`, zákaz `id-preview` odkazů, blokující sken placeholderů (audit konceptů: 23 z 27 mělo neotevíratelný odkaz; Lucie Rytířová měla v demu placeholdery a e-mail sliboval online rezervaci, kterou demo nemělo).
 - 2026-12-13: zablokovaný lead už nezastaví frontu, Builder jde na dalšího (důvod: leady ve feedbacku visely, protože nejstarší lead čekal na UNSPLASH_ACCESS_KEY).
 - 2026-12-05: zámek web_stage = building proti souběžným během (u Elstepu dva běhy stavěly stejný web).
 - 2026-12-03: povinné minimum živosti a důvěry (sekce H skillu), učení z pole `feedback` do poucky-od-adama.md, registr šablon podle oboru. Důvod: weby byly statické, bez hoveru, recenzí a ikon sítí.
