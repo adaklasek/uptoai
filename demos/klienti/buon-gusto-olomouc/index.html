@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Buon Gusto Pizzerie Olomouc | Italská pizza Velkomoravská</title>
+<meta name="description" content="Italská pizzerie Buon Gusto v Olomouci na Povelu. Pizza, pasta a italské suroviny. Hodnocení 4,8 z 5 na Firmy.cz. Telefon +420 723 159 872.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Buon Gusto Pizzerie",
+  "servesCuisine": "Italian",
+  "telephone": "+420 723 159 872",
+  "priceRange": "$$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Velkomoravská 325/8",
+    "addressLocality": "Olomouc",
+    "postalCode": "779 00",
+    "addressCountry": "CZ"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "29",
+    "bestRating": "5"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Saturday"], "opens": "16:30", "closes": "22:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "16:30", "closes": "00:00"}
+  ]
+}
+</script>
+<style>
+  :root {
+    --zelena: #1f3d32;
+    --zelena-tmava: #14291f;
+    --krem: #f6efe2;
+    --terakota: #b5532f;
+    --text: #2a2a25;
+    --sede: #6b6a60;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Inter, system-ui, sans-serif; color: var(--text); background: var(--krem); line-height: 1.6; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.15; }
+
+  /* Hlavička */
+  .header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; display: flex; justify-content: space-between; align-items: center; padding: 14px 6vw; background: rgba(20,41,31,0.0); transition: background .3s ease, padding .3s ease; color: #fff; }
+  .header.scrolled { background: rgba(20,41,31,0.94); padding: 10px 6vw; box-shadow: 0 2px 18px rgba(0,0,0,.2); }
+  .logo { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+  .nav { display: flex; gap: 26px; align-items: center; }
+  .nav a { text-decoration: none; font-size: .95rem; position: relative; padding: 4px 0; }
+  .nav a::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 0; height: 2px; background: var(--terakota); transition: width .3s ease; }
+  .nav a:hover::after { width: 100%; }
+  .btn-call { background: var(--terakota); color: #fff; padding: 10px 18px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: .92rem; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+  .btn-call:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(181,83,47,.35); background: #9c4425; }
+
+  /* Hero se slideshow */
+  .hero { position: relative; height: 100vh; min-height: 620px; overflow: hidden; color: #fff; display: flex; align-items: flex-end; }
+  .hero-slides { position: absolute; inset: 0; }
+  .hero-slides img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.6s ease; transform: scale(1.02); }
+  .hero-slides img.active { opacity: 1; animation: kenburns 9s ease-out forwards; }
+  @keyframes kenburns { from { transform: scale(1.02); } to { transform: scale(1.12); } }
+  .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,41,31,.35) 0%, rgba(20,41,31,.85) 100%); z-index: 1; }
+  .hero-content { position: relative; z-index: 2; padding: 0 6vw 12vh; max-width: 820px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: .18em; font-size: .8rem; color: #e8c9a8; margin-bottom: 14px; }
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 4.6rem); margin-bottom: 18px; }
+  .hero h1 .line { display: block; overflow: hidden; }
+  .hero h1 .line span { display: inline-block; transform: translateY(105%); animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+  .hero h1 .line:nth-child(2) span { animation-delay: .15s; }
+  @keyframes rise { to { transform: translateY(0); } }
+  .hero p.sub { font-size: 1.15rem; max-width: 560px; opacity: .92; margin-bottom: 30px; }
+  .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 15px 26px; border-radius: 6px; text-decoration: none; font-weight: 600; transition: transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease; }
+  .btn-primary { background: var(--terakota); color: #fff; }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(0,0,0,.3); background: #9c4425; }
+  .btn-ghost { border: 1.5px solid rgba(255,255,255,.7); color: #fff; }
+  .btn-ghost:hover { background: #fff; color: var(--zelena); transform: translateY(-3px); }
+  .scroll-hint { position: absolute; bottom: 26px; right: 6vw; z-index: 2; font-size: .8rem; letter-spacing: .15em; text-transform: uppercase; opacity: .8; animation: bob 2.2s ease-in-out infinite; }
+  @keyframes bob { 50% { transform: translateY(6px); } }
+
+  /* Důkaz */
+  .proof { background: var(--zelena); color: #fff; display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; }
+  .proof div { padding: 34px 12px; border-right: 1px solid rgba(255,255,255,.12); }
+  .proof div:last-child { border-right: none; }
+  .proof strong { display: block; font-family: 'Playfair Display', serif; font-size: 2.6rem; color: #f0c9a0; }
+  .proof span { font-size: .9rem; opacity: .85; }
+
+  /* Marquee */
+  .marquee { background: var(--terakota); color: #fff; overflow: hidden; white-space: nowrap; padding: 14px 0; }
+  .marquee-track { display: inline-block; animation: marq 28s linear infinite; font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.3rem; }
+  .marquee-track span { margin: 0 26px; }
+  @keyframes marq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  section { padding: 96px 6vw; }
+  .section-title { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 14px; }
+  .lede { color: var(--sede); max-width: 620px; margin-bottom: 48px; }
+
+  /* O nás s parallaxem */
+  .about { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+  .about-img { position: relative; overflow: hidden; border-radius: 4px; height: 520px; }
+  .about-img img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.12); transition: transform .6s ease; }
+  .about-img:hover img { transform: scale(1.18); }
+  .about p { margin-bottom: 16px; }
+  .about .pillars { display: grid; gap: 14px; margin-top: 24px; }
+  .pillar { padding: 16px 18px; border-left: 3px solid var(--terakota); background: #fff; transition: transform .3s ease, box-shadow .3s ease; }
+  .pillar:hover { transform: translateX(6px); box-shadow: 0 10px 24px rgba(0,0,0,.08); }
+  .pillar strong { display: block; font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 4px; }
+
+  .parallax { position: relative; height: 62vh; min-height: 380px; overflow: hidden; }
+  .parallax-bg { position: absolute; inset: -20% 0; background-size: cover; background-position: center; will-change: transform; }
+  .parallax-inner { position: relative; z-index: 2; height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; background: rgba(20,41,31,.45); padding: 0 6vw; }
+  .parallax-inner h2 { font-size: clamp(1.8rem, 4vw, 3rem); max-width: 760px; }
+
+  /* Menu */
+  .menu { background: #fff; }
+  .menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  .menu-card { position: relative; overflow: hidden; border-radius: 4px; background: var(--krem); cursor: default; transition: transform .35s ease, box-shadow .35s ease; }
+  .menu-card img { width: 100%; height: 230px; object-fit: cover; transition: transform .6s ease; }
+  .menu-card:hover { transform: translateY(-8px); box-shadow: 0 22px 40px rgba(0,0,0,.12); }
+  .menu-card:hover img { transform: scale(1.06); }
+  .menu-card .body { padding: 22px 22px 26px; }
+  .menu-card h3 { font-size: 1.4rem; margin-bottom: 8px; }
+  .menu-card p { color: var(--sede); font-size: .95rem; }
+  .menu-note { margin-top: 36px; padding: 20px 24px; background: var(--krem); border-radius: 4px; color: var(--sede); }
+
+  /* Galerie */
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 240px; gap: 14px; }
+  .gallery figure { overflow: hidden; position: relative; border-radius: 4px; }
+  .gallery figure:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .gallery figure:nth-child(5) { grid-column: span 2; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease, filter .6s ease; }
+  .gallery figure:hover img { transform: scale(1.08); filter: saturate(1.15); }
+  .gallery figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 60%, rgba(0,0,0,.35)); opacity: 0; transition: opacity .4s ease; }
+  .gallery figure:hover::after { opacity: 1; }
+  .wide-band { margin: 14px 0 0; height: 420px; overflow: hidden; }
+  .wide-band img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* Recenze */
+  .reviews { background: var(--zelena-tmava); color: #fff; }
+  .reviews .lede { color: #cfd8d2; }
+  .rating-big { display: flex; align-items: baseline; gap: 16px; margin-bottom: 40px; }
+  .rating-big strong { font-family: 'Playfair Display', serif; font-size: 4rem; color: #f0c9a0; }
+  .rating-big span { color: #cfd8d2; }
+  .stars { color: #f0c9a0; letter-spacing: 3px; }
+  .review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .review { padding: 28px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.1); border-radius: 4px; transition: transform .3s ease, background .3s ease; }
+  .review:hover { transform: translateY(-6px); background: rgba(255,255,255,.08); }
+  .review p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.1rem; margin-bottom: 18px; }
+  .review .who { font-size: .85rem; color: #cfd8d2; }
+  .review-link { display: inline-block; margin-top: 30px; color: #f0c9a0; }
+
+  /* Otevírací doba a kontakt */
+  .visit { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  table.hours { width: 100%; border-collapse: collapse; margin-top: 12px; }
+  table.hours td { padding: 12px 0; border-bottom: 1px solid #e3dccb; }
+  table.hours td:last-child { text-align: right; font-weight: 600; }
+  table.hours tr.today td { color: var(--terakota); }
+  .contact-card { background: #fff; padding: 34px; border-radius: 4px; }
+  .contact-card a.big { display: block; font-family: 'Playfair Display', serif; font-size: 1.8rem; text-decoration: none; margin-bottom: 14px; transition: color .2s ease; }
+  .contact-card a.big:hover { color: var(--terakota); }
+  .contact-card p { margin-bottom: 10px; color: var(--sede); }
+
+  /* FAQ */
+  details { border-bottom: 1px solid #e3dccb; padding: 18px 0; }
+  details summary { cursor: pointer; font-weight: 600; font-size: 1.05rem; list-style: none; }
+  details summary::after { content: "+"; float: right; color: var(--terakota); }
+  details[open] summary::after { content: "-"; }
+  details p { margin-top: 12px; color: var(--sede); }
+  .faq { max-width: 760px; }
+
+  /* Patička */
+  footer { background: var(--zelena-tmava); color: #cfd8d2; padding: 56px 6vw 30px; font-size: .92rem; }
+  .foot-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 36px; }
+  footer h4 { color: #fff; font-family: 'Playfair Display', serif; font-size: 1.2rem; margin-bottom: 12px; }
+  footer a { text-decoration: none; transition: color .2s ease; }
+  footer a:hover { color: #f0c9a0; }
+  .social { display: flex; gap: 12px; margin-top: 12px; }
+  .social a { width: 40px; height: 40px; border: 1px solid rgba(255,255,255,.25); border-radius: 50%; display: grid; place-items: center; transition: background .25s ease, transform .25s ease; }
+  .social a:hover { background: var(--terakota); transform: translateY(-3px); }
+  .social svg { width: 18px; height: 18px; fill: #fff; }
+  .foot-bottom { border-top: 1px solid rgba(255,255,255,.12); padding-top: 22px; font-size: .8rem; opacity: .8; }
+  .foot-bottom a { color: #f0c9a0; }
+
+  /* Reveal při scrollu */
+  .reveal { opacity: 0; transform: translateY(32px); transition: opacity .9s ease, transform .9s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  .stagger > * { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .stagger.in > * { opacity: 1; transform: none; }
+  .stagger.in > *:nth-child(2) { transition-delay: .12s; }
+  .stagger.in > *:nth-child(3) { transition-delay: .24s; }
+  .stagger.in > *:nth-child(4) { transition-delay: .36s; }
+
+  .sticky-call { display: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .reveal, .stagger > * { opacity: 1; transform: none; }
+  }
+
+  @media (max-width: 900px) {
+    .nav a:not(.btn-call) { display: none; }
+    .about, .visit, .foot-grid { grid-template-columns: 1fr; gap: 36px; }
+    .menu-grid, .review-grid { grid-template-columns: 1fr; }
+    .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
+    .gallery figure:nth-child(1), .gallery figure:nth-child(5) { grid-column: span 2; grid-row: auto; }
+    .proof { grid-template-columns: 1fr; }
+    .proof div { border-right: none; border-bottom: 1px solid rgba(255,255,255,.12); }
+    .parallax { height: 50vh; }
+    .sticky-call { display: block; position: fixed; bottom: 0; left: 0; right: 0; z-index: 60; background: var(--terakota); text-align: center; padding: 16px; font-weight: 700; color: #fff; text-decoration: none; }
+  }
+  @media (max-width: 480px) {
+    .gallery { grid-template-columns: 1fr; }
+    .gallery figure:nth-child(1), .gallery figure:nth-child(5) { grid-column: auto; }
+    .hero-content { padding-bottom: 14vh; }
+  }
+</style>
+</head>
+<body>
+
+<header class="header" id="header">
+  <a class="logo" href="#top">Buon Gusto</a>
+  <nav class="nav">
+    <a href="#o-nas">O nás</a>
+    <a href="#menu">Menu</a>
+    <a href="#recenze">Recenze</a>
+    <a href="#kontakt">Kontakt</a>
+    <a class="btn-call" href="tel:+420723159872">Zavolat</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero" style="padding:0;">
+  <div class="hero-slides" id="slides">
+    <img class="active" src="img/f1.webp" alt="Pizza v italské pizzerii Buon Gusto">
+    <img src="img/f2.webp" alt="Interiér pizzerie Buon Gusto">
+    <img src="img/f3.webp" alt="Čerstvá margherita">
+  </div>
+  <div class="hero-content">
+    <p class="eyebrow">Italská pizzerie · Olomouc, Povel</p>
+    <h1><span class="line"><span>Pravá italská pizza</span></span><span class="line"><span>v Olomouci</span></span></h1>
+    <p class="sub">Italská pizza a pasta na Velkomoravské ulici v Olomouci. Suroviny podle nás přicházejí přímo z Itálie.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+420723159872">Objednat telefonem</a>
+      <a class="btn btn-ghost" href="#menu">Co máme v menu</a>
+    </div>
+  </div>
+  <span class="scroll-hint">Dolů</span>
+</section>
+
+<div class="proof reveal">
+  <div><strong>4,8</strong><span>hodnocení z 5 na Firmy.cz</span></div>
+  <div><strong>29</strong><span>ověřených recenzí</span></div>
+  <div><strong>100 %</strong><span>italských surovin podle vlastního popisu</span></div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Italská pizza</span><span>Pasta</span><span>Suroviny z Itálie</span><span>Velkomoravská 325/8</span><span>Italská pizza</span><span>Pasta</span><span>Suroviny z Itálie</span><span>Velkomoravská 325/8</span>
+  </div>
+</div>
+
+<section id="o-nas">
+  <div class="about">
+    <div class="about-img reveal">
+      <img src="img/f2.webp" alt="Interiér pizzerie Buon Gusto v Olomouci">
+    </div>
+    <div class="reveal">
+      <h2 class="section-title">Italská kuchyně na Povelu</h2>
+      <p>Buon Gusto je italská pizzerie na Velkomoravské ulici v Olomouci (Povel). Podle našeho popisu jsou suroviny 100 % z Itálie.</p>
+      <p>Hosté nás hodnotí hlavně za chuť pizzy a italské kuchyně. Pokud chcete jen rychle objednat, zavolejte nám. Máme venkovní sezení a parkování.</p>
+      <div class="pillars stagger">
+        <div class="pillar"><strong>Suroviny z Itálie</strong>Podle našeho popisu 100 % původem z Itálie.</div>
+        <div class="pillar"><strong>Hodnocení 4,8</strong>Z 29 recenzí na Firmy.cz.</div>
+        <div class="pillar"><strong>Venkovní sezení a parkování</strong>Bezbariérový přístup, vstup se psy.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="parallax" id="parallax">
+  <div class="parallax-bg" data-speed="0.25" style="background-image:url('img/f4.webp')"></div>
+  <div class="parallax-inner reveal">
+    <h2>Pravá italská pizza s italskými surovinami.</h2>
+  </div>
+</div>
+
+<section id="menu" class="menu">
+  <h2 class="section-title reveal">Menu</h2>
+  <p class="lede reveal">Pizza a pasta. Aktuální ceník a nabídku vám rádi řekneme po telefonu.</p>
+  <div class="menu-grid stagger">
+    <article class="menu-card">
+      <img src="img/f5.webp" alt="Příprava těsta na pizzu">
+      <div class="body">
+        <h3>Pizza</h3>
+        <p>Italská pizza z naší kuchyně. Aktuální nabídku a ceny sdělíme po telefonu.</p>
+      </div>
+    </article>
+    <article class="menu-card">
+      <img src="img/f7.webp" alt="Těstoviny v italské restauraci">
+      <div class="body">
+        <h3>Pasta</h3>
+        <p>Italské těstoviny. Aktuální nabídku a ceny sdělíme po telefonu.</p>
+      </div>
+    </article>
+    <article class="menu-card">
+      <img src="img/f8.webp" alt="Suroviny rajče a mozzarella">
+      <div class="body">
+        <h3>Suroviny</h3>
+        <p>Italské suroviny, které podle našeho popisu přicházejí přímo z Itálie.</p>
+      </div>
+    </article>
+  </div>
+  <p class="menu-note reveal">Ceny a aktuální nabídka: <a href="tel:+420723159872">+420 723 159 872</a>. Pizzu můžete také objednat přes Foodora.</p>
+</section>
+
+<section class="gallery-wrap" style="padding-top:0;">
+  <div class="gallery">
+    <figure class="reveal"><img src="img/f3.webp" alt="Pizza margherita"></figure>
+    <figure class="reveal"><img src="img/f4.webp" alt="Stůl v italské pizzerii večer"></figure>
+    <figure class="reveal"><img src="img/f6.webp" alt="Italská restaurace z ulice"></figure>
+    <figure class="reveal"><img src="img/f9.webp" alt="Čerstvé suroviny"></figure>
+    <figure class="reveal"><img src="img/f10.webp" alt="Pizza s rozvozem"></figure>
+  </div>
+  <div class="wide-band reveal" style="margin-top:14px;"><img src="img/f7.webp" alt="Pasta v italské restauraci"></div>
+</section>
+
+<section id="recenze" class="reviews">
+  <h2 class="section-title reveal">Co říkají hosté</h2>
+  <div class="rating-big reveal">
+    <strong>4,8</strong>
+    <div>
+      <div class="stars" aria-label="4,8 z 5">★★★★★</div>
+      <span>z 29 recenzí na Firmy.cz</span>
+    </div>
+  </div>
+  <div class="review-grid stagger">
+    <blockquote class="review">
+      <div class="stars">★★★★★</div>
+      <p>„Výborná pizza z pravých italských surovin!“</p>
+      <div class="who">Jakub Veselský · 27. 1. 2026 · Firmy.cz</div>
+    </blockquote>
+    <blockquote class="review">
+      <div class="stars">★★★★★</div>
+      <p>„skvělá italská kuchyně!! určitě vrátíme!!!“</p>
+      <div class="who">vendula Gregorová · 27. 5. 2026 · Firmy.cz</div>
+    </blockquote>
+    <blockquote class="review">
+      <div class="stars">★★★★★</div>
+      <p>„Vynikající pizza, za mě nejlepší ve městě.“</p>
+      <div class="who">Zita Ra · 3. 6. 2026 · Firmy.cz</div>
+    </blockquote>
+  </div>
+  <a class="review-link reveal" href="https://www.firmy.cz/" target="_blank" rel="noopener">Všechny recenze na Firmy.cz</a>
+</section>
+
+<section id="kontakt">
+  <div class="visit">
+    <div class="reveal">
+      <h2 class="section-title">Otevírací doba</h2>
+      <table class="hours" id="hours">
+        <tr data-day="1"><td>Pondělí</td><td>zavřeno</td></tr>
+        <tr data-day="2"><td>Úterý</td><td>16:30 až 22:00</td></tr>
+        <tr data-day="3"><td>Středa</td><td>16:30 až 22:00</td></tr>
+        <tr data-day="4"><td>Čtvrtek</td><td>16:30 až 22:00</td></tr>
+        <tr data-day="5"><td>Pátek</td><td>16:30 až 00:00</td></tr>
+        <tr data-day="6"><td>Sobota</td><td>16:30 až 22:00</td></tr>
+        <tr data-day="0"><td>Neděle</td><td>zavřeno</td></tr>
+      </table>
+      <p style="margin-top:14px;color:var(--sede);font-size:.9rem;">V pátek a sobotu kuchyně zavírá ve 22:00.</p>
+    </div>
+    <div class="contact-card reveal">
+      <h2 class="section-title" style="font-size:2rem;">Objednávka a kontakt</h2>
+      <a class="big" href="tel:+420723159872">+420 723 159 872</a>
+      <p>Velkomoravská 325/8, 779 00 Olomouc, Povel</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Buon+Gusto+Velkomoravsk%C3%A1+325%2F8+Olomouc" target="_blank" rel="noopener" style="color:var(--terakota);font-weight:600;">Otevřít v Mapách</a></p>
+      <p>Parkování a venkovní sezení. Bezbariérový přístup.</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="faq reveal">
+    <h2 class="section-title">Časté otázky</h2>
+    <details>
+      <summary>Jak objednat?</summary>
+      <p>Nejrychleji telefonem na +420 723 159 872. Pizzu lze objednat také přes Foodora.</p>
+    </details>
+    <details>
+      <summary>Jaké platby přijímáte?</summary>
+      <p>Platba kartou je možná.</p>
+    </details>
+    <details>
+      <summary>Máte venkovní sezení a parkování?</summary>
+      <p>Ano, máme venkovní sezení a parkování.</p>
+    </details>
+    <details>
+      <summary>Jste bezbariérově přístupní?</summary>
+      <p>Ano, máme bezbariérový přístup. Vstup se psy je povolen.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h4>Buon Gusto Pizzerie</h4>
+      <p>Velkomoravská 325/8, 779 00 Olomouc, Povel</p>
+      <p><a href="tel:+420723159872">+420 723 159 872</a></p>
+      <div class="social">
+        <a href="https://www.facebook.com/buongusto.olomouc/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <h4>Menu</h4>
+      <p><a href="#menu">Pizza a pasta</a></p>
+      <p><a href="#recenze">Recenze</a></p>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <p><a href="#kontakt">Otevírací doba</a></p>
+      <p><a href="#kontakt">Mapa a parkování</a></p>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>Fotografie: Unsplash (Nik Owens, Glenov Brankovic, Aurélien Lemasson-Théobald, Romain Gal, Nadya Spetnitskaya, Anton Borzenkov, engin akyurt, Tim Zänkert, Piermario Eva, Daniel). Demo webu připravila agentura <a href="https://uptoai.cz" target="_blank" rel="noopener">Uptoai</a>.</p>
+  </div>
+</footer>
+
+<a class="sticky-call" href="tel:+420723159872">Zavolat a objednat</a>
+
+<script>
+  // Hlavička se po scrollu zatmaví
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 60), { passive: true });
+
+  // Slideshow hero (3 fotky, přepínání po 5 s)
+  const slides = [...document.querySelectorAll('#slides img')];
+  let current = 0;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setInterval(() => {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 5000);
+  }
+
+  // Reveal a stagger při scrollu
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal, .stagger').forEach(el => io.observe(el));
+
+  // Parallax pozadí
+  const bgs = [...document.querySelectorAll('.parallax-bg')];
+  const parallaxWrap = document.getElementById('parallax');
+  function onParallax() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const r = parallaxWrap.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    const offset = (r.top + r.height / 2 - window.innerHeight / 2);
+    bgs.forEach(b => { b.style.transform = `translateY(${offset * parseFloat(b.dataset.speed) * -1}px)`; });
+  }
+  window.addEventListener('scroll', onParallax, { passive: true });
+
+  // Zvýraznění dnešního dne v tabulce otevírací doby
+  const today = new Date().getDay();
+  document.querySelectorAll('#hours tr').forEach(tr => { if (+tr.dataset.day === today) tr.classList.add('today'); });
+</script>
+</body>
+</html>
