@@ -224,13 +224,16 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 
 ### Pipeline leadů (pořadí toku)
 
-**1. Hunter Agent**
-- Účel: hledá nové firmy přes Apify Google Maps a zakládá je jako leady.
-- Platforma: Make `10030268` (folder Up to AI)
-- Spouštěč: Po-Pá 9:00
-- Vstup: Google Sheet `hunter_targets` (řádky s enabled=yes)
-- Výstup: nový záznam v Airtable Leads
-- Stav: POZASTAVEN od 2.12.2026 (Airtable free plan má limit 1000 záznamů na base). Znovu zapne jednorázová úloha `trig_01N6ooCK99dGN5hpFu2sbee2` dne 9.12.2026 v 9:00, jen pokud je volných aspoň 50 záznamů. Cíle bere ještě z Google Sheets, přepnout na Airtable.
+**1. Hunter Agent** (přestavěn do n8n 14.12.2026)
+- Účel: hledá nové firmy přes Apify Google Maps (actor compass/crawler-google-places) a zakládá je jako leady.
+- Platforma: n8n `Wn4tXCqQQuO1OEca` ([otevřít](https://n8n.uptoai.cz/workflow/Wn4tXCqQQuO1OEca)). Make scénář `10030268` zůstává VYPNUTÝ (nemazat), Make jde na free plan.
+- Spouštěč: Po-Pá 9:00 (cron), 1 cíl na běh
+- Vstup: n8n data table `hunter_targets` (`8TOzGrx3i8OSCv17`, sloupce vertikala, mesto, search_query, max_places, enabled yes/no, last_run_at). Bere nejstarší řádek s enabled=yes. Google Sheet `hunter_targets` se už nepoužívá, nové cíle se přidávají do data tableu.
+- Dedupe: před zápisem porovná doménu webu (bez www a protokolu) a Name+City (bez diakritiky) proti všem Leads v Airtable i uvnitř dávky. Soubor nezapíše duplicitu.
+- Limity: max 40 nových leadů na běh. Před během spočítá Leads, běží jen pokud je volných aspoň 50 z 1000 (včetně rezervy 40 záznamů pro ostatní tabulky). Přeskakuje zavřené podniky, texty "Nepřijímáme nové pacienty", pár známých řetězců a odkazy na Facebook/Instagram/katalogy místo vlastního webu (Web zůstane prázdný, Status draft_web).
+- Výstup: Leads (Name, Web, City, Phone, Industry, Status `draft_web` když Web prázdný, jinak `draft_automation`), cíl označen enabled=no a last_run_at, řádek běhu v data table `hunter_runs` (`waAeMLSJ0is4T6rp`). Zápis do Google Sheets `behy` z n8n nejde (n8n nemá Google credential).
+- Apify přístup: n8n credential `Apify account` je MCP OAuth a smí jen na mcp.apify.com. Proto workflow volá Apify MCP (initialize, call-actor, get-dataset-items) přes HTTP Request. Čeká max 45 s na dokončení běhu, větší běhy by mohly vrátit jen část dat (poznámka `run=` v logu).
+- Stav: aktivní od 14.12.2026. Otestováno: běh 1 vytvořil 5 leadů, běh 2 stejného cíle 0 (5 duplicit). Testovací leady smazány. Ve frontě je 6 cílů (České Budějovice zubaři, Liberec a České Budějovice autoservisy, Olomouc a Plzeň kadeřnictví, Brno veterináři), další cíle se přidávají do data tableu.
 
 **2. Enrichment Agent**
 - Účel: doplní chybějící Email, Phone, City, Web, Industry, core_business z webu firmy.
@@ -419,7 +422,7 @@ Každý demo web musí splňovat:
 | COO-Telegram-Sender | Make.com | 10051783 | Aktivni | Prijme text → posle Telegram zprávu Adamovi |
 | COO-Daily-Briefing | Make.com | 10051722 | Neaktivni | Rezerva k CEO Daily Briefing (potreba AIRTABLE_TOKEN) |
 | COO-Leads | Make.com | 10052185 | Aktivni (nutno token) | Webhook → router → Airtable CRUD pro pridavani a update leadů |
-| Hunter Agent | Make.com | 10030268 | Aktivni | Kazdy den 9:00 pracovni dny: hunter_targets → Apify → leads sheet |
+| Hunter Agent | n8n | Wn4tXCqQQuO1OEca | Aktivni (od 14.12.2026) | Po-Pa 9:00: hunter_targets (n8n data table) → Apify MCP → dedupe → Airtable Leads; Make 10030268 vypnut |
 | Web-Lead-Hunter | Make.com | 10054674 | Aktivni (opraveno 5.11.2026) | Kazdych 6h pracovni dny 8-20: hunter_targets (F=yes) → Apify → Airtable (field: fldOr6PMZa8xaw2mP=web_offer); oprava 5.11: HTTP method get→post, aktivovano |
 | Analyst Agent (Make) | Make.com | 9987177 | DEAKTIVOVAN (30.10.2026) | Nahrazen Claude Code triggerem |
 | Analyst Agent | Claude Code scheduled task | trig_01EmjYqj9ha1tQpNn1jVjxux | Aktivni | Kazde hodiny 11-18h CET po-pa: Airtable fldOr6PMZa8xaw2mP=web_offer → Claude klasifikace → bid_web/bid_auto/bid_all (pole fldOr6PMZa8xaw2mP); opraveno 30.10.2026 |
