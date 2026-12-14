@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Veterinární klinika České Budějovice | BUDvet</title>
+<meta name="description" content="Veterinární klinika pro malá zvířata v Českých Budějovicích: prevence, interna, stomatologie, ortopedie a onkologie. Dvě provozovny, objednání telefonem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VeterinaryCare","name":"BUDvet s.r.o.","description":"Veterinární klinika pro malá zvířata v Českých Budějovicích","telephone":"+420775662484","email":"info@budvet.cz","address":[{"@type":"PostalAddress","streetAddress":"J. R. Schustera 4","addressLocality":"České Budějovice","postalCode":"370 07","addressCountry":"CZ"},{"@type":"PostalAddress","streetAddress":"U Trojice 511/8a","addressLocality":"České Budějovice","addressCountry":"CZ"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"10:00"}]}
+</script>
+<style>
+:root{--primary:#1F5C4A;--accent:#E0A526;--text:#1E2B27;--bg:#FFFFFF;--soft:#F3F7F5;--radius:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;font-size:18px}
+h1,h2,h3{font-family:Nunito,system-ui,sans-serif;line-height:1.15;color:var(--primary)}
+img{max-width:100%;display:block}
+a{color:var(--primary)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.sec{padding:96px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:14px;font-weight:600;color:var(--accent)}
+h2{font-size:clamp(30px,4vw,44px);margin:10px 0 18px}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s,color .25s;border:2px solid transparent}
+.btn-primary{background:var(--accent);color:var(--text)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(224,165,38,.35)}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--primary);transform:translateY(-3px)}
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e3ebe7}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{font-family:Nunito;font-weight:800;font-size:24px;color:var(--primary);text-decoration:none}
+.brand span{color:var(--accent)}
+.nav{display:flex;gap:26px;align-items:center}
+.nav a{text-decoration:none;color:var(--text);font-weight:600;position:relative;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--accent);transition:width .3s}
+.nav a:hover{color:var(--primary)}
+.nav a:hover::after{width:100%}
+.call{padding:10px 18px;font-size:16px}
+.soc{display:flex;gap:10px}
+.soc a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--soft);transition:transform .25s,background .25s}
+.soc a:hover{transform:scale(1.12);background:var(--accent)}
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;color:#fff;overflow:hidden}
+.slides{position:absolute;inset:0;z-index:-2}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease;transform:scale(1)}
+.slides img.on{opacity:1;animation:kb 6s ease-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,40,32,.85),rgba(15,40,32,.35));z-index:-1}
+.hero h1{color:#fff;font-size:clamp(38px,6vw,68px);max-width:800px}
+.hero p{font-size:21px;max-width:620px;margin:22px 0 34px;opacity:.95}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{transition-delay:calc(var(--i,0)*90ms)}
+/* stats */
+.stats{background:var(--primary);color:#fff;padding:48px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.num{font-family:Nunito;font-weight:800;font-size:48px;color:var(--accent)}
+.stats small{opacity:.85;font-size:16px}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 18px rgba(30,43,39,.08);transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(30,43,39,.16)}
+.card img{height:200px;width:100%;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.06)}
+.card .body{padding:22px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{font-size:17px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.gallery img{width:100%;height:240px;object-fit:cover;border-radius:12px;transition:transform .5s,filter .5s}
+.gallery img:hover{transform:scale(1.03);filter:saturate(1.15)}
+.band{height:420px;background-size:cover;background-position:center;background-attachment:fixed;margin:0}
+/* emergency */
+.emerg{background:var(--soft)}
+.emerg .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.emerg img{border-radius:var(--radius);height:380px;width:100%;object-fit:cover}
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+.person{border:1px solid #dfe9e4;border-radius:var(--radius);padding:20px;transition:border-color .3s,transform .3s,background .3s}
+.person:hover{border-color:var(--accent);transform:translateY(-4px);background:#fffdf6}
+.person strong{font-family:Nunito;color:var(--primary);display:block;font-size:18px}
+.person span{font-size:15px;opacity:.75}
+/* reviews */
+.reviews{background:var(--soft)}
+.rating{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:20px}
+.stars{color:var(--accent);letter-spacing:3px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.quote{background:#fff;border-radius:var(--radius);padding:26px;box-shadow:0 4px 16px rgba(30,43,39,.06);transition:transform .3s}
+.quote:hover{transform:translateY(-5px)}
+.quote p{font-style:italic;margin-bottom:14px}
+.quote cite{font-style:normal;font-weight:600;font-size:15px}
+/* locations */
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+.box{border:2px solid #dfe9e4;border-radius:var(--radius);padding:30px;transition:border-color .3s}
+.box:hover{border-color:var(--primary)}
+.box dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin-top:14px}
+.box dt{font-weight:600}
+.btn-sm{margin-top:18px;padding:12px 20px;font-size:16px}
+/* contact */
+.contact{background:var(--primary);color:#fff}
+.contact h2,.contact h3{color:#fff}
+.contact a{color:#fff}
+.mapwrap{border-radius:var(--radius);overflow:hidden;min-height:340px}
+.mapwrap iframe{width:100%;height:340px;border:0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+footer{padding:34px 0;font-size:15px;background:#143c30;color:#d8e6e0}
+footer a{color:#fff}
+.credits{margin-top:12px;opacity:.7;font-size:13px}
+.counter{font-variant-numeric:tabular-nums}
+@media (max-width:900px){
+ .nav a:not(.call){display:none}
+ .grid3,.gallery,.team,.quotes,.stats .wrap{grid-template-columns:1fr 1fr}
+ .loc,.emerg .wrap,.contact-grid{grid-template-columns:1fr}
+ .band{background-attachment:scroll;height:260px}
+}
+@media (max-width:560px){
+ .grid3,.gallery,.team,.quotes,.stats .wrap{grid-template-columns:1fr}
+ .gallery img{height:200px}
+ body{font-size:17px}
+ .sec{padding:64px 0}
+}
+@media (prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#top">BUD<span>vet</span></a>
+  <nav class="nav">
+   <a href="#sluzby">Služby</a>
+   <a href="#tym">Tým</a>
+   <a href="#recenze">Recenze</a>
+   <a href="#provozovny">Provozovny</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="btn btn-primary call" href="tel:+420775662484">Zavolat</a>
+  </nav>
+ </div>
+</header>
+
+<section class="hero" id="top">
+ <div class="slides" aria-hidden="true">
+  <img class="on" src="img/f1.webp" alt="">
+  <img src="img/f4.webp" alt="">
+  <img src="img/f7.webp" alt="">
+ </div>
+ <div class="wrap">
+  <p class="eyebrow reveal">BUDvet s.r.o., Č. Budějovice</p>
+  <h1 class="reveal">Veterinární klinika pro malá zvířata v Českých Budějovicích</h1>
+  <p class="reveal">Prevence, interna, stomatologie i ortopedie. Dvě provozovny, objednání telefonem nebo e-mailem.</p>
+  <div class="cta reveal">
+   <a class="btn btn-primary" href="tel:+420775662484">Objednat vyšetření</a>
+   <a class="btn btn-ghost" href="mailto:info@budvet.cz">Napsat e-mail</a>
+  </div>
+ </div>
+</section>
+
+<section class="stats" aria-label="Hodnocení">
+ <div class="wrap">
+  <div><div class="num counter" data-to="4.9" data-dec="1">0</div><small>hodnocení na Google (z 5)</small></div>
+  <div><div class="num counter" data-to="260" data-suffix="+">0</div><small>recenzí na Google</small></div>
+  <div><div class="num counter" data-to="2">0</div><small>provozovny v Českých Budějovicích</small></div>
+  <div><div class="num counter" data-to="6">0</div><small>oborů péče na jednom místě</small></div>
+ </div>
+</section>
+
+<section class="sec" id="sluzby">
+ <div class="wrap">
+  <p class="eyebrow reveal">Péče</p>
+  <h2 class="reveal">Co u nás pro vaše zvíře uděláme</h2>
+  <div class="grid3 stagger">
+   <article class="card reveal" style="--i:0"><img src="img/f11.webp" alt="Preventivní vyšetření kočky"><div class="body"><h3>Prevence a očkování</h3><p>Pravidelné kontroly, očkování a poradenství, aby se problém nerozjel.</p></div></article>
+   <article class="card reveal" style="--i:1"><img src="img/f5.webp" alt="Chirurgický zákrok"><div class="body"><h3>Chirurgie</h3><p>Operace včetně minimálně invazivních zákroků a inhalační anestezie.</p></div></article>
+   <article class="card reveal" style="--i:2"><img src="img/f9.webp" alt="Procházka se psem"><div class="body"><h3>Interna</h3><p>Diagnostika a léčba vnitřních onemocnění u psů a koček.</p></div></article>
+   <article class="card reveal" style="--i:3"><img src="img/f10.webp" alt="Kočka v klidu"><div class="body"><h3>Stomatologie</h3><p>Péče o zuby a dásně, která pomáhá i u starších zvířat.</p></div></article>
+   <article class="card reveal" style="--i:4"><img src="img/f4.webp" alt="Vyšetření psa"><div class="body"><h3>Ortopedie a onkologie</h3><p>Řešení kloubů, kostí a nádorů, včetně ortopedických operací.</p></div></article>
+   <article class="card reveal" style="--i:5"><img src="img/f8.webp" alt="Želva"><div class="body"><h3>Exotická zvířata</h3><p>Králíci, želvy, ptáci a další malá zvířata, která potřebují jiný přístup.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="sec emerg">
+ <div class="wrap">
+  <div class="reveal">
+   <p class="eyebrow">Pohotovost</p>
+   <h2>Akutní případy přijímáme po telefonu</h2>
+   <p>Pokud se vašemu zvířeti stane něco akutního, zavolejte nám na obou provozovnách. Řekneme vám, co dělat, a připravíme vás na příjem.</p>
+   <p style="margin-top:18px"><a class="btn btn-primary" href="tel:+420775662484">Zavolat +420 775 662 484</a></p>
+  </div>
+  <img class="reveal" src="img/f7.webp" alt="Kočka odpočívá v klidu">
+ </div>
+</section>
+
+<div class="band" style="background-image:url('img/f9.webp')" role="presentation"></div>
+
+<section class="sec" id="tym">
+ <div class="wrap">
+  <p class="eyebrow reveal">Tým</p>
+  <h2 class="reveal">Lékaři, kteří se o vaše zvíře postarají</h2>
+  <div class="team stagger">
+   <div class="person reveal" style="--i:0"><strong>Mgr. MVDr. Jaroslav Křížek MRCVS</strong><span>Zakladatel kliniky</span></div>
+   <div class="person reveal" style="--i:1"><strong>MVDr. Pavlína Turková</strong><span>Veterinární lékařka</span></div>
+   <div class="person reveal" style="--i:2"><strong>MVDr. Veronika Klas</strong><span>Veterinární lékařka</span></div>
+   <div class="person reveal" style="--i:3"><strong>MVDr. Patrik Predný</strong><span>Veterinární lékař</span></div>
+   <div class="person reveal" style="--i:4"><strong>MVDr. Marie Sacherová</strong><span>Veterinární lékařka</span></div>
+   <div class="person reveal" style="--i:5"><strong>MVDr. Eliška Malá</strong><span>Veterinární lékařka</span></div>
+   <div class="person reveal" style="--i:6"><strong>MVDr. Kateřina Jandová</strong><span>Veterinární lékařka</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec reviews" id="recenze">
+ <div class="wrap">
+  <p class="eyebrow reveal">Recenze</p>
+  <h2 class="reveal">Co říkají majitelé</h2>
+  <div class="rating reveal"><span class="stars" aria-label="5 z 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span><strong>4,9 z 5 na Google, přes 260 recenzí</strong></div>
+  <div class="quotes stagger">
+   <figure class="quote reveal" style="--i:0"><p>Příjemné prostředí, personál na vysoké kvalifikované úrovni, velice milý, ochotný a vlídný. I můj pes byl spokojený a klidný.</p><cite>Marie Löhr, firmy.cz</cite></figure>
+   <figure class="quote reveal" style="--i:1"><p>Děkujeme za záchranu života naší irské setřici při torzi žaludku. Perfektně a profesionálně odvedená práce MVDr. Křížka.</p><cite>Jiří Weiss, firmy.cz</cite></figure>
+   <figure class="quote reveal" style="--i:2"><p>Jsou to profíci s velkým P.</p><cite>Milada Vodrážková, Google</cite></figure>
+   <figure class="quote reveal" style="--i:3"><p>Do BUDvet Rožnov bych šla znovu bez váhání.</p><cite>Kateřina Mašatová, Google</cite></figure>
+   <figure class="quote reveal" style="--i:4"><p>Strašně chválím přístup!</p><cite>Barbora Vencová, Google</cite></figure>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="provozovny">
+ <div class="wrap">
+  <p class="eyebrow reveal">Kde nás najdete</p>
+  <h2 class="reveal">Dvě provozovny v Českých Budějovicích</h2>
+  <div class="loc stagger">
+   <div class="box reveal" style="--i:0">
+    <h3>Rožnov</h3>
+    <p>J. R. Schustera 4, 370 07 České Budějovice 7</p>
+    <dl>
+     <dt>Po až Pá</dt><dd>8:00 až 18:00</dd>
+     <dt>So</dt><dd>8:00 až 10:00</dd>
+     <dt>Ne</dt><dd>zavřeno</dd>
+     <dt>Telefon</dt><dd><a href="tel:+420775662484">+420 775 662 484</a></dd>
+    </dl>
+    <a class="btn btn-primary btn-sm" href="tel:+420775662484">Zavolat do Rožnova</a>
+   </div>
+   <div class="box reveal" style="--i:1">
+    <h3>Trojická</h3>
+    <p>U Trojice 511/8a, České Budějovice</p>
+    <p style="margin-top:14px">Telefon a otevírací dobu pro tuto provozovnu uvedeme po ověření. Pro objednání volejte nebo pište na info@budvet.cz.</p>
+    <a class="btn btn-primary btn-sm" href="mailto:info@budvet.cz">Napsat e-mail</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec contact" id="kontakt">
+ <div class="wrap contact-grid">
+  <div class="reveal">
+   <p class="eyebrow" style="color:var(--accent)">Kontakt</p>
+   <h2>Objednejte se telefonem nebo e-mailem</h2>
+   <p><a href="tel:+420775662484"><strong>+420 775 662 484</strong></a></p>
+   <p><a href="mailto:info@budvet.cz">info@budvet.cz</a></p>
+   <p style="margin-top:18px">Provozovna Rožnov: J. R. Schustera 4, 370 07 České Budějovice 7.</p>
+   <p style="margin-top:22px"><a class="btn btn-primary" href="tel:+420775662484">Objednat vyšetření</a></p>
+  </div>
+  <div class="mapwrap reveal">
+   <iframe title="Mapa provozovny Rožnov" loading="lazy" src="https://www.google.com/maps?q=J.+R.+Schustera+4,+370+07+Ceske+Budejovice&amp;output=embed"></iframe>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <p><strong>BUDvet s.r.o.</strong> · Veterinární klinika pro malá zvířata · Č. Budějovice</p>
+  <p>Provozovna Rožnov: J. R. Schustera 4, 370 07 České Budějovice 7 · <a href="tel:+420775662484">+420 775 662 484</a> · <a href="mailto:info@budvet.cz">info@budvet.cz</a></p>
+  <p class="credits">Foto: Karsten Winegeart, Jonatan Bustos, kian zhang, Judy Beth Morris, Craig Pattenaude, Annie Spratt, Pacto Visual, Werzk Luuuuuuu na <a href="https://unsplash.com">Unsplash</a>.</p>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var imgs=document.querySelectorAll('.slides img');var k=0;
+ if(imgs.length>1 && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  setInterval(function(){imgs[k].classList.remove('on');k=(k+1)%imgs.length;imgs[k].classList.add('on');},5000);
+ }
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+ var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;co.unobserve(el);
+  var to=parseFloat(el.dataset.to),dec=parseInt(el.dataset.dec||'0',10),suf=el.dataset.suffix||'';var t0=null;
+  function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);el.textContent=(to*p).toFixed(dec).replace('.',',')+(p===1?suf:'');if(p<1)requestAnimationFrame(step);}
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=to.toFixed(dec).replace('.',',')+suf;}else requestAnimationFrame(step);
+ });},{threshold:.5});
+ document.querySelectorAll('.counter').forEach(function(el){co.observe(el);});
+})();
+</script>
+</body>
+</html>
