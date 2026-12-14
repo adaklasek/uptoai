@@ -23,6 +23,11 @@ PATOS = [
 # A10: přívlastky povolené jen se zdrojem v dossieru
 UNSUPPORTED = ["nejlepší", "rychlý", "stabilní", "prémiov", "luxusní", "profesionální", "moderní"]
 
+def norm(t):
+    """Bez diakritiky a malých písmen: 'nejlepší' a 'nejlepsi' se shodují."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c)).lower()
+
 def scroll_all(page):
     page.evaluate("""async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); }""")
 
@@ -63,7 +68,19 @@ def main():
           transitions: [...document.querySelectorAll('a,button,.card,[class*=card],img')].filter(e => getComputedStyle(e).transitionDuration !== '0s').length,
           revealEls: [...document.querySelectorAll('[class*=reveal],[class*=fade],[class*=animate],[class*=appear],[class*=aos],[data-aos],[data-reveal],[class*=stagger]')].length,
           socialIcons: [...document.querySelectorAll('a')].filter(a => /instagram\\.com|facebook\\.com|tiktok\\.com|youtube\\.com|linkedin\\.com|wa\\.me|whatsapp\\.com|g\\.page|maps\\.app\\.goo\\.gl|google\\.[a-z.]+\\/maps/.test(a.href) && a.querySelector('svg,img')).length,
-          reviewCards: [...document.querySelectorAll('blockquote,[class*=review],[class*=recenz],[class*=testimonial]')].length,
+          reviewCards: (() => {
+            const sel = 'blockquote,[class*=review],[class*=recenz],[class*=testimonial]';
+            const cards = document.querySelectorAll(sel).length;
+            const secs = [...document.querySelectorAll('section,div,main')].filter(e => /recenz|review|testimon|hodnocen/i.test((e.id || '') + ' ' + (e.className || '').toString()));
+            const quotes = new Set();
+            for (const sec of secs) {
+              for (const e of sec.querySelectorAll('p,blockquote,figcaption,article,li,q')) {
+                const t = (e.innerText || '').trim();
+                if (t.length >= 40 && t.length <= 400 && !e.querySelector('p,blockquote,article,li')) quotes.add(t);
+              }
+            }
+            return Math.max(cards, quotes.size);
+          })(),
           stars: document.querySelectorAll('[class*=star],[aria-label*=hvězd],[aria-label*=star]').length,
           waFloat: [...document.querySelectorAll('a[href*="wa.me"],a[href*="whatsapp"]')].some(a => { let e = a; while (e && e !== document.body) { if (getComputedStyle(e).position === 'fixed') return true; e = e.parentElement; } return false; }),
           heroImgs: (() => { window.scrollTo(0, 0); const big = e => { const r = e.getBoundingClientRect(); return r.top < window.innerHeight && r.width > window.innerWidth * 0.5; }; return [...document.images].filter(big).length + [...document.querySelectorAll('body *')].filter(e => getComputedStyle(e).backgroundImage.includes('url(') && big(e)).length; })()
@@ -88,7 +105,7 @@ def main():
             s = text[max(0, mt.start() - 30): mt.end() + 30].replace("\n", " ")
             add("A9 AI patos", True, f"…{s}…"); break
     for w in UNSUPPORTED:
-        if re.search(w, text, re.I) and not re.search(w, dossier, re.I):
+        if re.search(norm(w), norm(text)) and not re.search(norm(w), norm(dossier)):
             add("A10 nepodložený přívlastek", True, f"'{w}' na webu, ale ne v dossieru.")
     if not any("wa.me" in l or "whatsapp" in l for l in info["links"]): add("A11 WhatsApp", True, "Chybí WhatsApp tlačítko (odkaz wa.me).")
     elif not info["waFloat"]: add("A11 WhatsApp", True, "WhatsApp odkaz není plovoucí tlačítko (position: fixed).")
