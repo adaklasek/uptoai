@@ -119,9 +119,13 @@ U klienta jsme dosáhli nejen snížení nároků na manuální zákaznickou pé
 
 **Feedback:** "V emailové schránce u nás v supportu je zhruba třetina toho, co tam bylo předtím"
 
+**Obrázky pro case studies:**
+![[Pasted image 20261214152218.png]]
+
+![[Pasted image 20261214152335.png]]
 ---
 
-## 1.3 Malá advokátní kancelář získala 17 hodin týdne zpět: poptávky, dokumenty a fakturace běží samy
+## 1.3 Advokátní kancelář získala 17 hodin týdne zpět: poptávky, dokumenty a fakturace běží samy
 
 stav: koncept k doladění. Čísla jsou modelová `[ODHAD]`, nahraď skutečnými.
 Klient: advokátní kancelář, 6 lidí (3 advokáti, 2 koncipienti, 1 asistentka), ČR
