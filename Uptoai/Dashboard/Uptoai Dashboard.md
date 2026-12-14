@@ -106,7 +106,7 @@ Nejsme jako ostatní agentury, děláme práci jinak. Náš důvod proč, naše 
 
 ### Competition
 ![[Pasted image 20261214095825.png]]
-https://dam-medizin.com/ -  Toto je docela zajímavá konkurence, která taky dělá automatizace pro doktory. 
+https://dam-medizin.com/ -  Toto je docela zajímavá konkurence, která taky dělá automatizace pro doktory.  Líbí se mi hlavně tady toto schéma, kdy z loga uprostřed postupně jezdí čára, co se vyplňuje, až dojede k nějaké funkci, kterou ten daný systém poskytuje. A když tam ta čára dojede, tak se to zabarví a vypadá to fakt dobře.
 
 [https://www.pavelszabo.cz/tvorba-ai-agentu-na-miru/](https://www.pavelszabo.cz/tvorba-ai-agentu-na-miru/)
 
