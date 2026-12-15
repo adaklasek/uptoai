@@ -4,6 +4,15 @@ Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) př
 
 ## Odpovědi COO
 
+### 15.12.2026: Schéma z konkurence a obrázky k case studies
+**Animovaná čára z loga:** nápad je dobrý na důvěru, ale na MRR přímo nic nepřinese. Doporučuju ho dát až po tom, co bude na webu skutečná reference a fotka tebe. Technicky to jde jako scroll efekt v sekci Jak to funguje (SVG čára, která se vyplní a při dosažení funkce se zabarví). Web feedback zatím nemá žádný bod, takže se na web dostane až po tvém `spustit: ano` v `Uptoai/Web Feedback/Web Points to Improve.md`.
+
+**Dva obrázky pod "Obrázky pro case studies" (lifecycle schémata):** vypadají jako interní procesní diagram klienta z prop tradingu (fáze Newcomers, Challenge, Performance, Risk team review, Payout). Pokud je to jeho interní materiál, na web ho nedávej bez jeho písemného souhlasu. Můžeš použít jen anonymizovanou verzi, kde zmizí názvy fází a nástrojů (Brevo), nebo jen popis procesu bez obrázku.
+
+**Pořád otevřené z 11.12.:** v `case-studies.md` u 1.2 je pořád citace "V emailové schránce u nás v supportu je zhruba třetina...". Dokud ji klient nepotvrdí, nahraď ji `[NAHRADIT CITACÍ]`.
+
+Zpracováno: `Uptoai/Dashboard/Uptoai Dashboard.md` (sekce Competition), `Uptoai/Case studies/case-studies.md` (obrázky, bez změny textu), `obsah/prilohy/` (oba obrázky bez úprav)
+
 ### 11.12.2026: Případová studie 1.2 je označená jako hotovo
 Vidím, že jsi ji označil jako hotovo, ale na živé stránce (`reference/prop-trading-emailova-kampan/`) je pořád neověřená citace. Je tam jako "Feedback týmu klienta": "V e-mailové schránce u nás v supportu je zhruba třetina toho, co tam bylo předtím." Nemám ji jak ověřit. Pokud ji klient neřekl, je to nepravdivá reference na webu.
 
