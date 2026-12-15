@@ -8,7 +8,7 @@ Výstup: JSON na stdout + screenshoty (desktop 1440, mobil 390) do --out.
 Každý nález s "stop": true znamená, že web nesmí jít dál (web_stage = rebuild).
 Nová Adamova připomínka = nové pravidlo v CHECKS nebo v PATOS níže (regresní test).
 """
-import json, re, sys, argparse, pathlib
+import json, re, sys, argparse, pathlib, unicodedata
 from playwright.sync_api import sync_playwright
 
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0001F000-\U0001F2FF]")
@@ -22,6 +22,10 @@ PATOS = [
 ]
 # A10: přívlastky povolené jen se zdrojem v dossieru
 UNSUPPORTED = ["nejlepší", "rychlý", "stabilní", "prémiov", "luxusní", "profesionální", "moderní"]
+
+def fold(s):
+    """Bez diakritiky a malých písmen: 'nejlepší' sedí na 'nejlepsi' v dossieru (citace bez háčků)."""
+    return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower()
 
 def scroll_all(page):
     page.evaluate("""async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); }""")
@@ -63,7 +67,7 @@ def main():
           transitions: [...document.querySelectorAll('a,button,.card,[class*=card],img')].filter(e => getComputedStyle(e).transitionDuration !== '0s').length,
           revealEls: [...document.querySelectorAll('[class*=reveal],[class*=fade],[class*=animate],[class*=appear],[class*=aos],[data-aos],[data-reveal],[class*=stagger]')].length,
           socialIcons: [...document.querySelectorAll('a')].filter(a => /instagram\\.com|facebook\\.com|tiktok\\.com|youtube\\.com|linkedin\\.com|wa\\.me|whatsapp\\.com|g\\.page|maps\\.app\\.goo\\.gl|google\\.[a-z.]+\\/maps/.test(a.href) && a.querySelector('svg,img')).length,
-          reviewCards: [...document.querySelectorAll('blockquote,[class*=review],[class*=recenz],[class*=testimonial]')].length,
+          reviewCards: [...document.querySelectorAll('blockquote,figure:has(cite),[class*=review],[class*=recenz],[class*=testimonial]')].length,
           stars: document.querySelectorAll('[class*=star],[aria-label*=hvězd],[aria-label*=star]').length,
           waFloat: [...document.querySelectorAll('a[href*="wa.me"],a[href*="whatsapp"]')].some(a => { let e = a; while (e && e !== document.body) { if (getComputedStyle(e).position === 'fixed') return true; e = e.parentElement; } return false; }),
           heroImgs: (() => { window.scrollTo(0, 0); const big = e => { const r = e.getBoundingClientRect(); return r.top < window.innerHeight && r.width > window.innerWidth * 0.5; }; return [...document.images].filter(big).length + [...document.querySelectorAll('body *')].filter(e => getComputedStyle(e).backgroundImage.includes('url(') && big(e)).length; })()
@@ -88,7 +92,7 @@ def main():
             s = text[max(0, mt.start() - 30): mt.end() + 30].replace("\n", " ")
             add("A9 AI patos", True, f"…{s}…"); break
     for w in UNSUPPORTED:
-        if re.search(w, text, re.I) and not re.search(w, dossier, re.I):
+        if fold(w) in fold(text) and fold(w) not in fold(dossier):
             add("A10 nepodložený přívlastek", True, f"'{w}' na webu, ale ne v dossieru.")
     if not any("wa.me" in l or "whatsapp" in l for l in info["links"]): add("A11 WhatsApp", True, "Chybí WhatsApp tlačítko (odkaz wa.me).")
     elif not info["waFloat"]: add("A11 WhatsApp", True, "WhatsApp odkaz není plovoucí tlačítko (position: fixed).")
@@ -112,7 +116,7 @@ def main():
     no_reviews = bool(re.search(r"^RECENZE: NENALEZENY", dossier, re.M))
     if no_reviews: add("H5 recenze", False, "Dossier potvrzuje, že recenze nejsou. Sekce se vynechává.")
     elif info["reviewCards"] < 3 and not re.search(r"recenz|hodnocení", text, re.I): add("H5 recenze", True, "Chybí sekce s recenzemi (minimum 3 doslova z dossieru).")
-    elif info["reviewCards"] < 3: add("H5 recenze", True, f"Recenzní karet je {info['reviewCards']}, minimum je 3 (blockquote nebo třída review/recenze).")
+    elif info["reviewCards"] < 3: add("H5 recenze", True, f"Recenzní karet je {info['reviewCards']}, minimum je 3 (blockquote, figure s cite, nebo třída review/recenze).")
     if info["socialIcons"] == 0: add("H6 ikony sítí", True, "Na webu není žádná ikona sociální sítě (odkaz s SVG nebo img na instagram, facebook, tiktok, youtube, linkedin, WhatsApp, Google profil).")
     bad = [i["src"] for i in info["imgs"] if not i["ok"]]
     if bad: add("rozbité obrázky", True, f"{len(bad)} se nenačetlo: {bad[:3]}")
