@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MUDr. Eva Poubová, zubař Opava | Nové pacienty</title>
+<meta name="description">Zubní ordinace MUDr. Evy Poubové v Opavě. Dospělí i děti, operační mikroskop, fotokompozity, celokeramika. Registrace nových pacientů online.</meta>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "MUDr. Eva Poubová, zubní ordinace",
+  "description": "Zubní lékařství pro dospělé i děti, estetická a zachovávající stomatologie, implantáty, dentální hygiena.",
+  "telephone": "+420733669169",
+  "email": "recepce@mudrpoubova.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "nám. Republiky 450/17",
+    "addressLocality": "Opava",
+    "postalCode": "74601",
+    "addressCountry": "CZ"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "07:30", "closes": "15:00"}
+  ],
+  "sameAs": ["https://www.facebook.com/zubni.ordinace.mudr.eva.poubova"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Bojím se zubaře. Je to možné?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Dejte nám vědět už při registraci nebo na telefonu 733 669 169, ať na Vaši návštěvu můžeme připravit."}},
+    {"@type": "Question", "name": "Kolik stojí vstupní prohlídka?", "acceptedAnswer": {"@type": "Answer", "text": "Vstupní prohlídka stojí 3 330 Kč a v ceně je panoramatický rentgen. Konzultace stojí 1 800 Kč."}},
+    {"@type": "Question", "name": "Přijímáte i děti?", "acceptedAnswer": {"@type": "Answer", "text": "Ano, přijímáme nové pacienty včetně dětí. Preventivní prohlídka dítěte stojí 1 000 Kč."}},
+    {"@type": "Question", "name": "Dlouho jsem nebyl u zubaře. Můžu přijít?", "acceptedAnswer": {"@type": "Answer", "text": "Ano. Začneme vstupní prohlídkou a podle nálezu navrhneme postup léčby."}}
+  ]
+}
+</script>
+<style>
+  :root {
+    --ink: #1d2b33;
+    --muted: #5b6b73;
+    --teal: #1f5f73;
+    --teal-dark: #164a5a;
+    --sky: #e6f1f4;
+    --sand: #f6f1e9;
+    --white: #ffffff;
+    --line: #d9e4e8;
+    --radius: 18px;
+    --ease: cubic-bezier(.2,.7,.2,1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Manrope", system-ui, sans-serif; color: var(--ink); background: var(--white); line-height: 1.6; font-size: 17px; overflow-x: hidden; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  .wrap { width: min(1160px, 92%); margin: 0 auto; }
+  h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; }
+  h1 { font-size: clamp(2.2rem, 5vw, 3.9rem); font-weight: 800; }
+  h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; margin-bottom: 1rem; }
+  h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: .5rem; }
+  .eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: .8rem; }
+  .section { padding: clamp(64px, 9vw, 110px) 0; }
+
+  /* header */
+  .site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); transition: box-shadow .3s var(--ease); }
+  .site-header.scrolled { box-shadow: 0 6px 24px rgba(29,43,51,.08); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+  .brand { font-weight: 800; text-decoration: none; font-size: 1.05rem; color: var(--teal-dark); transition: color .25s var(--ease); }
+  .brand:hover { color: var(--teal); }
+  .nav-links { display: flex; gap: 26px; list-style: none; }
+  .nav-links a { text-decoration: none; font-weight: 600; font-size: .95rem; position: relative; padding: 4px 0; }
+  .nav-links a::after { content: ""; position: absolute; left: 0; bottom: -2px; height: 2px; width: 0; background: var(--teal); transition: width .3s var(--ease); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta { display: flex; gap: 10px; align-items: center; }
+  .icon-link { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); color: var(--teal-dark); transition: transform .25s var(--ease), background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease); }
+  .icon-link:hover { transform: translateY(-3px); background: var(--teal); color: #fff; border-color: var(--teal); }
+  .icon-link svg { width: 18px; height: 18px; }
+
+  /* buttons */
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 1rem; border: 2px solid transparent; transition: transform .25s var(--ease), box-shadow .25s var(--ease), background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease); cursor: pointer; }
+  .btn-primary { background: var(--teal); color: #fff; }
+  .btn-primary:hover { background: var(--teal-dark); transform: translateY(-2px); box-shadow: 0 12px 28px rgba(31,95,115,.28); }
+  .btn-ghost { border-color: var(--teal); color: var(--teal); background: transparent; }
+  .btn-ghost:hover { background: var(--teal); color: #fff; transform: translateY(-2px); }
+  .btn svg { width: 18px; height: 18px; transition: transform .25s var(--ease); }
+  .btn:hover svg { transform: translateX(3px); }
+
+  /* hero slideshow */
+  .hero { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; color: #fff; overflow: hidden; padding-top: 72px; background: #0e2a33; }
+  .slides { position: absolute; inset: 0; z-index: 0; }
+  .slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s ease; }
+  .slide img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; transform: scale(1.05); transition: transform 6s linear; }
+  .slide.active { opacity: 1; }
+  .slide.active img { transform: scale(1.14); }
+  .slide:nth-child(2).active img { transform: scale(1.02) translateX(-2%); }
+  .slide:nth-child(3).active img { transform: scale(1.12) translateY(-2%); }
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(95deg, rgba(14,42,51,.92) 10%, rgba(14,42,51,.6) 55%, rgba(14,42,51,.35) 100%); }
+  .hero-inner { position: relative; z-index: 2; max-width: 680px; }
+  .hero .eyebrow { color: #bfe3ea; }
+  .hero p.lead { font-size: 1.2rem; margin: 1.3rem 0 2rem; max-width: 560px; color: #e3eff2; }
+  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero .btn-ghost { color: #fff; border-color: #fff; }
+  .hero .btn-ghost:hover { background: #fff; color: var(--teal-dark); }
+  .dots { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); z-index: 3; display: flex; gap: 10px; }
+  .dots button { width: 34px; height: 4px; border: 0; border-radius: 4px; background: rgba(255,255,255,.4); cursor: pointer; transition: background .3s var(--ease), width .3s var(--ease); }
+  .dots button.on { background: #fff; width: 56px; }
+
+  /* marquee strip */
+  .strip { background: var(--teal-dark); color: #fff; overflow: hidden; white-space: nowrap; padding: 16px 0; }
+  .strip-track { display: inline-flex; gap: 48px; animation: marquee 32s linear infinite; font-weight: 600; }
+  .strip-track span { display: inline-flex; align-items: center; gap: 48px; }
+  .strip-track span::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #8fd0dc; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* reveal */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
+  .reveal.in { opacity: 1; transform: none; }
+  .reveal-words span { display: inline-block; opacity: 0; transform: translateY(18px); transition: opacity .6s var(--ease), transform .6s var(--ease); transition-delay: calc(var(--i) * 70ms); }
+  .reveal-words.in span { opacity: 1; transform: none; }
+
+  /* about */
+  .about { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
+  .about p { color: var(--muted); margin-bottom: 1rem; }
+  .counters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+  .counter { background: var(--sky); border-radius: var(--radius); padding: 22px 18px; text-align: center; transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
+  .counter:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(31,95,115,.14); }
+  .counter strong { display: block; font-size: 2.2rem; font-weight: 800; color: var(--teal); }
+  .counter small { color: var(--muted); font-weight: 600; }
+  .about-photo { border-radius: 24px; overflow: hidden; aspect-ratio: 4/5; box-shadow: 0 24px 50px rgba(29,43,51,.15); }
+  .about-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+  .about-photo:hover img { transform: scale(1.05); }
+
+  /* parallax band */
+  .band { position: relative; height: 62vh; min-height: 340px; overflow: hidden; display: grid; place-items: center; text-align: center; color: #fff; }
+  .band-img { position: absolute; left: 0; right: 0; top: -12%; bottom: -12%; will-change: transform; }
+  .band-img img { width: 100%; height: 100%; object-fit: cover; }
+  .band::after { content: ""; position: absolute; inset: 0; background: rgba(14,42,51,.55); }
+  .band-text { position: relative; z-index: 2; max-width: 780px; padding: 0 6%; }
+  .band-text h2 { color: #fff; }
+  .band-text p { color: #e3eff2; font-size: 1.1rem; }
+
+  /* services */
+  .services { background: var(--sand); }
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 36px; }
+  .card { background: #fff; border-radius: var(--radius); padding: 28px 24px; border: 1px solid transparent; transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease); }
+  .card:hover { transform: translateY(-8px); box-shadow: 0 22px 44px rgba(29,43,51,.12); border-color: var(--line); }
+  .card .ico { width: 50px; height: 50px; border-radius: 14px; background: var(--sky); display: grid; place-items: center; margin-bottom: 18px; color: var(--teal); transition: transform .35s var(--ease), background .35s var(--ease), color .35s var(--ease); }
+  .card:hover .ico { transform: rotate(-6deg) scale(1.08); background: var(--teal); color: #fff; }
+  .card .ico svg { width: 24px; height: 24px; }
+  .card p { color: var(--muted); font-size: .97rem; }
+
+  /* gallery */
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 36px; }
+  .gallery figure { position: relative; border-radius: 16px; overflow: hidden; background: var(--sky); cursor: zoom-in; }
+  .gallery figure.tall { grid-row: span 2; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4/5; transition: transform .7s var(--ease), filter .5s var(--ease); }
+  .gallery figure:hover img { transform: scale(1.08); filter: saturate(1.1); }
+  .gallery figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 16px 14px; background: linear-gradient(transparent, rgba(14,42,51,.85)); color: #fff; font-weight: 600; font-size: .92rem; opacity: 0; transform: translateY(8px); transition: opacity .35s var(--ease), transform .35s var(--ease); }
+  .gallery figure:hover figcaption { opacity: 1; transform: none; }
+  .wide-photo { margin: 0; }
+  .wide-photo img { width: 100%; height: 360px; object-fit: cover; border-radius: 20px; }
+
+  /* pricing */
+  .pricing { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  table.prices { width: 100%; border-collapse: collapse; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 10px 30px rgba(29,43,51,.07); }
+  table.prices th, table.prices td { padding: 16px 20px; text-align: left; border-bottom: 1px solid var(--line); }
+  table.prices th { background: var(--sky); font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--teal-dark); }
+  table.prices td.price { text-align: right; font-weight: 800; white-space: nowrap; }
+  table.prices tbody tr { transition: background .25s var(--ease); }
+  table.prices tbody tr:hover { background: #f3f9fb; }
+  table.prices td small { display: block; color: var(--muted); font-weight: 500; font-size: .85rem; }
+  .price-note { color: var(--muted); font-size: .95rem; margin-top: 14px; }
+  .why { list-style: none; display: grid; gap: 14px; }
+  .why li { display: flex; gap: 14px; padding: 18px 20px; border-radius: 14px; background: var(--sand); transition: transform .3s var(--ease), background .3s var(--ease); }
+  .why li:hover { transform: translateX(6px); background: var(--sky); }
+  .why svg { flex: 0 0 22px; width: 22px; height: 22px; color: var(--teal); margin-top: 2px; }
+  .why span { color: var(--muted); }
+
+  /* faq */
+  .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 36px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; transition: box-shadow .3s var(--ease), border-color .3s var(--ease); }
+  details:hover { border-color: #b9d3db; box-shadow: 0 10px 24px rgba(29,43,51,.07); }
+  details[open] { border-color: var(--teal); }
+  summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--teal); transition: transform .3s var(--ease); }
+  details[open] summary::after { transform: rotate(45deg); }
+  details p { color: var(--muted); margin-top: 10px; }
+
+  /* registration */
+  .register { background: linear-gradient(135deg, var(--teal-dark), var(--teal)); color: #fff; }
+  .register h2 { color: #fff; }
+  .register .eyebrow { color: #bfe3ea; }
+  .register-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; }
+  .register p { color: #e3eff2; }
+  form.reg { background: #fff; color: var(--ink); border-radius: 22px; padding: 30px; box-shadow: 0 24px 50px rgba(0,0,0,.18); display: grid; gap: 14px; }
+  form.reg label { display: grid; gap: 6px; font-weight: 600; font-size: .92rem; }
+  form.reg input, form.reg select, form.reg textarea { font: inherit; padding: 13px 14px; border: 1.5px solid var(--line); border-radius: 12px; transition: border-color .25s var(--ease), box-shadow .25s var(--ease); }
+  form.reg input:focus, form.reg select:focus, form.reg textarea:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 4px rgba(31,95,115,.14); }
+  form.reg .check { display: flex; gap: 10px; align-items: center; font-weight: 500; }
+  form.reg .btn { justify-content: center; }
+  .thanks { display: none; text-align: center; padding: 30px 10px; }
+  .thanks.show { display: block; animation: rise .6s var(--ease); }
+  .thanks h3 { font-size: 1.5rem; color: var(--teal-dark); }
+  .thanks p { color: var(--muted); }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .form-body.hide { display: none; }
+
+  /* contact */
+  .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .contact-list { list-style: none; display: grid; gap: 18px; margin-top: 24px; }
+  .contact-list li { display: flex; gap: 14px; align-items: flex-start; }
+  .contact-list svg { width: 22px; height: 22px; color: var(--teal); flex: 0 0 22px; margin-top: 3px; }
+  .contact-list a { text-decoration: none; font-weight: 700; border-bottom: 2px solid transparent; transition: border-color .25s var(--ease), color .25s var(--ease); }
+  .contact-list a:hover { border-color: var(--teal); color: var(--teal); }
+  .hours { color: var(--muted); }
+  .map-btn { margin-top: 24px; }
+  .map-card { border-radius: 22px; background: var(--sky); padding: 36px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; min-height: 300px; }
+  .map-card h3 { font-size: 1.4rem; }
+  .map-card p { color: var(--muted); }
+
+  /* footer */
+  footer { background: var(--ink); color: #c9d6db; padding: 56px 0 34px; }
+  .foot { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 36px; }
+  footer h4 { color: #fff; font-size: 1.05rem; margin-bottom: 12px; }
+  footer a { color: #c9d6db; text-decoration: none; transition: color .25s var(--ease); }
+  footer a:hover { color: #fff; }
+  footer .socials { display: flex; gap: 10px; margin-top: 16px; }
+  footer .socials .icon-link { border-color: #3c4d55; color: #fff; }
+  footer .socials .icon-link:hover { background: #fff; color: var(--ink); border-color: #fff; }
+  .foot-bottom { margin-top: 40px; padding-top: 22px; border-top: 1px solid #2e3d45; font-size: .85rem; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .credits a { color: #9fb2ba; }
+
+  /* floating whatsapp */
+  .wa { position: fixed; right: 20px; bottom: 20px; z-index: 60; display: flex; align-items: center; gap: 10px; }
+  .wa-btn { width: 58px; height: 58px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 10px 24px rgba(37,211,102,.4); animation: pulse 2.4s infinite; transition: transform .25s var(--ease); text-decoration: none; }
+  .wa-btn:hover { transform: scale(1.08); }
+  .wa-btn svg { width: 30px; height: 30px; }
+  .wa-bubble { background: #fff; color: var(--ink); padding: 12px 16px; border-radius: 14px 14px 4px 14px; font-size: .92rem; font-weight: 600; box-shadow: 0 10px 24px rgba(29,43,51,.15); opacity: 0; transform: translateY(8px) scale(.96); pointer-events: none; transition: opacity .4s var(--ease), transform .4s var(--ease); max-width: 230px; position: relative; }
+  .wa-bubble.show { opacity: 1; transform: none; pointer-events: auto; }
+  .wa-bubble button { position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 50%; border: 0; background: var(--ink); color: #fff; cursor: pointer; font-size: 13px; line-height: 22px; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); } 70% { box-shadow: 0 0 0 18px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+
+  /* to top */
+  .to-top { position: fixed; left: 20px; bottom: 20px; z-index: 55; width: 46px; height: 46px; border-radius: 50%; border: 0; background: var(--teal); color: #fff; cursor: pointer; opacity: 0; transform: translateY(10px); transition: opacity .35s var(--ease), transform .35s var(--ease), background .25s var(--ease); pointer-events: none; }
+  .to-top.show { opacity: 1; transform: none; pointer-events: auto; }
+  .to-top:hover { background: var(--teal-dark); }
+  .to-top svg { width: 20px; height: 20px; }
+
+  /* sticky mobile call */
+  .mobile-call { display: none; }
+
+  /* responsive */
+  @media (max-width: 960px) {
+    .about, .pricing, .register-grid, .contact { grid-template-columns: 1fr; gap: 36px; }
+    .cards { grid-template-columns: repeat(2, 1fr); }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+    .gallery figure.tall { grid-row: auto; }
+    .foot { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .cards, .faq { grid-template-columns: 1fr; }
+    .counters { grid-template-columns: 1fr; }
+    .hero { min-height: 92vh; }
+    .hero-actions .btn { width: 100%; justify-content: center; }
+    .wa-bubble { display: none; }
+    .wide-photo img { height: 240px; }
+    .mobile-call { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 58; background: var(--teal); color: #fff; justify-content: center; align-items: center; gap: 10px; padding: 16px; font-weight: 700; text-decoration: none; box-shadow: 0 -6px 20px rgba(0,0,0,.15); }
+    .mobile-call svg { width: 18px; height: 18px; }
+    .wa { bottom: 84px; }
+    .to-top { bottom: 84px; }
+    body { padding-bottom: 60px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .reveal, .reveal-words span { opacity: 1; transform: none; }
+    .slide { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="wrap nav">
+    <a href="#top" class="brand">MUDr. Eva Poubová</a>
+    <ul class="nav-links">
+      <li><a href="#o-mne">O mně</a></li>
+      <li><a href="#sluzby">Služby</a></li>
+      <li><a href="#prace">Ukázky práce</a></li>
+      <li><a href="#cenik">Ceník</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="icon-link" href="https://www.facebook.com/zubni.ordinace.mudr.eva.poubova" target="_blank" rel="noopener" aria-label="Facebook ordinace">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg>
+      </a>
+      <a class="btn btn-primary" href="#registrace" style="padding:11px 20px;font-size:.92rem">Registrace</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="slides" aria-hidden="true">
+    <div class="slide active"><img src="img/k1.webp" alt="Ukázka práce: léčba okousaného chrupu celokeramickými korunkami a fotokompozity"></div>
+    <div class="slide"><img src="img/k3.webp" alt="Ukázka práce: výměna celolitých kovových korunek za celokeramické"></div>
+    <div class="slide"><img src="img/k5.webp" alt="Ukázka práce: oprava kazů pod amalgámovou výplní"></div>
+  </div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow reveal">Zubní ordinace Opava</span>
+    <h1 class="reveal-words" id="hero-title">Zubař Opava: pečlivá stomatologie pro dospělé i děti</h1>
+    <p class="lead reveal" style="--d:.2s">Přijímáme nové pacienty. Pracuji pod operačním mikroskopem a každé ošetření dokumentuji.</p>
+    <div class="hero-actions reveal" style="--d:.35s">
+      <a class="btn btn-primary" href="#registrace">Vyplnit registrační formulář
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost" href="tel:+420733669169">Zavolat 733 669 169</a>
+    </div>
+  </div>
+  <div class="dots" role="tablist" aria-label="Ukázky práce">
+    <button class="on" aria-label="Ukázka 1"></button>
+    <button aria-label="Ukázka 2"></button>
+    <button aria-label="Ukázka 3"></button>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">
+    <span>Přijímáme nové pacienty včetně dětí</span>
+    <span>Operační mikroskop</span>
+    <span>Fotokompozitní výplně</span>
+    <span>Celokeramické korunky</span>
+    <span>Přijímáme nové pacienty včetně dětí</span>
+    <span>Operační mikroskop</span>
+    <span>Fotokompozitní výplně</span>
+    <span>Celokeramické korunky</span>
+  </div>
+</div>
+
+<section class="section" id="o-mne">
+  <div class="wrap about" style="grid-template-columns:1fr">
+    <div>
+      <span class="eyebrow reveal">O mně</span>
+      <h2 class="reveal-words" id="about-title">MUDr. Eva Poubová</h2>
+      <p class="reveal" style="--d:.1s">Jmenuji se MUDr. Eva Poubová. Zubnímu lékařství se věnuji přes 10 let. Dříve jsem vedla samostatnou ordinaci a průběžně se vzdělávám na kurzech v Česku i v zahraničí.</p>
+      <p class="reveal" style="--d:.2s">Ordinace nemá smlouvy se zdravotními pojišťovnami. Díky tomu mám čas na každého pacienta a volím materiály a postupy, které považuji za nejlepší. Spolupracuji se zubním technikem.</p>
+      <p class="reveal" style="--d:.3s">Každé ošetření dělám pod operačním mikroskopem a dokumentuji ho, abyste věděli, co se s Vašimi zuby děje.</p>
+      <div class="counters" style="grid-template-columns:repeat(2,1fr);max-width:520px">
+        <div class="counter reveal" style="--d:.05s"><strong data-count="10" data-plus="1">0</strong><small>let praxe</small></div>
+        <div class="counter reveal" style="--d:.15s"><strong data-count="4" data-plus="0">0</strong><small>ordinační dny v týdnu (Po-Čt)</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="band">
+  <div class="band-img" data-speed="0.25"><img src="img/u4.webp" alt="Ordinace zubní lékařky v Opavě, klidné prostředí pro pacienty"></div>
+  <div class="band-text">
+    <h2 class="reveal-words">Čas na vysvětlení a klidný postup</h2>
+    <p class="reveal">Na první návštěvě si projdeme nález, vysvětlím Vám každý krok a navrhneme léčbu, která dává smysl právě pro Vaše zuby.</p>
+  </div>
+</section>
+
+<section class="section services" id="sluzby">
+  <div class="wrap">
+    <span class="eyebrow reveal">Služby</span>
+    <h2 class="reveal-words">Co u mě zajistíte</h2>
+    <div class="cards">
+      <article class="card reveal" style="--d:.0s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v4M15 3v4M5 9c0-2 1.5-3 3.5-3h7c2 0 3.5 1 3.5 3 0 6-1.5 12-4.5 12-1.5 0-1.5-3-3-3s-1.5 3-3 3C6.5 21 5 15 5 9z"/></svg></div>
+        <h3>Vstupní prohlídka</h3>
+        <p>Komplexní vyšetření a panoramatický rentgen, který je v ceně prohlídky.</p>
+      </article>
+      <article class="card reveal" style="--d:.1s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-3.7 3 1.1 4.9L12 14.6 8.1 16.9 9.2 12 5.5 9l4.7-1.4z"/></svg></div>
+        <h3>Dentální hygiena</h3>
+        <p>Péče o zuby a dásně a prevence, která Vám pomůže zůstat bez potíží.</p>
+      </article>
+      <article class="card reveal" style="--d:.2s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></div>
+        <h3>Implantáty</h3>
+        <p>Plánování a ošetření podle léčebného plánu, který připravím po vyšetření.</p>
+      </article>
+      <article class="card reveal" style="--d:.3s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/></svg></div>
+        <h3>Konzultace</h3>
+        <p>Vysvětlení nálezu a návrh léčebného plánu s orientačním rozsahem a cenou.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="prace">
+  <div class="wrap">
+    <span class="eyebrow reveal">Ukázky práce</span>
+    <h2 class="reveal-words">Co se u mě opravilo</h2>
+    <div class="gallery">
+      <figure class="tall reveal" style="--d:.0s"><img src="img/k2.webp" alt="Výměna podkažených amalgámových výplní za fotokompozit" loading="lazy"><figcaption>Výměna podkažených amalgámových výplní za fotokompozit</figcaption></figure>
+      <figure class="reveal" style="--d:.05s"><img src="img/k4.webp" alt="Komplexní sanace, postupná výměna výplní" loading="lazy"><figcaption>Komplexní sanace, postupná výměna výplní</figcaption></figure>
+      <figure class="reveal" style="--d:.1s"><img src="img/k6.webp" alt="Oprava kazů pod amalgámovou a bílou výplní" loading="lazy"><figcaption>Oprava kazů pod amalgámovou a bílou výplní</figcaption></figure>
+      <figure class="reveal" style="--d:.15s"><img src="img/u1.webp" alt="Moderní zubní ordinace, čisté prostředí" loading="lazy"></figure>
+      <figure class="reveal" style="--d:.0s"><img src="img/u2.webp" alt="Konzultace pacienta se zubním lékařem" loading="lazy"></figure>
+      <figure class="reveal" style="--d:.05s"><img src="img/u3.webp" alt="Zubní lékař při práci" loading="lazy"></figure>
+      <figure class="reveal" style="--d:.1s"><img src="img/u5.webp" alt="Zubní ošetření v klidném prostředí" loading="lazy"></figure>
+      <figure class="reveal" style="--d:.15s"><img src="img/u6.webp" alt="Zubní ordinka s moderním vybavením" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="cenik">
+  <div class="wrap pricing">
+    <div>
+      <span class="eyebrow reveal">Ceník</span>
+      <h2 class="reveal-words">Orientační ceny</h2>
+      <table class="prices reveal">
+        <thead><tr><th>Výkon</th><th style="text-align:right">Cena</th></tr></thead>
+        <tbody>
+          <tr><td>Vstupní prohlídka<small>v ceně panoramatický rentgen</small></td><td class="price">3 330 Kč</td></tr>
+          <tr><td>Konzultace</td><td class="price">1 800 Kč</td></tr>
+          <tr><td>Preventivní prohlídka, dítě</td><td class="price">1 000 Kč</td></tr>
+          <tr><td>Preventivní prohlídka, dospělý</td><td class="price">1 500 Kč</td></tr>
+          <tr><td>Extrakce zubu<small>podle časové náročnosti</small></td><td class="price">1 500 až 2 220 Kč</td></tr>
+          <tr><td>Výplň na dočasném zubu</td><td class="price">840 Kč</td></tr>
+          <tr><td>Celokeramická korunka</td><td class="price">13 000 Kč</td></tr>
+        </tbody>
+      </table>
+      <p class="price-note">Ostatní ošetření se cení podle nálezu a léčebného plánu. Přesnou cenu stanovíme po vyšetření podle rozsahu ošetření.</p>
+    </div>
+    <div>
+      <span class="eyebrow reveal">Proč u nás</span>
+      <h2 class="reveal-words">Čas na každého pacienta</h2>
+      <ul class="why">
+        <li class="reveal" style="--d:.0s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg><span>Ordinace nemá smlouvy s pojišťovnami, takže se můžeme věnovat každému pacientovi bez spěchu.</span></li>
+        <li class="reveal" style="--d:.08s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg><span>Pracuji pod operačním mikroskopem a každé ošetření dokumentuji.</span></li>
+        <li class="reveal" style="--d:.16s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg><span>Materiály a postupy volím podle toho, co považuji za nejlepší pro konkrétního pacienta.</span></li>
+        <li class="reveal" style="--d:.24s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg><span>Přijímáme nové pacienty včetně dětí.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section services" id="dotazy">
+  <div class="wrap">
+    <span class="eyebrow reveal">Časté dotazy</span>
+    <h2 class="reveal-words">Na co se nejčastěji ptáte</h2>
+    <div class="faq">
+      <details class="reveal" style="--d:.0s" open>
+        <summary>Bojím se zubaře. Je to možné?</summary>
+        <p>Ano. Dejte nám vědět už při registraci nebo na telefonu 733 669 169, ať na Vaši návštěvu můžeme připravit.</p>
+      </details>
+      <details class="reveal" style="--d:.08s">
+        <summary>Kolik stojí vstupní prohlídka?</summary>
+        <p>Vstupní prohlídka stojí 3 330 Kč a v ceně je panoramatický rentgen. Konzultace stojí 1 800 Kč.</p>
+      </details>
+      <details class="reveal" style="--d:.16s">
+        <summary>Přijímáte i děti?</summary>
+        <p>Ano, přijímáme nové pacienty včetně dětí. Preventivní prohlídka dítěte stojí 1 000 Kč.</p>
+      </details>
+      <details class="reveal" style="--d:.24s">
+        <summary>Dlouho jsem nebyl u zubaře. Můžu přijít?</summary>
+        <p>Ano. Začneme vstupní prohlídkou a podle nálezu navrhneme postup léčby.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section register" id="registrace">
+  <div class="wrap register-grid">
+    <div>
+      <span class="eyebrow reveal">Registrace</span>
+      <h2 class="reveal-words">Registrace nových pacientů</h2>
+      <p class="reveal">Vyplňte formulář a ozveme se Vám s termínem vstupní prohlídky. Pokud je to naléhavé, zavolejte nám na 733 669 169.</p>
+      <p class="reveal" style="margin-top:14px"><a href="tel:+420733669169" style="color:#fff;font-weight:700">733 669 169</a>, <a href="mailto:recepce@mudrpoubova.cz" style="color:#fff;font-weight:700">recepce@mudrpoubova.cz</a></p>
+    </div>
+    <div>
+      <form class="reg form-body reveal" id="reg-form" novalidate>
+        <label>Jméno a příjmení
+          <input type="text" name="jmeno" autocomplete="name" required>
+        </label>
+        <label>Telefon
+          <input type="tel" name="telefon" autocomplete="tel" required>
+        </label>
+        <label>E-mail
+          <input type="email" name="email" autocomplete="email">
+        </label>
+        <label>Důvod návštěvy
+          <select name="duvod">
+            <option value="vstupni">Vstupní prohlídka</option>
+            <option value="bolest">Bolest nebo akutní potíže</option>
+            <option value="prevence">Preventivní prohlídka</option>
+            <option value="konzultace">Konzultace a léčebný plán</option>
+            <option value="jine">Jiný důvod</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" name="dite"> Registruji dítě</label>
+        <button class="btn btn-primary" type="submit">Odeslat registraci
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+      <div class="thanks" id="thanks" role="status" aria-live="polite">
+        <h3>Děkujeme, ozveme se.</h3>
+        <p>Registraci jsme přijali. Ozveme se Vám na telefon nebo e-mail, který jste uvedli.</p>
+        <a class="btn btn-ghost" href="#top" style="margin-top:18px;color:var(--teal);border-color:var(--teal)">Zpět na začátek</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="kontakt">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow reveal">Kontakt</span>
+      <h2 class="reveal-words">Najdete nás v centru Opavy</h2>
+      <ul class="contact-list">
+        <li class="reveal" style="--d:.0s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Adresa</strong><br>nám. Republiky 450/17, 746 01 Opava<br><span class="hours">Přízemí přístavby hotelu Koruna, vedle pojišťovny Generali</span></div></li>
+        <li class="reveal" style="--d:.08s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><div><strong>Telefon</strong><br><a href="tel:+420733669169">733 669 169</a></div></li>
+        <li class="reveal" style="--d:.16s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><strong>E-mail</strong><br><a href="mailto:recepce@mudrpoubova.cz">recepce@mudrpoubova.cz</a></div></li>
+        <li class="reveal" style="--d:.24s"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><strong>Ordinační doba</strong><br><span class="hours">Po-Čt 7:30 až 15:00, Pá po domluvě</span></div></li>
+      </ul>
+      <a class="btn btn-primary map-btn reveal" href="https://www.google.com/maps/search/?api=1&amp;query=nám.+Republiky+450%2F17+Opava" target="_blank" rel="noopener">Otevřít v Mapách
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    </div>
+    <div class="map-card reveal" style="--d:.1s">
+      <div>
+        <h3>Jak se k nám dostanete</h3>
+        <p>Ordinace je v centru Opavy na náměstí Republiky, přímo u hotelu Koruna, vedle pojišťovny Generali.</p>
+      </div>
+      <p>Na recepci Vám rádi poradíme s objednáním i s registrací nového pacienta.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>MUDr. Eva Poubová</h4>
+        <p>Zubní ordinace v Opavě. Přijímáme nové pacienty včetně dětí.</p>
+        <div class="socials">
+          <a class="icon-link" href="https://www.facebook.com/zubni.ordinace.mudr.eva.poubova" target="_blank" rel="noopener" aria-label="Facebook ordinace">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <p>nám. Republiky 450/17<br>746 01 Opava</p>
+        <p><a href="tel:+420733669169">733 669 169</a><br><a href="mailto:recepce@mudrpoubova.cz">recepce@mudrpoubova.cz</a></p>
+      </div>
+      <div>
+        <h4>Ordinační doba</h4>
+        <p>Po-Čt 7:30 až 15:00<br>Pá po domluvě</p>
+        <p><a href="#registrace">Registrace nového pacienta</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; MUDr. Eva Poubová</span>
+      <span class="credits">Fotky z fotobanky Unsplash: <a href="https://unsplash.com/@benyamin_bohlouli" target="_blank" rel="noopener">Benyamin Bohlouli</a>, <a href="https://unsplash.com/@carocaro1987" target="_blank" rel="noopener">Caroline LM</a>, <a href="https://unsplash.com/@tdgphilippines" target="_blank" rel="noopener">TDG Philippines</a>, <a href="https://unsplash.com/@atikahakhtar" target="_blank" rel="noopener">Atikah Akhtar</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="wa" id="wa">
+  <div class="wa-bubble" id="wa-bubble">
+    <button type="button" aria-label="Zavřít" id="wa-close">&times;</button>
+    Napište nám, rádi odpovíme.
+  </div>
+  <a class="wa-btn" id="wa-btn" href="https://wa.me/420733669169?text=Dobr%C3%BD%20den%2C%20m%C3%A1m%20z%C3%A1jem%20o%20registraci%20nov%C3%A9ho%20pacienta." target="_blank" rel="noopener" aria-label="Napsat na WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.8 6.5L3 29l6.7-1.8c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.6c-2 0-4-.5-5.7-1.5l-.4-.2-4 1.1 1.1-3.9-.3-.4c-1.1-1.8-1.7-3.8-1.7-5.9C5 10.5 10 5.5 16 5.5S27 10.5 27 16.6 22 26.6 16 26.6zm5.9-7.5c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1.1 3 .8 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+</div>
+
+<button class="to-top" id="to-top" aria-label="Zpět nahoru">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<a class="mobile-call" href="tel:+420733669169">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+  Zavolat 733 669 169
+</a>
+
+<script>
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // header shadow + back to top
+  var header = document.getElementById('header');
+  var toTop = document.getElementById('to-top');
+  function onScroll() {
+    var y = window.scrollY;
+    header.classList.toggle('scrolled', y > 10);
+    toTop.classList.toggle('show', y > 600);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+
+  // hero slideshow
+  var slides = document.querySelectorAll('.slide');
+  var dots = document.querySelectorAll('.dots button');
+  var current = 0;
+  function show(i) {
+    current = i;
+    slides.forEach(function (s, n) { s.classList.toggle('active', n === i); });
+    dots.forEach(function (d, n) { d.classList.toggle('on', n === i); });
+  }
+  dots.forEach(function (d, n) { d.addEventListener('click', function () { show(n); }); });
+  if (!reduce && slides.length > 1) {
+    setInterval(function () { show((current + 1) % slides.length); }, 5000);
+  }
+
+  // word reveal for headings
+  document.querySelectorAll('.reveal-words').forEach(function (el) {
+    var words = el.textContent.trim().split(/\s+/);
+    el.textContent = '';
+    words.forEach(function (w, i) {
+      var s = document.createElement('span');
+      s.textContent = w + ' ';
+      s.style.setProperty('--i', i);
+      el.appendChild(s);
+    });
+    el.setAttribute('aria-label', words.join(' '));
+  });
+
+  // scroll reveal
+  var els = document.querySelectorAll('.reveal, .reveal-words');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  } else {
+    els.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  // counters
+  var counters = document.querySelectorAll('[data-count]');
+  var cio = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      var el = e.target, target = parseInt(el.dataset.count, 10), start = null, dur = 1400;
+      function step(ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var v = Math.round(target * (1 - Math.pow(1 - p, 3)));
+        el.textContent = (el.dataset.formatted ? v.toLocaleString('cs-CZ') : v) + (el.dataset.plus === '1' ? '+' : '');
+        if (p < 1) requestAnimationFrame(step);
+      }
+      if (reduce) { el.textContent = (el.dataset.formatted ? target.toLocaleString('cs-CZ') : target) + (el.dataset.plus === '1' ? '+' : ''); }
+      else { requestAnimationFrame(step); }
+      cio.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(function (c) { cio.observe(c); });
+
+  // parallax band
+  var band = document.querySelector('.band-img');
+  if (band && !reduce) {
+    window.addEventListener('scroll', function () {
+      var rect = band.parentElement.getBoundingClientRect();
+      if (rect.bottom < 0 || rect.top > window.innerHeight) return;
+      var offset = (rect.top + rect.height / 2 - window.innerHeight / 2) * -0.2;
+      band.style.transform = 'translate3d(0,' + offset.toFixed(1) + 'px,0)';
+    }, { passive: true });
+  }
+
+  // WhatsApp bubble: shows after 6 s, can be closed
+  var bubble = document.getElementById('wa-bubble');
+  setTimeout(function () { bubble.classList.add('show'); }, 6000);
+  document.getElementById('wa-close').addEventListener('click', function () { bubble.classList.remove('show'); });
+
+  // registration form: client-side confirmation
+  var form = document.getElementById('reg-form');
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var name = form.elements.jmeno.value.trim();
+    var phone = form.elements.telefon.value.trim();
+    if (!name || !phone) { (name ? form.elements.telefon : form.elements.jmeno).focus(); return; }
+    form.classList.add('hide');
+    document.getElementById('thanks').classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
