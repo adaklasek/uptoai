@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Petr Pícha, vytápění a ohřev Plzeň | Brněnská 952/9</title>
+<meta name="description" content="Vytápění a ohřev v Plzni. Petr Pícha, Brněnská 952/9, Plzeň-Severní Předměstí. Zavolejte na +420 602 165 940 nebo napište poptávku online.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Petr Pícha - voda, topení, plyn","telephone":"+420 602 165 940","email":"ppicha@tiscali.cz","address":{"@type":"PostalAddress","streetAddress":"Brněnská 952/9","addressLocality":"Plzeň","postalCode":"323 00","addressCountry":"CZ"},"description":"Vytápění a ohřev v Plzni","areaServed":"Plzeň a okolí"}
+</script>
+<style>
+:root{--navy:#1e3a5f;--white:#ffffff;--orange:#f97316;--bg:#f8fafc;--text:#1e293b;--muted:#64748b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;line-height:1.1;text-transform:uppercase;letter-spacing:.2px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--white);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.hdr{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-size:1.5rem;display:flex;flex-direction:column;line-height:1}
+.logo small{font-family:Inter,sans-serif;font-size:.68rem;letter-spacing:1.5px;text-transform:lowercase;opacity:.8;margin-top:3px;font-weight:400}
+nav a{color:var(--white);text-decoration:none;margin-left:22px;font-size:.92rem;opacity:.9;transition:opacity .2s,color .2s}
+nav a:hover{opacity:1;color:var(--orange)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.btn-primary{background:var(--orange);color:var(--white)}
+.btn-primary:hover{background:#ea580c;transform:translateY(-2px);box-shadow:0 10px 22px rgba(249,115,22,.35)}
+.btn-ghost{border-color:var(--white);color:var(--white);background:transparent}
+.btn-ghost:hover{background:var(--white);color:var(--navy);transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:var(--white)}
+.btn-navy:hover{background:#163054;transform:translateY(-2px)}
+.pulse{animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(249,115,22,.55)}70%{box-shadow:0 0 0 14px rgba(249,115,22,0)}100%{box-shadow:0 0 0 0 rgba(249,115,22,0)}}
+/* hero */
+.hero{position:relative;min-height:600px;display:flex;align-items:center;color:var(--white);overflow:hidden;background:var(--navy)}
+.hero-slides{position:absolute;inset:0}
+.hero-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.4s ease,transform 6s linear}
+.hero-slides img.on{opacity:.35;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,58,95,.95) 30%,rgba(30,58,95,.45))}
+.hero .wrap{position:relative;z-index:2}
+.hero .eyebrow{display:inline-block;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;color:var(--orange);font-weight:600;margin-bottom:14px;opacity:0;animation:fadeUp .9s .1s forwards}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);max-width:760px;opacity:0;animation:fadeUp .9s .25s forwards}
+.hero p.lead{font-size:1.15rem;max-width:560px;margin:18px 0 30px;opacity:0;animation:fadeUp .9s .4s forwards}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:fadeUp .9s .55s forwards}
+/* sections */
+section{padding:88px 0}
+.sec-title{font-size:clamp(2rem,4vw,2.8rem);color:var(--navy);margin-bottom:12px}
+.sec-sub{color:var(--muted);max-width:640px;margin-bottom:40px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .8s ease,transform .8s ease}
+.reveal-left.in{opacity:1;transform:none}
+.reveal-zoom{opacity:0;transform:scale(.94);transition:opacity .8s ease,transform .8s ease}
+.reveal-zoom.in{opacity:1;transform:none}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+.hero h1,.hero p.lead,.hero .ctas,.hero .eyebrow{transform:translateY(24px)}
+/* services */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:var(--white);border-radius:10px;padding:32px 28px;box-shadow:0 2px 10px rgba(15,23,42,.06);border-top:4px solid var(--navy);transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(15,23,42,.14);border-color:var(--orange)}
+.card .ico{width:54px;height:54px;border-radius:50%;background:rgba(30,58,95,.08);display:grid;place-items:center;margin-bottom:18px;transition:background .3s,transform .3s}
+.card:hover .ico{background:var(--orange);transform:rotate(-8deg)}
+.card .ico svg{width:26px;height:26px;stroke:var(--navy);fill:none;stroke-width:2}
+.card h3{font-size:1.45rem;color:var(--navy);margin-bottom:10px}
+.card p{color:var(--muted)}
+/* about */
+.about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.about-box{background:var(--navy);color:var(--white);border-radius:10px;padding:34px;transition:transform .3s}
+.about-box:hover{transform:scale(1.02)}
+.about-box dt{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:1px;color:var(--orange);font-size:.9rem;margin-top:16px}
+.about-box dt:first-child{margin-top:0}
+.about-box dd{font-size:1.05rem;margin-top:2px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gallery button{border:0;padding:0;background:none;cursor:zoom-in;border-radius:8px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s ease}
+.gallery button:hover img{transform:scale(1.1);filter:brightness(.85) saturate(1.1)}
+.gallery button::after{content:"+";position:absolute;inset:0;display:grid;place-items:center;font-size:2.4rem;color:var(--white);background:rgba(30,58,95,.0);transition:background .3s;font-family:"Barlow Condensed",sans-serif}
+.gallery button:hover::after{background:rgba(30,58,95,.45)}
+.gallery .wide{grid-column:span 2;aspect-ratio:8/3}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(15,23,42,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.lb.open{display:flex;animation:fadeIn .3s}
+.lb img{max-height:86vh;max-width:92vw;border-radius:8px;animation:zoomIn .35s}
+.lb .x{position:absolute;top:16px;right:22px;color:var(--white);font-size:2.2rem;background:none;border:0;cursor:pointer}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes zoomIn{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
+/* form */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{background:var(--white);padding:34px;border-radius:10px;box-shadow:0 2px 12px rgba(15,23,42,.07)}
+label{display:block;font-weight:600;font-size:.92rem;margin-bottom:6px;color:var(--navy)}
+input,textarea{width:100%;padding:12px 14px;border:1.5px solid #cbd5e1;border-radius:6px;font:inherit;margin-bottom:16px;transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(249,115,22,.18)}
+textarea{min-height:110px;resize:vertical}
+.ok{display:none;margin-top:14px;padding:14px;border-radius:6px;background:#ecfdf5;color:#065f46;font-weight:600;animation:fadeUp .5s forwards}
+.ok.show{display:block}
+.info{background:var(--white);border-radius:10px;padding:34px;box-shadow:0 2px 12px rgba(15,23,42,.07)}
+.info h3{color:var(--navy);font-size:1.6rem;margin-bottom:16px}
+.info .row{display:flex;gap:12px;margin-bottom:14px;align-items:flex-start}
+.info .row span.k{font-weight:600;min-width:90px;color:var(--navy)}
+.info a.tel{font-family:"Barlow Condensed",sans-serif;font-size:2rem;color:var(--orange);text-decoration:none;font-weight:700;transition:letter-spacing .3s}
+.info a.tel:hover{letter-spacing:1px}
+footer{background:var(--navy);color:rgba(255,255,255,.85);padding:34px 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--white)}
+/* mobile fixed call */
+.call-fab{display:none}
+@media (max-width:900px){
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .gallery .wide{grid-column:span 2}
+  nav a{display:none}
+  nav a.keep{display:inline;margin-left:0}
+  section{padding:64px 0}
+}
+@media (max-width:600px){
+  .hero{min-height:560px}
+  .call-fab{display:flex;position:fixed;bottom:16px;left:16px;right:16px;z-index:60;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+  .hdr .btn{padding:9px 14px;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.reveal-left,.reveal-zoom,.hero h1,.hero p.lead,.hero .ctas,.hero .eyebrow{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap hdr">
+    <a href="#top" class="logo" style="text-decoration:none;color:inherit">Petr Pícha<small>voda · topení · plyn</small></a>
+    <div style="display:flex;align-items:center">
+      <nav>
+        <a href="#sluzby">Služby</a>
+        <a href="#o-firme">O firmě</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="btn btn-primary" href="tel:+420602165940" style="margin-left:22px">Zavolat</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-slides" aria-hidden="true">
+    <img src="img/foto-02.webp" class="on" alt="">
+    <img src="img/foto-05.webp" alt="">
+    <img src="img/foto-08.webp" alt="">
+  </div>
+  <div class="wrap">
+    <span class="eyebrow">Plzeň a okolí</span>
+    <h1>Vytápění a ohřev v Plzni</h1>
+    <p class="lead">Petr Pícha. Zavolejte nebo napište poptávku, ozveme se a domluvíme termín.</p>
+    <div class="ctas">
+      <a class="btn btn-primary pulse" href="tel:+420602165940">Zavolat +420 602 165 940</a>
+      <a class="btn btn-ghost" href="#poptavka">Poptat online</a>
+    </div>
+  </div>
+</div>
+
+<section id="sluzby">
+  <div class="wrap">
+    <h2 class="sec-title reveal">Služby</h2>
+    <p class="sec-sub reveal">Vytápění a ohřev vody pro domácnosti a firmy v Plzni a okolí.</p>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2c3 4 5 6 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3 0-5 1-9z"/></svg></div>
+        <h3>Vytápění</h3>
+        <p>Instalace a servis topných systémů, kotlů a rozvodů pro byty i rodinné domy.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3>Ohřev vody</h3>
+        <p>Ohřev teplé vody, výměna a připojení ohřívačů a bojlerů.</p>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="8"/></svg></div>
+        <h3>Plyn a rozvody</h3>
+        <p>Práce s plynovými rozvody a připojením spotřebičů podle platných předpisů.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="o-firme" class="about">
+  <div class="wrap about-grid">
+    <div class="reveal-left">
+      <h2 class="sec-title">Petr Pícha</h2>
+      <p class="sec-sub" style="margin-bottom:0">Živnostník z Plzně. Přijedu, prohlédnu zařízení a řeknu, co je potřeba a kolik to bude stát. Bez zbytečných slov.</p>
+    </div>
+    <dl class="about-box reveal-zoom">
+      <dt>Adresa</dt><dd>Brněnská 952/9, Plzeň-Severní Předměstí, 323 00</dd>
+      <dt>Telefon</dt><dd><a href="tel:+420602165940" style="color:var(--white)">+420 602 165 940</a></dd>
+      <dt>E-mail</dt><dd><a href="mailto:ppicha@tiscali.cz" style="color:var(--white)">ppicha@tiscali.cz</a></dd>
+      <dt>Obor</dt><dd>Vytápění a ohřev</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <h2 class="sec-title reveal">Fotky z práce</h2>
+    <p class="sec-sub reveal">Ilustrační fotky oboru. Kliknutím zvětšíte.</p>
+    <div class="gallery reveal" id="gal">
+      <button class="wide" data-i="0"><img src="img/foto-01.webp" alt="Instalatér při práci na potrubí" loading="lazy"></button>
+      <button data-i="1"><img src="img/foto-02.webp" alt="Montáž kotle" loading="lazy"></button>
+      <button data-i="2"><img src="img/foto-03.webp" alt="Kotelna a topný systém" loading="lazy"></button>
+      <button data-i="3"><img src="img/foto-04.webp" alt="Instalace radiátoru" loading="lazy"></button>
+      <button data-i="4"><img src="img/foto-05.webp" alt="Topenář při práci" loading="lazy"></button>
+      <button data-i="5"><img src="img/foto-06.webp" alt="Nářadí instalatéra" loading="lazy"></button>
+      <button data-i="6"><img src="img/foto-07.webp" alt="Oprava potrubí v koupelně" loading="lazy"></button>
+      <button data-i="7"><img src="img/foto-08.webp" alt="Kontrola kotle" loading="lazy"></button>
+      <button data-i="8"><img src="img/foto-09.webp" alt="Vodovodní potrubí" loading="lazy"></button>
+      <button data-i="9"><img src="img/foto-10.webp" alt="Kuchyňský dřez, instalace" loading="lazy"></button>
+      <button data-i="10"><img src="img/foto-11.webp" alt="Oprava ohřívače vody" loading="lazy"></button>
+      <button data-i="11"><img src="img/foto-12.webp" alt="Termostatický ventil topení" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="about">
+  <div class="wrap contact-grid">
+    <div id="poptavka" class="reveal-left">
+      <h2 class="sec-title">Poptávka</h2>
+      <p class="sec-sub">Napište, co potřebujete. Ozveme se telefonem nebo e-mailem.</p>
+      <form id="frm">
+        <label for="jm">Jméno</label>
+        <input id="jm" name="jmeno" required autocomplete="name">
+        <label for="tl">Telefon</label>
+        <input id="tl" name="telefon" type="tel" required autocomplete="tel">
+        <label for="pb">Popis problému nebo požadavku</label>
+        <textarea id="pb" name="popis" required></textarea>
+        <button class="btn btn-navy" type="submit" style="width:100%;justify-content:center">Odeslat poptávku</button>
+        <div class="ok" id="ok">Děkujeme, ozveme se.</div>
+      </form>
+    </div>
+    <div class="info reveal-zoom">
+      <h3>Kontakt</h3>
+      <p class="row"><span class="k">Telefon</span><a class="tel" href="tel:+420602165940">+420 602 165 940</a></p>
+      <p class="row"><span class="k">E-mail</span><a href="mailto:ppicha@tiscali.cz">ppicha@tiscali.cz</a></p>
+      <p class="row"><span class="k">Adresa</span><span>Brněnská 952/9, Plzeň-Severní Předměstí, 323 00</span></p>
+      <p style="margin-top:18px"><a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Brn%C4%9Bnsk%C3%A1+952%2F9+Plze%C5%88">Navigovat na adresu</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Petr Pícha, voda · topení · plyn, Plzeň</span>
+    <span>Fotky: Unsplash (uvedeno níže v kreditech)</span>
+  </div>
+  <div class="wrap" style="margin-top:12px;font-size:.78rem;opacity:.75" id="credits"></div>
+</footer>
+
+<a class="btn btn-primary call-fab" href="tel:+420602165940">Zavolat +420 602 165 940</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" id="lbx" aria-label="Zavřít">×</button><img id="lbi" alt=""></div>
+
+<script>
+const CREDITS = [["foto-01.webp", "Samuel Ramos", "https://unsplash.com/photos/a-chain-link-fence-rtRfBBOzDU8"], ["foto-02.webp", "Timur Shakerzianov", "https://unsplash.com/photos/a-man-working-on-a-pipe-in-a-wall-c314Gh8dXAo"], ["foto-04.webp", "e24", "https://unsplash.com/photos/a-white-radiator-in-a-room-N6KVqGA44ZI"], ["foto-05.webp", "Emmanuel Ikwuegbu", "https://unsplash.com/photos/person-in-hard-hat-and-shirt-zWOgsj3j0wA"], ["foto-06.webp", "Quilia", "https://unsplash.com/photos/selective-focus-photography-of-mechanics-tool-lot-60krlMMeWxU"], ["foto-07.webp", "Tekton", "https://unsplash.com/photos/red-and-silver-hand-tool-Rmu0QRyZFkY"], ["foto-08.webp", "TECNIC Bioprocess Solutions", "https://unsplash.com/photos/a-man-is-writing-by-a-car-NbEVXgI5C6U"], ["foto-09.webp", "Samuel  Sianipar", "https://unsplash.com/photos/grayscale-photography-of-metal-pipes-scUBcasSvbE"], ["foto-10.webp", "Steven Ungermann", "https://unsplash.com/photos/stainless-steel-faucet-turned-off-IcNpBCQS3fk"], ["foto-03.webp", "Peter Herrmann", "https://unsplash.com/photos/grayscale-photo-of-metal-pipe-IukQrXhSvPY"], ["foto-11.webp", "Marian Florinel Condruz", "https://unsplash.com/photos/person-holding-yellow-and-gray-hand-tool-C-oYJoIfgCs"], ["foto-12.webp", "hessam nabavi", "https://unsplash.com/photos/silver-round-coin-on-white-plastic-case-gPu0ZXk6O5w"]];
+// header shadow on scroll
+const hdr=document.getElementById('top');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-zoom').forEach(el=>io.observe(el));
+// hero slideshow
+const slides=[...document.querySelectorAll('.hero-slides img')];let si=0;
+setInterval(()=>{slides[si].classList.remove('on');si=(si+1)%slides.length;slides[si].classList.add('on')},5000);
+// lightbox
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+const gal=[...document.querySelectorAll('#gal img')];
+document.querySelectorAll('#gal button').forEach(b=>b.addEventListener('click',()=>{lbi.src=gal[+b.dataset.i].src;lbi.alt=gal[+b.dataset.i].alt;lb.classList.add('open')}));
+const close=()=>lb.classList.remove('open');
+document.getElementById('lbx').onclick=close;lb.onclick=e=>{if(e.target===lb)close()};
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+// form: no backend; opens a prefilled e-mail to the business and shows confirmation
+document.getElementById('frm').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target;
+  const body=`Jméno: ${f.jmeno.value}\nTelefon: ${f.telefon.value}\n\n${f.popis.value}`;
+  location.href='mailto:ppicha@tiscali.cz?subject='+encodeURIComponent('Poptávka z webu')+'&body='+encodeURIComponent(body);
+  document.getElementById('ok').classList.add('show');f.reset();
+});
+// credits
+document.getElementById('credits').innerHTML=CREDITS.map(c=>`Foto: <a href="${c[2]}" target="_blank" rel="noopener" style="color:inherit">${c[1]} / Unsplash</a>`).join(' · ');
+</script>
+</body>
+</html>
