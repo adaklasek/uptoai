@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Elektroinstalace Liberec | Jiří Rendl</title>
+<meta name="description" content="Elektroinstalace v Liberci: novostavby, rekonstrukce bytových jader, opravy poruch, revize a servis pro firmy a výrobní provozy. Jiří Rendl, elektrikář.">
+<meta property="og:title" content="Elektroinstalace Liberec | Jiří Rendl">
+<meta property="og:description" content="Elektrikářské práce pro byty, rodinné domy, firmy a výrobní provozy v Liberci.">
+<meta property="og:image" content="img/f1.webp">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Jiří Rendl, elektroinstalace",
+  "telephone": "+420 722 774 872",
+  "email": "rendl.jiri@seznam.cz",
+  "description": "Elektroinstalace v novostavbách, rekonstrukce bytových jader, opravy poruch, revize a servis elektroinstalací pro firmy a výrobní provozy.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Liberec",
+    "addressCountry": "CZ"
+  },
+  "areaServed": "Liberec",
+  "identifier": {
+    "@type": "PropertyValue",
+    "name": "IČO",
+    "value": "74995103"
+  },
+  "openingHours": "Po telefonické domluvě"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Kde působíte?", "acceptedAnswer": {"@type": "Answer", "text": "Působím v Liberci a okolí."}},
+    {"@type": "Question", "name": "Jak se můžu domluvit?", "acceptedAnswer": {"@type": "Answer", "text": "Telefonicky nebo e-mailem. Termín se domluví podle vaší situace."}},
+    {"@type": "Question", "name": "Jaké práce děláte?", "acceptedAnswer": {"@type": "Answer", "text": "Silnoproudé elektromontáže, rekonstrukce elektroinstalace, elektroinstalace v novostavbách, opravy poruch, servis pro firmy, revize a montáže domácích telefonů a videotelefonů."}},
+    {"@type": "Question", "name": "Děláte revize elektroinstalací?", "acceptedAnswer": {"@type": "Answer", "text": "Ano, dělám revize elektroinstalací a elektrospotřebičů."}}
+  ]
+}
+</script>
+<style>
+  :root {
+    --graphite: #1F2933;
+    --graphite-2: #2b3742;
+    --paper: #F7F7F5;
+    --white: #ffffff;
+    --yellow: #FFC400;
+    --yellow-dark: #e0ad00;
+    --grey: #6B7280;
+    --line: #e5e7eb;
+    --ease: cubic-bezier(.2,.7,.2,1);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Barlow', system-ui, sans-serif; color: var(--graphite); background: var(--paper); font-size: 17px; line-height: 1.6; overflow-x: hidden; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  h1, h2, h3, .display { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; line-height: 1.02; letter-spacing: .01em; text-transform: uppercase; }
+  .wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+  section { padding: 96px 0; position: relative; }
+  .eyebrow { display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--graphite); background: var(--yellow); padding: 4px 10px; font-size: 14px; margin-bottom: 18px; }
+  .lead { color: #3c4652; font-size: 19px; max-width: 640px; }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; gap: 10px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: 18px; padding: 15px 26px; border: 2px solid var(--graphite); text-decoration: none; cursor: pointer; background: transparent; color: var(--graphite); transition: transform .25s var(--ease), box-shadow .25s var(--ease), background-color .25s, color .25s; }
+  .btn-primary { background: var(--yellow); border-color: var(--yellow); }
+  .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(31,41,51,.18); }
+  .btn-primary:hover { background: var(--yellow-dark); border-color: var(--yellow-dark); }
+  .btn-dark { background: var(--graphite); color: var(--white); border-color: var(--graphite); }
+  .btn-dark:hover { background: var(--graphite-2); }
+  .btn:active { transform: translateY(0); }
+  .btn svg { width: 18px; height: 18px; transition: transform .25s var(--ease); }
+  .btn:hover svg { transform: translateX(3px); }
+
+  /* Header */
+  header.top { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background-color .3s, box-shadow .3s, color .3s; color: var(--white); }
+  header.top.scrolled { background: var(--graphite); box-shadow: 0 4px 18px rgba(0,0,0,.18); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+  .mark { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; text-transform: uppercase; font-size: 22px; letter-spacing: .02em; text-decoration: none; }
+  .mark span { color: var(--yellow); }
+  nav.menu { display: flex; gap: 28px; align-items: center; }
+  nav.menu a { text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: 16px; position: relative; padding: 4px 0; transition: color .2s; }
+  nav.menu a::after { content: ""; position: absolute; left: 0; bottom: -2px; height: 2px; width: 0; background: var(--yellow); transition: width .3s var(--ease); }
+  nav.menu a:hover { color: var(--yellow); }
+  nav.menu a:hover::after { width: 100%; }
+  .head-call { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 17px; padding: 10px 16px; background: var(--yellow); color: var(--graphite); transition: background-color .2s, transform .2s; }
+  .head-call:hover { background: var(--white); transform: translateY(-2px); }
+
+  /* Hero */
+  .hero { min-height: 100vh; display: flex; align-items: flex-end; color: var(--white); padding: 0 0 80px; overflow: hidden; background: var(--graphite); }
+  .slides { position: absolute; inset: 0; }
+  .slide { position: absolute; inset: -6% 0 0 0; background-size: cover; background-position: center; opacity: 0; transition: opacity 1.2s ease; animation: zoom 5s ease-in-out infinite alternate; }
+  .slide.on { opacity: 1; }
+  .slide:nth-child(2n) { animation-name: zoomAlt; }
+  @keyframes zoom { from { transform: scale(1); } to { transform: scale(1.08) translateX(-1.5%); } }
+  @keyframes zoomAlt { from { transform: scale(1.06); } to { transform: scale(1) translateX(1.5%); } }
+  .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(31,41,51,.35) 0%, rgba(31,41,51,.78) 70%, rgba(31,41,51,.95) 100%); z-index: 1; }
+  .hero .wrap { position: relative; z-index: 2; }
+  .hero h1 { font-size: clamp(44px, 7.4vw, 96px); max-width: 920px; }
+  .hero h1 .line { display: block; overflow: hidden; }
+  .hero h1 .line > span { display: inline-block; transform: translateY(105%); transition: transform .9s var(--ease); }
+  .hero.ready h1 .line > span { transform: none; }
+  .hero h1 .line:nth-child(2) > span { transition-delay: .12s; }
+  .hero h1 .line:nth-child(3) > span { transition-delay: .24s; }
+  .hero .sub { margin-top: 22px; font-size: 20px; max-width: 620px; color: #e7eaee; opacity: 0; transform: translateY(20px); transition: opacity .8s .4s, transform .8s .4s var(--ease); }
+  .hero.ready .sub { opacity: 1; transform: none; }
+  .hero .ctas { margin-top: 34px; display: flex; gap: 14px; flex-wrap: wrap; opacity: 0; transform: translateY(20px); transition: opacity .8s .6s, transform .8s .6s var(--ease); }
+  .hero.ready .ctas { opacity: 1; transform: none; }
+  .hero .btn { color: var(--white); border-color: var(--white); }
+  .hero .btn-primary { color: var(--graphite); border-color: var(--yellow); }
+  .hero .btn:hover { background: var(--white); color: var(--graphite); }
+  .hero .btn-primary:hover { background: var(--yellow-dark); }
+
+  /* Marquee */
+  .marquee { background: var(--yellow); color: var(--graphite); overflow: hidden; white-space: nowrap; padding: 16px 0; }
+  .marquee-track { display: inline-flex; gap: 48px; animation: marq 28s linear infinite; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; text-transform: uppercase; font-size: 24px; letter-spacing: .04em; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  .marquee-track span::after { content: "/"; margin-left: 48px; opacity: .5; }
+  @keyframes marq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--white); }
+  .stat { padding: 34px 24px; text-align: center; border-right: 1px solid var(--line); transition: background-color .3s; }
+  .stat:last-child { border-right: 0; }
+  .stat:hover { background: #fff8db; }
+  .stat .n { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 56px; line-height: 1; }
+  .stat .t { color: var(--grey); text-transform: uppercase; letter-spacing: .06em; font-size: 14px; margin-top: 6px; }
+
+  /* Services */
+  .services-head { display: flex; justify-content: space-between; align-items: end; gap: 30px; flex-wrap: wrap; margin-bottom: 48px; }
+  .services-head h2 { font-size: clamp(38px, 5vw, 64px); max-width: 640px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card { background: var(--white); padding: 32px 28px; border: 1px solid var(--line); transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s; position: relative; overflow: hidden; }
+  .card::before { content: ""; position: absolute; left: 0; top: 0; height: 4px; width: 100%; background: var(--yellow); transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease); }
+  .card:hover { transform: translateY(-8px); box-shadow: 0 22px 40px rgba(31,41,51,.12); border-color: transparent; }
+  .card:hover::before { transform: scaleX(1); }
+  .card .idx { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; color: var(--grey); font-size: 15px; letter-spacing: .1em; }
+  .card h3 { font-size: 27px; margin: 10px 0 10px; }
+  .card p { color: #3c4652; }
+  .card svg { width: 30px; height: 30px; margin-top: 18px; stroke: var(--graphite); fill: none; stroke-width: 1.8; transition: stroke .3s, transform .35s var(--ease); }
+  .card:hover svg { stroke: var(--yellow-dark); transform: rotate(-8deg) scale(1.1); }
+
+  /* Parallax band */
+  .band { position: relative; min-height: 460px; display: flex; align-items: center; color: var(--white); overflow: hidden; background: var(--graphite); }
+  .band .bg { position: absolute; left: 0; right: 0; top: -15%; bottom: -15%; background: url("img/f7.webp") center/cover no-repeat; will-change: transform; }
+  .band::before { content: ""; position: absolute; inset: 0; background: rgba(31,41,51,.72); z-index: 1; }
+  .band .wrap { position: relative; z-index: 2; }
+  .band blockquote { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: clamp(30px, 4vw, 52px); line-height: 1.12; text-transform: uppercase; max-width: 900px; }
+  .band blockquote span { color: var(--yellow); }
+
+  /* Steps */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; counter-reset: s; border-top: 2px solid var(--graphite); }
+  .step { padding: 30px 24px 10px 0; position: relative; }
+  .step::before { counter-increment: s; content: counter(s, decimal-leading-zero); font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 46px; color: var(--yellow-dark); display: block; transition: transform .35s var(--ease); }
+  .step:hover::before { transform: translateX(6px); }
+  .step h3 { font-size: 24px; margin-bottom: 8px; }
+  .step p { color: #3c4652; }
+
+  /* Gallery */
+  .gallery-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 40px; }
+  .gallery-head h2 { font-size: clamp(38px, 5vw, 60px); }
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; gap: 14px; }
+  .gallery a { position: relative; overflow: hidden; display: block; }
+  .gallery a.wide { grid-column: span 2; }
+  .gallery a.tall { grid-row: span 2; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease), filter .4s; filter: saturate(.9); }
+  .gallery a:hover img { transform: scale(1.08); filter: saturate(1.1); }
+  .gallery a::after { content: "Zvětšit"; position: absolute; left: 14px; bottom: 14px; background: var(--yellow); color: var(--graphite); font-family: 'Barlow Condensed', sans-serif; font-weight: 700; text-transform: uppercase; padding: 4px 10px; font-size: 14px; opacity: 0; transform: translateY(10px); transition: opacity .3s, transform .3s var(--ease); }
+  .gallery a:hover::after { opacity: 1; transform: none; }
+  .reveal-img { opacity: 0; transform: scale(.96); transition: opacity .8s, transform .8s var(--ease); }
+  .reveal-img.in { opacity: 1; transform: none; }
+  .lightbox { position: fixed; inset: 0; background: rgba(15,20,26,.92); display: none; align-items: center; justify-content: center; z-index: 100; padding: 24px; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-height: 88vh; max-width: 92vw; object-fit: contain; }
+  .lightbox button { position: absolute; top: 18px; right: 22px; background: none; border: 0; color: var(--white); font-size: 40px; cursor: pointer; line-height: 1; transition: color .2s; }
+  .lightbox button:hover { color: var(--yellow); }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .about img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+  .about h2 { font-size: clamp(38px, 5vw, 60px); margin-bottom: 20px; }
+  .about p + p { margin-top: 14px; }
+  .about .facts { margin-top: 28px; display: grid; gap: 10px; }
+  .about .facts div { padding: 12px 16px; background: var(--white); border-left: 4px solid var(--yellow); transition: transform .3s var(--ease), box-shadow .3s; }
+  .about .facts div:hover { transform: translateX(6px); box-shadow: 0 8px 18px rgba(31,41,51,.08); }
+
+  /* FAQ */
+  .faq { max-width: 860px; }
+  .faq h2 { font-size: clamp(38px, 5vw, 60px); margin-bottom: 30px; }
+  details { border-bottom: 1px solid var(--line); padding: 20px 0; }
+  summary { cursor: pointer; list-style: none; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 24px; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; gap: 16px; transition: color .2s; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-size: 32px; line-height: 1; transition: transform .3s var(--ease); color: var(--yellow-dark); }
+  details[open] summary::after { transform: rotate(45deg); }
+  summary:hover { color: var(--yellow-dark); }
+  details p { margin-top: 12px; color: #3c4652; max-width: 720px; }
+
+  /* Contact */
+  .contact { background: var(--graphite); color: var(--white); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 60px; }
+  .contact h2 { font-size: clamp(40px, 5vw, 64px); }
+  .contact .lead { color: #cdd3da; }
+  .contact-list { margin-top: 30px; display: grid; gap: 14px; }
+  .contact-list a { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 28px; text-decoration: none; transition: color .2s, transform .25s var(--ease); display: inline-block; width: fit-content; }
+  .contact-list a:hover { color: var(--yellow); transform: translateX(6px); }
+  .contact-list small { display: block; font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 14px; color: #9aa4af; text-transform: uppercase; letter-spacing: .08em; }
+  form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; background: var(--graphite-2); padding: 30px; }
+  form label { display: grid; gap: 6px; font-size: 14px; color: #cdd3da; text-transform: uppercase; letter-spacing: .06em; }
+  form .full { grid-column: 1 / -1; }
+  form input, form select, form textarea { font: inherit; font-size: 16px; color: var(--graphite); background: var(--white); border: 2px solid transparent; padding: 12px 14px; width: 100%; transition: border-color .2s, box-shadow .2s; }
+  form input:hover, form select:hover, form textarea:hover { border-color: #9aa4af; }
+  form input:focus, form select:focus, form textarea:focus { outline: none; border-color: var(--yellow); box-shadow: 0 0 0 4px rgba(255,196,0,.25); }
+  form textarea { min-height: 110px; resize: vertical; }
+  form .btn { justify-self: start; }
+  .thanks { display: none; grid-column: 1 / -1; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase; color: var(--yellow); }
+  .thanks.on { display: block; animation: fadeIn .6s var(--ease); }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+  /* Footer */
+  footer { background: #151c23; color: #aeb6bf; padding: 40px 0 30px; font-size: 15px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; }
+  footer a { color: #d7dce2; text-decoration: none; background-image: linear-gradient(var(--yellow), var(--yellow)); background-size: 0 2px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size .3s var(--ease), color .2s; }
+  footer a:hover { color: var(--yellow); background-size: 100% 2px; }
+  footer .credit { margin-top: 24px; width: 100%; font-size: 13px; color: #7d8792; }
+
+  /* Mobile call bar */
+  .mobile-call { display: none; }
+
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(34px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+  .reveal.in { opacity: 1; transform: none; }
+  .stagger > * { transition-delay: calc(var(--i, 0) * 110ms); }
+
+  @media (max-width: 960px) {
+    nav.menu { display: none; }
+    .cards { grid-template-columns: 1fr 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
+    .gallery a.wide { grid-column: span 2; }
+    .about, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    section { padding: 70px 0; }
+    .cards, .steps, .stats { grid-template-columns: 1fr; }
+    .stat { border-right: 0; border-bottom: 1px solid var(--line); }
+    .gallery { grid-auto-rows: 170px; }
+    form { grid-template-columns: 1fr; }
+    .hero { padding-bottom: 110px; }
+    .head-call { font-size: 15px; padding: 9px 12px; }
+    .mobile-call { display: flex; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; justify-content: center; background: var(--yellow); color: var(--graphite); font-family: 'Barlow Condensed', sans-serif; font-weight: 800; text-transform: uppercase; font-size: 20px; padding: 16px; text-decoration: none; box-shadow: 0 10px 24px rgba(0,0,0,.25); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .reveal, .reveal-img, .hero .sub, .hero .ctas { opacity: 1; transform: none; }
+    .hero h1 .line > span { transform: none; }
+    .slide:first-child { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#top" class="mark">Jiří <span>Rendl</span></a>
+    <nav class="menu">
+      <a href="#sluzby">Služby</a>
+      <a href="#galerie">Realizace</a>
+      <a href="#o-mne">O mně</a>
+      <a href="#faq">Časté dotazy</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="head-call" href="tel:+420722774872">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+      +420 722 774 872
+    </a>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="slides" aria-hidden="true">
+    <div class="slide on" style="background-image:url('img/f1.webp')"></div>
+    <div class="slide" style="background-image:url('img/f2.webp')"></div>
+    <div class="slide" style="background-image:url('img/f3.webp')"></div>
+  </div>
+  <div class="wrap">
+    <span class="eyebrow">Elektrikář, Liberec</span>
+    <h1>
+      <span class="line"><span>Elektroinstalace</span></span>
+      <span class="line"><span>v Liberci:</span></span>
+      <span class="line"><span>novostavby a opravy</span></span>
+    </h1>
+    <p class="sub">Elektrikářské práce pro byty, rodinné domy, firmy a výrobní provozy. Montáže, rekonstrukce, opravy poruch a revize.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="#kontakt">Poptat zakázku
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn" href="tel:+420722774872">Zavolat</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Novostavby</span><span>Rekonstrukce bytových jader</span><span>Opravy poruch</span><span>Revize elektroinstalací</span><span>Servis pro firmy</span><span>Domácí telefony a videotelefony</span>
+    <span>Novostavby</span><span>Rekonstrukce bytových jader</span><span>Opravy poruch</span><span>Revize elektroinstalací</span><span>Servis pro firmy</span><span>Domácí telefony a videotelefony</span>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat reveal"><div class="n" data-count="6">0</div><div class="t">hlavních služeb</div></div>
+  <div class="stat reveal" style="--i:1"><div class="n">Liberec</div><div class="t">působíme v Liberci</div></div>
+  <div class="stat reveal" style="--i:2"><div class="n">1</div><div class="t">jednoosobní firma, práci dělám sám</div></div>
+</div>
+
+<section id="sluzby">
+  <div class="wrap">
+    <div class="services-head">
+      <div class="reveal">
+        <span class="eyebrow">Služby</span>
+        <h2>Co pro vás udělám</h2>
+      </div>
+      <p class="lead reveal" style="--i:1">Cenu určí rozsah práce. Po telefonické domluvě ji připravím na míru vaší zakázce.</p>
+    </div>
+    <div class="cards stagger">
+      <article class="card reveal" style="--i:0">
+        <span class="idx">01</span>
+        <h3>Novostavby</h3>
+        <p>Silnoproudé rozvody a kompletní elektroinstalace pro nové byty a rodinné domy.</p>
+        <svg viewBox="0 0 24 24"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-6h6v6"/></svg>
+      </article>
+      <article class="card reveal" style="--i:1">
+        <span class="idx">02</span>
+        <h3>Rekonstrukce bytových jader</h3>
+        <p>Výměna a nové rozvody v koupelnách, kuchyních a celých bytech.</p>
+        <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>
+      </article>
+      <article class="card reveal" style="--i:2">
+        <span class="idx">03</span>
+        <h3>Opravy poruch</h3>
+        <p>Hledání a odstranění závad na elektroinstalaci v bytech, domech i firmách.</p>
+        <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      </article>
+      <article class="card reveal" style="--i:3">
+        <span class="idx">04</span>
+        <h3>Revize</h3>
+        <p>Revize elektroinstalací a elektrospotřebičů, včetně přípojek a připojení spotřebičů.</p>
+        <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      </article>
+      <article class="card reveal" style="--i:4">
+        <span class="idx">05</span>
+        <h3>Servis pro firmy a výrobní provozy</h3>
+        <p>Poruchy a průběžný servis elektroinstalací pro firmy a výrobní prostory v regionu.</p>
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 9h2M7 13h2M11 9h6M11 13h6M7 17h10"/></svg>
+      </article>
+      <article class="card reveal" style="--i:5">
+        <span class="idx">06</span>
+        <h3>Domácí telefony a videotelefony</h3>
+        <p>Montáž a opravy domácích telefonů a videotelefonů.</p>
+        <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="band" id="pas">
+  <div class="bg" data-parallax></div>
+  <div class="wrap reveal">
+    <blockquote>Silnoproudé rozvody, revize a opravy <span>provádím osobně,</span> od poptávky po předání.</blockquote>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow reveal">Postup</span>
+    <h2 class="reveal" style="font-size:clamp(38px,5vw,60px);margin-bottom:44px">Jak zakázka probíhá</h2>
+    <div class="steps stagger">
+      <div class="step reveal" style="--i:0"><h3>Poptávka</h3><p>Napište nebo zavolejte a popište, co potřebujete.</p></div>
+      <div class="step reveal" style="--i:1"><h3>Domluva termínu</h3><p>Termín a rozsah prací domluvíme telefonicky nebo e-mailem.</p></div>
+      <div class="step reveal" style="--i:2"><h3>Realizace</h3><p>Práci provádím sám, od rozvodů po montáž a zkoušky.</p></div>
+      <div class="step reveal" style="--i:3"><h3>Předání</h3><p>Předám vám dílo a na požádání vystavím revizi.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="galerie" style="padding-top:0">
+  <div class="wrap">
+    <div class="gallery-head">
+      <div class="reveal">
+        <span class="eyebrow">Galerie</span>
+        <h2>Práce a prostředí</h2>
+      </div>
+      <p class="lead reveal">Ilustrační fotografie oboru elektrikářských prací.</p>
+    </div>
+    <div class="gallery">
+      <a href="img/f2.webp" class="wide reveal-img" data-lb><img src="img/f2.webp" alt="Elektrikář při práci na rozvodech" loading="lazy"></a>
+      <a href="img/f3.webp" class="reveal-img" data-lb><img src="img/f3.webp" alt="Rozvaděč elektroinstalace zblízka" loading="lazy"></a>
+      <a href="img/f4.webp" class="tall reveal-img" data-lb><img src="img/f4.webp" alt="Pojistková skříň v domě" loading="lazy"></a>
+      <a href="img/f5.webp" class="reveal-img" data-lb><img src="img/f5.webp" alt="Rekonstrukce koupelny" loading="lazy"></a>
+      <a href="img/f6.webp" class="reveal-img" data-lb><img src="img/f6.webp" alt="Montáž vypínače v interiéru" loading="lazy"></a>
+      <a href="img/f7.webp" class="wide reveal-img" data-lb><img src="img/f7.webp" alt="Novostavba s elektroinstalací" loading="lazy"></a>
+      <a href="img/f8.webp" class="reveal-img" data-lb><img src="img/f8.webp" alt="Vedení kabelů v trubkách" loading="lazy"></a>
+      <a href="img/f9.webp" class="reveal-img" data-lb><img src="img/f9.webp" alt="Průmyslový rozvaděč" loading="lazy"></a>
+      <a href="img/f10.webp" class="reveal-img" data-lb><img src="img/f10.webp" alt="Rekonstrukce bytu" loading="lazy"></a>
+      <a href="img/f11.webp" class="reveal-img" data-lb><img src="img/f11.webp" alt="Oprava kabelů" loading="lazy"></a>
+      <a href="img/f12.webp" class="reveal-img" data-lb><img src="img/f12.webp" alt="Elektroinstalace ve zdi" loading="lazy"></a>
+      <a href="img/f13.webp" class="reveal-img" data-lb><img src="img/f13.webp" alt="Rozvody při rekonstrukci domu" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<section id="o-mne" style="padding-top:0">
+  <div class="wrap about">
+    <img src="img/f1.webp" alt="Elektrikářské práce v Liberci" loading="lazy" class="reveal">
+    <div class="reveal" style="--i:1">
+      <span class="eyebrow">O mně</span>
+      <h2>Jiří Rendl, elektrikář v Liberci</h2>
+      <p class="lead">Provádím elektroinstalace v novostavbách, rekonstrukce bytových jader a opravy poruch pro rodinné domy, firmy a výrobní provozy.</p>
+      <p>Jsem jednoosobní firma. Práci dělám osobně od první domluvy až po předání.</p>
+      <div class="facts">
+        <div>Působím v Liberci a okolí</div>
+        <div>Jsem zapsán jako živnostník, IČO 74995103</div>
+        <div>Dělám i revize elektroinstalací</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <span class="eyebrow reveal">Časté dotazy</span>
+    <h2 class="reveal">Na co se ptáte nejčastěji</h2>
+    <details class="reveal"><summary>Kde působíte?</summary><p>V Liberci a okolí.</p></details>
+    <details class="reveal"><summary>Jak se můžu domluvit?</summary><p>Telefonicky na +420 722 774 872 nebo e-mailem na rendl.jiri@seznam.cz. Termín domluvíme podle vaší situace.</p></details>
+    <details class="reveal"><summary>Jaké práce děláte?</summary><p>Silnoproudé elektromontáže, rekonstrukce elektroinstalace, elektroinstalace v novostavbách, opravy poruch, servis pro firmy, revize a montáž domácích telefonů a videotelefonů.</p></details>
+    <details class="reveal"><summary>Děláte revize elektroinstalací?</summary><p>Ano, dělám revize elektroinstalací a elektrospotřebičů.</p></details>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Kontakt</span>
+      <h2>Poptejte zakázku</h2>
+      <p class="lead">Napište, co potřebujete, a ozvu se. Termín domluvíme podle vaší situace.</p>
+      <div class="contact-list">
+        <a href="tel:+420722774872"><small>Telefon</small>+420 722 774 872</a>
+        <a href="mailto:rendl.jiri@seznam.cz"><small>E-mail</small>rendl.jiri@seznam.cz</a>
+        <div><small>Provoz</small>Liberec, otevírací doba po telefonické domluvě</div>
+      </div>
+    </div>
+    <form class="reveal" style="--i:1" id="form" novalidate>
+      <label>Jméno
+        <input name="jmeno" required autocomplete="name">
+      </label>
+      <label>Telefon
+        <input name="telefon" type="tel" required autocomplete="tel">
+      </label>
+      <label class="full">E-mail
+        <input name="email" type="email" autocomplete="email">
+      </label>
+      <label class="full">Druh práce
+        <select name="prace">
+          <option>Novostavba</option>
+          <option>Rekonstrukce bytového jádra</option>
+          <option>Oprava poruchy</option>
+          <option>Revize</option>
+          <option>Servis pro firmu</option>
+          <option>Domácí telefon nebo videotelefon</option>
+        </select>
+      </label>
+      <label class="full">Popis
+        <textarea name="popis" placeholder="Stručně, co se má udělat a kde"></textarea>
+      </label>
+      <div class="full">
+        <button class="btn btn-primary" type="submit">Odeslat poptávku
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <p class="thanks" id="thanks">Děkujeme, ozveme se.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="color:#fff;font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;font-size:20px">Jiří Rendl, elektroinstalace</strong>
+      <p>Liberec · IČO 74995103</p>
+    </div>
+    <div>
+      <p><a href="tel:+420722774872">+420 722 774 872</a> · <a href="mailto:rendl.jiri@seznam.cz">rendl.jiri@seznam.cz</a></p>
+      <p>Otevírací doba: po telefonické domluvě</p>
+    </div>
+    <p class="credit">Fotografie: Unsplash, autoři Toolmash Expo, Bermix Studio, Alex Tyson, Raze Solar, Lotus Design N Print, Aleksandr Lyaptsev, Samuel Cruz, Compagnons, Mark Kats, Point3D Commercial Imaging, Emmanuel Ikwuegbu, Wonderlane.</p>
+  </div>
+</footer>
+
+<a class="mobile-call" href="tel:+420722774872">Zavolat</a>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true">
+  <button aria-label="Zavřít" id="lb-close">&times;</button>
+  <img id="lb-img" alt="">
+</div>
+
+<script>
+  // Header on scroll
+  const header = document.getElementById('top');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Hero entrance
+  requestAnimationFrame(() => document.getElementById('hero').classList.add('ready'));
+
+  // Hero slideshow every 5 s
+  const slides = document.querySelectorAll('.slide');
+  let current = 0;
+  if (slides.length > 1) {
+    setInterval(() => {
+      slides[current].classList.remove('on');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('on');
+    }, 5000);
+  }
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal, .reveal-img').forEach((el) => io.observe(el));
+
+  // Counters
+  const counter = document.querySelector('[data-count]');
+  if (counter) {
+    const target = Number(counter.dataset.count);
+    const cio = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const start = performance.now();
+        const tick = (now) => {
+          const p = Math.min((now - start) / 1200, 1);
+          counter.textContent = Math.round(target * p);
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        cio.disconnect();
+      });
+    }, { threshold: 0.6 });
+    cio.observe(counter);
+  }
+
+  // Parallax band
+  const bg = document.querySelector('[data-parallax]');
+  const onParallax = () => {
+    if (!bg) return;
+    const r = bg.parentElement.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    const offset = (r.top + r.height / 2 - window.innerHeight / 2) * 0.25;
+    bg.style.transform = 'translate3d(0,' + offset.toFixed(1) + 'px,0)';
+  };
+  window.addEventListener('scroll', onParallax, { passive: true }); onParallax();
+
+  // Lightbox
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lb-img');
+  document.querySelectorAll('[data-lb]').forEach((a) => a.addEventListener('click', (ev) => {
+    ev.preventDefault(); lbImg.src = a.getAttribute('href'); lb.classList.add('open');
+  }));
+  const closeLb = () => lb.classList.remove('open');
+  document.getElementById('lb-close').addEventListener('click', closeLb);
+  lb.addEventListener('click', (ev) => { if (ev.target === lb) closeLb(); });
+  document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') closeLb(); });
+
+  // Form confirmation (demo: no backend)
+  document.getElementById('form').addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const f = ev.target;
+    if (!f.jmeno.value.trim() || !f.telefon.value.trim()) { f.jmeno.focus(); return; }
+    document.getElementById('thanks').classList.add('on');
+    f.reset();
+  });
+</script>
+</body>
+</html>
