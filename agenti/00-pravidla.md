@@ -60,21 +60,21 @@ fire_trigger(trigger_id="<trig_id příjemce>", text='{"record_id":"<rec...>","o
 
 | Agent | trig_id |
 |---|---|
-| Web Researcher | trig_01AParKJFjGHEj6JyNwJAVkH |
-| Web Builder | trig_01BPEj8rpYv7CfxjTi8Aunr8 |
-| Web QA | trig_01DkL8tFCFW8e1W4cjsyqXwK |
-| Web agent (uptoai.cz) | trig_01WW2oGq5LkCiAqKPdsVCQjg |
-| web-agent | trig_01WW2oGq5LkCiAqKPdsVCQjg |
-| web-researcher | trig_01AParKJFjGHEj6JyNwJAVkH |
-| web-builder | trig_01BPEj8rpYv7CfxjTi8Aunr8 |
-| web-qa | trig_01DkL8tFCFW8e1W4cjsyqXwK |
-| social-media | trig_017W2soysbPxV726pUpVYvGH |
+| Web Researcher | trig_01NwD2EdbB2Vpbau8Xyx6CUn |
+| Web Builder | trig_011CmBxDGzrS9wLi3iBtjVQi |
+| Web QA | trig_016UEKUcJvnsaUo41Pdx3N4n |
+| Web agent (uptoai.cz) | trig_017FmeSpL3N4zGU8i5KSW3z4 |
+| web-agent | trig_017FmeSpL3N4zGU8i5KSW3z4 |
+| web-researcher | trig_01NwD2EdbB2Vpbau8Xyx6CUn |
+| web-builder | trig_011CmBxDGzrS9wLi3iBtjVQi |
+| web-qa | trig_016UEKUcJvnsaUo41Pdx3N4n |
+| social-media | trig_01EquNwoiBhJtbSdh8at9pe4 |
 | grafik | žádná vlastní úloha: založ úkol s tagem `agent:grafik`, Dispečer ho hned spustí přes Vykonavatele |
-| enrichment | trig_013Ltf8Bt8LqzBrKMFDcigFL |
-| analyst | trig_01FGdVNdjHPvRvpyTgsWftJJ |
+| enrichment | trig_01815YWyi2f19Z4mKbp6Y8GG |
+| analyst | trig_01Ne9v74kyjoXXyFfBS6yYZE |
 | ester-linkedin | trig_01Rcwm9ZYubks915ACQ9Sx6X |
 | ester-blog | trig_01Xzt3DkZ3bQDTHMPmfBtcLZ |
-| instagram-outreach | trig_01Tk9xZukqbL6rWCeASwBFmB |
+| instagram-outreach | trig_01KS7oHohAFVkuv11WR8CDsF |
 
 Pravidla předávky:
 - Předávej jen to, co říká sekce **Předání** v tvém pracovním listu. Nikdy nespouštěj sám sebe.
