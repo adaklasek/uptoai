@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>MUDr. Eva Poubová, zubař Opava | Nové pacienty</title>
-<meta name="description">Zubní ordinace MUDr. Evy Poubové v Opavě. Dospělí i děti, operační mikroskop, fotokompozity, celokeramika. Registrace nových pacientů online.</meta>
+<meta name="description" content="Zubní ordinace MUDr. Evy Poubové v Opavě. Dospělí i děti, operační mikroskop, fotokompozity, celokeramika. Registrace nových pacientů online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -42,6 +42,7 @@
   ]
 }
 </script>
+<noscript><style>.reveal,.reveal-words span{opacity:1!important;transform:none!important}</style></noscript>
 <style>
   :root {
     --ink: #1d2b33;
@@ -65,7 +66,7 @@
   h1 { font-size: clamp(2.2rem, 5vw, 3.9rem); font-weight: 800; }
   h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; margin-bottom: 1rem; }
   h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: .5rem; }
-  .eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: .8rem; }
+  .eyebrow { display: inline-block; font-size: max(13px, .85rem); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); margin-bottom: .8rem; }
   .section { padding: clamp(64px, 9vw, 110px) 0; }
 
   /* header */
@@ -274,6 +275,17 @@
     .hero-actions .btn { width: 100%; justify-content: center; }
     .wa-bubble { display: none; }
     .wide-photo img { height: 240px; }
+    .section { padding: 52px 0; }
+    .band { height: 38vh; }
+    .gallery { gap: 10px; }
+    .gallery figure.tall { grid-row: auto; }
+    .gallery img { aspect-ratio: 1/1; }
+    .gallery figcaption { position: static; opacity: 1; transform: none; background: #fff; color: var(--ink); font-size: 13px; padding: 8px 4px 2px; }
+    .gallery figure { background: #fff; }
+    .cards { gap: 14px; }
+    .card { padding: 22px 20px; }
+    table.prices th, table.prices td { padding: 12px 14px; }
+    .faq details { padding: 14px 16px; }
     .mobile-call { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 58; background: var(--teal); color: #fff; justify-content: center; align-items: center; gap: 10px; padding: 16px; font-weight: 700; text-decoration: none; box-shadow: 0 -6px 20px rgba(0,0,0,.15); }
     .mobile-call svg { width: 18px; height: 18px; }
     .wa { bottom: 84px; }
@@ -641,6 +653,9 @@
   } else {
     els.forEach(function (el) { el.classList.add('in'); });
   }
+
+  // safety net: reveal everything after 2.5 s so no section stays empty (screenshots, slow scroll)
+  setTimeout(function () { els.forEach(function (el) { el.classList.add('in'); }); }, 2500);
 
   // counters
   var counters = document.querySelectorAll('[data-count]');
