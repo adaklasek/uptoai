@@ -11,7 +11,7 @@ Cíl z `docs/plan-10k.md`: 50 oslovení týdně do konce roku, 100 týdně od le
 | Osobní e-mail Adama jako konzultanta | Adam ručně z osobního účtu | 10 celkem, po dávkách po 3 až 5 | Adamův seznam 20 až 30 kontaktů (čeká) | Čeká na seznam. Nic se neodesílá bez jeho potvrzení. |
 | Explee (cold e-mail sekvence) | Explee z připojené schránky | Podle nastavení Explee, zatím neověřeno | `docs/explee-cold-outreach-instrukce.md` | Zkušební verze. Neověřeno, ze které schránky Explee odesílá. |
 | LinkedIn (firma a Ester) | Adam ručně, Ester návrhy | 5 žádostí Po a Čt (Ester), Adam dle plánu | `outreach/linkedin-outreach-plan.md`, `docs/b2b-cile-50.csv` (31 firem, část bez kontaktu) | Návrhy existují, chybí denní rytmus. |
-| Instagram DM | Adam ručně z profilu Uptoai nebo Ester | cca 10 profilů týdně | Agent `instagram-outreach` (push notifikace). | Dávku 10 zpráv jsem v repu nenašel. Agent ji posílá jen jako push, který je vypnutý. |
+| Instagram DM | Adam ručně z profilu Uptoai nebo Ester | cca 10 profilů týdně | Agent `instagram-outreach`, dnešní běh: 2 hotová DM z 10 (@instalater_voboril, @instalater_365.cz). Zbylých 8 čeká na APIFY_TOKEN (Adam nastaví). | Částečně. Dokud není APIFY_TOKEN, běh nedodá 10 profilů. |
 
 ## Jak se to řídí (jedno místo)
 - Každý kontakt nese pole kanál (`firma`, `ig`, `linkedin`, `osobni_email`, `explee`). Bez něj nejde poznat, co funguje.
@@ -26,4 +26,4 @@ Cíl z `docs/plan-10k.md`: 50 oslovení týdně do konce roku, 100 týdně od le
 
 ## Co je hotovo a co ne
 - Hotovo: plán kanálů a kapacit (tento dokument).
-- Nehotovo: batch 10 IG zpráv (nenalezen), přiřazení kanálu v Airtable (chybí pole).
+- Nehotovo: 8 z 10 IG zpráv (čeká na APIFY_TOKEN), přiřazení kanálu v Airtable (chybí pole).
