@@ -19,3 +19,8 @@
 - Ukázky práce: popisky výkonu u všech fotek před a po, na mobilu vidět bez hoveru (QA bod 6).
 - Otevírací doba: na webu Po-Čt 7:30 až 15:00, Pá po domluvě. Rozpor s úvodem webu zůstává k ověření u klienta (QA bod 7).
 - Logo: textový wordmark (QA bod 8).
+
+## 2026-12-15, kolo 4 (oprava podle QA kola 3, 6/10)
+- Mezery mezi slovy v nadpisech h1 a h2: skript reveal-words vkládá mezeru jako textový uzel mezi spany, ne uvnitř inline-block spanu (QA bod 1).
+- Bod 3 (rozpor otevírací doby Po-St vs Po-Čt): web ponechává Po-Čt 7:30 až 15:00, Pá po domluvě. Ověřit u klienta před předáním.
+- Bod 2 (body 1 až 9 z kola 2) byl řešen v kole 2, viz výše.
