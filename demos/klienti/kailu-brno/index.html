@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Salon Kailu, Brno-Lesná | kosmetika, pleť, obočí a řasy</title>
+<meta name="description" content="Kosmetický salon Kailu v Brně-Lesné. Čištění pleti, mikrojehličkování, chemický peeling, obočí, řasy, pedikúra a masáže. Rezervace online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Salon Kailu",
+  "description": "Kosmetika, čištění pleti, mikrojehličkování, chemický peeling, obočí, řasy, pedikúra a masáže v Brně-Lesné.",
+  "telephone": "+420734711748",
+  "email": "info@kailu.cz",
+  "image": "img/p1.webp",
+  "priceRange": "1100 Kč až 5100 Kč",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Fillova 260/1",
+    "addressLocality": "Brno",
+    "postalCode": "638 00",
+    "addressCountry": "CZ"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "18:00"}
+  ],
+  "sameAs": ["https://www.instagram.com/kosmetikakailu", "https://www.facebook.com/salonkailu"]
+}
+</script>
+<style>
+  :root {
+    --bg: #FAF7F2;
+    --bg-2: #F1EBE2;
+    --ink: #2B2320;
+    --brand: #3D2E2A;
+    --accent: #C9A27E;
+    --muted: #6E615A;
+    --line: #E4DACD;
+    --radius: 6px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, sans-serif; font-weight: 300; color: var(--ink); background: var(--bg); line-height: 1.65; font-size: 16px; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; line-height: 1.15; color: var(--brand); }
+  h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); }
+  h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem; }
+  h3 { font-size: 1.5rem; margin-bottom: .5rem; }
+  .wrap { width: min(1120px, 92%); margin: 0 auto; }
+  section { padding: 110px 0; }
+  .eyebrow { font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 1rem; display: block; }
+  .btn { display: inline-block; padding: .95rem 1.8rem; border-radius: 999px; text-decoration: none; font-weight: 500; font-size: .95rem; transition: transform .25s ease, background .25s ease, color .25s ease, box-shadow .25s ease; border: 1px solid var(--brand); }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 24px -10px rgba(61,46,42,.6); background: #2a1f1c; }
+  .btn-ghost { background: transparent; color: var(--brand); }
+  .btn-ghost:hover { background: var(--brand); color: #fff; transform: translateY(-2px); }
+
+  /* Header */
+  header.site { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background .35s ease, box-shadow .35s ease, padding .35s ease; padding: 22px 0; }
+  header.site.scrolled { background: rgba(250,247,242,.94); backdrop-filter: blur(8px); box-shadow: 0 1px 0 var(--line); padding: 12px 0; }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .brand img { height: 44px; width: auto; }
+  .nav-links { display: flex; gap: 28px; list-style: none; font-size: .92rem; }
+  .nav-links a { text-decoration: none; position: relative; color: var(--ink); }
+  .nav-links a::after { content: ""; position: absolute; left: 0; bottom: -4px; width: 0; height: 1px; background: var(--accent); transition: width .3s ease; }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta { display: flex; align-items: center; gap: 14px; }
+  .nav-phone { font-size: .92rem; text-decoration: none; font-weight: 500; }
+  .nav .btn { padding: .65rem 1.2rem; font-size: .88rem; }
+
+  /* Hero slideshow */
+  .hero { position: relative; min-height: 100vh; display: flex; align-items: flex-end; overflow: hidden; color: #fff; background: var(--brand); }
+  .slides { position: absolute; inset: 0; }
+  .slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; animation: slideFade 18s infinite; }
+  .slide:nth-child(1) { animation-delay: 0s; }
+  .slide:nth-child(2) { animation-delay: 6s; }
+  .slide:nth-child(3) { animation-delay: 12s; }
+  .slide img { display: none; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(43,35,32,.25) 0%, rgba(43,35,32,.55) 55%, rgba(43,35,32,.88) 100%); }
+  @keyframes slideFade {
+    0% { opacity: 0; transform: scale(1); }
+    5% { opacity: 1; }
+    33% { opacity: 1; transform: scale(1.08); }
+    38% { opacity: 0; transform: scale(1.1); }
+    100% { opacity: 0; }
+  }
+  .hero-inner { position: relative; z-index: 2; padding-bottom: 110px; max-width: 760px; }
+  .hero .eyebrow { color: var(--accent); }
+  .hero h1 { color: #fff; margin-bottom: 1.2rem; }
+  .hero p.lead { font-size: 1.15rem; max-width: 560px; margin-bottom: 2.2rem; color: rgba(255,255,255,.9); }
+  .hero .btn-primary { background: #fff; color: var(--brand); border-color: #fff; }
+  .hero .btn-primary:hover { background: var(--bg); }
+  .hero .btn-ghost { color: #fff; border-color: rgba(255,255,255,.7); }
+  .hero .btn-ghost:hover { background: #fff; color: var(--brand); }
+  .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+
+  /* Proof bar */
+  .proof { background: var(--brand); color: #fff; padding: 34px 0; }
+  .proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+  .proof-num { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 500; color: var(--accent); line-height: 1; }
+  .proof-label { font-size: .85rem; color: rgba(255,255,255,.8); margin-top: 6px; }
+
+  /* Reveal */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* Services */
+  .services-head { display: flex; justify-content: space-between; align-items: end; gap: 30px; flex-wrap: wrap; margin-bottom: 56px; }
+  .services-head p { max-width: 420px; color: var(--muted); }
+  .svc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  .svc { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 34px; transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }
+  .svc:hover { transform: translateY(-6px); box-shadow: 0 24px 40px -24px rgba(61,46,42,.35); border-color: var(--accent); }
+  .svc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 10px; }
+  .svc-price { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; color: var(--accent); white-space: nowrap; }
+  .svc ul { list-style: none; margin-top: 14px; border-top: 1px solid var(--line); }
+  .svc li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: .95rem; }
+  .svc li span:last-child { white-space: nowrap; font-weight: 500; }
+  .svc p { color: var(--muted); font-size: .95rem; }
+
+  /* Why */
+  .why { background: var(--bg-2); }
+  .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+  .why-img { position: relative; }
+  .why-img img { border-radius: var(--radius); width: 100%; aspect-ratio: 4/5; object-fit: cover; transition: transform 1.2s ease; }
+  .why-img:hover img { transform: scale(1.03); }
+  .why-img .float { position: absolute; right: -24px; bottom: 36px; background: #fff; padding: 20px 24px; border-radius: var(--radius); box-shadow: 0 20px 40px -20px rgba(43,35,32,.4); max-width: 240px; }
+  .why-img .float strong { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--brand); font-weight: 500; display: block; line-height: 1; }
+  .why-list { list-style: none; display: grid; gap: 26px; margin-top: 30px; }
+  .why-list li { padding-left: 26px; border-left: 2px solid var(--accent); }
+  .why-list strong { font-weight: 500; display: block; color: var(--brand); margin-bottom: 4px; }
+  .why-list span { color: var(--muted); font-size: .95rem; }
+
+  /* Gallery */
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 240px; gap: 16px; }
+  .gallery figure { overflow: hidden; border-radius: var(--radius); position: relative; }
+  .gallery figure:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .gallery figure:nth-child(6) { grid-column: span 2; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s ease, filter .6s ease; filter: saturate(.92); }
+  .gallery figure:hover img { transform: scale(1.07); filter: saturate(1.05); }
+
+  /* Reviews */
+  .reviews { background: var(--brand); color: #fff; }
+  .reviews h2, .reviews h3 { color: #fff; }
+  .reviews .eyebrow { color: var(--accent); }
+  .review-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 60px; align-items: center; }
+  .score { font-family: 'Cormorant Garamond', serif; font-size: 6rem; line-height: 1; color: var(--accent); font-weight: 500; }
+  .score-sub { color: rgba(255,255,255,.8); margin-top: 8px; }
+  .quote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.75rem; line-height: 1.4; border-left: 2px solid var(--accent); padding-left: 26px; }
+  .quote cite { display: block; font-family: 'Inter', sans-serif; font-style: normal; font-size: .9rem; margin-top: 16px; color: rgba(255,255,255,.75); }
+  .review-link { display: inline-block; margin-top: 26px; color: #fff; border-bottom: 1px solid var(--accent); text-decoration: none; padding-bottom: 2px; }
+
+  /* FAQ */
+  .faq-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 70px; }
+  .faq details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+  .faq summary { cursor: pointer; list-style: none; font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; color: var(--brand); display: flex; justify-content: space-between; align-items: center; gap: 20px; transition: color .25s ease; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-family: 'Inter', sans-serif; font-size: 1.4rem; color: var(--accent); transition: transform .3s ease; }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq summary:hover { color: var(--accent); }
+  .faq details p { margin-top: 12px; color: var(--muted); padding-right: 30px; }
+
+  /* Booking CTA */
+  .book { background: var(--bg-2); text-align: center; }
+  .book p { max-width: 560px; margin: 0 auto 36px; color: var(--muted); }
+  .book .big { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem, 5vw, 3.4rem); color: var(--brand); margin-bottom: 18px; }
+
+  /* Contact */
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
+  .contact-list { list-style: none; display: grid; gap: 22px; margin-top: 10px; }
+  .contact-list dt { font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
+  .contact-list dd { font-size: 1.05rem; color: var(--ink); }
+  .contact-list a { text-decoration: none; border-bottom: 1px solid var(--line); }
+  .contact-list a:hover { border-color: var(--accent); }
+  table.hours { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  table.hours td { padding: 9px 0; border-bottom: 1px dashed var(--line); }
+  table.hours td:last-child { text-align: right; font-weight: 500; }
+  .map-card { margin-top: 28px; background: var(--bg-2); padding: 26px; border-radius: var(--radius); }
+  .map-card a { color: var(--brand); font-weight: 500; }
+
+  /* Footer */
+  footer { background: var(--brand); color: rgba(255,255,255,.8); padding: 60px 0 30px; font-size: .9rem; }
+  .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; }
+  footer h4 { font-family: 'Cormorant Garamond', serif; font-weight: 500; color: #fff; font-size: 1.3rem; margin-bottom: 12px; }
+  footer a { color: rgba(255,255,255,.9); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  .social { display: flex; gap: 14px; margin-top: 12px; }
+  .social a { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,.3); border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; transition: background .25s ease, border-color .25s ease; }
+  .social a:hover { background: var(--accent); border-color: var(--accent); }
+  .social svg { width: 16px; height: 16px; fill: currentColor; }
+  .foot-bottom { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.15); display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: .8rem; }
+
+  /* WhatsApp */
+  .wa { position: fixed; right: 22px; bottom: 22px; z-index: 60; width: 60px; height: 60px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px -8px rgba(37,211,102,.7); animation: pulse 2.6s infinite; }
+  .wa svg { width: 30px; height: 30px; fill: #fff; }
+  .wa-bubble { position: fixed; right: 92px; bottom: 36px; z-index: 60; background: #fff; color: var(--ink); padding: 12px 36px 12px 16px; border-radius: 12px; font-size: .9rem; box-shadow: 0 12px 24px -12px rgba(0,0,0,.35); opacity: 0; transform: translateX(10px); transition: opacity .5s ease, transform .5s ease; pointer-events: none; }
+  .wa-bubble.show { opacity: 1; transform: none; pointer-events: auto; }
+  .wa-bubble button { position: absolute; top: 4px; right: 8px; background: none; border: 0; font-size: 1rem; cursor: pointer; color: var(--muted); }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); } 70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+
+  /* Mobile sticky call */
+  .mobile-call { display: none; }
+
+  @media (max-width: 900px) {
+    section { padding: 80px 0; }
+    .nav-links { display: none; }
+    .proof-grid { grid-template-columns: repeat(2, 1fr); }
+    .svc-grid, .why-grid, .review-grid, .faq-grid, .contact-grid, .foot-grid { grid-template-columns: 1fr; gap: 40px; }
+    .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
+    .gallery figure:nth-child(1), .gallery figure:nth-child(6) { grid-column: span 2; grid-row: auto; }
+    .why-img .float { right: 12px; }
+    .nav-phone { display: none; }
+    .mobile-call { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; background: var(--brand); text-align: center; padding: 16px; color: #fff; text-decoration: none; font-weight: 500; }
+    .wa { bottom: 92px; }
+    .wa-bubble { display: none; }
+    body { padding-bottom: 58px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .reveal { opacity: 1; transform: none; }
+    .slide:first-child { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Salon Kailu"></a>
+    <ul class="nav-links">
+      <li><a href="#sluzby">Služby a ceny</a></li>
+      <li><a href="#o-salonu">O salonu</a></li>
+      <li><a href="#recenze">Recenze</a></li>
+      <li><a href="#faq">Časté dotazy</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+420734711748">+420 734 711 748</a>
+      <a class="btn btn-primary" href="https://booking.reservanto.cz/Modal/?id=14785" target="_blank" rel="noopener">Rezervovat</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" aria-label="Úvod">
+  <div class="slides" aria-hidden="true">
+    <div class="slide" style="background-image:url('img/p1.webp')"></div>
+    <div class="slide" style="background-image:url('img/p6.webp')"></div>
+    <div class="slide" style="background-image:url('img/p9.webp')"></div>
+  </div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Brno-Lesná, Fillova 260/1</span>
+    <h1>Péče, která vám sedne</h1>
+    <p class="lead">Pleť, obočí, řasy a masáže v klidném salonu. Čistíme, ošetřujeme a radíme podle toho, co vaše pleť opravdu potřebuje.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://booking.reservanto.cz/Modal/?id=14785" target="_blank" rel="noopener">Rezervovat termín</a>
+      <a class="btn btn-ghost" href="#sluzby">Služby a ceny</a>
+    </div>
+  </div>
+</section>
+
+<div class="proof">
+  <div class="wrap proof-grid">
+    <div><div class="proof-num">4,9</div><div class="proof-label">hodnocení na Google</div></div>
+    <div><div class="proof-num">50</div><div class="proof-label">recenzí k srpnu 2026</div></div>
+    <div><div class="proof-num">9 až 20</div><div class="proof-label">otevřeno Po až Pá</div></div>
+    <div><div class="proof-num">Nonstop</div><div class="proof-label">online rezervace</div></div>
+  </div>
+</div>
+
+<section id="sluzby">
+  <div class="wrap">
+    <div class="services-head reveal">
+      <div>
+        <span class="eyebrow">Služby a ceny</span>
+        <h2>Ošetření podle vaší pleti</h2>
+      </div>
+      <p>Ceny jsou v korunách včetně DPH. Kúry jsou nejúčinnější, když je absolvujete v doporučeném intervalu.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="svc-top"><h3>Čištění a extrakce</h3></div>
+        <p>Hloubkové čištění pro pleť s akné a nedokonalostmi.</p>
+        <ul>
+          <li><span>Hloubkové čištění a extrakce, 60 min</span><span>1 500 Kč</span></li>
+          <li><span>Hloubkové čištění a extrakce aknózní pleti, 90 min</span><span>1 800 Kč</span></li>
+        </ul>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-top"><h3>Péče na míru</h3></div>
+        <p>Ošetření přizpůsobené typu pleti a aktuálnímu stavu.</p>
+        <ul>
+          <li><span>Péče na míru, 60 min</span><span>1 100 Kč</span></li>
+          <li><span>Péče na míru, 90 min</span><span>1 500 Kč</span></li>
+          <li><span>Anti-age ošetření</span><span>1 700 Kč</span></li>
+        </ul>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-top"><h3>Mikrojehličkování</h3></div>
+        <p>Podpora obnovy pleti s PDRN. Samostatně, nebo jako kúra.</p>
+        <ul>
+          <li><span>Microneedling, samostatné ošetření</span><span>1 900 Kč</span></li>
+          <li><span>Microneedling, kúra 3 návštěvy</span><span>5 100 Kč</span></li>
+        </ul>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-top"><h3>Chemický peeling</h3></div>
+        <p>Vyhlazení pleti a práce s pigmentací.</p>
+        <ul>
+          <li><span>Chemický peeling, samostatné ošetření</span><span>1 500 Kč</span></li>
+          <li><span>Chemický peeling, kúra 3 návštěvy</span><span>4 000 Kč</span></li>
+        </ul>
+      </article>
+    </div>
+    <p class="reveal" style="margin-top:30px;color:var(--muted);font-size:.95rem">Obočí, řasy, pedikúra, masáže a epilace: aktuální ceník najdete v rezervačním systému.</p>
+  </div>
+</section>
+
+<section class="why" id="o-salonu">
+  <div class="wrap why-grid">
+    <div class="why-img reveal">
+      <img src="img/p8.webp" alt="Interiér salonu Kailu v Brně-Lesné" loading="lazy">
+      <div class="float"><strong>Brno-Lesná</strong><span style="font-size:.85rem;color:var(--muted)">Parkování zdarma přímo u pasáže</span></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Proč Kailu</span>
+      <h2>Česká dermokosmetika a korejská řada pod jednou střechou</h2>
+      <p style="color:var(--muted)">Pracujeme se značkami Syncare (česká dermokosmetika) a Skin1004 (korejská řada). Péči přizpůsobujeme vaší pleti, ne naopak.</p>
+      <ul class="why-list">
+        <li><strong>Rezervace kdykoli</strong><span>Online rezervace běží nonstop, včetně nocí a víkendů.</span></li>
+        <li><strong>Vedení salonu</strong><span>Salon vede Bc. Karolína Pavlačková. Kosmetička Markéta má přes 15 let praxe.</span></li>
+        <li><strong>Parkování a dojezd</strong><span>Parkování zdarma. Vchod z pasáže naproti vinotéce.</span></li>
+        <li><strong>Jazyky</strong><span>Obsluha mluví česky a anglicky.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="services-head reveal">
+      <div>
+        <span class="eyebrow">Galerie</span>
+        <h2>Atmosféra salonu</h2>
+      </div>
+    </div>
+    <div class="gallery">
+      <figure class="reveal"><img src="img/p1.webp" alt="Ošetření pleti v salonu" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/p2.webp" alt="Detail péče o pleť" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/p3.webp" alt="Pleťová kosmetika" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/p4.webp" alt="Úprava obočí" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/p5.webp" alt="Detail řas" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/p6.webp" alt="Pedikúra" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/p7.webp" alt="Masáž" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/p10.webp" alt="Péče o pleť" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="recenze">
+  <div class="wrap review-grid">
+    <div class="reveal">
+      <span class="eyebrow">Recenze</span>
+      <div class="score">4,9</div>
+      <p class="score-sub">Hodnocení na Google z 50 recenzí</p>
+      <a class="review-link" href="https://www.google.com/search?q=Salon+Kailu+Brno" target="_blank" rel="noopener">Zobrazit recenze na Google</a>
+    </div>
+    <blockquote class="quote reveal">
+      „Dosud jsem byla u sl. Karolíny, velmi spokojena.“
+      <cite>Irena Jelínková, únor 2025, Firmy.cz</cite>
+    </blockquote>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq-grid">
+    <div class="reveal">
+      <span class="eyebrow">Časté dotazy</span>
+      <h2>Co se hodí vědět předem</h2>
+      <p style="color:var(--muted)">Další informace vám rádi poskytneme telefonicky nebo e-mailem.</p>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Kde salon najdu?</summary>
+        <p>Nacházíme se na adrese Fillova 260/1, 638 00 Brno-Lesná. Vstup je z pasáže naproti vinotéce.</p>
+      </details>
+      <details>
+        <summary>Je u salonu parkování?</summary>
+        <p>Ano, parkování je zdarma.</p>
+      </details>
+      <details>
+        <summary>Jak si mohu rezervovat termín?</summary>
+        <p>Rezervaci provedete online kdykoli přes náš rezervační systém, včetně nocí a víkendů. Telefonicky nás můžete kontaktovat v otevírací době.</p>
+      </details>
+      <details>
+        <summary>V jakém jazyce obsluha mluví?</summary>
+        <p>Obsluha mluví česky a anglicky.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="book">
+  <div class="wrap reveal">
+    <span class="eyebrow">Rezervace</span>
+    <div class="big">Vyberte si čas, který vám vyhovuje</div>
+    <p>Rezervace je online, nonstop a trvá pár vteřin. Potvrzení přijde hned.</p>
+    <div class="hero-actions" style="justify-content:center">
+      <a class="btn btn-primary" href="https://booking.reservanto.cz/Modal/?id=14785" target="_blank" rel="noopener">Rezervovat termín</a>
+      <a class="btn btn-ghost" href="tel:+420734711748">Zavolat +420 734 711 748</a>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Kontakt</span>
+      <h2>Najdete nás v Brně-Lesné</h2>
+      <dl class="contact-list">
+        <div><dt>Adresa</dt><dd>Fillova 260/1, 638 00 Brno-Lesná</dd></div>
+        <div><dt>Telefon</dt><dd><a href="tel:+420734711748">+420 734 711 748</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:info@kailu.cz">info@kailu.cz</a></dd></div>
+      </dl>
+      <div class="map-card">
+        <p>Parkování zdarma. Vchod z pasáže naproti vinotéce.</p>
+        <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Fillova+260%2F1+Brno" target="_blank" rel="noopener">Otevřít v Mapách</a></p>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Otevírací doba</span>
+      <table class="hours">
+        <tr><td>Pondělí až pátek</td><td>9:00 až 20:00</td></tr>
+        <tr><td>Sobota</td><td>9:00 až 18:00</td></tr>
+        <tr><td>Neděle</td><td>zavřeno</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Salon Kailu</h4>
+        <p>Fillova 260/1, 638 00 Brno-Lesná</p>
+        <div class="social">
+          <a href="https://www.instagram.com/kosmetikakailu" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 7.2A4.8 4.8 0 1 0 12 16.8 4.8 4.8 0 1 0 12 7.2Zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2Zm6.1-8.1a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM12 2.2c-2.7 0-3 0-4.1.1-3.7.2-5.8 2.3-6 6C1.8 9.4 1.8 9.7 1.8 12s0 2.6.1 3.7c.2 3.7 2.3 5.8 6 6 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.7-.2 5.8-2.3 6-6 .1-1.1.1-1.4.1-3.7s0-2.6-.1-3.7c-.2-3.7-2.3-5.8-6-6C15 2.2 14.7 2.2 12 2.2Z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/salonkailu" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.6V4.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H7.6V14h2.7v8h3.2Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigace</h4>
+        <p><a href="#sluzby">Služby a ceny</a></p>
+        <p><a href="#o-salonu">O salonu</a></p>
+        <p><a href="#recenze">Recenze</a></p>
+        <p><a href="#faq">Časté dotazy</a></p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <p><a href="tel:+420734711748">+420 734 711 748</a></p>
+        <p><a href="mailto:info@kailu.cz">info@kailu.cz</a></p>
+        <p><a href="https://booking.reservanto.cz/Modal/?id=14785" target="_blank" rel="noopener">Online rezervace</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Provozovatel: Bc. Karolína Pavlačková, IČO 07973489</span>
+      <span>Foto: Atikah Akhtar, engin akyurt, Content Pixie, Chalo Garcia, Alexander Grey, Andreas Conrad, alan caishan, eran design, Rosa Rafael, Rachel McDermott / <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-call" href="tel:+420734711748">Zavolat: +420 734 711 748</a>
+
+<a class="wa" href="https://wa.me/420734711748?text=Dobr%C3%BD%20den%2C%20chci%20se%20zeptat%20na%20term%C3%ADn." target="_blank" rel="noopener" aria-label="Napsat na WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.7 11.4 11.4 0 0 0 4.4 3.9c2.2.9 2.6.7 3.1.7a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3Z"/></svg>
+</a>
+<div class="wa-bubble" id="waBubble">Napište nám, rádi poradíme s termínem. <button aria-label="Zavřít" id="waClose">×</button></div>
+
+<script>
+  const header = document.querySelector('header.site');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  const bubble = document.getElementById('waBubble');
+  setTimeout(() => { if (window.innerWidth > 900) bubble.classList.add('show'); }, 6000);
+  document.getElementById('waClose').addEventListener('click', () => bubble.classList.remove('show'));
+</script>
+</body>
+</html>
