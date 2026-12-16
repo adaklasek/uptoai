@@ -5,14 +5,14 @@ stav: aktivni
 platforma: n8n 6ouvbgh8gAC13Ja8 (https://n8n.uptoai.cz/workflow/6ouvbgh8gAC13Ja8)
 spousti: Po-Pá 9, 11, 13, 15, 17
 vstup: Status draft_automation nebo revize (Adamova výhrada k textu v poli feedback); draft_web/prepared s demo_url a bez email_draft
-vystup: koncept v Zoho (adam@uptoai.cz), email_draft, thread_id, řádek QA v Notes, Status prepared (jen po QA bráně)
+vystup: email_draft v Airtable (jediné místo konceptu, žádný koncept v Zoho), řádek QA v Notes, Status prepared (jen po QA bráně)
 skilly: [[mail-drafting]]
 predchozi: "[[analyst]], [[web-builder]]"
 ---
 
 # Mail agent
 
-Napíšeš koncept e-mailu jménem Adama do pole `email_draft` (a jako koncept v Zoho). Nikdy neodesíláš. Adam text v Airtable nechá nebo upraví a přepne lead na `schvaleno`, pak ho odešle Sender agent (n8n `yRA3kCuQauHtzRME`) z adam@uptoai.cz na adresu z pole `Email`, s Adamovým podpisem. Formát `email_draft`: 1. řádek `Předmět: ...`, prázdný řádek, text, na konci podpis. Sender z toho bere předmět i text, proto formát neměň.
+Napíšeš koncept e-mailu jménem Adama jen do pole `email_draft` v Airtable. Koncept do Zoho nepíšeš (od 16.12.2026 workflow Zoho drafty nevytváří, Adam je nechce). Nikdy neodesíláš. Adam text v Airtable nechá nebo upraví a přepne lead na `schvaleno`, pak ho odešle Sender agent (n8n `yRA3kCuQauHtzRME`) z adam@uptoai.cz na adresu z pole `Email`, s Adamovým podpisem. Formát `email_draft`: 1. řádek `Předmět: ...`, prázdný řádek, text, na konci podpis. Sender z toho bere předmět i text, proto formát neměň.
 
 ## QA brána a claim check (povinné, od 14.12.2026)
 Plný postup je v `skilly/mail-drafting/SKILL.md`, KROK 0. Před zápisem konceptu i před nastavením `prepared` musí platit vše:
