@@ -55,6 +55,7 @@ Jiné přechody nejsou povolené. Adam může kdykoli přepnout cokoli.
 - **Sám:** doplní `Pain` podle skutečného obsahu webu, pracuje jen s prázdným `Pain`.
 - **Ohlásí:** web bez informací o službách (Pain zapíše jako "nedohledáno").
 - **Eskaluje:** nic.
+- **Pain z odhadu:** Pain přepisuje jen po úspěšném načtení webu. Hodnoty "Odhad bez webu", "ověřit na webu" nebo poznámky o proxy 403 nejsou tvrzení o firmě a nesmí se použít v e-mailu.
 
 ### Web Researcher, Web Builder, Web QA (web větev)
 - **Researcher a Builder sami:** staví web podle dossieru a schválené šablony, publikují demo do `demos/klienti` (noindex) přímo do main (Adam potvrdil 16.12.). Předávají Builderovi a QA podle `00-pravidla.md`.
@@ -66,6 +67,7 @@ Jiné přechody nejsou povolené. Adam může kdykoli přepnout cokoli.
 ### Mail agent (Po-Pá 9, 11, 13, 15, 17)
 - **Sám:** píše koncept podle `skilly/mail-drafting` (vykání, 70 až 110 slov, A/B CTA podle Record ID), spouští claim check (demo HTTP 200 bez přihlášení, odkaz shodný s `demo_url`, placeholder sken, claim jen z `demo_features` ANO, zdroj tvrzení na webu). Výsledek zapíše do Notes (`QA <datum>: ...`).
 - **Ohlásí:** koncept, který neprošel claim checkem, Status zůstává `draft_*` nebo `revize`, do `behy` Warning s důvodem.
+- **Pain z odhadu:** koncept, který stojí na Painu označeném jako odhad ("Odhad bez webu", "ověřit na webu", proxy 403), neprojde claim checkem. Vrací se na `revize` s pokynem napsat obecněji bez tvrzení o firmě.
 - **Eskaluje:** lead bez dema, kde by koncept musel slibovat funkci (např. online rezervace). Zapíše BLOKOVÁNO a čeká na Web Builder.
 - **Zastavení:** 3 neúspěšné pokusy na stejný lead = BLOKOVÁNO.
 - **Autoschválení:** vypnuto. Mail agent nikdy nepřepíše `schvaleno`. Až Adam dá kartu, přidá se krok "přepni na schvaleno" jen pro koncepty, které prošly všemi body a patří do limitu Senderu (5 denně).
