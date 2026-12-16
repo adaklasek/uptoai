@@ -8,3 +8,10 @@
 - Šablona oboru: registr nemá schválenou šablonu pro řemeslníky, stavěno na míru.
 - Telefon dle dossieru +420 722 774 872 (Firmy.cz). Telefon z Airtable se liší, Adam ověří.
 - WhatsApp tlačítko nepřidáno, číslo ještě není ověřeno u klienta.
+
+## Kolo 3 (2026-12-16), oprava podle QA kola 2
+- WhatsApp (stopka 1): plovoucí tlačítko wa.me/420722774872 přidáno, číslo z dossieru.
+- Ikony sociálních sítí (stopka 2): WhatsApp ikona v patičce a v kontaktu (odkaz wa.me). Žádné další sítě, dossier je nenašel.
+- Rozbitý obrázek (stopka 3): v index.html nenalezen prázdný src (kontrola všech img a skriptů). Nic k opravě, kontrola opakována.
+- Fotky (stopka 4): 13 fotek z Unsplash v img/ (galerie 8+, široká fotka, hero), atribuce v patičce.
+- Recenze (bod 5): sekce nezobrazena, dossier uvádí RECENZE: NENALEZENY. Místo ní "Jak zakázka probíhá".
