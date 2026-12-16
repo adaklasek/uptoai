@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Autoservis Šabatka Praha 8 | Servis a opravy aut, Dolní Chabry</title>
+<meta name="description" content="Autoservis Šabatka v Dolních Chabrech, Praha 8. Servis a opravy osobních aut všech značek: olej, brzdy, diagnostika, geometrie kol, pneuservis, zprostředkování STK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1F2A44;--navy-2:#2B3A5C;--grey:#F2F4F7;--line:#DDE2EA;--orange:#F28C28;--text:#1B2433;--muted:#5B6578;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.05;letter-spacing:.2px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.eyebrow{display:inline-block;font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--orange);font-size:15px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:4px;font-weight:600;font-size:17px;border:2px solid transparent;transition:transform .25s,box-shadow .25s,background-color .25s,color .25s}
+.btn-primary{background:var(--orange);color:var(--navy)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(242,140,40,.35);background:#ffa041}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--navy);transform:translateY(-3px)}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(31,42,68,.94);backdrop-filter:blur(6px);transition:padding .3s,box-shadow .3s;color:#fff}
+header.scrolled{box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px}
+.brand span{color:var(--orange)}
+nav ul{display:flex;gap:26px;list-style:none;font-weight:500}
+nav a{position:relative;padding:4px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--orange);transition:width .3s}
+nav a:hover::after{width:100%}
+.phone-top{font-weight:700;color:var(--orange);transition:color .2s}
+.phone-top:hover{color:#fff}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;animation:slide 15s infinite;will-change:opacity,transform}
+.slide:nth-child(2){animation-delay:5s}
+.slide:nth-child(3){animation-delay:10s}
+@keyframes slide{0%{opacity:0;transform:scale(1)}8%{opacity:1}33%{opacity:1}41%{opacity:0;transform:scale(1.08)}100%{opacity:0}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(31,42,68,.94) 20%,rgba(31,42,68,.55) 70%,rgba(31,42,68,.35))}
+.hero-inner{position:relative;z-index:2;padding:120px 0 90px;max-width:760px}
+.hero h1{font-size:clamp(46px,7vw,84px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p.lead{font-size:20px;color:#E6EAF2;max-width:580px;margin-bottom:30px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-meta{margin-top:40px;display:flex;gap:28px;flex-wrap:wrap;font-size:15px;color:#C9D1DF}
+.hero-meta b{color:#fff;font-weight:600}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.stagger>*{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}.stagger.in>*:nth-child(3){transition-delay:.16s}.stagger.in>*:nth-child(4){transition-delay:.24s}
+.stagger.in>*:nth-child(5){transition-delay:.32s}.stagger.in>*:nth-child(6){transition-delay:.4s}.stagger.in>*:nth-child(7){transition-delay:.48s}
+.stagger.in>*:nth-child(8){transition-delay:.56s}.stagger.in>*:nth-child(9){transition-delay:.64s}
+.split-title{overflow:hidden}
+.split-title span{display:inline-block;transform:translateY(110%);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.split-title.in span{transform:none}
+/* marquee */
+.marquee{background:var(--orange);color:var(--navy);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:1px}
+.marquee-track{display:inline-block;animation:marquee 28s linear infinite}
+.marquee-track span{margin:0 22px}
+.marquee-track span::after{content:"\2022";margin-left:44px}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* sections */
+section{padding:96px 0}
+.sec-head{max-width:640px;margin-bottom:46px}
+.sec-head h2{font-size:clamp(36px,4.6vw,56px);margin-bottom:12px}
+.sec-head p{color:var(--muted);font-size:18px}
+/* counters */
+.counters{background:var(--navy);color:#fff;padding:64px 0}
+.counters .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.count{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:64px;color:var(--orange);line-height:1}
+.count-label{color:#C9D1DF;font-size:16px;margin-top:6px}
+/* services */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--grey);border:1px solid var(--line);border-radius:6px;padding:28px 26px;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--orange);transition:width .4s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 36px rgba(31,42,68,.14);border-color:var(--orange)}
+.card:hover::before{width:100%}
+.card .num{font-family:"Barlow Condensed",sans-serif;font-weight:800;color:var(--orange);font-size:15px;letter-spacing:1px}
+.card h3{font-size:26px;margin:8px 0 10px;color:var(--navy)}
+.card p{color:var(--muted);font-size:16px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gallery a{display:block;overflow:hidden;border-radius:6px;aspect-ratio:4/3;background:var(--line)}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s ease}
+.gallery a:hover img{transform:scale(1.1);filter:saturate(1.15)}
+.gallery .wide{grid-column:span 2;aspect-ratio:auto}
+.wide-band{height:340px;background-size:cover;background-position:center;background-attachment:fixed;position:relative}
+.wide-band::after{content:"";position:absolute;inset:0;background:rgba(31,42,68,.55)}
+.wide-band-text{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;color:#fff;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(30px,4vw,52px);text-align:center;padding:0 20px}
+/* about + review */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.about p{color:var(--muted);font-size:18px;margin-bottom:16px}
+.review{background:var(--navy);color:#fff;border-radius:8px;padding:38px 34px;transition:transform .4s ease,box-shadow .4s ease}
+.review:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(31,42,68,.3)}
+.stars{color:var(--orange);letter-spacing:3px;font-size:20px;margin-bottom:12px}
+.review blockquote{font-size:19px;color:#E6EAF2;margin-bottom:16px}
+.review small{color:#AEB8CA;font-size:14px}
+/* hours + contact */
+.contact{background:var(--grey)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:30px;transition:box-shadow .3s,transform .3s}
+.box:hover{box-shadow:0 14px 30px rgba(31,42,68,.1);transform:translateY(-4px)}
+.box h3{font-size:30px;color:var(--navy);margin-bottom:14px}
+.hours{list-style:none;font-size:18px}
+.hours li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:9px 0}
+.hours li b{color:var(--navy)}
+.contact-line{display:flex;align-items:flex-start;gap:12px;padding:10px 0;font-size:18px}
+.contact-line a{color:var(--navy);font-weight:600;transition:color .2s}
+.contact-line a:hover{color:var(--orange)}
+.map-link{display:inline-flex;margin-top:14px;color:var(--navy);font-weight:600;border-bottom:2px solid var(--orange);padding-bottom:2px;transition:color .2s,letter-spacing .3s}
+.map-link:hover{color:var(--orange);letter-spacing:.5px}
+/* footer */
+footer{background:var(--navy);color:#C9D1DF;padding:48px 0 30px;font-size:15px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:28px}
+.foot h4{font-family:"Barlow Condensed",sans-serif;color:#fff;font-size:20px;margin-bottom:8px}
+.foot a{transition:color .2s}
+.foot a:hover{color:var(--orange)}
+.social{display:flex;gap:12px;margin-top:10px}
+.social a{width:40px;height:40px;border:1px solid #3A4869;border-radius:50%;display:grid;place-items:center;transition:background .25s,transform .25s,border-color .25s}
+.social a:hover{background:var(--orange);border-color:var(--orange);transform:translateY(-3px) rotate(-6deg)}
+.social svg{width:18px;height:18px;fill:#fff}
+.copy{border-top:1px solid #3A4869;padding-top:20px;font-size:13px;color:#8F9AB2;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* sticky CTA + to top */
+.sticky-cta{position:fixed;bottom:0;left:0;right:0;z-index:60;display:none;background:var(--orange);color:var(--navy);text-align:center;padding:14px;font-weight:700;font-size:18px;transform:translateY(100%);transition:transform .35s}
+.sticky-cta.show{transform:none}
+.to-top{position:fixed;right:22px;bottom:90px;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:20px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:55;border:0;cursor:pointer}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-4px);background:var(--orange);color:var(--navy)}
+.menu-toggle{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+@media (max-width:980px){
+ .services-grid{grid-template-columns:1fr 1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+ .about,.contact-grid{grid-template-columns:1fr}
+ nav ul{display:none}
+ .counters .wrap{grid-template-columns:1fr 1fr 1fr}
+}
+@media (max-width:640px){
+ .services-grid{grid-template-columns:1fr}
+ .gallery .wide{grid-column:span 2}
+ .phone-top{display:none}
+ .sticky-cta{display:block}
+ .wide-band{background-attachment:scroll}
+ .hero-inner{padding-bottom:120px}
+ .count{font-size:48px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .reveal,.stagger>*,.split-title span{opacity:1!important;transform:none!important}
+ .slide:first-child{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<header id="top-bar">
+ <div class="wrap nav">
+  <a href="#" class="brand">Autoservis <span>Šabatka</span></a>
+  <nav>
+   <ul>
+    <li><a href="#sluzby">Služby</a></li>
+    <li><a href="#o-servisu">O servisu</a></li>
+    <li><a href="#galerie">Galerie</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+   </ul>
+  </nav>
+  <a class="phone-top" href="tel:+420284689224">+420 284 689 224</a>
+ </div>
+</header>
+
+<section class="hero" id="uvod">
+ <div class="slides" aria-hidden="true">
+  <div class="slide" style="background-image:url('img/foto-1.webp')"></div>
+  <div class="slide" style="background-image:url('img/foto-2.webp')"></div>
+  <div class="slide" style="background-image:url('img/foto-3.webp')"></div>
+ </div>
+ <div class="wrap hero-inner">
+  <span class="eyebrow">Autoservis na Praze 8</span>
+  <h1 class="split-title" id="hero-title"><span>Servis aut</span> <em>na</em> <span>Praze 8</span></h1>
+  <p class="lead reveal">Autoservis Šabatka v Dolních Chabrech opravuje osobní auta všech značek: olej, brzdy, diagnostika, geometrie kol, pneuservis a zprostředkování STK.</p>
+  <div class="hero-ctas reveal">
+   <a class="btn btn-primary" href="tel:+420284689224">Zavolat +420 284 689 224</a>
+   <a class="btn btn-ghost" href="mailto:ivo@autoservis-sabatka.cz">Napsat e-mail</a>
+  </div>
+  <div class="hero-meta reveal">
+   <span>Po až Pá <b>8:00 až 17:00</b></span>
+   <span>Před Sokolovnou 1/472, <b>Praha 8</b></span>
+  </div>
+ </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+ <div class="marquee-track">
+  <span>Servis všech značek</span><span>Výměna oleje</span><span>Brzdy</span><span>Diagnostika</span><span>Geometrie kol</span><span>Pneuservis</span><span>Zprostředkování STK</span>
+  <span>Servis všech značek</span><span>Výměna oleje</span><span>Brzdy</span><span>Diagnostika</span><span>Geometrie kol</span><span>Pneuservis</span><span>Zprostředkování STK</span>
+ </div>
+</div>
+
+<div class="counters">
+ <div class="wrap">
+  <div><div class="count" data-count="9">0</div><div class="count-label">služeb v jednom servisu</div></div>
+  <div><div class="count" data-count="3">0</div><div class="count-label">hodnocení na Firmy.cz</div></div>
+  <div><div class="count" data-count="5">0</div><div class="count-label">pracovních dní v týdnu, 8 až 17 h</div></div>
+ </div>
+</div>
+
+<section id="sluzby">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <span class="eyebrow">Co u nás uděláte</span>
+   <h2 class="split-title"><span>Servis a opravy</span> <span>osobních aut</span></h2>
+   <p>Vše na jednom místě. Ceny a termín vám sdělíme telefonicky nebo e-mailem.</p>
+  </div>
+  <div class="services-grid stagger">
+   <article class="card"><span class="num">01</span><h3>Servis a opravy</h3><p>Komplexní servis a opravy osobních aut všech značek.</p></article>
+   <article class="card"><span class="num">02</span><h3>Výměna oleje</h3><p>Výměna motorového oleje a filtrů podle servisního plánu vozu.</p></article>
+   <article class="card"><span class="num">03</span><h3>Brzdy</h3><p>Výměna brzdových destiček a brzdové kapaliny.</p></article>
+   <article class="card"><span class="num">04</span><h3>Výměna řemene</h3><p>Výměna rozvodového a pohonného řemene včetně kontroly napínání.</p></article>
+   <article class="card"><span class="num">05</span><h3>Diagnostika</h3><p>Počítačová diagnostika závad, nalezení příčiny před výměnou dílů.</p></article>
+   <article class="card"><span class="num">06</span><h3>Geometrie a měření kol</h3><p>Seřízení geometrie a měření kol, aby auto nestahovalo.</p></article>
+   <article class="card"><span class="num">07</span><h3>Pneuservis</h3><p>Přezouvání, montáž a vyvážení pneumatik.</p></article>
+   <article class="card"><span class="num">08</span><h3>Opravy laku</h3><p>Lokální opravy laku a drobné karosářské práce.</p></article>
+   <article class="card"><span class="num">09</span><h3>Zprostředkování STK</h3><p>Připravíme vůz a zařídíme termín technické kontroly.</p></article>
+  </div>
+ </div>
+</section>
+
+<div class="wide-band" style="background-image:url('img/foto-8.webp')">
+ <div class="wide-band-text reveal">Opravujeme vozidla všech značek, ne jen jedné.</div>
+</div>
+
+<section id="o-servisu">
+ <div class="wrap about">
+  <div class="reveal">
+   <span class="eyebrow">O servisu</span>
+   <h2 class="split-title" style="margin-bottom:18px"><span>Poctivá dílna</span> <span>v Dolních Chabrech</span></h2>
+   <p>Autoservis Šabatka stojí v Dolních Chabrech v Praze 8, v Před Sokolovnou 1/472. Opravujeme vozidla všech značek.</p>
+   <p>Kontaktní osobou je majitel Ivo Šabatka.</p>
+   <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Před+Sokolovnou+1/472+Praha+8+Dolní+Chabry" target="_blank" rel="noopener">Otevřít v Mapách</a>
+  </div>
+  <div class="review reveal">
+   <div class="stars" aria-label="hodnocení">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+   <blockquote>&bdquo;Perfektní servis...&ldquo;</blockquote>
+   <small>Hodnocení z Firmy.cz, 2. 4. 2026. Hodnoceno: cena, včasné dokončení, kvalita, komunikace.</small>
+  </div>
+ </div>
+</section>
+
+<section id="galerie" style="padding-top:0">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <span class="eyebrow">Galerie</span>
+   <h2 class="split-title"><span>Pohled</span> <span>do dílny</span></h2>
+  </div>
+  <div class="gallery stagger">
+   <a href="img/foto-2.webp" class="wide"><img src="img/foto-2.webp" alt="Mechanik kontroluje motor vozu" loading="lazy"></a>
+   <a href="img/foto-3.webp"><img src="img/foto-3.webp" alt="Výměna brzdových destiček" loading="lazy"></a>
+   <a href="img/foto-4.webp"><img src="img/foto-4.webp" alt="Výměna motorového oleje" loading="lazy"></a>
+   <a href="img/foto-5.webp"><img src="img/foto-5.webp" alt="Geometrie a měření kol" loading="lazy"></a>
+   <a href="img/foto-6.webp"><img src="img/foto-6.webp" alt="Diagnostika na počítači" loading="lazy"></a>
+   <a href="img/foto-7.webp"><img src="img/foto-7.webp" alt="Mechanik pod zvedákem" loading="lazy"></a>
+   <a href="img/foto-8.webp" class="wide"><img src="img/foto-8.webp" alt="Interiér autoservisní dílny" loading="lazy"></a>
+  </div>
+  <p style="margin-top:14px;font-size:13px;color:var(--muted)">Fotky: Unsplash. Fotky z provozovny doplníme po dodání od klienta.</p>
+ </div>
+</section>
+
+<section class="contact" id="kontakt">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <span class="eyebrow">Kontakt a otevírací doba</span>
+   <h2 class="split-title"><span>Zavolejte</span> <span>nebo napište</span></h2>
+  </div>
+  <div class="contact-grid">
+   <div class="box reveal">
+    <h3>Kontakt</h3>
+    <div class="contact-line"><span>Telefon:</span><a href="tel:+420284689224">+420 284 689 224</a></div>
+    <div class="contact-line"><span>Mobil:</span><a href="tel:+420602109995">+420 602 109 995 (Ivo Šabatka)</a></div>
+    <div class="contact-line"><span>E-mail:</span><a href="mailto:ivo@autoservis-sabatka.cz">ivo@autoservis-sabatka.cz</a></div>
+    <div class="contact-line"><span>Adresa:</span><span>Před Sokolovnou 1/472, 184 00 Praha 8, Dolní Chabry</span></div>
+    <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Před+Sokolovnou+1/472+Praha+8+Dolní+Chabry" target="_blank" rel="noopener">Otevřít v Mapách</a>
+   </div>
+   <div class="box reveal">
+    <h3>Otevírací doba</h3>
+    <ul class="hours">
+     <li><span>Pondělí až pátek</span><b>8:00 až 17:00</b></li>
+     <li><span>Sobota</span><b>zavřeno</b></li>
+     <li><span>Neděle</span><b>zavřeno</b></li>
+    </ul>
+    <p style="margin-top:14px;color:var(--muted);font-size:15px">Před návštěvou doporučujeme zavolat, ať víme, že máme na váš vůz čas.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div>
+    <h4>Autoservis Šabatka</h4>
+    <p>Před Sokolovnou 1/472, 184 00 Praha 8</p>
+    <p>IČO 45774684</p>
+    <div class="social">
+     <a href="https://www.google.com/maps/search/?api=1&query=Před+Sokolovnou+1/472+Praha+8+Dolní+Chabry" target="_blank" rel="noopener" aria-label="Google Mapy">
+      <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+     </a>
+    </div>
+   </div>
+   <div>
+    <h4>Kontakt</h4>
+    <p><a href="tel:+420284689224">+420 284 689 224</a></p>
+    <p><a href="mailto:ivo@autoservis-sabatka.cz">ivo@autoservis-sabatka.cz</a></p>
+   </div>
+   <div>
+    <h4>Otevřeno</h4>
+    <p>Po až Pá 8:00 až 17:00</p>
+    <p>So a Ne zavřeno</p>
+   </div>
+  </div>
+  <div class="copy">
+   <span>Fotky: Unsplash</span>
+   <span>&copy; 2026 Autoservis Šabatka</span>
+  </div>
+ </div>
+</footer>
+
+<div class="sticky-cta" id="sticky"><a href="tel:+420284689224">Zavolat: +420 284 689 224</a></div>
+<button class="to-top" id="to-top" aria-label="Nahoru">&uarr;</button>
+
+<script>
+(function(){
+ var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var header = document.getElementById('top-bar');
+ var sticky = document.getElementById('sticky');
+ var toTop = document.getElementById('to-top');
+
+ function onScroll(){
+  var y = window.scrollY;
+  header.classList.toggle('scrolled', y > 40);
+  sticky.classList.toggle('show', y > 600 && window.innerWidth <= 640);
+  toTop.classList.toggle('show', y > 500);
+ }
+ window.addEventListener('scroll', onScroll, {passive:true});
+ onScroll();
+ toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'}); });
+
+ var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+   if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+ }, {threshold: 0.15});
+ document.querySelectorAll('.reveal, .stagger, .split-title').forEach(function(el){ io.observe(el); });
+
+ function countUp(el){
+  var target = parseInt(el.getAttribute('data-count'), 10);
+  if(reduce){ el.textContent = target; return; }
+  var start = null, dur = 1400;
+  function step(ts){
+   if(!start) start = ts;
+   var p = Math.min((ts - start) / dur, 1);
+   el.textContent = Math.round(target * p);
+   if(p < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+ }
+ var cio = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+   if(e.isIntersecting){ countUp(e.target); cio.unobserve(e.target); }
+  });
+ }, {threshold: 0.5});
+ document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+ if(!reduce){
+  window.addEventListener('scroll', function(){
+   var band = document.querySelector('.wide-band');
+   if(!band) return;
+   var r = band.getBoundingClientRect();
+   if(r.bottom > 0 && r.top < window.innerHeight){
+    band.style.backgroundPositionY = (50 + (r.top / window.innerHeight) * -12) + '%';
+   }
+  }, {passive:true});
+ }
+})();
+</script>
+</body>
+</html>
