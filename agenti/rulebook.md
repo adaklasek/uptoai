@@ -14,6 +14,10 @@ verze: 1 (16.12.2026)
 - **Ohlásí:** agent udělá, co může, a napíše řádek do `behy` se Status `Warning` a důvodem. Do chatu jde jen souhrn v COO smyčce, ne zvlášť.
 - **Eskaluje:** agent se zastaví na dané položce, nic nemění a zapíše do `behy` Status `Needs Approval` s důvodem. Položku uvidí Adam v souhrnu COO smyčky.
 
+## Ověření blokeru před hlášením
+
+Agent nehlásí Adamovi blokér (chybějící klíč, přístup k repu, konektor), dokud ho neověřil aktuálním testem: dostupnost klíče, zkušební push nebo volání API. Zastaralý blokér se nehlásí. Ověření zapíše do `Průběh`.
+
 ## Zastavovací pravidla (proti zacyklení)
 
 1. **Limit kol:** jeden lead nesmí projít stejnou fází víc než 3x. Po třetím neúspěchu přidá agent do pole `Notes` text `BLOKOVÁNO: <agent> <datum>, <důvod>` a položku přeskakuje. Blokaci odblokuje jen Adam nebo COO smyčka po opravě podkladů.
@@ -36,6 +40,7 @@ verze: 1 (16.12.2026)
 | sent | reminded | Lead follow-up | 7 dní bez odpovědi |
 | sent / reminded | replied | Reply watcher | odpověď od adresáta |
 | reminded | zavolat | Lead follow-up | 2 dny bez odpovědi |
+| prepared / draft_* / revize | duplicita | COO smyčka nebo Hunter (dedupe) | lead je duplicita jiného záznamu, odkaz na originál v Notes |
 
 Jiné přechody nejsou povolené. Adam může kdykoli přepnout cokoli.
 
