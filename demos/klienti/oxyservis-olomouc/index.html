@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Autoservis a pneuservis Olomouc | OXYSERVIS</title>
+<meta name="description" content="Opravy všech značek, STK příprava, přezutí a odtahová služba v Olomouci. Ceník s DPH, Divišova 163/18.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "OXYSERVIS s.r.o.",
+  "description": "Autoservis a pneuservis v Olomouci. Opravy osobních aut, SUV a dodávek, STK příprava, přezutí, odtahová služba.",
+  "telephone": "+420602740381",
+  "address": {"@type": "PostalAddress", "streetAddress": "Divišova 163/18", "addressLocality": "Olomouc", "postalCode": "779 00", "addressCountry": "CZ"},
+  "vatID": "CZ14079925",
+  "identifier": "14079925",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "12:30"}
+  ],
+  "priceRange": "$$",
+  "areaServed": ["Olomouc", "Přerov", "Šternberk", "Prostějov", "Brno"]
+}
+</script>
+<style>
+:root{
+  --ink:#1f2328; --steel:#5b6670; --paper:#f5f6f7; --white:#ffffff; --accent:#e8590c; --accent-d:#c2470a; --line:#d9dde1;
+  --head:'Barlow Condensed', 'Arial Narrow', sans-serif; --body:'Inter', system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --paper:#17191c; --white:#1f2328; --ink:#f5f6f7; --steel:#aeb6bd; --line:#343a40; } }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.05;letter-spacing:.2px;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,6vw,4.6rem)}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:24px}
+h3{font-size:1.45rem;font-weight:700}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+section{padding:88px 0}
+.eyebrow{font-family:var(--head);font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-size:.95rem;margin-bottom:10px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;transition:box-shadow .3s}
+header.top.scrolled{box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-family:var(--head);font-weight:800;font-size:1.6rem;letter-spacing:2px;text-decoration:none}
+.brand span{color:var(--accent)}
+nav.menu{display:flex;gap:22px;font-family:var(--head);font-weight:600;font-size:1.05rem;text-transform:uppercase;letter-spacing:1px}
+nav.menu a{text-decoration:none;position:relative;padding:4px 0}
+nav.menu a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--accent);transition:width .3s}
+nav.menu a:hover::after{width:100%}
+.phone-top{display:flex;align-items:center;gap:8px;font-family:var(--head);font-weight:700;font-size:1.15rem;text-decoration:none;white-space:nowrap}
+.phone-top svg{width:18px;height:18px;fill:var(--accent)}
+.phone-top:hover{color:var(--accent)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:1.1rem;padding:14px 26px;border-radius:2px;text-decoration:none;border:2px solid var(--accent);transition:transform .25s,box-shadow .25s,background .25s,color .25s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-d);border-color:var(--accent-d);transform:translateY(-3px);box-shadow:0 10px 24px rgba(232,89,12,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--ink);transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.btn-line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
+
+/* hero with slideshow */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
+.hero .slides{position:absolute;inset:0}
+.hero .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);transition:opacity 1.6s ease,transform 7s linear}
+.hero .slide.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,17,19,.92) 0%,rgba(15,17,19,.6) 55%,rgba(15,17,19,.25) 100%)}
+.hero .content{position:relative;z-index:2;padding:140px 0 84px;max-width:760px}
+.hero .lead{font-size:1.15rem;color:#e5e8eb;margin:22px 0 34px;max-width:620px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero .tag{display:inline-block;font-family:var(--head);font-weight:600;letter-spacing:2px;text-transform:uppercase;border-left:3px solid var(--accent);padding-left:12px;margin-bottom:18px;color:#e5e8eb}
+
+/* proof strip with counters */
+.strip{background:var(--ink);color:#fff;padding:0}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:30px 18px;border-right:1px solid rgba(255,255,255,.12);text-align:left}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--head);font-size:2.6rem;font-weight:800;color:var(--accent);line-height:1}
+.stat span{font-size:.95rem;color:#cfd5da}
+
+/* marquee */
+.marquee{overflow:hidden;background:var(--accent);color:#fff;font-family:var(--head);font-weight:700;text-transform:uppercase;font-size:1.15rem;letter-spacing:2px;padding:14px 0;white-space:nowrap}
+.marquee .track{display:inline-block;animation:slide 28s linear infinite}
+.marquee span{margin:0 26px}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* services */
+.services .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--white);border:1px solid var(--line);padding:0;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.12);border-color:var(--accent)}
+.card img{width:100%;height:200px;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.06)}
+.card .body{padding:22px 22px 26px}
+.card p{color:var(--steel);margin-top:8px;font-size:.98rem}
+.card .price{margin-top:14px;font-family:var(--head);font-weight:700;font-size:1.25rem;color:var(--accent)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.stagger > *{transition-delay:0s}
+.stagger.in > *:nth-child(2){transition-delay:.12s}
+.stagger.in > *:nth-child(3){transition-delay:.24s}
+.stagger.in > *:nth-child(4){transition-delay:.36s}
+.stagger.in > *:nth-child(5){transition-delay:.48s}
+.stagger.in > *:nth-child(6){transition-delay:.6s}
+
+/* price table */
+.prices{background:var(--white)}
+.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+table.tbl{width:100%;border-collapse:collapse;font-size:.98rem}
+table.tbl th,table.tbl td{text-align:left;padding:13px 6px;border-bottom:1px solid var(--line)}
+table.tbl th{font-family:var(--head);text-transform:uppercase;letter-spacing:1px;font-size:.95rem;color:var(--steel)}
+table.tbl td.v{text-align:right;font-weight:600;white-space:nowrap}
+table.tbl tbody tr{transition:background .25s}
+table.tbl tbody tr:hover{background:var(--paper)}
+.note{font-size:.88rem;color:var(--steel);margin-top:14px}
+.counter-box{background:var(--ink);color:#fff;padding:36px;position:relative;overflow:hidden}
+.counter-box .big{font-family:var(--head);font-weight:800;font-size:clamp(3.4rem,8vw,5.6rem);color:var(--accent);line-height:1}
+.counter-box p{color:#d5dadf;margin-top:10px}
+.counter-box ul{list-style:none;margin-top:28px;display:grid;gap:12px}
+.counter-box li{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:10px}
+.counter-box li b{color:var(--accent)}
+
+/* tyre section with parallax */
+.tyres{position:relative;color:#fff;overflow:hidden;padding:110px 0}
+.tyres .bg{position:absolute;inset:-12% 0;background:url("img/photo4.webp") center/cover;will-change:transform}
+.tyres::before{content:"";position:absolute;inset:0;background:rgba(15,17,19,.78);z-index:1}
+.tyres .wrap{position:relative;z-index:2}
+.tyres p{color:#e0e4e8;max-width:620px;margin-bottom:26px}
+.tyres .pair{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.tyres .pair div{border:1px solid rgba(255,255,255,.2);padding:20px;transition:border-color .3s,background .3s}
+.tyres .pair div:hover{border-color:var(--accent);background:rgba(232,89,12,.12)}
+.tyres .pair b{display:block;font-family:var(--head);font-size:2rem;color:var(--accent)}
+.tyres .pair span{font-size:.92rem;color:#d5dadf}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery button{border:0;padding:0;background:none;cursor:zoom-in;overflow:hidden;position:relative}
+.gallery img{width:100%;height:220px;object-fit:cover;transition:transform .6s,filter .4s}
+.gallery button:hover img{transform:scale(1.08);filter:brightness(.85)}
+.gallery .wide{grid-column:span 2}
+.gallery .wide img{height:220px}
+.full-band{height:340px;background:url("img/photo6.webp") center/cover fixed;margin:70px 0;position:relative}
+.full-band::after{content:"";position:absolute;inset:0;background:rgba(15,17,19,.45)}
+.full-band p{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--head);font-size:clamp(1.6rem,4vw,2.6rem);font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:2px;text-align:center}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+dialog img{max-height:86vh;width:auto;margin:auto}
+dialog button{position:fixed;top:14px;right:18px;background:#fff;border:0;font-size:1.6rem;width:42px;height:42px;cursor:pointer}
+
+/* tow */
+.tow{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.tow ul{list-style:none;display:grid;gap:10px;margin-top:20px}
+.tow li{padding:12px 16px;background:var(--white);border-left:3px solid var(--accent);transition:transform .25s,box-shadow .25s}
+.tow li:hover{transform:translateX(6px);box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.tow img{height:380px;width:100%;object-fit:cover}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.contact a{color:#fff}
+.contact a:hover{color:var(--accent)}
+.hours{margin-top:18px;display:grid;gap:8px;color:#d5dadf}
+.hours div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:6px}
+.map-btn{margin-top:22px}
+.map-card{position:relative;overflow:hidden}
+.map-card:hover .map-img{transform:scale(1.04);filter:brightness(.7)}
+.map-card .label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .35s}
+.map-card:hover .label{opacity:1}
+
+footer{background:#0f1113;color:#aab2b9;padding:34px 0;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{color:var(--accent)}
+.credit{font-size:.82rem;color:#7d858c;margin-top:8px}
+
+/* floating */
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px}
+.wa a.circle{width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3);animation:pulse 2.4s infinite;transition:transform .25s}
+.wa a.circle:hover{transform:scale(1.08)}
+.wa a.circle svg{width:30px;height:30px;fill:#fff}
+.wa .bubble{background:#fff;color:var(--ink);padding:10px 14px;font-size:.92rem;box-shadow:0 6px 18px rgba(0,0,0,.2);opacity:0;transform:translateX(10px);transition:opacity .4s,transform .4s;pointer-events:none;max-width:220px}
+.wa .bubble.show{opacity:1;transform:none;pointer-events:auto}
+.wa .bubble button{background:none;border:0;color:var(--steel);cursor:pointer;margin-left:6px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.to-top{position:fixed;left:18px;bottom:18px;z-index:55;width:46px;height:46px;background:var(--ink);color:#fff;border:0;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--accent)}
+
+/* mobile */
+.mcall{display:none}
+@media (max-width:900px){
+  nav.menu{display:none}
+  .services .grid{grid-template-columns:1fr 1fr}
+  .price-grid,.tow,.contact .grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery .wide{grid-column:span 2}
+  .strip .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.12)}
+  .full-band{background-attachment:scroll}
+}
+@media (max-width:600px){
+  section{padding:64px 0}
+  .services .grid{grid-template-columns:1fr}
+  .tyres .pair{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .gallery .wide{grid-column:auto}
+  .gallery img,.gallery .wide img{height:200px}
+  .hero{min-height:88vh}
+  .hero .content{padding:110px 0 60px}
+  .phone-top span{display:none}
+  .counter-box{padding:26px}
+  .mcall-bar{display:flex}
+  .wa{display:none}
+  .stat b{font-size:2.1rem}
+  .btn{font-size:1rem;padding:13px 18px}
+  .to-top{bottom:84px}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .hero .slide{transition:none}
+  .tyres .bg{transform:none!important}
+}
+.mcall-bar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:58;background:var(--accent);padding:12px;justify-content:center;gap:10px;color:#fff;font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:1px;text-decoration:none;font-size:1.15rem}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#">OXY<span>SERVIS</span></a>
+    <nav class="menu" aria-label="Hlavní menu">
+      <a href="#sluzby">Služby</a>
+      <a href="#cenik">Ceník</a>
+      <a href="#pneu">Pneuservis</a>
+      <a href="#odtah">Odtah</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="phone-top" href="tel:+420602740381" aria-label="Zavolat 602 740 381">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span>602 740 381</span>
+    </a>
+  </div>
+</header>
+
+<section class="hero" id="hero" style="padding:0">
+  <div class="slides" aria-hidden="true">
+    <div class="slide on" style="background-image:url('img/photo1.webp')"></div>
+    <div class="slide" style="background-image:url('img/photo2.webp')"></div>
+    <div class="slide" style="background-image:url('img/photo3.webp')"></div>
+  </div>
+  <div class="wrap content">
+    <span class="tag">Olomouc, Divišova 163/18</span>
+    <h1>Autoservis a pneuservis v Olomouci</h1>
+    <p class="lead">Opravy všech značek, STK příprava, přezutí a odtahová služba. Přezutí s diskem od 810 Kč, hodinová sazba mechanické práce 726 Kč.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="https://bookingforsure.eu" target="_blank" rel="noopener">Objednat termín</a>
+      <a class="btn btn-ghost" href="tel:+420602740381">Zavolat 602 740 381</a>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="stat reveal"><b data-count="2021">0</b><span>rok založení firmy</span></div>
+    <div class="stat reveal"><b data-count="726">0</b><span>Kč za hodinu práce</span></div>
+    <div class="stat reveal"><b data-count="3950">0</b><span>Kč STK s emisemi</span></div>
+    <div class="stat reveal"><b data-count="5">0</b><span>měst v nabídce odtahu</span></div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Opravy všech značek</span><span>STK příprava</span><span>Přezutí</span><span>Oprava defektu</span><span>Klimatizace</span><span>Odtahová služba</span>
+    <span>Opravy všech značek</span><span>STK příprava</span><span>Přezutí</span><span>Oprava defektu</span><span>Klimatizace</span><span>Odtahová služba</span>
+  </div>
+</div>
+
+<section class="services" id="sluzby">
+  <div class="wrap">
+    <p class="eyebrow reveal">Služby</p>
+    <h2 class="reveal">Co u nás uděláme</h2>
+    <div class="grid stagger reveal">
+      <article class="card">
+        <img src="img/photo1.webp" alt="Ruce při opravě motoru v dílně" loading="lazy">
+        <div class="body"><h3>Opravy a diagnostika</h3><p>Opravy osobních aut, SUV a dodávek všech značek. Výměna oleje, brzd, provozních kapalin, motor, podvozek, řízení, výfuk a elektroinstalace.</p><div class="price">Diagnostika 800 Kč</div></div>
+      </article>
+      <article class="card">
+        <img src="img/photo2.webp" alt="Kontrola motorového prostoru" loading="lazy">
+        <div class="body"><h3>STK a emise</h3><p>Prohlídka před STK je zdarma, podmínky na vyžádání. Kompletní zajištění STK včetně emisí.</p><div class="price">3 950 Kč kompletně</div></div>
+      </article>
+      <article class="card">
+        <img src="img/photo6.webp" alt="Nářadí v servisní dílně" loading="lazy">
+        <div class="body"><h3>Klimatizace</h3><p>Plnění klimatizace podle množství plynu a dezinfekce systému.</p><div class="price">Dezinfekce 800 Kč</div></div>
+      </article>
+      <article class="card">
+        <img src="img/photo10.webp" alt="Kontrola hloubky dezénu pneumatiky" loading="lazy">
+        <div class="body"><h3>Pneuservis</h3><p>Přezutí s diskem nebo bez něj, oprava defektu, uskladnění pneumatik v sezóně.</p><div class="price">Přezutí od 810 Kč</div></div>
+      </article>
+      <article class="card">
+        <img src="img/photo9.webp" alt="Servis vozu z blízka" loading="lazy">
+        <div class="body"><h3>Karoserie a lakování</h3><p>Opravy karoserie a lakování podle typu vozu a dohodou. Renovace světlometů.</p><div class="price">Renovace světlometu 1 200 Kč</div></div>
+      </article>
+      <article class="card">
+        <img src="img/photo8.webp" alt="Odtahové vozidlo na silnici" loading="lazy">
+        <div class="body"><h3>Odtahová služba</h3><p>Vlastní odtahovka pro Olomouc, Přerov, Šternberk, Prostějov, Brno a okolí.</p><div class="price">Na telefonu 602 740 381</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="prices" id="cenik">
+  <div class="wrap price-grid">
+    <div class="reveal">
+      <p class="eyebrow">Ceník</p>
+      <h2>Ceny s DPH</h2>
+      <table class="tbl">
+        <thead><tr><th>Služba</th><th style="text-align:right">Cena</th></tr></thead>
+        <tbody>
+          <tr><td>Hodinová sazba mechanické práce</td><td class="v">726 Kč</td></tr>
+          <tr><td>Diagnostika</td><td class="v">800 Kč</td></tr>
+          <tr><td>Prohlídka před STK</td><td class="v">zdarma</td></tr>
+          <tr><td>Kompletní zajištění STK s emisemi</td><td class="v">3 950 Kč</td></tr>
+          <tr><td>Plnění klimatizace</td><td class="v">3,63 Kč/g</td></tr>
+          <tr><td>Dezinfekce klimatizace</td><td class="v">800 Kč</td></tr>
+          <tr><td>Renovace světlometu (za kus)</td><td class="v">1 200 Kč</td></tr>
+          <tr><td>Mytí exteriéru</td><td class="v">600 Kč</td></tr>
+          <tr><td>Suché čištění interiéru</td><td class="v">600 Kč</td></tr>
+          <tr><td>Detailní čištění</td><td class="v">2 000 Kč</td></tr>
+          <tr><td>Kompletní detailní servis</td><td class="v">2 600 Kč</td></tr>
+          <tr><td>Oprava defektu</td><td class="v">od 275 Kč</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Výměna oleje, brzd, motor, DPF, turbo a karoserie: cena podle typu vozu nebo dohodou.</p>
+    </div>
+    <div class="counter-box reveal">
+      <p class="eyebrow" style="color:#fff">Pneuservis</p>
+      <div class="big" data-count="810">0</div>
+      <p>Kč přezutí s diskem, kolo 14 palců</p>
+      <ul>
+        <li><span>14 palců, s diskem</span><b>810 Kč</b></li>
+        <li><span>15 až 17 palců, s diskem</span><b>940 Kč</b></li>
+        <li><span>18 palců a více, s diskem</span><b>1 100 Kč</b></li>
+        <li><span>Uskladnění do 17 palců</span><b>495 Kč</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="tyres" id="pneu">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow reveal">Pneuservis</p>
+    <h2 class="reveal">Přezutí a uskladnění</h2>
+    <p class="reveal">Přezutí podle velikosti kol, včetně kol bez disku. Pneumatiky uskladníme na sezónu, šest měsíců. Pneuservis máme na stejné adrese jako autoservis.</p>
+    <div class="pair stagger reveal">
+      <div><b>1 030 Kč</b><span>přezutí bez disku, 14 palců</span></div>
+      <div><b>1 320 Kč</b><span>přezutí bez disku, 15 až 17 palců</span></div>
+      <div><b>1 620 Kč</b><span>přezutí bez disku, 18 palců a více</span></div>
+    </div>
+    <p class="reveal" style="margin-top:26px"><a class="btn btn-primary" href="https://bookingforsure.eu" target="_blank" rel="noopener">Objednat přezutí</a>&nbsp; <a class="btn btn-ghost" href="https://www.unionpneuolomouc.cz" target="_blank" rel="noopener">Unionpneu Olomouc</a></p>
+  </div>
+</section>
+
+<section style="padding:0 0 0"><div class="full-band"><p class="reveal">Olomouc, Přerov, Šternberk, Prostějov</p></div></section>
+
+<section id="galerie">
+  <div class="wrap">
+    <p class="eyebrow reveal">Galerie</p>
+    <h2 class="reveal">Z dílny</h2>
+    <div class="gallery reveal">
+      <button data-src="img/photo1.webp"><img src="img/photo1.webp" alt="Oprava motoru" loading="lazy"></button>
+      <button data-src="img/photo2.webp"><img src="img/photo2.webp" alt="Kontrola motorového prostoru" loading="lazy"></button>
+      <button data-src="img/photo3.webp" class="wide"><img src="img/photo3.webp" alt="Výměna kola" loading="lazy"></button>
+      <button data-src="img/photo5.webp"><img src="img/photo5.webp" alt="Práce s diagnostikou" loading="lazy"></button>
+      <button data-src="img/photo6.webp"><img src="img/photo6.webp" alt="Nářadí v dílně" loading="lazy"></button>
+      <button data-src="img/photo7.webp"><img src="img/photo7.webp" alt="Přezutí pneumatik v dílně" loading="lazy"></button>
+      <button data-src="img/photo9.webp"><img src="img/photo9.webp" alt="Detail servisu vozu" loading="lazy"></button>
+      <button data-src="img/photo10.webp"><img src="img/photo10.webp" alt="Kontrola pneumatiky" loading="lazy"></button>
+    </div>
+    <p class="note reveal" style="margin-top:14px">Foto: fotografie z Unsplash, viz patička.</p>
+  </div>
+</section>
+
+<section class="tow" id="odtah" style="padding-top:0">
+  <div class="wrap tow" style="grid-column:1/-1">
+    <div class="reveal">
+      <p class="eyebrow">Odtahová služba</p>
+      <h2>Odtah z místa poruchy</h2>
+      <p style="color:var(--steel)">Vlastní odtahovka jezdí do Olomouce a okolí, do Přerova, Šternberka, Prostějova a Brna. Zavolejte a řekněte nám, kde stojíte.</p>
+      <ul class="stagger">
+        <li>Olomouc a okolí</li>
+        <li>Přerov</li>
+        <li>Šternberk</li>
+        <li>Prostějov</li>
+        <li>Brno a okolí</li>
+      </ul>
+      <p style="margin-top:22px"><a class="btn btn-primary" href="tel:+420602740381">Zavolat na odtah</a></p>
+    </div>
+    <img class="reveal" src="img/photo8.webp" alt="Odtahové vozidlo" loading="lazy" style="border-radius:2px">
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap grid">
+    <div class="reveal">
+      <p class="eyebrow">Kontakt</p>
+      <h2>OXYSERVIS s.r.o.</h2>
+      <p>Divišova 163/18, 779 00 Olomouc</p>
+      <p style="margin-top:10px">Telefon: <a href="tel:+420602740381"><b>602 740 381</b></a></p>
+      <p style="margin-top:10px">IČO 14079925, DIČ CZ14079925</p>
+      <div class="hours">
+        <div><span>Pondělí až pátek</span><span>8:00 až 12:00, 13:00 až 17:00</span></div>
+        <div><span>Sobota</span><span>8:30 až 12:30 (sezónně)</span></div>
+        <div><span>Neděle</span><span>zavřeno</span></div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
+        <a class="btn btn-primary" href="https://bookingforsure.eu" target="_blank" rel="noopener">Objednat termín</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Diviš%C3%B3va+163%2F18+Olomouc" target="_blank" rel="noopener">Otevřít v Mapách</a>
+      </div>
+    </div>
+    <div class="reveal" style="background:var(--white);border:1px solid var(--line);padding:36px;display:flex;flex-direction:column;justify-content:center;gap:16px;min-height:340px"><p class="eyebrow">Adresa</p><p style="font-family:var(--head);font-size:1.7rem;font-weight:700;text-transform:uppercase;line-height:1.15">Divišova 163/18<br>779 00 Olomouc</p><p style="color:var(--steel)">Autoservis i pneuservis pod jednou adresou. Při příjezdu použijte navigaci, parkování je na místě.</p><p><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Diviš%C3%B3va+163%2F18+Olomouc" target="_blank" rel="noopener">Otevřít v Mapách</a></p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong style="color:#fff;font-family:var(--head);font-size:1.3rem;letter-spacing:2px">OXY<span style="color:var(--accent)">SERVIS</span></strong>
+      <div>OXYSERVIS s.r.o., IČO 14079925</div>
+      <div>Divišova 163/18, 779 00 Olomouc</div>
+      <div>Tel. <a href="tel:+420602740381">602 740 381</a></div>
+      <div class="credit">Foto: Christian Buehner, Erik Mclean, Tekton, Chinmay Jade, Edoardo Cuoghi, todd kent, Mustafa Sheikhmouss, fr0ggy5, Benjamin Brunner, Erik Mclean / <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></div>
+    </div>
+    <div>
+      <a href="#sluzby">Služby</a> &nbsp;·&nbsp; <a href="#cenik">Ceník</a> &nbsp;·&nbsp; <a href="#pneu">Pneuservis</a> &nbsp;·&nbsp; <a href="#odtah">Odtah</a> &nbsp;·&nbsp; <a href="#kontakt">Kontakt</a>
+    </div>
+  </div>
+</footer>
+
+<div class="wa" id="wa">
+  <div class="bubble" id="bubble">Napište nám na WhatsApp, odpovídáme v pracovní době. <button id="closeBubble" aria-label="Zavřít">x</button></div>
+  <a class="circle" href="https://wa.me/420602740381?text=Dobry%20den%2C%20chci%20se%20zeptat%20na%20servis." target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.8-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.5.8 2 .9 2.1.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.1.6.2.3.8 1.3 1.8 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1 .3.2.5.2.6.4.1.2.1 1-.1 1.6z"/></svg>
+  </a>
+</div>
+<button class="to-top" id="toTop" aria-label="Nahoru">^</button>
+<a class="mcall-bar" href="tel:+420602740381">Zavolat 602 740 381</a>
+
+<dialog id="lb">
+  <button id="lbClose" aria-label="Zavřít">x</button>
+  <img id="lbImg" alt="">
+</dialog>
+
+<script>
+(function(){
+  // hero slideshow, 3 s per slide
+  var slides=[].slice.call(document.querySelectorAll('.hero .slide')), idx=0;
+  if(slides.length>1 && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(function(){ slides[idx].classList.remove('on'); idx=(idx+1)%slides.length; slides[idx].classList.add('on'); },3000);
+  }
+
+  // header shadow and back-to-top
+  var top=document.getElementById('top'), toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY;
+    top.classList.toggle('scrolled',y>20);
+    toTop.classList.toggle('show',y>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  // reveal on scroll
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); }
+    });
+  },{threshold:0.15});
+  document.querySelectorAll('.reveal,.stagger').forEach(function(el){ io.observe(el); });
+
+  // counters
+  var cio=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(!e.isIntersecting) return;
+      var el=e.target, to=parseInt(el.getAttribute('data-count'),10), start=null, dur=1400;
+      if(matchMedia('(prefers-reduced-motion: reduce)').matches){ el.textContent=to.toLocaleString('cs-CZ'); return; }
+      function step(ts){
+        if(!start) start=ts;
+        var p=Math.min((ts-start)/dur,1), v=Math.round(to*(1-Math.pow(1-p,3)));
+        el.textContent=v.toLocaleString('cs-CZ');
+        if(p<1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+      cio.unobserve(el);
+    });
+  },{threshold:0.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+  // parallax on tyres background
+  var bg=document.querySelector('.tyres .bg');
+  if(bg && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    window.addEventListener('scroll',function(){
+      var r=bg.parentElement.getBoundingClientRect();
+      if(r.bottom<0||r.top>window.innerHeight) return;
+      var off=(r.top/window.innerHeight)*60;
+      bg.style.transform='translateY('+off.toFixed(1)+'px)';
+    },{passive:true});
+  }
+
+  // WhatsApp bubble after 6 s, hidden on mobile until hero scrolled
+  var bubble=document.getElementById('bubble');
+  setTimeout(function(){ if(window.innerWidth>600) bubble.classList.add('show'); },6000);
+  document.getElementById('closeBubble').addEventListener('click',function(){ bubble.classList.remove('show'); });
+
+  // lightbox
+  var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(function(b){
+    b.addEventListener('click',function(){ lbImg.src=b.getAttribute('data-src'); lb.showModal(); });
+  });
+  document.getElementById('lbClose').addEventListener('click',function(){ lb.close(); });
+  lb.addEventListener('click',function(e){ if(e.target===lb) lb.close(); });
+})();
+</script>
+</body>
+</html>
