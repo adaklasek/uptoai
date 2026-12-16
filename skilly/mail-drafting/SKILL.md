@@ -120,3 +120,13 @@ Zdroj jsou Adamovy poznámky v Notion (větev SelfDev, the_one_percent), ne cel�
 - Žádná cena, procento ani časový odhad úspor, pokud nejsou v podkladech (kotva a čísla).
 - Etika: žádná manipulace, falešná naléhavost ani nátlak. Co podklady nepodporují, neslibuj.
 - Oslovení neutrálně, když není jasné pohlaví kontaktu (nepiš "byste raději věnovala" bez důvodu).
+
+## Cold outreach standard (aktualizace 16.12.2026, ověřeno)
+Zdroje (2026, většinou vendoři, bere se jako směr, ne jistota): Instantly, Smartlead, Lemlist, Apollo, Martal, Reply.io.
+- Předmět 2 až 4 slova, malými písmeny, bez RE: a bez vykřičníků.
+- Délka 60 až 90 slov, nejvýš 5 vět. Krátké e-maily a obecně méně slov podle většiny zdrojů.
+- Bez odkazu, bez přílohy a bez trackingu v prvním e-mailu. Odkaz na demo až v odpovědi (doručitelnost).
+- Konkrétní signál z podkladů místo jména a obecné fráze. Relevance vyhrává nad osobním oslovením.
+- Jedno CTA, jedna otázka, odpověď jedním slovem nebo ano/ne.
+- Sledovat odpovědi (reply rate), ne otevření, protože Apple Mail předává pixely automaticky.
+- Benchmarky se mezi zdroji liší (1 až 5 %), proto se rozhodovat podle vlastních dat z pilotu.
