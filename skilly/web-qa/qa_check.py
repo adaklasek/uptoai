@@ -24,7 +24,7 @@ PATOS = [
 UNSUPPORTED = ["nejlepší", "rychlý", "stabilní", "prémiov", "luxusní", "profesionální", "moderní"]
 
 def scroll_all(page):
-    page.evaluate("""async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); }""")
+    page.evaluate("""async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); await Promise.all([...document.images].map(i => i.complete ? null : new Promise(r => { i.addEventListener('load', r); i.addEventListener('error', r); setTimeout(r, 8000); }))); }""")
 
 def main():
     ap = argparse.ArgumentParser()
@@ -110,7 +110,11 @@ def main():
     if kinds < 3: add("H3 druhy animací", True, f"Jen {kinds} druhy animací, minimum je 3 (počítadla, marquee, sticky, text reveal, keyframes, canvas).")
     # Výjimka ze skillu H5: když Researcher po aktivním hledání zapsal do dossieru "RECENZE: NENALEZENY", sekce se vynechá.
     no_reviews = bool(re.search(r"^RECENZE: NENALEZENY", dossier, re.M))
+    # Výjimka 2 (Adamovo zadání 16.12.2026, Šabatka): dossier má jen 1 pravdivou recenzi a řádek "RECENZE: ... jen větu z Firmy.cz s odkazem".
+    # Pak stačí 1 citace a odkaz na Firmy.cz v textu stránky. Nevymýšlet recenze.
+    firmy_fallback = bool(re.search(r"^RECENZE:.*Firmy\.cz.*odkaz", dossier, re.M | re.I)) and "firmy.cz" in text.lower() and info["reviewCards"] >= 1
     if no_reviews: add("H5 recenze", False, "Dossier potvrzuje, že recenze nejsou. Sekce se vynechává.")
+    elif firmy_fallback and info["reviewCards"] < 3: add("H5 recenze", False, "Fallback podle zadání: 1 pravdivá recenze z dossieru s odkazem na Firmy.cz.")
     elif info["reviewCards"] < 3 and not re.search(r"recenz|hodnocení", text, re.I): add("H5 recenze", True, "Chybí sekce s recenzemi (minimum 3 doslova z dossieru).")
     elif info["reviewCards"] < 3: add("H5 recenze", True, f"Recenzní karet je {info['reviewCards']}, minimum je 3 (blockquote nebo třída review/recenze).")
     if info["socialIcons"] == 0: add("H6 ikony sítí", True, "Na webu není žádná ikona sociální sítě (odkaz s SVG nebo img na instagram, facebook, tiktok, youtube, linkedin, WhatsApp, Google profil).")
