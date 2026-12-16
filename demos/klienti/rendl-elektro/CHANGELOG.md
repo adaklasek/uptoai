@@ -15,3 +15,9 @@
 - Rozbitý obrázek (stopka 3): v index.html nenalezen prázdný src (kontrola všech img a skriptů). Nic k opravě, kontrola opakována.
 - Fotky (stopka 4): 13 fotek z Unsplash v img/ (galerie 8+, široká fotka, hero), atribuce v patičce.
 - Recenze (bod 5): sekce nezobrazena, dossier uvádí RECENZE: NENALEZENY. Místo ní "Jak zakázka probíhá".
+
+## 2026-12-16 (kolo 4, přestavba)
+- Přestavba podle feedbacku QA kola 3 a zadání Adama (mimo Lovable): nový web v repu, odstraněn rozbitý obrázek (prázdný src), galerie 12 fotek z Unsplash s atribucí v patičce, sekce recenzí nahrazena sekcí "Co zahrnuje zakázka" (recenze v dossieru nejsou).
+- Kontakty jen z dossieru: telefon +420 722 774 872, e-mail rendl.jiri@seznam.cz, IČO 74995103, bez cen a bez hodin, adresa jen město.
+- WhatsApp tlačítko na wa.me/420722774872 (číslo ze stejného dossieru), plovoucí tlačítko i v patičce.
+- Formulář jen zobrazí potvrzení "Děkujeme, ozveme se", nic neodesílá (není napojen).
