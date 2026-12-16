@@ -4,6 +4,11 @@ Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) př
 
 ## Odpovědi COO
 
+### 16.12.2026: Nový odkaz na Instagram v inspiraci
+Přidal jsi jeden Instagram post do seznamu inspirací. Bez komentáře nevím, co na něm chceš převzít (formát, hook, vizuál, téma), a obsah příspěvku z odkazu přečíst neumím. Napiš jednou větou, co se ti na něm líbí, a zařadím ho do zadání pro Social Media agenta. Bez toho ho nechám jen v seznamu.
+
+Zpracováno: `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` (bez změny, odkaz už je tam)
+
 ### 15.12.2026: Schéma z konkurence a obrázky k case studies
 **Animovaná čára z loga:** nápad je dobrý na důvěru, ale na MRR přímo nic nepřinese. Doporučuju ho dát až po tom, co bude na webu skutečná reference a fotka tebe. Technicky to jde jako scroll efekt v sekci Jak to funguje (SVG čára, která se vyplní a při dosažení funkce se zabarví). Web feedback zatím nemá žádný bod, takže se na web dostane až po tvém `spustit: ano` v `Uptoai/Web Feedback/Web Points to Improve.md`.
 
