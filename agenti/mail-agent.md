@@ -64,3 +64,5 @@ Název firmy, Obor, Město, Web, Demo web, Poznámky, Pain, design_brief, feedba
 - 2026-12-16: psychologie e-mailu podle kurzu Vaška Tomance (zdroj: Adamovy poznámky v Notion). Halo efekt, rámování přes přínos, potvrzení přesvědčení, bez rizika, žádná čísla bez podkladů, etika. Prompt v n8n (Prepare Prompt) zrcadlí skill. Do `email_draft` zatím napsány jen 3 ukázky (Veterina Křížová, DENTA, Premio), zbytek konceptů beze změny, dokud je Adam nezhodnotí.
 
 - 2026-12-16 (později): cold outreach standard. Předmět 2 až 4 slova, 60 až 90 slov, bez odkazu v prvním e-mailu, jedno CTA. Zdroje v skilly/mail-drafting/SKILL.md. Prompt v n8n publikován (89f1ba1c).
+
+- 2026-12-16 (feedback od Adama): osobní oslovení, recepce s prosbou o předání, bez URL, důvěra z praxe bez vymyšlených čísel, zvědavý konec vztažený na obor, předmět konkrétní, žádný "hezký víkend". Koncepty u 133 leadů se stavem prepared přepnuty na revize (drafty se přepíšou, nic se neodesílá).

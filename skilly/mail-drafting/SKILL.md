@@ -130,3 +130,12 @@ Zdroje (2026, většinou vendoři, bere se jako směr, ne jistota): Instantly, S
 - Jedno CTA, jedna otázka, odpověď jedním slovem nebo ano/ne.
 - Sledovat odpovědi (reply rate), ne otevření, protože Apple Mail předává pixely automaticky.
 - Benchmarky se mezi zdroji liší (1 až 5 %), proto se rozhodovat podle vlastních dat z pilotu.
+
+## Feedback od Adama (16.12.2026, zapracováno do promptu)
+- Osobní oslovení: jméno kontaktu, když je v podkladech. Kancelář nebo recepce (info@, recepce@ a podobně): požádej o předání kolegovi, který má na starosti web nebo rozvoj.
+- Bez konkrétní URL. Odkazuj slovy: "na Vašem webu", "u Vás".
+- Důvěra: jedna věta z praxe nebo z aktuálního dění v oboru. Obecně a pravdivě, žádná vymyšlená zkušenost, žádná čísla.
+- Předmět: 3 až 6 slov, konkrétní a vztažený na problém, vzbuzuje zvědavost nebo naléhavost. Zakázané obecné fráze typu "Automatizace pro firmy".
+- Konec: nenátlakový a zvědavý, vztažený na obor (např. "Ukážu Vám, jak jsme podobnému provozu pomohli..."). Bez čísel, pokud nejsou doložená.
+- Nikdy "hezký víkend", e-maily odcházejí v pracovní dny.
+- Bez odkazu v prvním e-mailu, podpis přidá Sender.
