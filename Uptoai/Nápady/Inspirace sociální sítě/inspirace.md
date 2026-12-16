@@ -38,6 +38,7 @@ Tok: **1 + 2 + 3** (účty, příspěvky k replikaci, tvoje nápady) → agent z
 - [ ] https://www.instagram.com/p/Df3D7r_D6R-/?img_index=11
 - [ ] https://www.instagram.com/p/DeP2JoCS237/
 - [ ] https://www.instagram.com/p/Ddq7mqsoN2F/
+- [ ] https://www.instagram.com/p/Dg-ynEGgJhA/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ==
 - [ ] 
 
 ## 3. Mé vlastní nápady
