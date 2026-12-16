@@ -179,3 +179,24 @@ Nápady na slogany na posty, které bychom pak mohli propagovat jako reklamy
 
 **Sources:**
 https://www.thedeepview.com/
+
+## Plán a fokus (PM)
+
+_Aktualizace 15.12.2026, Projektový manažer. Čísla: Airtable Leads (výpis 15.12.), plan_kpi._
+
+**Stav proti plánu**
+- MRR skutečné: 2 000 Kč (paušál ordinace Opava). Cíl na 31. 12. 2026 je 0 (plán počítá s odesíláním denně a 3 hovory). Cíl na 31. 1. 2027: 15 000 Kč.
+- Oslovení tento týden: 0 z cíle 50. Odesláno zatím 1 e-mail (Status `sent`), 3 leady jsou ve `zavolat`.
+- Pipeline: 222 konceptů ve stavu `prepared`, 1 ve `schvaleno`, 5 `feedback`, 4 `revize`, 60 `draft_web`, 49 `draft_automation`, 82 bez Status.
+
+**Úzké hrdlo**
+Oslovování, ne výroba. Koncepty vznikají rychleji, než je kdo odesílá. Odesílání jde přes warmup z jedné adresy (1 e-mail denně), takže schvalování víc konceptů dnes nic neposune. Rozhodnutí o kapacitě odesílání patří tobě (viz bod 1).
+
+**Co musíš udělat sám dnes (max 3)**
+1. Rozhodnout, jak zvedneme odesílání: buď placený nástroj pro warmup s vyšším limitem, nebo přesun části oslovení na LinkedIn a e-mail z jiné domény. Bez toho zůstává cíl 50 týdně nesplnitelný. Cenu nástroje jsem neověřil, před výběrem ji zjisti.
+2. Zavolat 3 leady ve stavu `zavolat` (Airtable, filtr Status = zavolat). Výsledek zapiš do komentáře u záznamu a přepni Status (`lost`, `replied`, `active`).
+3. Poslat seznam 20 až 30 osobních kontaktů pro oslovení z vlastní sítě (jeden zápis do Obsidianu nebo do komentáře). Jsou to nejlevnější reference a nejrychlejší cesta k 1. klientovi.
+
+**Co agenti dělají bez tebe**
+- Enrichment a Web Researcher: zablokováno na přístupu k webům (PROVENANCE_REQUIRED) a na chybějícím UNSPLASH_ACCESS_KEY. Pokud se to nevyřeší, fronta `draft_web` stojí (60 leadů).
+- Na zadání agentům zatím nic nového neposílám, protože výroba už převyšuje schvalování i odesílání.
