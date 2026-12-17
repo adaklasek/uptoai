@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Zubní ordinace Olomouc, Komenského 885/20 | MDDr. Zdeněk Brož</title>
+<meta name="description">Zubní ordinace na Komenského ulici v Olomouci pro děti i dospělé. Kořenové kanálky, estetická stomatologie, parodontóza, bělení zubů. Hodnocení 4,7 z 5.</meta>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Stomatologická ambulance Komenského s.r.o.",
+  "description": "Zubní ordinace pro děti i dospělé v Olomouci. Kořenové kanálky, estetická stomatologie, zubní hygiena, léčba parodontózy, protetika, bělení zubů.",
+  "telephone": "+420 607 023 781",
+  "email": "stomako@seznam.cz",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Komenského 885/20",
+    "addressLocality": "Olomouc",
+    "postalCode": "779 00",
+    "addressCountry": "CZ"
+  },
+  "identifier": "29444756",
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "08:00", "closes": "17:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "12:00"}
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "bestRating": "5",
+    "reviewCount": "7"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1d2b36;
+  --ink-soft:#5b6b78;
+  --paper:#ffffff;
+  --mist:#f3f8f8;
+  --accent:#2aa8a0;
+  --accent-dark:#1b7f79;
+  --line:#dfe9ea;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Outfit',sans-serif;line-height:1.15;letter-spacing:-.01em}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+.site-header.scrolled{box-shadow:0 8px 24px rgba(29,43,54,.08)}
+.hdr{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.wordmark{font-family:'Outfit';font-weight:700;font-size:1.05rem;text-decoration:none}
+.wordmark span{color:var(--accent)}
+.nav{display:flex;gap:22px;align-items:center}
+.nav a{text-decoration:none;font-size:.95rem;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:width .3s}
+.nav a:hover::after{width:100%}
+.social{display:flex;gap:10px}
+.social a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--ink);transition:transform .25s,background .25s,color .25s}
+.social a:hover{transform:translateY(-3px);background:var(--accent);color:#fff;border-color:var(--accent)}
+.social svg{width:17px;height:17px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .25s,box-shadow .25s,background .25s,color .25s;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(42,168,160,.35);background:var(--accent-dark)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.12)}
+.btn svg{width:18px;height:18px}
+.call-mini{display:none}
+
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#0f1d24}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:fade 15s infinite;transform-origin:center}
+.slides img:nth-child(1){animation-delay:0s}
+.slides img:nth-child(2){animation-delay:5s}
+.slides img:nth-child(3){animation-delay:10s}
+.slides img{animation-name:fadeKen}
+@keyframes fadeKen{
+  0%{opacity:0;transform:scale(1)}
+  6%{opacity:1}
+  33%{opacity:1;transform:scale(1.08)}
+  40%,100%{opacity:0;transform:scale(1.08)}
+}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,29,36,.25) 0%,rgba(15,29,36,.9) 85%)}
+.hero-inner{position:relative;z-index:2;padding:120px 0 72px;max-width:760px}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#9fe5df;margin-bottom:16px}
+.hero h1{font-size:clamp(2.2rem,5.2vw,3.8rem);font-weight:800;margin-bottom:18px}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line span{display:inline-block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 .line:nth-child(2) span{animation-delay:.15s}
+.hero h1 .line:nth-child(3) span{animation-delay:.3s}
+@keyframes rise{to{transform:translateY(0)}}
+.hero p.lead{font-size:1.12rem;opacity:.92;max-width:600px;margin-bottom:30px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:26px;margin-top:40px;font-size:.92rem;opacity:.9}
+.hero-meta strong{font-family:'Outfit';font-size:1.5rem;display:block;line-height:1}
+.sticky-bar{display:none}
+
+/* proof strip */
+.proof{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;padding:18px 0}
+.marquee{display:inline-flex;gap:54px;animation:marq 28s linear infinite;font-family:'Outfit';font-size:1.05rem;letter-spacing:.02em}
+.marquee span{display:inline-flex;align-items:center;gap:12px}
+.marquee span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+section{padding:96px 0}
+.eyebrow-dark{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark);font-weight:700;margin-bottom:12px;display:block}
+.sec-title{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin-bottom:16px;max-width:680px}
+.sec-sub{color:var(--ink-soft);max-width:620px;margin-bottom:44px}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .35s,box-shadow .35s,border-color .35s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(29,43,54,.1);border-color:transparent}
+.card .ico{width:46px;height:46px;border-radius:14px;background:var(--mist);display:grid;place-items:center;margin-bottom:18px;color:var(--accent-dark);transition:background .3s,color .3s}
+.card:hover .ico{background:var(--accent);color:#fff}
+.card .ico svg{width:22px;height:22px}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{color:var(--ink-soft);font-size:.97rem}
+
+/* why */
+.why{background:var(--mist)}
+.why-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.why-img{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.why-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.why-img:hover img{transform:scale(1.05)}
+.float-badge{position:absolute;left:18px;bottom:18px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 14px 30px rgba(0,0,0,.15)}
+.float-badge b{font-family:'Outfit';font-size:2rem;display:block;line-height:1;color:var(--accent-dark)}
+.float-badge span{font-size:.85rem;color:var(--ink-soft)}
+.points{list-style:none;display:grid;gap:18px;margin-top:26px}
+.points li{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;background:#fff;transition:transform .3s,box-shadow .3s}
+.points li:hover{transform:translateX(6px);box-shadow:0 10px 22px rgba(29,43,54,.08)}
+.points svg{flex:0 0 22px;color:var(--accent);margin-top:3px}
+.points strong{display:block;font-family:'Outfit';font-size:1.05rem}
+.points span{color:var(--ink-soft);font-size:.95rem}
+
+/* parallax band */
+.band{position:relative;min-height:440px;display:flex;align-items:center;color:#fff;overflow:hidden}
+.band-bg{position:absolute;inset:-12% 0;background:url('img/u10.jpg') center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;background:rgba(15,29,36,.62)}
+.band-inner{position:relative;z-index:2;text-align:center;max-width:760px;margin:0 auto;padding:0 22px}
+.band h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:700;margin-bottom:14px}
+.band p{opacity:.9}
+.counters{display:flex;justify-content:center;gap:56px;margin-top:34px;flex-wrap:wrap}
+.counter b{font-family:'Outfit';font-size:2.8rem;font-weight:800;display:block;line-height:1}
+.counter span{font-size:.9rem;opacity:.85}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:14px}
+.gallery figure{position:relative;overflow:hidden;border-radius:16px;margin:0}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease,filter .4s}
+.gallery figure:hover img{transform:scale(1.08);filter:saturate(1.1)}
+.gallery .wide{grid-column:span 2}
+.gallery .tall{grid-row:span 2}
+.gallery figcaption{position:absolute;left:12px;bottom:10px;font-size:.75rem;color:#fff;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:6px;opacity:0;transition:opacity .3s}
+.gallery figure:hover figcaption{opacity:1}
+.full-bleed{width:100%;height:clamp(220px,38vw,420px);object-fit:cover;margin:0;display:block}
+
+/* team and reviews */
+.team{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
+.person{display:flex;gap:18px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:var(--radius);transition:box-shadow .3s}
+.person:hover{box-shadow:0 16px 32px rgba(29,43,54,.08)}
+.avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7ad8d1);display:grid;place-items:center;color:#fff;font-family:'Outfit';font-weight:700;font-size:1.2rem;flex:0 0 64px}
+.person h3{font-size:1.15rem}
+.person p{color:var(--ink-soft);font-size:.92rem}
+.reviews{display:grid;gap:18px}
+.review{background:var(--mist);border-radius:var(--radius);padding:26px;transition:transform .3s,background .3s}
+.review:hover{transform:translateY(-4px);background:#e9f4f4}
+.stars{display:flex;gap:3px;color:#f2b632;margin-bottom:12px}
+.stars svg{width:18px;height:18px}
+.review blockquote{font-size:1.03rem;margin-bottom:14px}
+.review cite{font-style:normal;font-weight:600;font-size:.92rem}
+.review cite span{color:var(--ink-soft);font-weight:400}
+.rating-head{display:flex;align-items:center;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.rating-head b{font-family:'Outfit';font-size:2.6rem;line-height:1}
+.rating-head a{color:var(--accent-dark);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
+.rating-head a:hover{color:var(--ink)}
+
+/* hours and contact */
+.contact{background:var(--ink);color:#fff}
+.contact .eyebrow-dark{color:#9fe5df}
+.contact .sec-sub{color:#b8c7cf}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px}
+.hours{width:100%;border-collapse:collapse;margin-top:6px}
+.hours td{padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.12)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr{transition:background .25s}
+.hours tr:hover{background:rgba(255,255,255,.05)}
+.note{font-size:.85rem;color:#b8c7cf;margin-top:12px}
+.map-card{position:relative;border-radius:22px;overflow:hidden;min-height:260px;background:url('img/u12.jpg') center/cover}
+.map-card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,29,36,.2),rgba(15,29,36,.85))}
+.map-card .inside{position:absolute;left:24px;right:24px;bottom:24px;z-index:2}
+.map-card b{font-family:'Outfit';font-size:1.4rem;display:block}
+.map-card .btn{margin-top:14px;background:#fff;color:var(--ink)}
+.map-card .btn:hover{background:var(--mist)}
+
+/* form */
+.form{display:grid;gap:14px;background:#fff;color:var(--ink);border-radius:22px;padding:30px}
+.form h3{font-size:1.4rem}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{display:grid;gap:6px;font-size:.88rem;font-weight:600}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;transition:border-color .25s,box-shadow .25s}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(42,168,160,.15)}
+.form textarea{min-height:92px;resize:vertical}
+.form .btn{justify-content:center}
+.form .btn:hover{background:var(--accent-dark)}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:820px}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:18px 22px;transition:box-shadow .3s,border-color .3s}
+.faq details:hover{box-shadow:0 10px 24px rgba(29,43,54,.07)}
+.faq details[open]{border-color:var(--accent)}
+.faq summary{cursor:pointer;font-family:'Outfit';font-weight:600;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;color:var(--accent-dark);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--ink-soft);margin-top:12px}
+
+/* footer */
+footer{background:#0f1a21;color:#b8c7cf;padding:56px 0 30px;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer h4{font-family:'Outfit';color:#fff;font-size:1rem;margin-bottom:12px}
+footer a{text-decoration:none;transition:color .25s}
+footer a:hover{color:#9fe5df}
+footer ul{list-style:none;display:grid;gap:8px}
+.foot-bottom{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.82rem}
+
+/* floating whatsapp */
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px}
+.wa-btn{width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.4);animation:pulse 2.4s infinite;transition:transform .25s;text-decoration:none}
+.wa-btn:hover{transform:scale(1.07)}
+.wa-btn svg{width:30px;height:30px;color:#fff}
+.wa-bubble{background:#fff;color:var(--ink);padding:10px 14px;border-radius:14px;font-size:.9rem;box-shadow:0 10px 24px rgba(0,0,0,.15);max-width:220px;opacity:0;transform:translateX(12px);transition:opacity .4s,transform .4s;pointer-events:none}
+.wa.show .wa-bubble{opacity:1;transform:translateX(0);pointer-events:auto}
+.wa-close{background:none;border:0;color:var(--ink-soft);cursor:pointer;margin-left:6px;font-size:1rem}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+.reveal-words span{display:inline-block;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal-words.in span{opacity:1;transform:none}
+
+.to-top{position:fixed;left:20px;bottom:20px;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:55}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top svg{width:18px;height:18px}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal,.reveal-words span{opacity:1;transform:none}
+  .hero h1 .line span{transform:none}
+  .slides img:first-child{opacity:1}
+}
+
+@media (max-width:900px){
+  .nav a:not(.btn){display:none}
+  .why-grid,.team,.contact-grid{grid-template-columns:1fr}
+  .services{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .call-mini{display:inline-flex}
+}
+@media (max-width:600px){
+  section{padding:70px 0}
+  .services{grid-template-columns:1fr}
+  .form .row{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr;grid-auto-rows:210px}
+  .gallery .wide{grid-column:auto}
+  .gallery .tall{grid-row:auto}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{min-height:82vh}
+  .hero-inner{padding-top:90px}
+  .nav .btn-primary{padding:10px 14px;font-size:.9rem}
+  .sticky-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:58;background:var(--ink);padding:10px;gap:8px}
+  .sticky-bar a{flex:1;text-align:center;padding:13px;border-radius:12px;font-weight:700;color:#fff;text-decoration:none;background:var(--accent)}
+  .sticky-bar a.alt{background:rgba(255,255,255,.12)}
+  .wa{bottom:86px;right:14px}
+  .to-top{bottom:92px;left:14px}
+  .wa-bubble{display:none}
+  body{padding-bottom:64px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap hdr">
+    <a class="wordmark" href="#top">Stomatologická ambulance <span>Komenského</span></a>
+    <nav class="nav" aria-label="Hlavní menu">
+      <a href="#sluzby">Služby</a>
+      <a href="#recenze">Recenze</a>
+      <a href="#ordinace">Ordinace</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn btn-primary call-mini" href="tel:+420607023781">Zavolat</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Úvod">
+  <div class="slides" aria-hidden="true">
+    <img src="img/u1.jpg" alt="">
+    <img src="img/u10.jpg" alt="">
+    <img src="img/u12.jpg" alt="">
+  </div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Olomouc, Komenského 885/20</span>
+    <h1>
+      <span class="line"><span>Zubní péče pro děti</span></span>
+      <span class="line"><span>i dospělé v Olomouci</span></span>
+    </h1>
+    <p class="lead">Kořenové kanálky, estetická stomatologie a léčba parodontózy na jednom místě. Přijímáme nové pacienty.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="tel:+420607023781">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        +420 607 023 781
+      </a>
+      <a class="btn btn-ghost" href="#kontakt">Požádat o termín</a>
+    </div>
+    <div class="hero-meta">
+      <div><strong>4,7 / 5</strong>hodnocení na Firmy.cz</div>
+      <div><strong>7</strong>recenzí zákazníků</div>
+      <div><strong>Děti i dospělí</strong>pod jednou střechou</div>
+    </div>
+  </div>
+</section>
+
+<div class="proof" aria-hidden="true">
+  <div class="marquee">
+    <span>Kořenové kanálky</span><span>Estetická stomatologie</span><span>Zubní hygiena</span><span>Léčba parodontózy</span><span>Protetika</span><span>Bělení zubů</span>
+    <span>Kořenové kanálky</span><span>Estetická stomatologie</span><span>Zubní hygiena</span><span>Léčba parodontózy</span><span>Protetika</span><span>Bělení zubů</span>
+  </div>
+</div>
+
+<section id="sluzby">
+  <div class="wrap">
+    <span class="eyebrow-dark reveal">Služby</span>
+    <h2 class="sec-title reveal">Co u nás ošetříme</h2>
+    <p class="sec-sub reveal">Šest hlavních oborů ordinace. Ceník na webu zatím není, ceny sdělíme telefonicky.</p>
+    <div class="services">
+      <article class="card reveal" style="--d:0s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3c-2 0-3 1-4 1s-3-1-4 1 0 5 1 7 2 6 3 7 2-2 4-2 3 2 4 2 2-5 3-7 2-5 1-7-3-2-4-1-2-1-4-1z"/></svg></div>
+        <h3>Ošetření kořenových kanálků</h3>
+        <p>Ošetření kořenových kanálků v rámci zubní ordinace pro děti i dospělé.</p>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5L12 14.8 7.1 17.2l.9-5.5-4-3.9 5.6-.8z"/></svg></div>
+        <h3>Estetická stomatologie</h3>
+        <p>Estetické ošetření zubů, včetně úprav pro vzhled úsměvu.</p>
+      </article>
+      <article class="card reveal" style="--d:.16s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3v4M15 3v4M5 7h14l-1 5a6 6 0 0 1-12 0z"/><path d="M12 18v3"/></svg></div>
+        <h3>Zubní hygiena</h3>
+        <p>Preventivní péče a čištění zubů v ordinaci.</p>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12c3-4 13-4 16 0-3 4-13 4-16 0z"/><circle cx="12" cy="12" r="2"/></svg></div>
+        <h3>Léčba parodontózy</h3>
+        <p>Léčba parodontózy, tedy onemocnění dásní a okolních tkání.</p>
+      </article>
+      <article class="card reveal" style="--d:.16s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 12h6M12 9v6"/></svg></div>
+        <h3>Protetika</h3>
+        <p>Protetické práce a náhrady zubů.</p>
+      </article>
+      <article class="card reveal" style="--d:.24s">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></div>
+        <h3>Bělení zubů</h3>
+        <p>Bělení zubů v ordinaci. Vhodnost zjistíme při prohlídce.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap why-grid">
+    <div class="why-img reveal">
+      <img src="img/u6.jpg" alt="Zubní ordinace Olomouc, prostor pro pacienty" loading="lazy">
+      <div class="float-badge"><b>4,7</b><span>z 5 na Firmy.cz</span></div>
+    </div>
+    <div>
+      <span class="eyebrow-dark reveal">Proč k nám chodit</span>
+      <h2 class="sec-title reveal">Jedna ordinace pro celou rodinu</h2>
+      <ul class="points">
+        <li class="reveal" style="--d:0s">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+          <div><strong>Děti i dospělí</strong><span>Ošetřujeme obě věkové skupiny, takže rodina může zůstat u jedné zubařky.</span></div>
+        </li>
+        <li class="reveal" style="--d:.1s">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+          <div><strong>Hodnocení 4,7 z 5</strong><span>Sedm recenzí na Firmy.cz, které chválí přístup a personál.</span></div>
+        </li>
+        <li class="reveal" style="--d:.2s">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+          <div><strong>Léčba i estetika</strong><span>Kořenové kanály, parodontóza a protetika u nás vedle estetických úprav.</span></div>
+        </li>
+        <li class="reveal" style="--d:.3s">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>
+          <div><strong>Nové pacienty přijímáme</strong><span>Stačí zavolat nebo napsat e-mail a domluvíme první termín.</span></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Ordinace v číslech">
+  <div class="band-bg" data-parallax></div>
+  <div class="band-inner">
+    <h2 class="reveal">Péče, kterou chcete vidět</h2>
+    <p class="reveal">Zubní ordinace na Komenského ulici v Olomouci, hodnocení z Firmy.cz.</p>
+    <div class="counters">
+      <div class="counter reveal"><b data-count="4.7" data-dec="1">0</b><span>průměrné hodnocení</span></div>
+      <div class="counter reveal" style="--d:.1s"><b data-count="7">0</b><span>recenzí na Firmy.cz</span></div>
+      <div class="counter reveal" style="--d:.2s"><b data-count="6">0</b><span>hlavních služeb</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow-dark reveal">Ordinace</span>
+    <h2 class="sec-title reveal">Atmosféra</h2>
+    <p class="sec-sub reveal">Ilustrační fotografie ze zubního prostředí. Fotky naší ordinace doplníme po dodání od klienta.</p>
+    <div class="gallery">
+      <figure class="wide reveal"><img src="img/u1.jpg" alt="Interiér zubní ordinace" loading="lazy"><figcaption>Foto: Benyamin Bohlouli / Unsplash</figcaption></figure>
+      <figure class="reveal" style="--d:.05s"><img src="img/u3.jpg" alt="Ošetřovna zubní ordinace" loading="lazy"><figcaption>Foto: Navy Medicine / Unsplash</figcaption></figure>
+      <figure class="tall reveal" style="--d:.1s"><img src="img/u4.jpg" alt="Zubař při práci" loading="lazy"><figcaption>Foto: Lesly Juarez / Unsplash</figcaption></figure>
+      <figure class="reveal" style="--d:.15s"><img src="img/u5.jpg" alt="Zubní ošetření" loading="lazy"><figcaption>Foto: Ozkan Guner / Unsplash</figcaption></figure>
+      <figure class="reveal" style="--d:.2s"><img src="img/u7.jpg" alt="Rodinná návštěva zubaře" loading="lazy"><figcaption>Foto: Caroline LM / Unsplash</figcaption></figure>
+      <figure class="reveal" style="--d:.05s"><img src="img/u8.jpg" alt="Hygienické pomůcky" loading="lazy"><figcaption>Foto: Peter Kasprzyk / Unsplash</figcaption></figure>
+      <figure class="reveal" style="--d:.1s"><img src="img/u9.jpg" alt="Rozhovor zubaře s pacientem" loading="lazy"><figcaption>Foto: National Cancer Institute / Unsplash</figcaption></figure>
+      <figure class="wide reveal" style="--d:.15s"><img src="img/u10.jpg" alt="Moderní zubařské křeslo" loading="lazy"><figcaption>Foto: Atikah Akhtar / Unsplash</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="recenze" style="padding-top:0">
+  <div class="wrap">
+    <div class="team">
+      <div>
+        <span class="eyebrow-dark reveal">Tým</span>
+        <h2 class="sec-title reveal">Lékaři, kteří se věnují pacientům</h2>
+        <div style="display:grid;gap:14px;margin-top:24px">
+          <div class="person reveal">
+            <div class="avatar">NŠ</div>
+            <div><h3>Nela Šírová</h3><p>Lékařka ordinace, zmíněna v recenzích pacientů.</p></div>
+          </div>
+          <div class="person reveal" style="--d:.1s">
+            <div class="avatar">ZB</div>
+            <div><h3>MDDr. Zdeněk Brož</h3><p>Provozovatel ordinace Stomatologická ambulance Komenského s.r.o.</p></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow-dark reveal">Recenze</span>
+        <div class="rating-head reveal">
+          <b>4,7</b>
+          <div>
+            <div class="stars" aria-label="4,7 z 5 hvězdiček">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg>
+            </div>
+            <span style="color:var(--ink-soft);font-size:.95rem">Hodnocení z Firmy.cz, 7 recenzí</span>
+          </div>
+        </div>
+        <div class="reviews">
+          <div class="review reveal">
+            <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div>
+            <blockquote>„Wow, wow, wow. Paní doktorka Nela Šírová mi vrátila víru v péči o zuby.“</blockquote>
+            <cite>Jana Hradilová <span>, 18. 5. 2026, Firmy.cz</span></cite>
+          </div>
+          <div class="review reveal" style="--d:.1s">
+            <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z"/></svg></div>
+            <blockquote>„Super přístup, i personál, váží si svých pacientů, doporučuji.“</blockquote>
+            <cite>František Kaláb <span>, 23. 9. 2026, Firmy.cz</span></cite>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<img class="full-bleed reveal" src="img/u8.jpg" alt="Zubní péče v ordinaci Olomouc" loading="lazy">
+
+<section id="ordinace">
+  <div class="wrap">
+    <span class="eyebrow-dark reveal">Ordinační doba</span>
+    <h2 class="sec-title reveal">Kdy jsme otevřeni</h2>
+    <p class="sec-sub reveal">Ve svátky může být provoz jiný, proto je před návštěvou dobré zavolat.</p>
+    <table class="hours reveal" style="max-width:520px;color:var(--ink)">
+      <tr><td>Pondělí až čtvrtek</td><td>8:00 až 12:00, 13:00 až 17:00</td></tr>
+      <tr><td>Pátek</td><td>8:00 až 12:00</td></tr>
+      <tr><td>Sobota a neděle</td><td>zavřeno</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="faq-sec" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow-dark reveal">Časté dotazy</span>
+    <h2 class="sec-title reveal">Co se pacienti ptají nejčastěji</h2>
+    <div class="faq reveal">
+      <details>
+        <summary>Přijímáte nové pacienty?</summary>
+        <p>Ano. Přijímáme děti i dospělé. Termín si domluvíte telefonicky nebo přes formulář níže.</p>
+      </details>
+      <details>
+        <summary>Ošetřujete i děti?</summary>
+        <p>Ano, ošetřujeme děti i dospělé pod jednou střechou.</p>
+      </details>
+      <details>
+        <summary>Děláte bělení zubů?</summary>
+        <p>Ano, nabízíme bělení zubů. Před ním proběhne prohlídka, abychom věděli, jestli je pro vás vhodné.</p>
+      </details>
+      <details>
+        <summary>Kolik stojí ošetření?</summary>
+        <p>Ceník nemáme v tuto chvíli na webu. Cenu vám řekneme při telefonické domluvě nebo na prohlídce.</p>
+      </details>
+      <details>
+        <summary>Kde vás najdu?</summary>
+        <p>Komenského 885/20, 779 00 Olomouc. Adresu otevřete v mapách jedním kliknutím.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow-dark reveal">Kontakt</span>
+      <h2 class="sec-title reveal" style="color:#fff">Ozvěte se nebo si rezervujte termín</h2>
+      <p class="sec-sub reveal">Telefon je nejrychlejší cesta. Formulář odešle zprávu na e-mail ordinace.</p>
+      <div class="reveal" style="display:grid;gap:10px;margin-bottom:26px">
+        <div>Telefon: <a href="tel:+420607023781" style="color:#fff;font-weight:700">+420 607 023 781</a></div>
+        <div>E-mail: <a href="mailto:stomako@seznam.cz" style="color:#fff;font-weight:700">stomako@seznam.cz</a></div>
+        <div>Adresa: Komenského 885/20, 779 00 Olomouc</div>
+      </div>
+      <form class="form reveal" action="mailto:stomako@seznam.cz" method="post" enctype="text/plain">
+        <h3>Požádat o termín</h3>
+        <div class="row">
+          <label>Jméno<input type="text" name="jmeno" required autocomplete="name"></label>
+          <label>Telefon<input type="tel" name="telefon" required autocomplete="tel"></label>
+        </div>
+        <label>Služba
+          <select name="sluzba">
+            <option>Prohlídka a konzultace</option>
+            <option>Kořenové kanálky</option>
+            <option>Estetická stomatologie</option>
+            <option>Zubní hygiena</option>
+            <option>Léčba parodontózy</option>
+            <option>Protetika</option>
+            <option>Bělení zubů</option>
+          </select>
+        </label>
+        <label>Poznámka<textarea name="poznamka" placeholder="Pro koho je termín a kdy se vám hodí"></textarea></label>
+        <button class="btn btn-primary" type="submit">Odeslat poptávku</button>
+      </form>
+    </div>
+    <div class="map-card reveal" style="--d:.1s">
+      <div class="inside">
+        <b>Komenského 885/20, Olomouc</b>
+<br>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Komensk%C3%A9ho+885%2F20+Olomouc" target="_blank" rel="noopener">Otevřít v Mapách</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Stomatologická ambulance Komenského s.r.o.</h4>
+        <p>Zubní ordinace pro děti i dospělé v Olomouci.</p>
+        <p style="margin-top:10px">IČO 29444756</p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="tel:+420607023781">+420 607 023 781</a></li>
+          <li><a href="mailto:stomako@seznam.cz">stomako@seznam.cz</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Komensk%C3%A9ho+885%2F20+Olomouc" target="_blank" rel="noopener">Komenského 885/20, Olomouc</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ordinační doba</h4>
+        <ul>
+          <li>Po až Čt 8:00 až 12:00, 13:00 až 17:00</li>
+          <li>Pá 8:00 až 12:00</li>
+          <li>So a Ne zavřeno</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Stomatologická ambulance Komenského s.r.o.</span>
+      <span>Fotografie: Benyamin Bohlouli, Navy Medicine, Lesly Juarez, Ozkan Guner, Angels for Humanity, Caroline LM, Peter Kasprzyk, National Cancer Institute, Atikah Akhtar / Unsplash</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-bar" aria-label="Rychlý kontakt">
+  <a href="tel:+420607023781">Zavolat</a>
+  <a class="alt" href="#kontakt">Termín</a>
+</div>
+
+<div class="wa" id="wa">
+  <div class="wa-bubble" id="wa-bubble">Potřebujete termín? Napište nám. <button class="wa-close" id="wa-close" aria-label="Zavřít">&times;</button></div>
+  <a class="wa-btn" href="https://wa.me/420607023781?text=Dobr%C3%BD%20den%2C%20chci%20se%20objednat" target="_blank" rel="noopener" aria-label="Napsat na WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c2.3.9 2.7.7 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+</div>
+
+<button class="to-top" id="to-top" aria-label="Nahoru"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // header shadow + back to top
+  var hdr = document.querySelector('.site-header');
+  var top = document.getElementById('to-top');
+  var parallax = document.querySelector('[data-parallax]');
+  function onScroll(){
+    var y = window.scrollY;
+    hdr.classList.toggle('scrolled', y > 10);
+    top.classList.toggle('show', y > 600);
+    if(parallax && !reduce){
+      var r = parallax.parentElement.getBoundingClientRect();
+      if(r.bottom > 0 && r.top < window.innerHeight){
+        parallax.style.transform = 'translateY(' + ((r.top / window.innerHeight) * -60) + 'px)';
+      }
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  top.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'}); });
+
+  // reveal on scroll
+  var items = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold: .12, rootMargin: '0px 0px -40px 0px'});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // count-up numbers
+  var counted = false;
+  var counters = document.querySelectorAll('[data-count]');
+  function runCounters(){
+    counters.forEach(function(el){
+      var target = parseFloat(el.getAttribute('data-count'));
+      var dec = parseInt(el.getAttribute('data-dec') || '0', 10);
+      if(reduce){ el.textContent = target.toFixed(dec).replace('.', ','); return; }
+      var start = null, dur = 1400;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var v = target * (1 - Math.pow(1 - p, 3));
+        el.textContent = v.toFixed(dec).replace('.', ',');
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if(counters.length && 'IntersectionObserver' in window){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting && !counted){ counted = true; runCounters(); cio.disconnect(); } });
+    }, {threshold: .5});
+    cio.observe(counters[0].closest('.band'));
+  } else { runCounters(); }
+
+  // whatsapp bubble, shown after 6 s, closable
+  var wa = document.getElementById('wa');
+  var closed = false;
+  setTimeout(function(){ if(!closed) wa.classList.add('show'); }, 6000);
+  document.getElementById('wa-close').addEventListener('click', function(){ closed = true; wa.classList.remove('show'); });
+})();
+</script>
+</body>
+</html>
