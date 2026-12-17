@@ -7,7 +7,10 @@
 <title>Petr Pícha, vytápění a ohřev Plzeň | Brněnská 952/9</title>
 <meta name="description" content="Vytápění a ohřev v Plzni. Petr Pícha, Brněnská 952/9, Plzeň-Severní Předměstí. Zavolejte na +420 602 165 940 nebo napište poptávku online.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Petr Pícha - voda, topení, plyn","telephone":"+420 602 165 940","email":"ppicha@tiscali.cz","address":{"@type":"PostalAddress","streetAddress":"Brněnská 952/9","addressLocality":"Plzeň","postalCode":"323 00","addressCountry":"CZ"},"description":"Vytápění a ohřev v Plzni","areaServed":"Plzeň a okolí"}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Petr Pícha - vytápění a ohřev","telephone":"+420 602 165 940","email":"ppicha@tiscali.cz","address":{"@type":"PostalAddress","streetAddress":"Brněnská 952/9","addressLocality":"Plzeň","postalCode":"323 00","addressCountry":"CZ"},"description":"Vytápění a ohřev v Plzni","areaServed":"Plzeň a okolí"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Co děláte?","acceptedAnswer":{"@type":"Answer","text":"Vytápění a ohřev vody v Plzni a okolí."}},{"@type":"Question","name":"Kde sídlíte?","acceptedAnswer":{"@type":"Answer","text":"Brněnská 952/9, Plzeň-Severní Předměstí, 323 00."}},{"@type":"Question","name":"Jak se objednat?","acceptedAnswer":{"@type":"Answer","text":"Zavolejte na +420 602 165 940, napište na WhatsApp, nebo pošlete poptávku přes formulář na webu."}},{"@type":"Question","name":"Jaký je kontakt na e-mail?","acceptedAnswer":{"@type":"Answer","text":"ppicha@tiscali.cz"}}]}
 </script>
 <style>
 :root{--navy:#1e3a5f;--white:#ffffff;--orange:#f97316;--bg:#f8fafc;--text:#1e293b;--muted:#64748b}
@@ -23,7 +26,7 @@ header{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--white
 header.scrolled{box-shadow:0 4px 18px rgba(0,0,0,.25)}
 .hdr{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{font-size:1.5rem;display:flex;flex-direction:column;line-height:1}
-.logo small{font-family:Inter,sans-serif;font-size:.68rem;letter-spacing:1.5px;text-transform:lowercase;opacity:.8;margin-top:3px;font-weight:400}
+.logo small{font-family:Inter,sans-serif;font-size:.875rem;letter-spacing:1.5px;text-transform:lowercase;opacity:.8;margin-top:3px;font-weight:400}
 nav a{color:var(--white);text-decoration:none;margin-left:22px;font-size:.92rem;opacity:.9;transition:opacity .2s,color .2s}
 nav a:hover{opacity:1;color:var(--orange)}
 /* buttons */
@@ -109,6 +112,16 @@ textarea{min-height:110px;resize:vertical}
 footer{background:var(--navy);color:rgba(255,255,255,.85);padding:34px 0;font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--white)}
+/* parallax band */
+.parallax{background:linear-gradient(rgba(30,58,95,.88),rgba(30,58,95,.88)),url(img/foto-03.webp) center/cover fixed;color:var(--white);padding:110px 0;text-align:center}
+.px-lead{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin-bottom:26px}
+/* faq */
+.faq{max-width:760px;display:grid;gap:12px}
+.faq details{background:var(--white);border-radius:8px;padding:18px 22px;box-shadow:0 2px 10px rgba(15,23,42,.06)}
+.faq summary{cursor:pointer;font-weight:600;color:var(--navy)}
+.faq details[open] summary{color:var(--orange)}
+.faq p{margin-top:10px;color:var(--muted)}
+.wa-btn{color:var(--white)}
 /* mobile fixed call */
 .call-fab{display:none}
 @media (max-width:900px){
@@ -139,6 +152,7 @@ footer a{color:var(--white)}
         <a href="#kontakt">Kontakt</a>
       </nav>
       <a class="btn btn-primary" href="tel:+420602165940" style="margin-left:22px">Zavolat</a>
+      <a class="btn btn-ghost wa-btn" href="https://wa.me/420602165940" target="_blank" rel="noopener" style="margin-left:10px">WhatsApp</a>
     </div>
   </div>
 </header>
@@ -167,20 +181,17 @@ footer a{color:var(--white)}
     <div class="cards">
       <div class="card reveal">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2c3 4 5 6 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3 0-5 1-9z"/></svg></div>
-        <h3>Vytápění</h3>
-        <p>Instalace a servis topných systémů, kotlů a rozvodů pro byty i rodinné domy.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
-        <h3>Ohřev vody</h3>
-        <p>Ohřev teplé vody, výměna a připojení ohřívačů a bojlerů.</p>
-      </div>
-      <div class="card reveal">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="8"/></svg></div>
-        <h3>Plyn a rozvody</h3>
-        <p>Práce s plynovými rozvody a připojením spotřebičů podle platných předpisů.</p>
+        <h3>Vytápění a ohřev</h3>
+        <p>Vytápění a ohřev vody pro domácnosti a firmy v Plzni a okolí. Napište nebo zavolejte, domluvíme termín.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="parallax" aria-label="Kontakt">
+  <div class="wrap reveal">
+    <p class="px-lead">Vytápění a ohřev v Plzni a okolí</p>
+    <a class="btn btn-primary" href="tel:+420602165940">Zavolat +420 602 165 940</a>
   </div>
 </section>
 
@@ -188,7 +199,7 @@ footer a{color:var(--white)}
   <div class="wrap about-grid">
     <div class="reveal-left">
       <h2 class="sec-title">Petr Pícha</h2>
-      <p class="sec-sub" style="margin-bottom:0">Živnostník z Plzně. Přijedu, prohlédnu zařízení a řeknu, co je potřeba a kolik to bude stát. Bez zbytečných slov.</p>
+      <p class="sec-sub" style="margin-bottom:0">Petr Pícha, vytápění a ohřev v Plzni a okolí. Sídlo na Brněnské 952/9, Plzeň-Severní Předměstí.</p>
     </div>
     <dl class="about-box reveal-zoom">
       <dt>Adresa</dt><dd>Brněnská 952/9, Plzeň-Severní Předměstí, 323 00</dd>
@@ -220,6 +231,18 @@ footer a{color:var(--white)}
   </div>
 </section>
 
+<section id="faq">
+  <div class="wrap">
+    <h2 class="sec-title reveal">Časté dotazy</h2>
+    <div class="faq reveal">
+      <details><summary>Co děláte?</summary><p>Vytápění a ohřev vody v Plzni a okolí.</p></details>
+      <details><summary>Kde sídlíte?</summary><p>Brněnská 952/9, Plzeň-Severní Předměstí, 323 00.</p></details>
+      <details><summary>Jak se objednat?</summary><p>Zavolejte na +420 602 165 940, napište na WhatsApp, nebo pošlete poptávku přes formulář níže.</p></details>
+      <details><summary>Jaký je kontakt na e-mail?</summary><p>ppicha@tiscali.cz</p></details>
+    </div>
+  </div>
+</section>
+
 <section id="kontakt" class="about">
   <div class="wrap contact-grid">
     <div id="poptavka" class="reveal-left">
@@ -240,6 +263,7 @@ footer a{color:var(--white)}
       <h3>Kontakt</h3>
       <p class="row"><span class="k">Telefon</span><a class="tel" href="tel:+420602165940">+420 602 165 940</a></p>
       <p class="row"><span class="k">E-mail</span><a href="mailto:ppicha@tiscali.cz">ppicha@tiscali.cz</a></p>
+      <p class="row"><span class="k">WhatsApp</span><a href="https://wa.me/420602165940" target="_blank" rel="noopener">napsat na +420 602 165 940</a></p>
       <p class="row"><span class="k">Adresa</span><span>Brněnská 952/9, Plzeň-Severní Předměstí, 323 00</span></p>
       <p style="margin-top:18px"><a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Brn%C4%9Bnsk%C3%A1+952%2F9+Plze%C5%88">Navigovat na adresu</a></p>
     </div>
@@ -248,10 +272,10 @@ footer a{color:var(--white)}
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Petr Pícha, voda · topení · plyn, Plzeň</span>
+    <span>© 2026 Petr Pícha, vytápění a ohřev, Plzeň · <a href="https://wa.me/420602165940" target="_blank" rel="noopener">WhatsApp</a></span>
     <span>Fotky: Unsplash (uvedeno níže v kreditech)</span>
   </div>
-  <div class="wrap" style="margin-top:12px;font-size:.78rem;opacity:.75" id="credits"></div>
+  <div class="wrap" style="margin-top:12px;font-size:.875rem;opacity:.85" id="credits"></div>
 </footer>
 
 <a class="btn btn-primary call-fab" href="tel:+420602165940">Zavolat +420 602 165 940</a>
