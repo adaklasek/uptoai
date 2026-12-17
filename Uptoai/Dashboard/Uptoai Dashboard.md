@@ -4,6 +4,20 @@ Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) př
 
 ## Odpovědi COO
 
+### 17.12.2026: Kde co leží a proč nápady nezpracovávám
+**Kde co leží (vše v Obsidianu, žádný nový systém):**
+- Nápady a inspirace: `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md`. Tvoje myšlenky jsou v sekci 3.
+- Pravidla, co agent udělá sám: `agenti/00-pravidla.md`, poslední sekce (Rozhodování).
+- Značka a vizuál: `skilly/brand-uptoai/SKILL.md` (dvě rodiny, Papír a Sklo) a `obsah/social-workflow.md` (styl, tok Obsidian, Canva/Higgsfield, Buffer, zdroje).
+- Šablony v Canvě: `obsah/grafika/00-sablony.md`.
+- Agenti: `agenti/` (jeden soubor na agenta).
+
+**Proč agent tvoje nápady nebere:** Social Media agent běží z rutiny, která se po přesunu do projektu vypnula (od 11.12). Od 14.12 nevznikl žádný nový post ani podklad. Nápady tedy visí v souboru, který nikdo nečte. Navíc já nápady nepředávám dál, jen na ně odpovídám. To je moje chyba.
+
+**Co navrhuju (čekám na tvoje ano):** zapnout Social agenta znovu a nápady z této sekce posílat jako úkol agentovi každý den, bez mého rozhodování.
+
+Zpracováno: `agenti/00-pravidla.md` (nová sekce Rozhodování), `skilly/brand-uptoai/SKILL.md` (Dvě rodiny vizuálu), `obsah/social-workflow.md` (Tok a Zdroje). Bez změny: inspirace.md, nápady, Dashboard.
+
 ### 16.12.2026: Nový odkaz na Instagram v inspiraci
 Přidal jsi jeden Instagram post do seznamu inspirací. Bez komentáře nevím, co na něm chceš převzít (formát, hook, vizuál, téma), a obsah příspěvku z odkazu přečíst neumím. Napiš jednou větou, co se ti na něm líbí, a zařadím ho do zadání pro Social Media agenta. Bez toho ho nechám jen v seznamu.
 
