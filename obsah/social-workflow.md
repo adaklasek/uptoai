@@ -82,3 +82,11 @@ Postup, když Adam řekne "zpracuj feedback":
 ## Pravidla pro obsah a grafiku postů (od 2. 12. 2026)
 Zapsáno z Adamových komentářů ke všem postům. Plné znění je ve skillu `skilly/social-viral-content/SKILL.md`, sekce „Pravidla z Adamova feedbacku“. Zkratka: hlava (hook s oslovením), hodnota (vše, co hook slíbí, je celé v postu), pata (uložit, sledovat, napsat AI), vše vystředěné, reálné ikony nástrojů, výrazné „Posuň dál →“, žádné neexistující IG akce, odkaz do postu ne (sbíráme leady přes AI), pravopis.
 Pořadí práce: podklad (`obsah/social/podklady/<slug>.md`) → render (`social/sablony/render_post.py`) → Canva ke schválení → komentáře Adama → zapracování a nová pravidla do skillu.
+
+## Tok: Obsidian, Canva nebo Higgsfield, Buffer (návrh 17.12.2026, Adam)
+1. **Tvorba v Obsidianu:** myšlenky z `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md` (sekce 3, bod `- [ ]`) a přepis měsíční hlasové session. Agent z toho připraví podklad do `obsah/social/podklady/`.
+2. **Grafika:** podklad jde do Canvy (šablona z `01_TEMPLATES`, kopie do `02_WORKINGS`) nebo do Higgsfieldu, když jde o video nebo pohyb.
+3. **Schválení:** Adam komentuje a schvaluje v Canvě (přesun do `03_APPROVED`) nebo v Higgsfieldu.
+4. **Buffer:** schválený kus se naplánuje automaticky podle pravidel v tomhle souboru. Po schválení na nikoho nečeká.
+
+**Zdroje fotek a videí:** Unsplash, Pexels, Pixabay. Jedna složka v Google Drive hubu: [Podklady / Zdroje](doplnit odkaz). Každý stažený kus dostane řádek v `index.csv` ve stejné složce (soubor, URL zdroje, licence, tagy, použito v). Témata: vesmír a příroda (pozadí), mindset škálování (cesta, horizont), práce a technika (ruce u notebooku, toky dat). Zakázáno: identifikovatelní lidé bez souhlasu, loga třetích stran, text v obrázku.
