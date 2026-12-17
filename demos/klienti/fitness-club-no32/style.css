@@ -192,3 +192,8 @@ address{font-style:normal;margin:0 0 24px;color:#dcdfe6;font-size:18px}
   .reveal{opacity:1;transform:none}
   .slide.is-active{opacity:1}
 }
+
+/* QA kolo 2 */
+.band-text h2{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+.credit{font-size:14px}
+@media (max-width:760px){.unit,.eyebrow,.credit,.tags li{font-size:14px}}

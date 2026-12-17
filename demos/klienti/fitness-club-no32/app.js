@@ -8,7 +8,7 @@
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
     revealEls.forEach(function (el) { io.observe(el); });
   } else {
     revealEls.forEach(function (el) { el.classList.add('is-in'); });
@@ -63,7 +63,7 @@
   // whatsapp bubble after 6 s
   var bubble = document.getElementById('wa-bubble');
   if (bubble && window.innerWidth > 760) {
-    setTimeout(function () { bubble.classList.add('is-visible'); }, 6000);
+    setTimeout(function () { if (window.scrollY > window.innerHeight * 0.8) bubble.classList.add('is-visible'); }, 6000);
     setTimeout(function () { bubble.classList.remove('is-visible'); }, 14000);
   }
 
