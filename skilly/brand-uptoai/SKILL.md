@@ -86,3 +86,12 @@ V Canvě jsou všechny tři dostupné. Max 2 písma na jednom vizuálu.
 - **Papír** (platí dnes pro posty): krémový papír, EB Garamond s kurzívou, Inter, zvýrazňovač `#DDF7A1`. Detail a šablony v `obsah/social-workflow.md` a `obsah/grafika/00-sablony.md`.
 - **Sklo** (nový směr, zatím netestovaný): iOS styl, průsvitné panely a rozmazané pozadí, jemné vlnky, bubliny pro tlačítka a CTA. Přidat jako třetí řadu šablon, ne náhradu. Test na 3 postech, pak rozhodnutí.
 - Otevřené rozhodnutí (Adam): písma. Tenhle soubor uvádí Fraunces, Inter a JetBrains Mono, Papír používá EB Garamond a Inter. Doporučení: každá rodina má jeden serif a jeden sans.
+
+## Písmo: Poppins (rozhodnuto Adamem, 17.12.2026)
+- Jediné písmo pro posty, karusely, reels a obálky: **Poppins**. Inter, EB Garamond, Fraunces ani Syne se na posty nepoužívají.
+- Diakritika: ověřeno v katalogu Google Fonts (latin-ext). Canva Poppins má.
+- Verzálky a velikostní kontrast podle referencí (kamranonbike): malý řádek nad velkým slovem (min. 40 % velikosti velkého), velké klíčové slovo ExtraBold 800 nebo Black 900, verzálky jen u krátkých slov a řádků, ne u celých vět.
+- Lokace nebo popisek dole: verzálky, 11 až 14 px, opacita 85 %, mezera mezi písmeny 0,12 em.
+- Podtitulek: jedna krátká věta, Regular 400.
+- Tlačítko a CTA: Poppins SemiBold 600 v bublině (Sklo), na Papíru plné zelené `#1F6B3A`.
+- Text na fotce přírody: bílý, s tmavším gradientem dole kvůli čitelnosti.

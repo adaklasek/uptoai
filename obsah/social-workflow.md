@@ -90,3 +90,8 @@ Pořadí práce: podklad (`obsah/social/podklady/<slug>.md`) → render (`social
 4. **Buffer:** schválený kus se naplánuje automaticky podle pravidel v tomhle souboru. Po schválení na nikoho nečeká.
 
 **Zdroje fotek a videí:** Unsplash, Pexels, Pixabay. Jedna složka v Google Drive hubu: [Podklady - Zdroje](https://drive.google.com/drive/folders/1iy6wLIpm9w0WLDwGNN8ZqH8kzabNR18A). Každý stažený kus dostane řádek v `index.csv` ve stejné složce (soubor, URL zdroje, licence, tagy, použito v). Témata: vesmír a příroda (pozadí), mindset škálování (cesta, horizont), práce a technika (ruce u notebooku, toky dat). Zakázáno: identifikovatelní lidé bez souhlasu, loga třetích stran, text v obrázku.
+
+## Písmo a vizuál (rozhodnuto 17.12.2026, Adam)
+- Písmo: **Poppins** pro všechny posty (podrobná pravidla v `skilly/brand-uptoai/SKILL.md`, sekce Písmo).
+- Papír: krémové pozadí, Poppins, zelená pointa `#1F6B3A`.
+- Sklo: fotka přírody, bílý Poppins, průsvitná bublina pro CTA. Fotku dodává Adam nebo Grafik z `Podklady - Zdroje`.
