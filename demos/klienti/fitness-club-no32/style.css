@@ -197,3 +197,8 @@ address{font-style:normal;margin:0 0 24px;color:#dcdfe6;font-size:18px}
 .band-text h2{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.55)}
 .credit{font-size:14px}
 @media (max-width:760px){.unit,.eyebrow,.credit,.tags li{font-size:14px}}
+
+/* QA kolo 3: odstup CTA od statistik na mobilu (min 16 px) */
+@media (max-width:760px){
+  .hero-cta{margin-bottom:16px}
+}
