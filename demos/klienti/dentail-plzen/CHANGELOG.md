@@ -7,3 +7,10 @@
 - Sekce recenzí vynechána: dossier uvádí RECENZE: NENALEZENY.
 - Online rezervace ani kontaktní formulář nejsou: dossier uvádí objednání telefonem a e-mailem, formulář bez odesílání by byl falešný.
 - Doplnit od klienta: fotky provozovny a týmu, ceník, otevírací dobu, sociální sítě, pokud existují.
+
+## 2026-12-18, kolo 1 přepracování (Web Builder, QA 4/10)
+- WhatsApp tlačítko (wa.me/420739335738) v hlavičce a jako plovoucí tlačítko vpravo dole (skryté v hlavičce pod 720 px).
+- FAQPage JSON-LD se 4 otázkami, jen odpovědi z dossieru a z viditelné sekce FAQ.
+- Sekce recenzí nebyla, dossier uvádí RECENZE: NENALEZENY. Místo ní je sekce "Proč k nám" z dossieru, menu přejmenováno na "Proč k nám".
+- Sociální ikony: žádné nejsou. Ikona e-mailu v hlavičce přejmenovaná třída social na ico-btn, aby neměla sociální význam.
+- Otevřeno: publikace na uptoai.cz vyžaduje merge do main (GitHub Pages). Dokud není na main, adresa demo_url nevrací 200.
