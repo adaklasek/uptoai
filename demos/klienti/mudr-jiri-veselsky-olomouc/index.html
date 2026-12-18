@@ -190,7 +190,7 @@ footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px}
 footer h4{color:#fff;font-family:'Fraunces',serif;font-size:18px;margin-bottom:10px;font-weight:600}
 footer a{color:#cfe0de;text-decoration:none;transition:color .2s}
 footer a:hover{color:#8fe0d4}
-footer .credit{margin-top:34px;padding-top:22px;border-top:1px solid #29393f;font-size:12px;color:#8193a0}
+footer .credit{margin-top:34px;padding-top:22px;border-top:1px solid #29393f;font-size:13px;color:#8193a0}
 footer .credit a{color:#8193a0}
 
 /* floating call */
@@ -199,6 +199,10 @@ footer .credit a{color:#8193a0}
 .fab svg{width:24px;height:24px}
 .fab::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--accent);opacity:0;animation:pulse 2.6s ease-out infinite}
 @keyframes pulse{0%{transform:scale(.9);opacity:.7}100%{transform:scale(1.35);opacity:0}}
+
+.fab-wa{position:fixed;left:20px;bottom:20px;z-index:60;background:#1f9d55;color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 28px rgba(31,157,85,.35);transition:transform .25s}
+.fab-wa:hover{transform:scale(1.08)}
+.fab-wa svg{width:28px;height:28px}
 
 /* scroll reveal */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -229,6 +233,17 @@ footer .credit a{color:#8193a0}
   .reveal,.fade-left,.zoom-in{opacity:1;transform:none}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Potřebuji objednání?", "acceptedAnswer": {"@type": "Answer", "text": "Doporučujeme zavolat na +420 972 748 527 v ordinační době, abychom vám našli termín."}},
+    {"@type": "Question", "name": "Kolik stojí ošetření?", "acceptedAnswer": {"@type": "Answer", "text": "Cena závisí na konkrétním výkonu. Přesnou cenu vám sdělíme při vyšetření nebo telefonicky."}},
+    {"@type": "Question", "name": "Kde ordinace je?", "acceptedAnswer": {"@type": "Answer", "text": "Jeremenkova 1056/40, 779 00 Olomouc-Hodolany. Přesnou polohu najdete na mapě v sekci Kontakt."}}
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -263,6 +278,7 @@ footer .credit a{color:#8193a0}
     <div class="actions">
       <a class="btn" href="tel:+420972748527">Zavolejte: +420 972 748 527</a>
       <a class="btn ghost" href="#sluzby">Co ošetřujeme</a>
+      <a class="btn ghost" href="https://wa.me/420972748527" target="_blank" rel="noopener">Napsat na WhatsApp</a>
     </div>
   </div>
   <div class="hero-dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
@@ -445,6 +461,12 @@ footer .credit a{color:#8193a0}
           </a>
         </li>
         <li>
+          <a href="https://wa.me/420972748527" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg>
+            <div><small>WhatsApp</small>+420 972 748 527</div>
+          </a>
+        </li>
+        <li>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Jeremenkova+1056%2F40+Olomouc" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
             <div><small>Adresa, otevřít v Mapách</small>Jeremenkova 1056/40, 779 00 Olomouc-Hodolany</div>
@@ -496,6 +518,10 @@ footer .credit a{color:#8193a0}
     <p class="credit">Fotografie: <a href="https://unsplash.com/photos/dentists-working-on-a-patients-teeth--1G9gxXtgU4" target="_blank" rel="noopener">Navy Medicine / Unsplash</a>, <a href="https://unsplash.com/photos/dentist-crafting-a-dental-prosthesis-with-tools-6dvjlBU3pQQ" target="_blank" rel="noopener">Adrian Sulyok / Unsplash</a>, <a href="https://unsplash.com/photos/woman-inside-laboratory-7jjnJ-QA9fY" target="_blank" rel="noopener">Ani Kolleshi / Unsplash</a>, <a href="https://unsplash.com/photos/dentist-talking-to-patient-in-a-modern-dental-office-Bg81yWKZlMg" target="_blank" rel="noopener">TDG Philippines / Unsplash</a>, <a href="https://unsplash.com/photos/dentist-examining-teeth-in-dental-office-BiknMFl7iOw" target="_blank" rel="noopener">D Dental Office / Unsplash</a>, <a href="https://unsplash.com/photos/dentist-cleaning-patients-teeth-with-tools-DDi6R1DGnoQ" target="_blank" rel="noopener">Roby Allario / Unsplash</a>, <a href="https://unsplash.com/photos/a-dental-room-with-a-desk-and-chairs-Fdku_oMrDvk" target="_blank" rel="noopener">Kari Bjorn Photography / Unsplash</a>, <a href="https://unsplash.com/photos/a-living-room-with-a-tv-and-couches-0ggXne6UuKY" target="_blank" rel="noopener">D Dental Office / Unsplash</a>, <a href="https://unsplash.com/photos/blue-couch-beside-green-potted-plant-B_sK_xgzwVA" target="_blank" rel="noopener">Benyamin Bohlouli / Unsplash</a>, <a href="https://unsplash.com/photos/a-woman-wearing-a-surgical-mask-in-a-hospital-EVcTjiaq4NE" target="_blank" rel="noopener">Divaris Shirichena / Unsplash</a></p>
   </div>
 </footer>
+
+<a class="fab-wa" href="https://wa.me/420972748527" target="_blank" rel="noopener" aria-label="Napsat na WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg>
+</a>
 
 <a class="fab" href="tel:+420972748527" aria-label="Zavolat do ordinace">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
