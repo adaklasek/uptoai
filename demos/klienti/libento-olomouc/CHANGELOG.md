@@ -11,3 +11,10 @@
 - Otevírací doba se na webu nenašla, sekce záměrně chybí. Doplnit po ověření od kliniky.
 - Týmové avatary jsou iniciály (portréty z webu nebyly stažené).
 - Barevná paleta je návrh Builderu (nebyla dohledána z loga), fonty Fraunces a Source Sans 3.
+
+## Kolo 2 (rebuild po QA skóre 4), 18.12.2026, Web Builder
+- Odstraněn emoji ★ v hero odznaku, nahrazen textem "5,0 / 5" (stopka A1).
+- Sekce recenzí: tři doslovné citace z reference kliniky a odkaz na Facebook (stopka H5). Ověřeno, že jsou v HTML.
+- Přidáno FAQPage JSON-LD ke čtyřem otázkám z FAQ (cena vyšetření, platba, děti, objednání).
+- Otevírací doba doplněna podle libento.cz/kontakt: Po–Čt 7:30–20:00, Pá 7:30–16:00, so–ne zavřeno. Je v sekci Objednání i v patičce.
+- Dossier v Airtable zatím říká "otevírací doba nenalezena", web už ji má ze zdroje. Dossier doplnit při další úpravě.
