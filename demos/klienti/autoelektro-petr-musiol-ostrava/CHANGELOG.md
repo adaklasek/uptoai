@@ -1,5 +1,10 @@
 # Changelog: Autoelektro Petr Musiol (Ostrava)
 
+## 2026-12-18, kolo 3 (Web Builder, přepracování podle QA kola 2, skóre 7)
+- Bod 1: galerie má 10 fotek (dlaždice 9 a 10 nově z Unsplash: diagnostika s notebookem u vozu z kola 2 zůstává, přidány dvě nové: diagnostická dílna s elektronikou vozu a doplnění oleje do motoru). Atribuce v patičce i v img/attribution.txt.
+- Bod 2: reveal animace má fallback. Obsah se zobrazí i bez scrollu (po 2,5 s, při tisku, bez IntersectionObserver, při reduced motion). Prázdný pás mezi galerií a patičkou na desktopu nevzniká: ověřeno v Playwright 1440 px a 390 px, 0 skrytých prvků, bez horizontálního scrollu.
+- Bod 3: rezervace nepřidána (dossier ji nevyžaduje, v HTML není žádný rezervační text ani formulář).
+
 ## 2026-12-18, kolo 2 (Web Builder, přepracování podle QA kola 1)
 - Bod 1: slovo "stabilní" odstraněno (věta o chybách v chodu motoru), není v dossieru.
 - Bod 2: WhatsApp tlačítko na +420 603 410 088 (wa.me), v hero, v kontaktu a plovoucí tlačítko vpravo dole.
