@@ -1,5 +1,15 @@
 # Changelog: Autoelektro Petr Musiol (Ostrava)
 
+## 2026-12-18, kolo 2 (Web Builder, přepracování podle QA kola 1)
+- Bod 1: slovo "stabilní" odstraněno (věta o chybách v chodu motoru), není v dossieru.
+- Bod 2: WhatsApp tlačítko na +420 603 410 088 (wa.me), v hero, v kontaktu a plovoucí tlačítko vpravo dole.
+- Bod 3: sociální sítě nejsou, žádné ikony nepřidány.
+- Bod 4: bez rezervace a formuláře, kontakt je telefon, adresa a hodiny.
+- Bod 5: recenze nejsou, sekce vynechána.
+- Bod 6: adresa jen Ostrava, ulice se neuvádí.
+- Bod 7: otevírací doba Po-Pá 8:00 až 17:00 (yoys.cz), doplněna do kontaktu a JSON-LD.
+- Bod 8: fotky z Unsplash (13 kusů, každá jen jednou, atribuce v patičce). Download_location se u těchto fotek volal už v kole 1; pro kolo 2 se nevolal znovu.
+
 ## 2026-12-16, kolo 1 (Web Builder)
 - První stavba. Tier standard, obor autoservis a autoelektro. Zdroj: dossier z Airtable (lead draft_web, web_stage build).
 - Údaje jen z dossieru: telefon +420 603 410 088, Ostrava, služby (diagnostika motoru a elektroniky, mazání chybových hlášení, oprava řídicích jednotek, ECU motocyklů, baterie, světla).
