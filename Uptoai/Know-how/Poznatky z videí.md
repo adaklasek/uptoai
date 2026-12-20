@@ -5,7 +5,7 @@ agent: "[[youtube-notion]]"
 
 # Poznatky z videí
 
-Adamovy poznatky z YouTube videí, zhuštěně a jeho slovy. Zdroj jsou jeho poznámky v Notionu (AI, Videos from YT). Doplňuje agent YouTube do Notionu každý večer. Agenti Uptoai to čtou jako kontext: jak prodáváme, co stavíme, o čem píšeme.
+Adamovy poznatky z YouTube videí, zhuštěně a jeho slovy. Zdroj jsou jeho poznámky v Notionu (SelfDev, YouTube inspiration). Doplňuje agent YouTube do Notionu každý večer. Agenti Uptoai to čtou jako kontext: jak prodáváme, co stavíme, o čem píšeme.
 
 ### What I'd Learn Instead of AI Automation in 2027 (Nick Saraev)
 [Notion](https://app.notion.com/p/438e4760024580ad8f03f494a016934d) · [video](https://www.youtube.com/watch?v=638GQZ9UZ4w)

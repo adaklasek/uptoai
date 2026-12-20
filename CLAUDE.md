@@ -319,7 +319,7 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Stav: aktivní. Chybí: Buffer konektor nebo BUFFER_API_KEY, APIFY_TOKEN (volitelně). ManyChat zprovozněn 2.12.2026.
 
 **YouTube do Notionu** (od 20.12.2026)
-- Účel: nová vzdělávací videa z Adamovy historie YouTube založí jako stránky v Notionu (AI, Videos from YT; název = odkaz na video, Hlavní myšlenky, Moje poznámky) a Adamovy poznámky propíše do Uptoai.
+- Účel: nová vzdělávací videa z Adamovy historie YouTube založí jako stránky v Notionu (SelfDev, YouTube inspiration; název = odkaz na video, Hlavní myšlenky, Moje poznámky) a Adamovy poznámky propíše do Uptoai.
 - Platforma a ID: Claude úloha `trig_01PTFzPJHZvPVTDYidbK3xPV` ([otevřít](https://claude.ai/code/routines/trig_01PTFzPJHZvPVTDYidbK3xPV)), běží na Adamově počítači (Claude in Chrome kvůli historii a přepisům, cloud IP YouTube blokuje)
 - Spouštěč: denně 21:13; když je počítač vypnutý, další běh dožene poslední 3 dny
 - Vstup: youtube.com/feed/history (bez hudby, shorts, zábavy, pod 3 min a pod 25 % zhlédnutí), Notion podstránky videí a text pod `Moje poznámky`

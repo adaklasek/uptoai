@@ -14,7 +14,7 @@ Dvě části v jednom běhu: (A) nová videa z Adamovy historie YouTube založí
 Adam chce u videí jen klíčové myšlenky, ne přepisy a dlouhé texty. Co napíšeš ty, musí být krátké, jinak se v tom ztratí. Jeho text nikdy nepřepisuj.
 
 ## Kde co je
-- Notion stránka AI: `3bbe476002458006b20ac91edefb1bc5`, nadpis `### Videos from YT`. Pod ním jsou podstránky videí (nejnovější nahoře).
+- Notion stránka YouTube inspiration: `43ce47600245806ea2d8fa78ebf4af53` (v SelfDev, od 20.12.2026; dřív stránka AI). Podstránky videí jsou přímo na ní, nejstarší nahoře, nové se přidávají na konec.
 - Vzor stránky videa: `438e4760024580ad8f03f494a016934d` (Nick Saraev).
 - Znalost z videí (Obsidian): `Uptoai/Know-how/Poznatky z videí.md`.
 - Nápady na posty (Obsidian): `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md`, sekce `## 3. Mé vlastní nápady`. Zpracovává je Social Media agent.
@@ -24,10 +24,10 @@ Adam chce u videí jen klíčové myšlenky, ne přepisy a dlouhé texty. Co nap
 ## A. Nová videa
 1. V Chrome (Claude in Chrome) otevři nový tab `https://www.youtube.com/feed/history`. Přes javascript vytáhni záznamy z posledních 3 dnů: ID videa (11 znaků), název, délku, kanál, u čeho to jde i podíl zhlédnutí (šířka `#progress` v náhledu). Do výstupu JS nedávej celé URL s parametry (nástroj je blokuje), jen ID.
 2. Vyřaď: shorts, hudbu a mixy (music, mix, playlist, lofi, focus, ambient, „hudba“, délka nad 50 min bez mluveného obsahu), videa kratší než 3 min, čistou zábavu bez poučení, videa zhlédnutá pod 25 %, pokud podíl znáš. Ponech vše vzdělávací: AI, automatizace, byznys, prodej, marketing, produktivita, osobní rozvoj, finance a investice, sport a trénink.
-3. Duplicity: načti stránku AI (`notion-fetch`) a ID videí, která už mají podstránku (ID je v odkazu v názvu podstránky). Ty přeskoč.
+3. Duplicity: načti stránku YouTube inspiration (`notion-fetch`) a ID videí, která už mají podstránku. ID vytáhni z odkazu v názvu podstránky v jakémkoli tvaru (`youtube.com/watch?v=`, `m.youtube.com`, `youtu.be/`, s parametry `list`, `ra` apod.). Ty přeskoč. Adam občas přidá video ručně, to se počítá taky.
 4. Max 5 nových videí za běh, od nejstaršího.
 5. U každého videa získej přepis: otevři `https://www.youtube.com/watch?v=<ID>`, rozbal popis, klikni na tlačítko v `ytd-video-description-transcript-section-renderer`, počkej 5 s, posbírej text z `transcript-segment-view-model` nebo `ytd-transcript-segment-renderer .segment-text`, odstraň časové značky. Dlouhý text vlož do prázdného `<article>` na stránce (body vyčisti přes removeChild, innerHTML YouTube blokuje) a přečti ho přes `get_page_text`. Bez přepisu vycházej z názvu a popisu a do textu to napiš.
-6. Založ podstránku na stránce AI hned pod `### Videos from YT` (`notion-create-pages`, parent page_id stránky AI, position `after_content` s kotvou `### Videos from YT`). Bez ikony a bez emoji.
+6. Založ podstránku na stránce YouTube inspiration na konec (`notion-create-pages`, parent page_id `43ce47600245806ea2d8fa78ebf4af53`, bez position). Bez ikony a bez emoji.
    - Název: odkaz na video, tučně: `[<b>Název videa</b>](https://www.youtube.com/watch?v=<ID>)`
    - Obsah přesně takto:
 ```
@@ -43,7 +43,7 @@ Adam chce u videí jen klíčové myšlenky, ne přepisy a dlouhé texty. Co nap
 7. Zavři taby, které jsi otevřel.
 
 ## B. Adamovy poznámky
-1. Projdi všechny podstránky pod `### Videos from YT`. Poznámky = text pod `### Moje poznámky`. U starších stránek bez tohoto nadpisu ber jako poznámky celou stránku.
+1. Projdi všechny podstránky stránky YouTube inspiration. Poznámky = text pod `### Moje poznámky`. U starších stránek bez tohoto nadpisu ber jako poznámky celou stránku.
 2. Spočítej hash textu poznámek (sha256 z textu bez prázdných řádků). Když je text prázdný nebo hash stejný jako v `docs/youtube-stav.json`, stránku přeskoč. Hodnota začínající `rucne` znamená už zpracováno: jen ji přepiš skutečným hashem, bez dalších akcí.
 3. U nových nebo změněných poznámek:
    - **Revize:** přidej k stránce komentář (`notion-create-comment`, jen page_id): 2 až 4 krátké věty. Co je silné, co zpřesnit nebo doplnit, případně fakt, který je potřeba ověřit (ověř přes WebSearch). Na konec jedna věta, co jsi z poznámek udělal (viz níže). Text stránky neměň.
@@ -67,3 +67,4 @@ Adam chce u videí jen klíčové myšlenky, ne přepisy a dlouhé texty. Co nap
 
 ## Změny
 - 2026-12-20: vytvořeno (Adam chce videa z historie automaticky v Notionu a poznámky propsat do Uptoai).
+- 2026-12-20: videa přesunuta do Notion stránky YouTube inspiration v SelfDev (Adam).
