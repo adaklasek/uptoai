@@ -44,7 +44,7 @@ Tok: **1 + 2 + 3** (účty, příspěvky k replikaci, tvoje nápady) → agent z
 ## 3. Mé vlastní nápady
 Piš cokoli: větu, přepis hlasovky, odkaz. Detaily odsazeně pod bod, screenshot přes Ctrl+V. Agent při každém běhu (Po-Pá 6:47 a 15:47) vezme všechny nezaškrtnuté body, rozpracuje je do sekce 4 a bod zaškrtne s odkazem na podklad. Když něčemu nerozumí, připíše pod bod `> Otázka: ...`, odpověz pod to a bod nech nezaškrtnutý. Nebo napiš do chatu "zpracuj nápady na posty".
 
-- [ ] Příspěvek o tom, jak díky Obsidianu můžu pro AI držet kontext a řídit agenty
+- [x] Příspěvek o tom, jak díky Obsidianu můžu pro AI držet kontext a řídit agenty (hotovo 17.12., [[2026-12-17-obsidian-kontext-agenti]])
 - [ ] 
 
 ## 4. Rozpracované posty
@@ -52,6 +52,7 @@ Přehled vede agent po každém běhu. Každý post má podklad v `obsah/social/
 
 ### K sazbě (ke-grafice)
 (čekají, až se uvolní místo v 02_WORKINGS, limit 6 rozpracovaných designů; stav 8. 12.)
+- [[2026-12-17-obsidian-kontext-agenti]] Jak držím kontext agentů v Obsidianu (adam, nové 17. 12.)
 - [[2026-12-08-chatgpt-dots]] ChatGPT dots nově v EU na Plus (inspirace, nové 8. 12.)
 - [[2026-12-07-notion-notetaker]] Notion Notetaker: z callu rovnou úkoly (inspirace, nové 7. 12.)
 - [[2026-12-07-fakturoid-efaktura-sk]] eFaktúra na Slovensku od ledna 2027 (inspirace, nové 7. 12.)
