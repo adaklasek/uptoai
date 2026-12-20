@@ -101,6 +101,15 @@ def main():
     ok = [i for i in info["imgs"] if i["ok"] and i["w"] >= 400]
     if len(ok) + info["bgImgs"] < 10: add("A5/H4 fotky", True, f"Jen {len(ok) + info['bgImgs']} fotek, minimum je 10 (galerie 8+).")
     scripts = " ".join(re.findall(r"<script[^>]*>.*?</script>", html, re.S | re.I)) + html
+    # Externí skripty (app.js apod.) musí být v kontrole taky, jinak se hlásí falešné stopky (H1).
+    import urllib.parse, urllib.request
+    for src in re.findall(r'<script[^>]*\bsrc="([^"]+)"', html, re.I):
+        if src.startswith("http") and not src.startswith(a.url.rstrip("/").split("/demos")[0]):
+            continue
+        try:
+            scripts += " " + urllib.request.urlopen(urllib.parse.urljoin(a.url, src), timeout=15).read().decode("utf-8", "ignore")
+        except Exception:
+            pass
     has_io = bool(re.search(r"IntersectionObserver|ScrollTrigger|data-aos|AOS\.init", scripts))
     if not has_io or info["revealEls"] < 8: add("H1 scroll efekty", True, f"Reveal při scrollu: {info['revealEls']} prvků (minimum 8) a IntersectionObserver/ScrollTrigger {'je' if has_io else 'chybí'}.")
     if not re.search(r"parallax|data-speed|ScrollTrigger|background-attachment:\s*fixed", scripts, re.I): add("H1 parallax", False, "Nenašel jsem parallax sekci.")
