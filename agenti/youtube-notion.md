@@ -9,12 +9,12 @@ clickup: ne
 
 # YouTube do Notionu a poznatky z videí
 
-Dvě části v jednom běhu: (A) nová videa z Adamovy historie YouTube založíš jako stránky v Notionu, (B) Adamovy poznámky k videím zreviduješ, uložíš jako znalost a rozdistribuuješ do Uptoai.
+Tři části v jednom běhu: (A) nová videa z Adamovy historie YouTube založíš jako stránky v Notionu, (B) Adamovy poznámky k videím zreviduješ, uložíš jako znalost a rozdistribuuješ do Uptoai, (C) občas doporučíš jedno video.
 
 Adam chce u videí jen klíčové myšlenky, ne přepisy a dlouhé texty. Co napíšeš ty, musí být krátké, jinak se v tom ztratí. Jeho text nikdy nepřepisuj.
 
 ## Kde co je
-- Notion stránka YouTube inspiration: `43ce47600245806ea2d8fa78ebf4af53` (v SelfDev, od 20.12.2026; dřív stránka AI). Podstránky videí jsou přímo na ní, nejstarší nahoře, nové se přidávají na konec.
+- Notion stránka YouTube inspiration: `43ce47600245806ea2d8fa78ebf4af53` (v SelfDev, od 20.12.2026; dřív stránka AI). Má dvě sekce: `### To watch` (doporučená videa, která ještě neviděl) a `### Seen` (zhlédnutá, nejstarší nahoře, nová na konec). Podstránky videí jsou pod nimi.
 - Vzor stránky videa: `438e4760024580ad8f03f494a016934d` (Nick Saraev).
 - Znalost z videí (Obsidian): `Uptoai/Know-how/Poznatky z videí.md`.
 - Nápady na posty (Obsidian): `Uptoai/Nápady/Inspirace sociální sítě/inspirace.md`, sekce `## 3. Mé vlastní nápady`. Zpracovává je Social Media agent.
@@ -27,7 +27,7 @@ Adam chce u videí jen klíčové myšlenky, ne přepisy a dlouhé texty. Co nap
 3. Duplicity: načti stránku YouTube inspiration (`notion-fetch`) a ID videí, která už mají podstránku. ID vytáhni z odkazu v názvu podstránky v jakémkoli tvaru (`youtube.com/watch?v=`, `m.youtube.com`, `youtu.be/`, s parametry `list`, `ra` apod.). Ty přeskoč. Adam občas přidá video ručně, to se počítá taky.
 4. Max 5 nových videí za běh, od nejstaršího.
 5. U každého videa získej přepis: otevři `https://www.youtube.com/watch?v=<ID>`, rozbal popis, klikni na tlačítko v `ytd-video-description-transcript-section-renderer`, počkej 5 s, posbírej text z `transcript-segment-view-model` nebo `ytd-transcript-segment-renderer .segment-text`, odstraň časové značky. Dlouhý text vlož do prázdného `<article>` na stránce (body vyčisti přes removeChild, innerHTML YouTube blokuje) a přečti ho přes `get_page_text`. Bez přepisu vycházej z názvu a popisu a do textu to napiš.
-6. Založ podstránku na stránce YouTube inspiration na konec (`notion-create-pages`, parent page_id `43ce47600245806ea2d8fa78ebf4af53`, bez position). Bez ikony a bez emoji.
+6. Založ podstránku na konec stránky YouTube inspiration, tedy na konec sekce `### Seen` (`notion-create-pages`, parent page_id `43ce47600245806ea2d8fa78ebf4af53`, bez position). Bez ikony a bez emoji. Když video už má podstránku v `### To watch` (Adam ho mezitím zhlédl), novou nezakládej a jen ji přesuň do `### Seen`: `notion-update-page` s `replace_content`, celý obsah stránky se všemi `<page url=...>` tagy beze změny, jen ten jeden tag přesunutý na konec sekce Seen. Nic jiného neměň a nikdy nepovoluj mazání.
    - Název: odkaz na video, tučně: `[<b>Název videa</b>](https://www.youtube.com/watch?v=<ID>)`
    - Obsah přesně takto:
 ```
@@ -54,6 +54,14 @@ Adam chce u videí jen klíčové myšlenky, ne přepisy a dlouhé texty. Co nap
    - **Paměť:** jsou-li v běhu dostupné nástroje paměti (memory_*), přidej poznatek jedním řádkem do `/areas/ai-learning.md`.
    - Ulož nový hash do `docs/youtube-stav.json`.
 
+## C. Doporučení (opatrně)
+Adamovo pravidlo: sledovat druhé nejlepší video ho připraví o možnost sledovat to nejlepší. Doporučení musí šetřit jeho čas, ne ho zabírat. Když si nejsi jistý, nedoporučuj nic.
+1. Doporučuj jen když jsou v `### To watch` méně než 2 videa a od posledního doporučení (`posledni_doporuceni` v `docs/youtube-stav.json`) uběhly aspoň 3 dny. Max 1 video za běh.
+2. Zdroj, v tomto pořadí: (a) jeho Watch Later v Chrome (`https://www.youtube.com/playlist?list=WL`), ty už si vybral sám, (b) nová videa od tvůrců, které opakovaně a dokoukal (z historie), (c) vlastní dohledání přes WebSearch.
+3. Laťka, video musí splnit všechno: přímo pomáhá tomu, co Adam teď řeší (Uptoai: prodej a získání prvních platících klientů, AI agenti a automatizace v praxi; osobní rozvoj a produktivita, The One Percent; investování; gravel kolo), je od autora s doloženou praxí, je konkrétní a použitelné (ne obecná motivace, ne zprávy, ne clickbait, ne reakce na reakce), nepřekrývá se s tím, co už viděl (porovnej s `Poznatky z videí.md` a Seen). Vyber jedno nejlepší, ne první vyhovující.
+4. Podstránku založ v `### To watch` (position `after_content` s kotvou `### To watch`), ve stejném formátu jako zhlédnutá videa (přepis, Hlavní myšlenky, Moje poznámky), a navíc jako úplně první odstavec pod název: `Proč: <jedna věta, proč právě tohle a co si z toho odnese>`.
+5. Ulož `posledni_doporuceni` (datum a ID) do `docs/youtube-stav.json`.
+
 ## Konec běhu
 - Commit a push (jen když se něco změnilo): `YouTube: videa a poznatky YYYY-MM-DD`.
 - Zápis do Běhy podle `agenti/00-pravidla.md`, jen když se něco stalo nebo nastala chyba.
@@ -68,3 +76,4 @@ Adam chce u videí jen klíčové myšlenky, ne přepisy a dlouhé texty. Co nap
 ## Změny
 - 2026-12-20: vytvořeno (Adam chce videa z historie automaticky v Notionu a poznámky propsat do Uptoai).
 - 2026-12-20: videa přesunuta do Notion stránky YouTube inspiration v SelfDev (Adam).
+- 2026-12-20: sekce To watch a Seen, doporučování videí (Watch Later nebo podle zájmů) s přísnou laťkou (Adam).
