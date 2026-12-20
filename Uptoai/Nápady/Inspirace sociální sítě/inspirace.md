@@ -45,6 +45,8 @@ Tok: **1 + 2 + 3** (účty, příspěvky k replikaci, tvoje nápady) → agent z
 Piš cokoli: větu, přepis hlasovky, odkaz. Detaily odsazeně pod bod, screenshot přes Ctrl+V. Agent při každém běhu (Po-Pá 6:47 a 15:47) vezme všechny nezaškrtnuté body, rozpracuje je do sekce 4 a bod zaškrtne s odkazem na podklad. Když něčemu nerozumí, připíše pod bod `> Otázka: ...`, odpověz pod to a bod nech nezaškrtnutý. Nebo napiš do chatu "zpracuj nápady na posty".
 
 - [ ] Příspěvek o tom, jak díky Obsidianu můžu pro AI držet kontext a řídit agenty
+- [ ] Kvalitní zadání pro AI: když AI dáte word slop, vrátí word slop, výstup stojí na tom, jak dobře popíšete svůj systém a proces (z videa how I use my notebooks, Daniel Dalen, https://app.notion.com/p/438e4760024580b1b702f793190261da)
+- [ ] Proč byla ekonomka jedna z nejlepších škol, i když většinu znalostí nevyužiju: řízení AI agentů je manažerská práce (předat práci, definovat cíl, řídit agendu) (z videa how I use AI, Daniel Dalen, https://app.notion.com/p/438e4760024580c09723f844477e1d4d)
 - [ ] 
 
 ## 4. Rozpracované posty

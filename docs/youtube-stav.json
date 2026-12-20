@@ -1,8 +1,15 @@
 {
   "posledni_beh": "2026-12-20",
-  "poznamka": "zpracovane_poznamky: id Notion stránky videa -> hash textu Adamových poznámek. Stránka Nicka Saraeva zpracovaná ručně 16.12.2026.",
+  "poznamka": "zpracovane_poznamky: id Notion stránky videa -> sha256 z textu poznámek (každý řádek strip, bez prázdných řádků a '<p />', spojeno \\n). Hodnota rucne-* = zpracováno, příští běh jen přepíše skutečným hashem.",
   "zpracovane_poznamky": {
-    "438e4760024580ad8f03f494a016934d": "rucne-2026-12-16"
+    "438e4760024580ad8f03f494a016934d": "5a05d8563211ffdedda30074ec04bc41ccfe0cfbd150c3b2adc6a1d1e951305f",
+    "438e476002458061b57fc5640bb474cf": "rucne-2026-12-20",
+    "438e4760024580b1b702f793190261da": "rucne-2026-12-20",
+    "438e4760024580c09723f844477e1d4d": "rucne-2026-12-20"
   },
-  "posledni_doporuceni": null
+  "posledni_doporuceni": {
+    "datum": "2026-12-20",
+    "id": "7HM-rptYdTs",
+    "notion": "43ce4760024581d098b9d555b6ccf8b2"
+  }
 }
