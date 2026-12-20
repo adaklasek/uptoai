@@ -76,3 +76,4 @@ Tři ikony aplikací (Fotky, Zprávy, Brave) bez textu. Čti jako: vizuální st
 ## Použité slogany
 - 2026-12-03: A „Přestaňte přepisovat data“ (001), B „Další zaměstnanec není jediné řešení“ (002), C „Zatímco spíte“ (003)
 - 2026-12-04: D „Nejtěžší na automatizaci je začít“ (005), A „Trávíte hodiny denně rutinou?“ (006)
+- 2026-12-14: A „Děláte věci ručně? Platíte za to svým časem!“ (007), B „Škálujte příjmy, ne počet hodin.“ (008), D „Vaše konkurence už rutinu nedělá. A co vy?“ (009); naplánováno v Bufferu (addToQueue) po schválení v Canvě
