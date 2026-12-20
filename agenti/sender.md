@@ -6,7 +6,7 @@ platforma: n8n yRA3kCuQauHtzRME (https://n8n.uptoai.cz/workflow/yRA3kCuQauHtzRME
 spousti: každých 15 min, Po-Pá 9-18
 vstup: Status schvaleno, vyplněný email_draft a Email
 vystup: odeslaný e-mail z adam@uptoai.cz, Status sent, sent_at, thread_id
-limit: 5 leadů za běh
+limit: 5 leadů za běh (denní odesílání: 3 do 16.12., od 17.12.2026 5)
 predchozi: "[[mail-agent]]"
 ---
 

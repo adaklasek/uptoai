@@ -110,3 +110,32 @@ Formát `email_draft`: první řádek `Předmět: ...`, prázdný řádek, text,
 - Žádné vymyšlené detaily o firmě, o Adamovi ani o tom, jak se lead našel.
 - Chybí-li data pro větu, větu vynech. Žádné placeholdery.
 - Nikdy nic neodesílej a nikdy nic na adaklasek@gmail.com.
+
+## Psychologie e-mailu (od 16.12.2026, podle kurzu Umění komunikovat a prodávat, Vašek Tomanec)
+Zdroj jsou Adamovy poznámky v Notion (větev SelfDev, the_one_percent), ne celý kurz. Zapsáno do promptu v n8n (Prepare Prompt, `6ouvbgh8gAC13Ja8`).
+- Halo efekt: první věta je konkrétní a ukazuje, že jsi firmu viděl. Vezmi jednu věc z podkladů, žádné obecné komplimenty.
+- Rámování přes přínos: piš, co zákazník získá (víc času, víc klientů, klid), ne co uděláš technicky. Ztrátu popisuj jen tak, jak plyne z podkladů.
+- Potvrzení vlastního přesvědčení: pojmenuj, co majitel pravděpodobně už cítí ("asi Vám to zabírá čas"). Jedna věta stačí, nevnucuj názor.
+- Bez rizika: krok je malý a bez závazku. Žádný hovor na 10 minut, stačí odpověď ano, nebo telefon či e-mail.
+- Žádná cena, procento ani časový odhad úspor, pokud nejsou v podkladech (kotva a čísla).
+- Etika: žádná manipulace, falešná naléhavost ani nátlak. Co podklady nepodporují, neslibuj.
+- Oslovení neutrálně, když není jasné pohlaví kontaktu (nepiš "byste raději věnovala" bez důvodu).
+
+## Cold outreach standard (aktualizace 16.12.2026, ověřeno)
+Zdroje (2026, většinou vendoři, bere se jako směr, ne jistota): Instantly, Smartlead, Lemlist, Apollo, Martal, Reply.io.
+- Předmět 2 až 4 slova, malými písmeny, bez RE: a bez vykřičníků.
+- Délka 60 až 90 slov, nejvýš 5 vět. Krátké e-maily a obecně méně slov podle většiny zdrojů.
+- Bez odkazu, bez přílohy a bez trackingu v prvním e-mailu. Odkaz na demo až v odpovědi (doručitelnost).
+- Konkrétní signál z podkladů místo jména a obecné fráze. Relevance vyhrává nad osobním oslovením.
+- Jedno CTA, jedna otázka, odpověď jedním slovem nebo ano/ne.
+- Sledovat odpovědi (reply rate), ne otevření, protože Apple Mail předává pixely automaticky.
+- Benchmarky se mezi zdroji liší (1 až 5 %), proto se rozhodovat podle vlastních dat z pilotu.
+
+## Feedback od Adama (16.12.2026, zapracováno do promptu)
+- Osobní oslovení: jméno kontaktu, když je v podkladech. Kancelář nebo recepce (info@, recepce@ a podobně): požádej o předání kolegovi, který má na starosti web nebo rozvoj.
+- Bez konkrétní URL. Odkazuj slovy: "na Vašem webu", "u Vás".
+- Důvěra: jedna věta z praxe nebo z aktuálního dění v oboru. Obecně a pravdivě, žádná vymyšlená zkušenost, žádná čísla.
+- Předmět: 3 až 6 slov, konkrétní a vztažený na problém, vzbuzuje zvědavost nebo naléhavost. Zakázané obecné fráze typu "Automatizace pro firmy".
+- Konec: nenátlakový a zvědavý, vztažený na obor (např. "Ukážu Vám, jak jsme podobnému provozu pomohli..."). Bez čísel, pokud nejsou doložená.
+- Nikdy "hezký víkend", e-maily odcházejí v pracovní dny.
+- Bez odkazu v prvním e-mailu, podpis přidá Sender.
