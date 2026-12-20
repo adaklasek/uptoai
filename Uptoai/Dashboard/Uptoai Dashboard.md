@@ -1,3 +1,24 @@
+## Plán a fokus (PM)
+
+Aktualizováno 14.12.2026 (týdenní review, pondělí). Čísla z Airtable, Sheets `plan_kpi` a `behy`.
+
+**Stav proti plánu**
+- MRR: 2 000 Kč (1 klient, ordinace MUDr. Taraby). Cíl do 31. 12. 2026 je 0, do 31. 1. 2027 15 000 Kč.
+- Oslovení tento týden: 0 z cíle 50. Odpovědi 0. Nabídky 0.
+- Odeslané e-maily celkem: 4 (poslední 28. 10.). Ve stavu reminded 3, zavolat 0, replied 0.
+- Koncepty ve stavu `prepared` čekají na tebe: 220.
+
+**Úzké hrdlo: schvalování.** Výroba koncepťů je dost rychlá, ale žádný nový e-mail neodejde, dokud nepřepneš lead na `schvaleno`. Sender navíc posílá jen 1 e-mail denně (warmup), takže schvalovat stovky najednou nedává smysl. Stačí 5 až 10 nejlepších denně.
+
+**Dnes musíš (max 3)**
+1. Schval 5 nejlepších konceptů ve stavu `prepared` (přepni Status na `schvaleno`). [Airtable Leads](https://airtable.com/app2by9c8PSO1bKyi/tblSLScVF1xL0gILR)
+2. Napiš do Sheets `plan_kpi` (řádek 14. 12.), kolik oslovení proběhlo mimo systém minulý týden (LinkedIn, telefon, osobně). Jedno číslo stačí. [plan_kpi](https://docs.google.com/spreadsheets/d/1qS0Ei6yWnXFchSrfPabpHKJdICUGZ4ZCoM6y9rD-q0o)
+3. Vypiš 20 až 30 osobních kontaktů z vlastní sítě do jednoho zápisu, jak je v plánu. Z nich vyberu první hovory. [Plán 10k](https://github.com/adaklasek/uptoai/blob/main/docs/plan-10k.md)
+
+**Zadáno agentům dnes:** nic nového. Hrdlo je u tvého schvalování a osobního oslovování, agenti to neobejdou.
+
+_Dále: 3 leady ve stavu `reminded` čekají na hovor až po 2 dnech bez odpovědi (Lead follow-up je převede na `zavolat`)._
+
 ## Pro COO (inbox)
 
 Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) přečte, odpoví níže, roztřídí myšlenky a zadá práci agentům. Co chceš, aby se udělalo hned, napiš začínající `TODO:`.
