@@ -318,6 +318,17 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Kontrola: Adam schvaluje drafty v Bufferu. Bez Bufferu ukládá koncept do `social/koncepty/`.
 - Stav: aktivní. Chybí: Buffer konektor nebo BUFFER_API_KEY, APIFY_TOKEN (volitelně). ManyChat zprovozněn 2.12.2026.
 
+**YouTube do Notionu** (od 20.12.2026)
+- Účel: nová vzdělávací videa z Adamovy historie YouTube založí jako stránky v Notionu (AI, Videos from YT; název = odkaz na video, Hlavní myšlenky, Moje poznámky) a Adamovy poznámky propíše do Uptoai.
+- Platforma a ID: Claude úloha `trig_01PTFzPJHZvPVTDYidbK3xPV` ([otevřít](https://claude.ai/code/routines/trig_01PTFzPJHZvPVTDYidbK3xPV)), běží na Adamově počítači (Claude in Chrome kvůli historii a přepisům, cloud IP YouTube blokuje)
+- Spouštěč: denně 21:13; když je počítač vypnutý, další běh dožene poslední 3 dny
+- Vstup: youtube.com/feed/history (bez hudby, shorts, zábavy, pod 3 min a pod 25 % zhlédnutí), Notion podstránky videí a text pod `Moje poznámky`
+- Výstup: Notion stránky videí; k nové poznámce komentář s revizí v Notionu, zápis do `Uptoai/Know-how/Poznatky z videí.md`, nápad na post do `inspirace.md` sekce 3 (zpracuje Social Media agent), úkol `agent:coo` když se mění práce agentů, Slack DM připomínka jen na Adamův pokyn v poznámce
+- Limit: 5 nových videí za běh, stav v `docs/youtube-stav.json`
+- Prompt: `agenti/youtube-notion.md`
+- Kontrola: Adam čte stránky v Notionu, nic se nepublikuje ven
+- Stav: aktivní od 20.12.2026
+
 **Instagram Outreach Agent**
 - Účel: najde 10 IG profilů dle oboru dne a připraví DM.
 - Platforma: Claude úloha `trig_01Tk9xZukqbL6rWCeASwBFmB`
