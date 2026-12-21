@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MUDr. Karel Zezula, zubní ordinace Ostrava-Poruba</title>
+<meta name="description" content="Zubní ordinace MUDr. Karela Zezuly v Ostravě-Porubě. Prevence, hygiena, výplně, korunky, náhrady, dětská stomatologie. Online objednání termínu.">
+<link rel="canonical" href="https://uptoai.cz/demos/klienti/zezula/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"MUDr. Karel Zezula","legalName":"Proesthetic K+P s.r.o.","description":"Zubní ordinace v Ostravě-Porubě: prevence, dentální hygiena, estetická stomatologie, korunky, můstky, snímatelné náhrady, lokální fluoridace dětí.","url":"https://uptoai.cz/demos/klienti/zezula/","telephone":"+420596914633","email":"zezula@email.cz","address":{"@type":"PostalAddress","streetAddress":"U Vozovny 1115","addressLocality":"Ostrava-Poruba","postalCode":"708 00","addressCountry":"CZ"},"identifier":"04002539","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"07:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"07:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"07:00","closes":"13:00"}],"availableService":[{"@type":"MedicalProcedure","name":"Preventivní prohlídka a dentální hygiena"},{"@type":"MedicalProcedure","name":"Bílé plomby"},{"@type":"MedicalProcedure","name":"Bělení zubů"},{"@type":"MedicalProcedure","name":"Korunky a keramické můstky"},{"@type":"MedicalProcedure","name":"Snímatelné náhrady"},{"@type":"MedicalProcedure","name":"Lokální fluoridace dětí"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Které pojišťovny ordinace přijímá?","acceptedAnswer":{"@type":"Answer","text":"Ordinace smluvně spolupracuje s VZP, VoZP, ČPZP, OZP, ZP MV ČR a RBP."}},
+{"@type":"Question","name":"Jak se objednám?","acceptedAnswer":{"@type":"Answer","text":"Termín můžete poslat přes formulář na webu nebo zavolat na +420 596 914 633 v otevírací době."}},
+{"@type":"Question","name":"Ošetřujete děti?","acceptedAnswer":{"@type":"Answer","text":"Ano. Ordinace nabízí lokální fluoridaci dětí a prevenci zubního kazu."}},
+{"@type":"Question","name":"Přijímáte nové pacienty?","acceptedAnswer":{"@type":"Answer","text":"Podle katalogu stomatologů přijímá ordinace pouze rodinné příslušníky stávajících pacientů. Přesné podmínky ověřte telefonicky."}},
+{"@type":"Question","name":"Bělíte zuby?","acceptedAnswer":{"@type":"Answer","text":"Ano, ordinace nabízí bělení zubů a estetické úpravy bílými výplněmi."}}
+]}
+</script>
+<style>
+:root{--white:#FFFFFF;--blue:#1A6B9A;--teal:#0BBFA6;--ink:#1C2B3A;--soft:#F3F7FA;--line:#DDE7EE}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Open Sans",system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:16px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.2;font-weight:700}
+a{color:var(--blue)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:8px;font-family:Montserrat,sans-serif;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease,color .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(26,107,154,.28);background:var(--teal);border-color:var(--teal)}
+.btn.ghost{background:transparent;color:var(--blue)}
+.btn.ghost:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.btn svg{width:18px;height:18px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);transition:box-shadow .3s ease}
+header.scrolled{box-shadow:0 6px 18px rgba(28,43,58,.08)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:Montserrat,sans-serif;font-weight:700;color:var(--blue);text-decoration:none;font-size:17px;letter-spacing:.2px}
+.logo span{color:var(--ink);font-weight:500}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;margin-left:24px;position:relative;padding:4px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--teal);transition:width .3s ease}
+nav a:hover::after{width:100%}
+nav a:hover{color:var(--blue)}
+.phone{font-family:Montserrat,sans-serif;font-weight:600;color:var(--blue);text-decoration:none;font-size:15px;transition:color .2s}
+.phone:hover{color:var(--teal)}
+.hero{position:relative;min-height:86vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--ink)}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.02);transition:opacity 1.6s ease,transform 6s ease}
+.slides img.on{opacity:1;transform:scale(1.12)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,43,58,.88) 0%,rgba(28,43,58,.55) 55%,rgba(28,43,58,.3) 100%)}
+.hero .wrap{position:relative;z-index:2}
+.eyebrow{font-family:Montserrat,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--teal);font-weight:600;margin-bottom:14px}
+.hero h1{font-size:clamp(32px,5vw,56px);max-width:720px;margin-bottom:18px}
+.hero p.lead{font-size:18px;max-width:600px;opacity:.92;margin-bottom:30px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero .btn.ghost{color:#fff;border-color:#fff}
+.hero .btn.ghost:hover{background:#fff;color:var(--ink)}
+.counters{background:var(--soft);padding:50px 0;border-bottom:1px solid var(--line)}
+.counters .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.num{font-family:Montserrat,sans-serif;font-size:44px;font-weight:700;color:var(--blue)}
+.counters small{display:block;color:#5a6b7a;font-size:14px;margin-top:4px}
+section{padding:90px 0}
+.head{max-width:640px;margin-bottom:46px}
+.head h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:12px}
+.head p{color:#4f5f6e}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(28,43,58,.12);border-color:var(--teal)}
+.ico{width:52px;height:52px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--blue);transition:background-color .3s ease,color .3s ease}
+.card:hover .ico{background:var(--teal);color:#fff}
+.ico svg{width:26px;height:26px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{font-size:15px;color:#4f5f6e}
+.reserve{background:var(--ink);color:#fff}
+.reserve .head p{color:#c9d6e0}
+.reserve .head h2{color:#fff}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px;background:#fff;color:var(--ink);padding:34px;border-radius:14px;max-width:820px}
+.form label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.form input,.form select{width:100%;padding:12px 14px;border:1px solid #c8d5df;border-radius:8px;font:inherit;background:#fff;transition:border-color .2s,box-shadow .2s}
+.form input:focus,.form select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(11,191,166,.2)}
+.form .full{grid-column:1/-1}
+.form .err{color:#b3261e;font-size:13px;min-height:18px;margin-top:4px}
+.form .btn{justify-content:center;width:100%}
+.form .note{font-size:13px;color:#5a6b7a}
+.thanks{display:none;background:#fff;color:var(--ink);padding:34px;border-radius:14px;max-width:820px}
+.thanks.show{display:block;animation:fadeUp .6s ease both}
+.thanks h3{font-size:22px;margin-bottom:8px;color:var(--blue)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.marquee{overflow:hidden;background:var(--white);border-bottom:1px solid var(--line);padding:22px 0}
+.track{display:flex;gap:64px;width:max-content;animation:slide 26s linear infinite}
+.track span{font-family:Montserrat,sans-serif;font-weight:600;color:#7b8c9b;font-size:18px;white-space:nowrap}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{border-radius:14px;box-shadow:0 20px 40px rgba(28,43,58,.15);transition:transform .6s ease}
+.split img:hover{transform:scale(1.02)}
+.sticky{position:sticky;top:110px}
+.list{list-style:none;margin-top:18px}
+.list li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative;transition:padding-left .3s ease}
+.list li:hover{padding-left:38px}
+.list li::before{content:"";position:absolute;left:0;top:18px;width:14px;height:14px;border-radius:50%;background:var(--teal)}
+.par{position:relative;height:460px;overflow:hidden}
+.par img{position:absolute;left:0;top:-15%;width:100%;height:130%;object-fit:cover;will-change:transform}
+.par .veil{position:absolute;inset:0;background:rgba(26,107,154,.55);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:20px}
+.par h2{font-size:clamp(24px,3.6vw,40px);max-width:760px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gallery figure{overflow:hidden;border-radius:10px;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s ease}
+.gallery figure:hover img{transform:scale(1.1);filter:brightness(1.05)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{width:100%;border-collapse:collapse;margin-top:16px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr{transition:background-color .2s}
+.hours tr:hover{background:var(--soft)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-family:Montserrat,sans-serif;font-weight:600;font-size:16px;list-style:none;transition:color .2s}
+.faq summary:hover{color:var(--blue)}
+.faq summary::-webkit-details-marker{display:none}
+.faq p{margin-top:10px;color:#4f5f6e}
+.faq details[open] summary{color:var(--blue)}
+footer{background:var(--ink);color:#c9d6e0;padding:56px 0 30px;font-size:14px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;font-family:Montserrat,sans-serif;font-size:15px;margin-bottom:10px}
+footer a{color:#c9d6e0;text-decoration:none;transition:color .2s}
+footer a:hover{color:var(--teal)}
+footer .credit{margin-top:36px;padding-top:20px;border-top:1px solid #33465a;font-size:12px;color:#8ea2b4}
+.to-top{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;background:var(--blue);color:#fff;border:0;cursor:pointer;opacity:0;transform:translateY(12px);transition:opacity .3s ease,transform .3s ease,background-color .2s;z-index:60}
+.to-top.show{opacity:1;transform:none}
+.to-top:hover{background:var(--teal)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+.split-l{opacity:0;transform:translateX(-30px);transition:opacity .9s ease,transform .9s ease}
+.split-r{opacity:0;transform:translateX(30px);transition:opacity .9s ease,transform .9s ease}
+.split-l.in,.split-r.in{opacity:1;transform:none}
+.words span{display:inline-block;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
+.words.in span{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.split-l,.split-r,.words span{opacity:1;transform:none}.slides img:first-child{opacity:1}}
+@media (max-width:900px){nav{display:none}.cards{grid-template-columns:1fr 1fr}.split,.visit,footer .cols{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.sticky{position:static}.counters .grid{grid-template-columns:1fr 1fr 1fr}}
+@media (max-width:600px){section{padding:64px 0}.cards{grid-template-columns:1fr}.form{grid-template-columns:1fr;padding:22px}.par{height:340px;overflow:hidden}.par img{top:0;height:100%}.phone{font-size:14px}.num{font-size:34px}}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top">MUDr. Karel Zezula <span>zubní ordinace</span></a>
+    <nav>
+      <a href="#sluzby">Služby</a>
+      <a href="#rezervace">Objednání</a>
+      <a href="#ordinace">Ordinace</a>
+      <a href="#faq">Dotazy</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="phone" href="tel:+420596914633">+420 596 914 633</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Úvod">
+  <div class="slides" aria-hidden="true">
+    <img class="on" src="img/foto-1.webp" alt="">
+    <img src="img/foto-9.webp" alt="">
+    <img src="img/foto-11.webp" alt="">
+  </div>
+  <div class="wrap">
+    <p class="eyebrow">Ostrava-Poruba, U Vozovny 1115</p>
+    <h1>Zubní ordinace v Ostravě-Porubě</h1>
+    <p class="lead">Prevence, hygiena, výplně, korunky a náhrady, dětská stomatologie. Ordinace je otevřená od 7:00 a spolupracuje s šesti zdravotními pojišťovnami.</p>
+    <div class="actions">
+      <a class="btn" href="#rezervace">Objednat termín
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn ghost" href="tel:+420596914633">Zavolat na +420 596 914 633</a>
+    </div>
+  </div>
+</section>
+
+<div class="counters">
+  <div class="wrap grid">
+    <div class="reveal"><div class="num" data-count="6">0</div><small>zdravotních pojišťoven</small></div>
+    <div class="reveal d1"><div class="num" data-count="5">0</div><small>pracovních dní v týdnu</small></div>
+    <div class="reveal d2"><div class="num" data-count="7">0</div><small>hodina, kdy ordinace otevírá (7:00)</small></div>
+  </div>
+</div>
+
+<div class="marquee" aria-label="Pojišťovny">
+  <div class="track">
+    <span>VZP</span><span>VoZP</span><span>ČPZP</span><span>OZP</span><span>ZP MV ČR</span><span>RBP</span>
+    <span>VZP</span><span>VoZP</span><span>ČPZP</span><span>OZP</span><span>ZP MV ČR</span><span>RBP</span>
+  </div>
+</div>
+
+<section id="sluzby">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Co v ordinaci ošetřujeme</h2>
+      <p>Od preventivní prohlídky přes léčbu až po náhrady. Každý výkon je popsaný tak, jak ho u nás provádíme.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-3 0-5 2-5 5 0 4 1 7 2 10 .5 2 2 3 3 3s1.5-1.5 2-3l1-3 1 3c.5 1.5 1 3 2 3s2.5-1 3-3c1-3 2-6 2-10 0-3-2-5-5-5z"/></svg></div>
+        <h3>Prevence a dentální hygiena</h3>
+        <p>Preventivní prohlídka, odstranění zubního kamene a instruktáž, jak čistit zuby doma.</p>
+      </article>
+      <article class="card reveal d1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg></div>
+        <h3>Bílé plomby a estetika</h3>
+        <p>Plomby v barvě zubu a estetické úpravy předních zubů. Součástí je zubní CAD/CAM vybavení ordinace.</p>
+      </article>
+      <article class="card reveal d2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/></svg></div>
+        <h3>Bělení zubů</h3>
+        <p>Profesionální bělení zubů v ordinaci. Před zákrokem vždy proběhne vyšetření.</p>
+      </article>
+      <article class="card reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="7" width="16" height="10" rx="3"/><path d="M8 12h8"/></svg></div>
+        <h3>Korunky a keramické můstky</h3>
+        <p>Protetická řešení z keramiky pro poškozené a chybějící zuby.</p>
+      </article>
+      <article class="card reveal d1">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 9c0-3 3-5 7-5s7 2 7 5-3 4-3 8h-8c0-4-3-5-3-8z"/></svg></div>
+        <h3>Snímatelné náhrady</h3>
+        <p>Snímatelné zubní náhrady pro nahrazení více chybějících zubů.</p>
+      </article>
+      <article class="card reveal d2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg></div>
+        <h3>Děti a lokální fluoridace</h3>
+        <p>Lokální fluoridace dětí jako prevence zubního kazu. Ošetřujeme i nejmenší pacienty.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="reserve" id="rezervace">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Objednání termínu online</h2>
+      <p>Vyberte službu, den a čas z otevírací doby. Ozveme se vám s potvrzením termínu.</p>
+    </div>
+    <form class="form reveal" id="booking" novalidate>
+      <div>
+        <label for="sluzba">Služba</label>
+        <select id="sluzba" required>
+          <option value="">Vyberte službu</option>
+          <option>Preventivní prohlídka a hygiena</option>
+          <option>Bílé plomby</option>
+          <option>Bělení zubů</option>
+          <option>Korunky a můstky</option>
+          <option>Snímatelné náhrady</option>
+          <option>Fluoridace dětí</option>
+          <option>Jiná služba, popíšu v poznámce</option>
+        </select>
+        <div class="err" data-for="sluzba"></div>
+      </div>
+      <div>
+        <label for="den">Preferovaný den</label>
+        <input id="den" type="date" required>
+        <div class="err" data-for="den"></div>
+      </div>
+      <div>
+        <label for="cas">Preferovaný čas</label>
+        <select id="cas" required>
+          <option value="">Vyberte čas</option>
+          <option>7:00</option><option>7:30</option><option>8:00</option><option>8:30</option><option>9:00</option><option>9:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option>
+        </select>
+        <div class="err" data-for="cas"></div>
+      </div>
+      <div>
+        <label for="jmeno">Jméno a příjmení</label>
+        <input id="jmeno" type="text" autocomplete="name" required>
+        <div class="err" data-for="jmeno"></div>
+      </div>
+      <div>
+        <label for="tel">Telefon</label>
+        <input id="tel" type="tel" autocomplete="tel" required>
+        <div class="err" data-for="tel"></div>
+      </div>
+      <div class="full">
+        <label for="mail">E-mail</label>
+        <input id="mail" type="email" autocomplete="email" required>
+        <div class="err" data-for="mail"></div>
+      </div>
+      <div class="full">
+        <label for="pozn">Poznámka (nepovinné)</label>
+        <input id="pozn" type="text" placeholder="Například pojišťovna nebo důvod návštěvy">
+      </div>
+      <div class="full">
+        <button class="btn" type="submit">Odeslat žádost o termín</button>
+        <p class="note" style="margin-top:10px">Žádost je nezávazná. Termín je potvrzen až po našem telefonickém nebo e-mailovém potvrzení.</p>
+      </div>
+    </form>
+    <div class="thanks" id="thanks" role="status">
+      <h3>Děkujeme, ozveme se</h3>
+      <p>Vaši žádost jsme přijali. Ozveme se vám na telefon nebo e-mail s potvrzením termínu.</p>
+    </div>
+  </div>
+</section>
+
+<div class="par">
+  <img src="img/foto-6.webp" alt="Keramická korunka a model chrupu">
+  <div class="veil"><h2 class="words" id="quote">Ošetření, které dává smysl, a čas, který respektujeme</h2></div>
+</div>
+
+<section id="ordinace">
+  <div class="wrap split">
+    <div class="split-l">
+      <img src="img/foto-7.webp" alt="Zubař při práci s rukavicemi" loading="lazy">
+    </div>
+    <div class="split-r sticky">
+      <p class="eyebrow" style="color:var(--blue)">O ordinaci</p>
+      <h2 style="font-size:clamp(26px,3.4vw,36px);margin-bottom:14px">MUDr. Karel Zezula</h2>
+      <p style="color:#4f5f6e">Zubní ordinace v Ostravě-Porubě. Vedle léčby a prevence ordinace nabízí estetickou stomatologii a vlastní zubní CAD/CAM vybavení, které se používá při výrobě korunek a výplní.</p>
+      <ul class="list">
+        <li>Komplexní stomatologická péče pro dospělé i děti</li>
+        <li>Záchovná a estetická stomatologie, protetika</li>
+        <li>Dentální hygienistka pro prevenci a čištění</li>
+        <li>Spolupráce se šesti zdravotními pojišťovnami</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding:0">
+  <div class="wrap">
+    <div class="gallery" id="galerie">
+      <figure class="reveal"><img src="img/foto-1.webp" alt="Ošetřovna ordinace" loading="lazy"></figure>
+      <figure class="reveal d1"><img src="img/foto-2.webp" alt="Vyšetření pacienta" loading="lazy"></figure>
+      <figure class="reveal d2"><img src="img/foto-3.webp" alt="Nástroje pro dentální hygienu" loading="lazy"></figure>
+      <figure class="reveal d3"><img src="img/foto-4.webp" alt="Úsměv po bělení" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/foto-5.webp" alt="Dítě u zubaře" loading="lazy"></figure>
+      <figure class="reveal d1"><img src="img/foto-8.webp" alt="Spokojený pacient" loading="lazy"></figure>
+      <figure class="reveal d2"><img src="img/foto-9.webp" alt="Křeslo ošetřovny" loading="lazy"></figure>
+      <figure class="reveal d3"><img src="img/foto-10.webp" alt="Zubař se usmívá" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="wrap visit">
+    <div class="reveal">
+      <h2 style="font-size:clamp(26px,3.4vw,36px);margin-bottom:14px">Otevírací doba a kontakt</h2>
+      <table class="hours">
+        <tr><td>Pondělí</td><td>7:00 až 17:00</td></tr>
+        <tr><td>Úterý</td><td>7:00 až 16:00</td></tr>
+        <tr><td>Středa</td><td>7:00 až 13:00</td></tr>
+        <tr><td>Čtvrtek</td><td>7:00 až 17:00</td></tr>
+        <tr><td>Pátek</td><td>7:00 až 13:00</td></tr>
+      </table>
+      <p style="margin-top:24px"><strong>Adresa:</strong> U Vozovny 1115, 708 00 Ostrava-Poruba</p>
+      <p><strong>Telefon:</strong> <a href="tel:+420596914633">+420 596 914 633</a></p>
+      <p><strong>E-mail:</strong> <a href="mailto:zezula@email.cz">zezula@email.cz</a></p>
+      <p style="margin-top:22px"><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=U+Vozovny+1115+Ostrava-Poruba">Otevřít v Mapách</a></p>
+    </div>
+    <div class="reveal d1" id="faq">
+      <h2 style="font-size:clamp(26px,3.4vw,36px);margin-bottom:14px">Časté dotazy</h2>
+      <div class="faq">
+        <details><summary>Které pojišťovny ordinace přijímá?</summary><p>Ordinace spolupracuje s VZP, VoZP, ČPZP, OZP, ZP MV ČR a RBP.</p></details>
+        <details><summary>Jak se objednám?</summary><p>Pošlete žádost přes formulář na této stránce, nebo zavolejte na +420 596 914 633 v otevírací době.</p></details>
+        <details><summary>Ošetřujete děti?</summary><p>Ano. Nabízíme lokální fluoridaci dětí a prevenci zubního kazu.</p></details>
+        <details><summary>Přijímáte nové pacienty?</summary><p>Podle katalogu stomatologů přijímá ordinace pouze rodinné příslušníky stávajících pacientů. Přesné podmínky ověřte telefonicky.</p></details>
+        <details><summary>Bělíte zuby?</summary><p>Ano, nabízíme bělení zubů. Před zákrokem proběhne vyšetření.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>MUDr. Karel Zezula</h4>
+        <p>Zubní ordinace, Proesthetic K+P s.r.o.<br>IČO 04002539<br>U Vozovny 1115, 708 00 Ostrava-Poruba</p>
+      </div>
+      <div>
+        <h4>Ordinace</h4>
+        <p><a href="#sluzby">Služby</a><br><a href="#rezervace">Objednání</a><br><a href="#faq">Časté dotazy</a></p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <p><a href="tel:+420596914633">+420 596 914 633</a><br><a href="mailto:zezula@email.cz">zezula@email.cz</a></p>
+      </div>
+    </div>
+    <div class="credit">Fotografie: Unsplash (Navy Medicine, TDG Philippines, Ozkan Guner, Lesly Juarez, lafayett zapata montero, Bogdan condr, SoyBreno, Kamal Hoseinianzade, Benyamin Bohlouli, Divaris Shirichena, Quang Tri NGUYEN)</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Zpět nahoru">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Slideshow v hero
+  var imgs = document.querySelectorAll('.slides img'), k = 0;
+  if (!reduce && imgs.length > 1) setInterval(function(){
+    imgs[k].classList.remove('on'); k = (k + 1) % imgs.length; imgs[k].classList.add('on');
+  }, 5000);
+
+  // Sticky header a tlačítko nahoru
+  var header = document.getElementById('top'), toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    header.classList.toggle('scrolled', window.scrollY > 10);
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'}); });
+
+  // Reveal při scrollu
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold: 0.15});
+  document.querySelectorAll('.reveal, .split-l, .split-r').forEach(function(el){ io.observe(el); });
+
+  // Rozpad nadpisu po slovech
+  var q = document.getElementById('quote');
+  var words = q.textContent.trim().split(' ');
+  q.innerHTML = words.map(function(w){ return '<span>' + w + '</span>'; }).join(' ');
+  q.classList.add('words');
+  var qio = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) {
+        q.classList.add('in');
+        q.querySelectorAll('span').forEach(function(s, i){ s.style.transitionDelay = (i * 0.09) + 's'; });
+        qio.disconnect();
+      }
+    });
+  }, {threshold: 0.4});
+  qio.observe(q);
+
+  // Počítadla
+  var cio = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      var el = e.target, end = +el.getAttribute('data-count'), t0 = null, dur = reduce ? 1 : 1100;
+      function step(ts){ if (!t0) t0 = ts; var p = Math.min((ts - t0) / dur, 1); el.textContent = Math.round(end * p); if (p < 1) requestAnimationFrame(step); }
+      requestAnimationFrame(step); cio.unobserve(el);
+    });
+  }, {threshold: 0.6});
+  document.querySelectorAll('[data-count]').forEach(function(el){ cio.observe(el); });
+
+  // Parallax pásu
+  var par = document.querySelector('.par img');
+  window.addEventListener('scroll', function(){
+    if (reduce) return;
+    var r = par.parentElement.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    par.style.transform = 'translateY(' + ((r.top / window.innerHeight) * -40) + 'px)';
+  }, {passive:true});
+
+  // Formulář s validací a potvrzením
+  var form = document.getElementById('booking'), thanks = document.getElementById('thanks');
+  function setErr(id, msg){ var el = form.querySelector('[data-for="' + id + '"]'); if (el) el.textContent = msg; }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var ok = true;
+    ['sluzba','den','cas','jmeno','tel','mail'].forEach(function(id){ setErr(id, ''); });
+    var f = {sluzba: form.sluzba.value, den: form.den.value, cas: form.cas.value, jmeno: form.jmeno.value.trim(), tel: form.tel.value.trim(), mail: form.mail.value.trim()};
+    if (!f.sluzba) { setErr('sluzba','Vyberte službu.'); ok = false; }
+    if (!f.den) { setErr('den','Vyberte den.'); ok = false; }
+    if (!f.cas) { setErr('cas','Vyberte čas.'); ok = false; }
+    if (f.jmeno.length < 3) { setErr('jmeno','Zadejte jméno a příjmení.'); ok = false; }
+    if (!/^(\+420)?\s?\d{3}\s?\d{3}\s?\d{3}$/.test(f.tel)) { setErr('tel','Zadejte české telefonní číslo.'); ok = false; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.mail)) { setErr('mail','Zadejte platný e-mail.'); ok = false; }
+    if (!ok) return;
+    form.hidden = true; thanks.classList.add('show');
+    thanks.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'});
+  });
+})();
+</script>
+</body>
+</html>
