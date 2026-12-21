@@ -10,18 +10,58 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "AutoRepair",
-  "name": "Komplet autoslužby s.r.o.",
-  "telephone": "+420704006060",
-  "email": "kompletautosluzby@email.cz",
-  "address": {"@type": "PostalAddress", "streetAddress": "Těšínská", "addressLocality": "Ostrava", "addressCountry": "CZ"},
-  "openingHours": "Po-Ne po telefonické dohodě",
-  "sameAs": ["https://www.facebook.com/kompletautosluzby", "https://g.page/kompletautosluzby"],
-  "description": "Autoservis, pneuservis, poradna a náhradní díly. Opravy vozidel všech značek.",
-  "vatID": "IČ 11857731"
-}
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Komplet autoslužby s.r.o.",
+    "telephone": "+420704006060",
+    "email": "kompletautosluzby@email.cz",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Těšínská",
+      "addressLocality": "Ostrava",
+      "addressCountry": "CZ"
+    },
+    "openingHours": "Po-Ne po telefonické dohodě",
+    "sameAs": [
+      "https://www.facebook.com/kompletautosluzby",
+      "https://g.page/kompletautosluzby"
+    ],
+    "description": "Autoservis, pneuservis, poradna a náhradní díly. Opravy vozidel všech značek.",
+    "vatID": "IČ 11857731"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Opravujete vozidla všech značek?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ano, přijmeme vozidla všech značek. Stačí zavolat nebo napsat na WhatsApp."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Děláte i pneuservis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ano, součástí služeb je pneuservis."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kde nás najdete?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ostrava, ul. Těšínská. Přesnou adresu a otevírací dobu ověřte telefonicky, provoz je po domluvě."
+        }
+      }
+    ]
+  }
+]
 </script>
 <style>
 :root{
@@ -195,6 +235,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   .hero .ctas .btn{width:100%;justify-content:center}
 }
 </style>
+<style>.faq-sec{padding:72px 0;background:#f4f5f7}.faq-sec h2{font-family:"Barlow Condensed",sans-serif;font-size:40px;margin:0 0 24px}.faq-sec details{background:#fff;border-left:4px solid #ff6a00;padding:16px 20px;margin:0 0 12px}.faq-sec summary{cursor:pointer;font-weight:700}.faq-sec p{margin:10px 0 0}</style>
 </head>
 <body>
 
@@ -298,7 +339,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
     <div class="steps">
       <div class="step reveal"><b>1. Zavoláte nebo napíšete</b><span>Popíšete závadu nebo servis. Řekneme, kdy můžete přijet.</span></div>
       <div class="step reveal d1"><b>2. Diagnostika a odhad</b><span>Zjistíme příčinu a napíšeme, co je potřeba udělat a jaké díly budou stát.</span></div>
-      <div class="step reveal d2"><b>3. Oprava podle domluvy</b><span>Bez vaší domluvy nic nenavyšujeme. Co se změní během opravy, nejdřív konzultujeme.</span></div>
+      <div class="step reveal d2"><b>3. Oprava podle domluvy</b><span>Cenu řekneme předem. Pokud se rozsah opravy změní, nejdřív se domluvíme.</span></div>
       <div class="step reveal d3"><b>4. Předání vozu</b><span>Vysvětlíme, co jsme opravili a co hlídat dál, a vrátíme auto.</span></div>
     </div>
   </div>
@@ -344,6 +385,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   </div>
 </section>
 
+<section id="faq" class="faq-sec"><div class="wrap"><h2 class="reveal">Časté dotazy</h2><details class="reveal"><summary>Opravujete vozidla všech značek?</summary><p>Ano, přijmeme vozidla všech značek. Stačí zavolat nebo napsat na WhatsApp.</p></details><details class="reveal"><summary>Děláte i pneuservis?</summary><p>Ano, součástí služeb je pneuservis.</p></details><details class="reveal"><summary>Kde nás najdete?</summary><p>Ostrava, ul. Těšínská. Přesnou adresu a otevírací dobu ověřte telefonicky, provoz je po domluvě.</p></details></div></section>
 <section class="contact" id="kontakt">
   <div class="wrap grid">
     <div>
