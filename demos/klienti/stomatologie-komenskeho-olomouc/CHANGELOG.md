@@ -6,3 +6,7 @@
 - Přidán FAQPage JSON-LD (5 otázek a odpovědí, všechno z dossieru). Viditelné FAQ doplněno o "Kde ordinace sídlí?" a "Kdy máte otevřeno?".
 - Meta description: opravena chybná značka (chyběl atribut content, byl uzavřen jako </meta>), nově 149 znaků a obsahuje zubní ordinaci Olomouc, kořenové kanálky, estetickou stomatologii a Komenského 885/20.
 - Mobil (390 px): všechny texty pod 13 px zvětšeny (eyebrow a popisky galerie na 13,6 px). Ověřeno měřením v prohlížeči, 0 textů pod 13 px.
+
+## Kolo 3 (Web Builder, 21.12.2026, oprava QA kola 2)
+- Obrázek u13.jpg: odstraněn loading="lazy" u obou výskytů (QA: nenačítal se v headless prohlížeči).
+- Druhý výskyt u13 v plnošířkovém pásu nahrazen fotkou img/u14.jpg (Kari Bjorn Photography, Unsplash, zubní ordinace), přidán zápis do manifest.tsv a do patičky.
