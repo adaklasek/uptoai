@@ -17,3 +17,13 @@
 - Efekty: hero slideshow (5 s), reveal při scrollu, rozdělený nadpis, marquee, parallax, lightbox galerie, sticky CTA na mobilu.
 - Formulář poptávky: po odeslání potvrzení "Děkujeme, ozveme se".
 - noindex, JSON-LD HairSalon, jeden H1 s oborem a městem.
+
+## Kolo 3 (21.12.2026, Web Builder, oprava stopek z QA kola 2)
+- Odstraněn AI patos v hero ("v klidu") a nepodložený přívlastek "moderní".
+- Telefon +420 776 197 740 (zdroj cz.revieweuro.com) v hero, kontaktu a patičce, WhatsApp odkaz a plovoucí lišta na mobilu. Číslo +420 605 461 014 z Airtable nepoužito.
+- Facebook ikona s odkazem v kontaktu a patičce (dossier, ověřeno jen jako adresářový zápis, stránku nešlo načíst).
+- Rozbitá fotka (prázdný src) vyřazena z galerie, všech 10 souborů v img/ se načítá (HTTP 200).
+- FAQ viditelně v HTML + JSON-LD FAQPage. Mapa bez iframe (tlačítko Otevřít v Mapách).
+- Recenze se nevymýšlejí (RECENZE: NENALEZENY). Otevírací doba a ceny nejsou ověřeny, sekce vynechány.
+- Otevřené: Adam ověří telefon; WhatsApp a formulář jsou zatím bez napojení na server (potvrzení v UI).
+- Automatická brána qa_check.py se v tomto běhu nespustila (chybí python playwright). Kontrola proběhla ručně headless Chromium: bez přetečení na mobilu, bez rozbitých obrázků, bez JS chyb.
