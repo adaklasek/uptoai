@@ -7,3 +7,13 @@
 - Efekty: hero slideshow s pomalým přiblížením, reveal při scrollu, hover u galerie, parallax pásmo, sticky header, tlačítko poptávky na mobilu.
 - Bez údajů, které nejsou ověřené: bez telefonu (dva zápisy, Adam ověří), bez otevírací doby, bez cen, bez recenzí, bez sociálních sítí.
 - Formulář poptávky je zatím jen vizuální (potvrzení bez odeslání). Napojit po ověření kontaktu.
+
+## 2026-12-21, přestavba mimo Lovable (Web Builder, kolo 2)
+- Nový web v repu postavený od nuly podle dossieru (Premium), starý lovable.app web nahrazen.
+- Údaje jen z dossieru: adresa Křemencova 178/10, Praha 2; telefon +420 776 197 740 (zdroj cz.revieweuro.com).
+- K ověření Adamem: druhé číslo v Airtable (+420 605 461 014) nebylo v adresářích nalezeno. Zda je telefon správný, ověřit před předáním klientovi.
+- Sekce recenzí vynechána (RECENZE: NENALEZENY). Sociální sítě bez ověřeného profilu, ikony nejsou. Otevírací doba a ceny nejsou ověřené, nejsou na webu.
+- Fotky: 10 z Unsplash (autoři v img/credits-unsplash.txt), žádná se nepoužívá dvakrát. Fotky klienta nebyly nalezeny.
+- Efekty: hero slideshow (5 s), reveal při scrollu, rozdělený nadpis, marquee, parallax, lightbox galerie, sticky CTA na mobilu.
+- Formulář poptávky: po odeslání potvrzení "Děkujeme, ozveme se".
+- noindex, JSON-LD HairSalon, jeden H1 s oborem a městem.

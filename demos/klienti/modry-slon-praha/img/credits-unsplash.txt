@@ -1,0 +1,10 @@
+f1.jpg|Giorgio Trovato|https://unsplash.com/photos/woman-in-white-shirt-standing-near-black-leather-chairs-OKXwmdbdXkk
+f2.jpg|Liana S|https://unsplash.com/photos/close-up-of-a-persons-dark-curly-hair-9Vx-Dm9y-0A
+f3.jpg|Yovanka Loria Salon|https://unsplash.com/photos/woman-styling-her-long-wavy-blonde-hair-with-a-tool-GO1d_3tqkFo
+f4.jpg|Adam Winger|https://unsplash.com/photos/woman-holding-hair-dryer-WXmHwPcFamo
+f5.jpg|Guilherme Petri|https://unsplash.com/photos/salon-chairs-at-white-vanity-PtOfbGkU3uI
+f6.jpg|Adam Winger|https://unsplash.com/photos/hairstylist-blow-drying-client-hair-FkAZqQJTbXM
+f7.jpg|Arthur Humeau|https://unsplash.com/photos/gray-stainless-steel-scissors-on-towel-pu20JkUx--A
+f8.jpg|Fleur Kaan|https://unsplash.com/photos/woman-in-white-tank-top-w4Dj3MshHQ0
+f9.jpg|FS Cut & Color|https://unsplash.com/photos/shelves-stocked-with-rows-of-hair-care-products-PL1WRIJOQuQ
+f10.jpg|Greg Trowman|https://unsplash.com/photos/salon-chairs-with-mirrors-and-products-jsuWg7IXx1k

@@ -3,375 +3,466 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, nofollow">
 <title>Kadeřnictví Modrý slon, Praha 2 | Střih, barva a péče</title>
-<meta name="description" content="Kadeřnictví Modrý slon na Praze 2, Nové Město. Střih, barvení a péče o vlasy. Pošlete poptávku termínu přes formulář.">
+<meta name="description" content="Kadeřnictví Modrý slon na Praze 2 (Nové Město), Křemencova 178/10. Dámské a pánské střihy, barvení, péče a styling. Poptávka termínu přes formulář.">
+<link rel="canonical" href="https://uptoai.cz/demos/klienti/modry-slon-praha/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BeautySalon",
+  "@type": "HairSalon",
   "name": "Kadeřnictví Modrý slon",
+  "description": "Kadeřnictví v Praze 2 (Nové Město). Střihy, barvení, péče a styling.",
+  "telephone": "+420 776 197 740",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Křemencova 178/10",
     "addressLocality": "Praha 2",
-    "addressRegion": "Praha",
     "addressCountry": "CZ"
   },
-  "description": "Kadeřnictví v Novém Městě na Praze 2. Střih, barva a péče o vlasy."
+  "url": "https://uptoai.cz/demos/klienti/modry-slon-praha/",
+  "image": "https://uptoai.cz/demos/klienti/modry-slon-praha/img/foto-1.jpg",
+  "priceRange": "$$"
 }
 </script>
 <style>
-:root{
-  --navy:#1F3A5F;
-  --sand:#C9A97A;
-  --cream:#F7F3EC;
-  --ink:#1E1E1E;
-  --muted:#5b5a57;
-  --line:rgba(31,58,95,.14);
-  --ease:cubic-bezier(.2,.7,.2,1);
-}
+:root{--navy:#1F3A5F;--sand:#C9A97A;--cream:#F7F3EC;--ink:#1E1E1E;--muted:#6b6357;--white:#fff;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Jost',system-ui,sans-serif;font-weight:300;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em}
-.wrap{width:min(1180px,92vw);margin:0 auto}
-.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);font-weight:500;margin-bottom:1rem;display:block}
-.btn{display:inline-block;padding:.95rem 1.8rem;font-family:'Jost',sans-serif;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--navy);transition:background .4s var(--ease),color .4s var(--ease),transform .4s var(--ease);cursor:pointer;background:none;color:var(--navy)}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--navy);color:var(--cream)}
-.btn-primary:hover{background:var(--sand);border-color:var(--sand);color:var(--ink)}
-.btn-ghost:hover{background:var(--navy);color:var(--cream)}
+body{font-family:'Jost',system-ui,sans-serif;font-weight:300;color:var(--ink);background:var(--cream);line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.1;color:var(--navy)}
+h1{font-size:clamp(2.6rem,6vw,5rem)}
+h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1rem}
+h3{font-size:1.5rem;margin-bottom:.5rem}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Jost',sans-serif;font-weight:500;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);margin-bottom:1rem;display:block}
+section{padding:110px 0;position:relative}
 
-/* header */
-header.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .5s var(--ease),backdrop-filter .5s,box-shadow .5s}
-header.top.scrolled{background:rgba(247,243,236,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.brand{font-family:'Cormorant Garamond',serif;font-size:1.5rem;text-decoration:none;color:var(--navy);font-weight:600}
-.brand span{color:var(--sand);font-style:italic;font-weight:500}
-nav.menu{display:flex;gap:2rem;align-items:center}
-nav.menu a{text-decoration:none;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;position:relative;padding:.3rem 0}
-nav.menu a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:1px;background:var(--sand);transition:width .5s var(--ease)}
-nav.menu a:hover::after{width:100%}
-.header-cta{padding:.6rem 1.2rem!important;border:1px solid var(--navy)}
-.header-cta::after{display:none!important}
-.header-cta:hover{background:var(--navy);color:var(--cream)}
+/* tlačítka */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:15px 30px;border:1px solid var(--navy);background:var(--navy);color:var(--white);font-family:'Jost',sans-serif;font-weight:400;letter-spacing:.04em;font-size:.95rem;border-radius:2px;transition:transform .3s var(--ease),box-shadow .3s,background .3s,color .3s;cursor:pointer}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px -12px rgba(31,58,95,.55);background:#16294a}
+.btn--ghost{background:transparent;color:var(--navy)}
+.btn--ghost:hover{background:var(--navy);color:var(--white)}
+.btn--sand{background:var(--sand);border-color:var(--sand);color:var(--ink)}
+.btn--sand:hover{background:#b89460;border-color:#b89460;color:var(--ink)}
 
-/* hero */
-.hero{position:relative;height:100vh;min-height:620px;overflow:hidden;color:var(--cream)}
+/* hlavička */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s,box-shadow .4s,padding .4s;padding:22px 0}
+header.scrolled{background:rgba(247,243,236,.96);backdrop-filter:blur(8px);box-shadow:0 6px 24px -18px rgba(0,0,0,.4);padding:14px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:600;color:var(--white);letter-spacing:.02em;transition:color .4s}
+header.scrolled .logo{color:var(--navy)}
+.menu{display:flex;gap:30px;list-style:none}
+.menu a{position:relative;color:var(--white);font-size:.9rem;letter-spacing:.06em;transition:color .3s}
+header.scrolled .menu a{color:var(--ink)}
+.menu a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--sand);transition:width .35s var(--ease)}
+.menu a:hover::after{width:100%}
+.menu a:hover{color:var(--sand)}
+.nav-tel{font-size:.95rem;color:var(--white);transition:color .3s}
+header.scrolled .nav-tel{color:var(--navy)}
+.nav-tel:hover{color:var(--sand)}
+
+/* hero se slideshow */
+.hero{min-height:100vh;display:flex;align-items:flex-end;position:relative;overflow:hidden;color:var(--white)}
 .slides{position:absolute;inset:0}
-.slide{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s var(--ease)}
-.slide.on{opacity:1;animation:kb 8s linear forwards}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,30,48,.82) 0%,rgba(20,30,48,.45) 60%,rgba(20,30,48,.2) 100%)}
-.hero-inner{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;max-width:760px}
-.hero h1{font-size:clamp(2.8rem,6.4vw,5.2rem);margin-bottom:1.2rem}
-.hero h1 em{color:var(--sand);font-style:italic;font-weight:400}
-.hero p.lead{font-size:1.15rem;max-width:520px;opacity:.92;margin-bottom:2.4rem}
-.hero .btns{display:flex;gap:1rem;flex-wrap:wrap}
-.hero .btn-ghost{color:var(--cream);border-color:var(--cream)}
-.hero .btn-ghost:hover{background:var(--cream);color:var(--navy)}
-.dots{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;gap:.6rem;z-index:3}
-.dots span{width:28px;height:2px;background:rgba(255,255,255,.4);transition:background .5s,width .5s var(--ease)}
-.dots span.on{background:var(--sand);width:48px}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.12);transition:opacity 1.4s ease,transform 7s linear}
+.slide.active{opacity:1;transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,28,48,.35) 0%,rgba(15,28,48,.82) 100%);z-index:1}
+.hero-inner{position:relative;z-index:2;padding:0 0 120px;max-width:820px}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line span{display:inline-block;transform:translateY(105%);transition:transform 1s var(--ease)}
+.hero.loaded h1 .line span{transform:none}
+.hero h1 .line:nth-child(2) span{transition-delay:.12s}
+.hero p.lead{font-size:1.2rem;max-width:560px;margin:22px 0 36px;opacity:0;transform:translateY(20px);transition:opacity .9s .4s,transform .9s .4s var(--ease)}
+.hero.loaded p.lead{opacity:1;transform:none}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;opacity:0;transition:opacity 1s .7s}
+.hero.loaded .hero-actions{opacity:1}
+.hero .btn--ghost{color:var(--white);border-color:var(--white)}
+.hero .btn--ghost:hover{background:var(--white);color:var(--navy)}
+.dots{position:absolute;right:24px;bottom:40px;z-index:3;display:flex;gap:10px}
+.dots button{width:34px;height:2px;border:0;background:rgba(255,255,255,.4);cursor:pointer;transition:background .3s,width .3s}
+.dots button.on{background:var(--sand);width:52px}
+.scroll-cue{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:3;color:var(--white);font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;opacity:.8;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
 
-/* sections */
-section{padding:7rem 0}
-.sec-head{max-width:640px;margin-bottom:3.5rem}
-.sec-head h2{font-size:clamp(2.2rem,4vw,3.4rem)}
-
-/* services */
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.service{background:var(--cream);padding:2.6rem 2rem;min-height:300px;display:flex;flex-direction:column;transition:background .5s var(--ease)}
-.service .num{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--sand);font-style:italic}
-.service h3{font-size:1.9rem;margin:1.4rem 0 .8rem;color:var(--navy);transition:color .4s}
-.service p{color:var(--muted);font-size:.98rem}
-.service:hover{background:#fff}
-.service:hover h3{color:var(--sand)}
-.service .arrow{margin-top:auto;padding-top:2rem;color:var(--navy);font-size:1.3rem;transition:transform .5s var(--ease)}
-.service:hover .arrow{transform:translateX(10px)}
-
-/* about */
-.about{background:var(--navy);color:var(--cream)}
-.about .split{display:grid;grid-template-columns:1.05fr 1fr;gap:5rem;align-items:center}
-.about h2{font-size:clamp(2.2rem,4vw,3.4rem);margin-bottom:1.4rem}
-.about p{font-size:1.05rem;opacity:.9;margin-bottom:1rem;max-width:520px}
-.about .frame{position:relative;aspect-ratio:4/5;overflow:hidden}
-.about .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s var(--ease)}
-.about .frame:hover img{transform:scale(1.02)}
-.about .frame::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--sand);z-index:-1}
-.about .frame{z-index:0}
-.features{display:flex;gap:2.4rem;margin-top:2.2rem;flex-wrap:wrap}
-.features div{border-top:1px solid rgba(201,169,122,.5);padding-top:.9rem;min-width:150px}
-.features strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:500;color:var(--sand)}
-.features span{font-size:.9rem;opacity:.85}
-
-/* gallery */
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}
-.g{position:relative;overflow:hidden;background:var(--navy)}
-.g img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .8s}
-.g:hover img{transform:scale(1.08);filter:saturate(1.1)}
-.g::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(31,58,95,.55),transparent 55%);opacity:0;transition:opacity .6s}
-.g:hover::after{opacity:1}
-.g.wide{grid-column:span 2}
-.g.tall{grid-row:span 2}
-.g .cap{position:absolute;left:1.2rem;bottom:1rem;z-index:2;color:#fff;font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-style:italic;transform:translateY(12px);opacity:0;transition:all .6s var(--ease)}
-.g:hover .cap{transform:none;opacity:1}
-.parallax{position:relative;height:60vh;min-height:380px;overflow:hidden;margin:7rem 0 0}
-.parallax .bg{position:absolute;inset:-15% 0;background-size:cover;background-position:center;will-change:transform}
-.parallax .quote{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;background:rgba(20,30,48,.45);color:var(--cream);padding:2rem}
-.parallax blockquote{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.6vw,3rem);font-style:italic;max-width:900px;line-height:1.2}
-
-/* contact */
-.contact .split{display:grid;grid-template-columns:1fr 1.1fr;gap:5rem}
-.info-list{list-style:none;margin-top:2rem}
-.info-list li{padding:1.2rem 0;border-top:1px solid var(--line);display:flex;gap:1.2rem}
-.info-list li span.k{min-width:110px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);padding-top:.25rem;font-weight:500}
-.info-list li a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .4s}
-.info-list li a:hover{border-color:var(--navy)}
-form.poptavka{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
-form.poptavka .full{grid-column:1/-1}
-form.poptavka label{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
-form.poptavka input,form.poptavka select,form.poptavka textarea{width:100%;font:inherit;font-size:1rem;padding:.85rem .95rem;background:#fff;border:1px solid var(--line);color:var(--ink);transition:border-color .4s,box-shadow .4s;border-radius:0}
-form.poptavka input:hover,form.poptavka select:hover,form.poptavka textarea:hover{border-color:rgba(31,58,95,.4)}
-form.poptavka input:focus,form.poptavka select:focus,form.poptavka textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(201,169,122,.25)}
-form.poptavka textarea{min-height:120px;resize:vertical}
-form.poptavka .btn{justify-self:start}
-.thanks{display:none;padding:1.2rem 1.4rem;background:#fff;border-left:3px solid var(--sand);font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--navy);margin-top:1rem}
-.thanks.on{display:block;animation:fadeUp .8s var(--ease)}
-.map-link{display:inline-block;margin-top:1.4rem;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--sand);padding-bottom:3px}
-
-/* footer */
-footer{background:#152a46;color:rgba(247,243,236,.8);padding:4rem 0 2rem;font-size:.92rem}
-footer .row{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding-bottom:2.5rem;border-bottom:1px solid rgba(247,243,236,.15)}
-footer .brand{color:var(--cream)}
-footer .credit{margin-top:1.6rem;font-size:.78rem;opacity:.65;line-height:1.7}
-footer .credit a{color:var(--sand)}
+/* marquee */
+.marquee{background:var(--navy);color:var(--cream);padding:20px 0;overflow:hidden;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:48px;animation:marq 30s linear infinite;font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic}
+.marquee-track span::after{content:"•";margin-left:48px;color:var(--sand);font-style:normal;font-size:.9rem}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(40px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
-.rv.in{opacity:1;transform:none}
-.rv-left{opacity:0;transform:translateX(-60px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
-.rv-left.in{opacity:1;transform:none}
-.rv-scale{opacity:0;transform:scale(.94);transition:opacity 1.2s var(--ease),transform 1.4s var(--ease)}
-.rv-scale.in{opacity:1;transform:none}
-.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
-@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(42px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}.reveal.d4{transition-delay:.4s}
+.reveal-left{opacity:0;transform:translateX(-50px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal-left.in{opacity:1;transform:none}
+.reveal-zoom{opacity:0;transform:scale(.94);transition:opacity 1s var(--ease),transform 1.2s var(--ease)}
+.reveal-zoom.in{opacity:1;transform:none}
+.split-lines .ln{display:block;overflow:hidden}
+.split-lines .ln>span{display:inline-block;transform:translateY(100%);transition:transform .9s var(--ease)}
+.split-lines.in .ln>span{transform:none}
+.split-lines.in .ln:nth-child(2)>span{transition-delay:.12s}
 
-@media (max-width:980px){
-  nav.menu a:not(.header-cta){display:none}
-  .services{grid-template-columns:1fr 1fr}
-  .about .split,.contact .split{grid-template-columns:1fr;gap:3rem}
-  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+/* o salonu */
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.about-img{position:relative;overflow:hidden;border-radius:2px}
+.about-img img{width:100%;height:560px;object-fit:cover;transition:transform 1.2s var(--ease)}
+.about-img:hover img{transform:scale(1.05)}
+.about p{color:var(--muted);margin-bottom:18px;font-size:1.05rem}
+.facts{margin-top:30px;display:grid;gap:14px;border-top:1px solid rgba(31,58,95,.15);padding-top:24px}
+.facts div{display:flex;gap:14px;align-items:flex-start;transition:transform .3s var(--ease)}
+.facts div:hover{transform:translateX(8px)}
+.facts svg{flex:none;width:22px;height:22px;stroke:var(--sand);fill:none;stroke-width:1.5;margin-top:3px}
+
+/* široká fotka s parallaxem */
+.parallax{height:68vh;min-height:420px;background-image:url("img/foto-8.jpg");background-attachment:fixed;background-size:cover;background-position:center;position:relative}
+.parallax::after{content:"";position:absolute;inset:0;background:rgba(31,58,95,.35)}
+.parallax-quote{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--white);padding:0 24px}
+.parallax-quote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.8rem,3.6vw,3rem);max-width:800px;line-height:1.25}
+@supports (-webkit-touch-callout:none){.parallax{background-attachment:scroll}}
+@media (max-width:820px){.parallax{background-attachment:scroll;overflow:hidden}}
+
+/* služby */
+.services{background:var(--white)}
+.head{max-width:620px;margin-bottom:60px}
+.head p{color:var(--muted);font-size:1.05rem}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{background:var(--cream);padding:38px 30px 34px;border-top:2px solid transparent;transition:transform .45s var(--ease),box-shadow .45s,border-color .45s;height:100%}
+.card:hover{transform:translateY(-10px);box-shadow:0 28px 46px -30px rgba(31,58,95,.5);border-color:var(--sand)}
+.card .ico{width:50px;height:50px;stroke:var(--navy);fill:none;stroke-width:1.2;margin-bottom:22px;transition:transform .5s var(--ease),stroke .4s}
+.card:hover .ico{transform:rotate(-8deg) scale(1.1);stroke:var(--sand)}
+.card p{color:var(--muted);font-size:.97rem}
+
+/* galerie */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:14px}
+.g{overflow:hidden;position:relative;cursor:zoom-in;background:var(--navy)}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .6s}
+.g:hover img{transform:scale(1.09);filter:saturate(1.08)}
+.g::after{content:"";position:absolute;inset:0;border:0 solid var(--sand);transition:border-width .35s var(--ease);pointer-events:none}
+.g:hover::after{border-width:10px}
+.g.wide{grid-column:span 2}
+.g.tall{grid-row:span 2}
+.gallery-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:46px}
+
+/* kontakt a formulář */
+.contact{background:var(--navy);color:var(--cream)}
+.contact h2,.contact h3{color:var(--white)}
+.contact .eyebrow{color:var(--sand)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+.contact-info p{margin-bottom:14px;color:rgba(247,243,236,.85);font-size:1.05rem}
+.contact-info a.big{display:block;font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--white);margin:24px 0;transition:color .3s,transform .3s var(--ease);width:max-content}
+.contact-info a.big:hover{color:var(--sand);transform:translateX(6px)}
+.map{display:block;margin-top:28px;border:1px solid rgba(247,243,236,.2);padding:30px;transition:border-color .3s,background .3s}
+.map:hover{border-color:var(--sand);background:rgba(255,255,255,.04)}
+.map strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--white);font-weight:500}
+.map span{color:rgba(247,243,236,.75)}
+form{display:grid;gap:18px;background:rgba(255,255,255,.04);padding:40px;border:1px solid rgba(247,243,236,.12)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:grid;gap:8px;font-size:.85rem;letter-spacing:.04em;color:rgba(247,243,236,.8)}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--cream);border:1px solid transparent;padding:14px 16px;border-radius:2px;width:100%;transition:border-color .3s,box-shadow .3s}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sand);box-shadow:0 0 0 4px rgba(201,169,122,.25)}
+form .btn{justify-self:start}
+.thanks{display:none;text-align:left;padding:30px;background:rgba(201,169,122,.14);border:1px solid var(--sand)}
+.thanks.show{display:block;animation:fadeIn .7s var(--ease)}
+.thanks h3{color:var(--white)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+footer{background:#142a47;color:rgba(247,243,236,.7);padding:50px 0 36px;font-size:.92rem}
+.foot{display:flex;justify-content:space-between;align-items:flex-start;gap:30px;flex-wrap:wrap}
+.foot .logo{color:var(--white);font-size:1.5rem}
+.foot a{transition:color .3s}
+.foot a:hover{color:var(--sand)}
+.foot small{display:block;margin-top:26px;opacity:.6;font-size:.8rem}
+
+.to-top{position:fixed;right:22px;bottom:90px;width:46px;height:46px;border:1px solid var(--navy);background:var(--cream);color:var(--navy);display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .4s,transform .4s var(--ease),background .3s,color .3s;z-index:40}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--navy);color:var(--white)}
+.sticky-cta{display:none}
+
+.lightbox{position:fixed;inset:0;background:rgba(10,18,32,.92);display:none;place-items:center;z-index:100;padding:24px;cursor:zoom-out}
+.lightbox.show{display:grid;animation:fadeIn .4s}
+.lightbox img{max-height:88vh;max-width:100%;object-fit:contain}
+
+/* mobil */
+@media (max-width:1000px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
   .g.wide{grid-column:span 2}
+  .about,.contact-grid{grid-template-columns:1fr;gap:50px}
+  .about-img img{height:420px}
 }
-@media (max-width:620px){
-  section{padding:5rem 0}
-  .services{grid-template-columns:1fr}
-  .gallery{grid-template-columns:1fr}
-  .g.wide,.g.tall{grid-column:auto;grid-row:auto}
-  .gallery .g{height:260px}
-  form.poptavka{grid-template-columns:1fr}
-  .call-fixed{display:flex}
+@media (max-width:760px){
+  section{padding:80px 0}
+  .menu{display:none}
+  .nav-tel{font-size:.9rem}
+  .row2{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .g.wide,.g.tall{grid-column:span 1;grid-row:span 1}
+  .g.wide{grid-column:span 2}
+  .hero-inner{padding-bottom:110px}
+  .dots{right:auto;left:24px}
+  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--navy);padding:12px;gap:10px}
+  .sticky-cta a{flex:1;text-align:center;padding:14px;color:var(--white);border:1px solid rgba(255,255,255,.35);font-size:.95rem}
+  .sticky-cta a:first-child{background:var(--sand);color:var(--ink);border-color:var(--sand)}
+  .to-top{bottom:84px}
+  form{padding:26px}
+  .parallax-quote p{font-size:1.7rem}
+  footer{padding-bottom:90px}
 }
-.call-fixed{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--navy);color:var(--cream);padding:.85rem 1.2rem;text-decoration:none;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 10px 30px rgba(20,30,48,.25);align-items:center}
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .rv,.rv-left,.rv-scale{opacity:1;transform:none}
-  .slide{transition:none}
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal,.reveal-left,.reveal-zoom,.hero p.lead,.hero-actions,.split-lines .ln>span,.hero h1 .line span{opacity:1!important;transform:none!important}
+  .slide{transform:none!important}
+  .slide.active{opacity:1}
+  .slide:not(.active){opacity:0}
 }
 </style>
 </head>
 <body>
 
-<header class="top" id="top">
-  <div class="wrap">
-    <a href="#" class="brand">Modrý <span>slon</span></a>
-    <nav class="menu">
-      <a href="#sluzby">Služby</a>
-      <a href="#salon">Salon</a>
-      <a href="#galerie">Galerie</a>
-      <a href="#kontakt">Kontakt</a>
-      <a href="#poptavka" class="header-cta">Poslat poptávku</a>
-    </nav>
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo">Modrý slon</a>
+    <ul class="menu">
+      <li><a href="#sluzby">Služby</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#o-salonu">O salonu</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a class="nav-tel" href="tel:+420776197740">+420 776 197 740</a>
   </div>
 </header>
 
-<main>
-<section class="hero" id="hero" style="padding:0">
-  <div class="slides" id="slides">
-    <div class="slide on" style="background-image:url('img/foto-10.webp')"></div>
-    <div class="slide" style="background-image:url('img/foto-1.webp')"></div>
-    <div class="slide" style="background-image:url('img/foto-5.webp')"></div>
+<section class="hero" id="hero">
+  <div class="slides" aria-hidden="true">
+    <div class="slide active" style="background-image:url('img/foto-1.jpg')"></div>
+    <div class="slide" style="background-image:url('img/foto-6.jpg')"></div>
+    <div class="slide" style="background-image:url('img/foto-4.jpg')"></div>
   </div>
   <div class="wrap hero-inner">
-    <span class="eyebrow rv">Praha 2, Nové Město</span>
-    <h1 class="rv d1">Kadeřnictví <em>Modrý slon</em></h1>
-    <p class="lead rv d2">Střih, barva a péče o vlasy v centru Prahy 2. Napište nám, které služby potřebujete, a my vám navrhneme termín.</p>
-    <div class="btns rv d3">
-      <a href="#poptavka" class="btn btn-primary">Poslat poptávku termínu</a>
-      <a href="#sluzby" class="btn btn-ghost">Služby</a>
+    <span class="eyebrow" style="color:var(--sand)">Praha 2, Nové Město</span>
+    <h1>
+      <span class="line"><span>Kadeřnictví Modrý slon,</span></span>
+      <span class="line"><span>Praha 2</span></span>
+    </h1>
+    <p class="lead">Střih, barva a péče v Novém Městě. Přijďte v klidu, s termínem, který si domluvíte během minuty.</p>
+    <div class="hero-actions">
+      <a class="btn btn--sand" href="#kontakt">Poslat poptávku termínu</a>
+      <a class="btn btn--ghost" href="tel:+420776197740">Zavolat do salonu</a>
     </div>
   </div>
-  <div class="dots" id="dots"><span class="on"></span><span></span><span></span></div>
+  <div class="dots" id="dots"></div>
+  <div class="scroll-cue">Scroll</div>
 </section>
 
-<section id="sluzby">
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Dámské střihy</span><span>Pánské střihy</span><span>Barvení</span><span>Balayage</span><span>Péče o vlasy</span><span>Styling</span>
+    <span>Dámské střihy</span><span>Pánské střihy</span><span>Barvení</span><span>Balayage</span><span>Péče o vlasy</span><span>Styling</span>
+  </div>
+</div>
+
+<section class="services" id="sluzby">
   <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow">Co u nás najdete</span>
-      <h2>Služby pro vlasy každého typu</h2>
+    <div class="head reveal">
+      <span class="eyebrow">Služby</span>
+      <h2>Co u nás najdete</h2>
+      <p>Každý začíná konzultací. Střih a barvu navrhneme podle tvaru obličeje, typu vlasů a toho, jak chcete ráno vypadat.</p>
     </div>
-    <div class="services">
-      <article class="service rv d1">
-        <span class="num">01</span>
-        <h3>Střih</h3>
-        <p>Dámský, pánský i dětský střih podle tvaru obličeje a vašeho životního stylu.</p>
-        <span class="arrow">&rarr;</span>
+    <div class="cards">
+      <article class="card reveal d1">
+        <svg class="ico" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.12 8.12 12 12M20 4 8.12 15.88M14.8 14.8 20 20"/></svg>
+        <h3>Dámské střihy</h3>
+        <p>Střih na míru tváři a vlasům, včetně mytí a finálního stylingu.</p>
       </article>
-      <article class="service rv d2">
-        <span class="num">02</span>
-        <h3>Barva</h3>
-        <p>Barvení, melír a balayage. Poradíme odstín tak, aby seděl k vaší pleti i k údržbě, kterou zvládnete doma.</p>
-        <span class="arrow">&rarr;</span>
+      <article class="card reveal d2">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M4 20 14 10M14 10l6-6a2.1 2.1 0 0 1 3 3l-6 6"/><path d="M4 20h4"/></svg>
+        <h3>Pánské střihy</h3>
+        <p>Klasické i moderní střihy, úprava vousů a rychlá údržba mezi návštěvami.</p>
       </article>
-      <article class="service rv d3">
-        <span class="num">03</span>
-        <h3>Péče</h3>
-        <p>Regenerace, hloubková výživa a poradenství k domácí péči o suché a poškozené vlasy.</p>
-        <span class="arrow">&rarr;</span>
+      <article class="card reveal d3">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 3c3.5 4.5 6 7.2 6 10.2A6 6 0 0 1 6 13.2C6 10.2 8.5 7.5 12 3Z"/></svg>
+        <h3>Barvení a balayage</h3>
+        <p>Od jemného překrytí šedin po světlé prameny. Barvu volíme podle výchozího tónu a stavu vlasů.</p>
       </article>
-      <article class="service rv d4">
-        <span class="num">04</span>
-        <h3>Styling</h3>
-        <p>Fén, úprava na společenskou příležitost i svatbu. Stačí se domluvit na termínu.</p>
-        <span class="arrow">&rarr;</span>
+      <article class="card reveal d4">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg>
+        <h3>Péče a styling</h3>
+        <p>Regenerace, kúry a styling pro svatby, plesy a významné dny. Poradíme i s domácí péčí.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="about" id="salon">
-  <div class="wrap split">
-    <div class="rv-left">
-      <span class="eyebrow">O salonu</span>
-      <h2>Salon v srdci Nového Města</h2>
-      <p>Kadeřnictví Modrý slon najdete na Praze 2, Nové Město, v Křemencově ulici 178/10. Nabízíme střih, barvení, péči a styling pro dámy i pány.</p>
-      <p>Termín si domluvíte přes formulář na této stránce. Ozveme se vám s návrhem.</p>
-      <div class="features">
-        <div class="rv d1"><strong>Praha 2</strong><span>Nové Město, snadná dostupnost</span></div>
-        <div class="rv d2"><strong>Střih a barva</strong><span>Obojí na jednom místě</span></div>
+<section class="gallery-sec" id="galerie" style="padding-bottom:70px">
+  <div class="wrap">
+    <div class="gallery-head reveal">
+      <div>
+        <span class="eyebrow">Galerie</span>
+        <h2 style="margin:0">Atmosféra salonu a práce</h2>
       </div>
-    </div>
-    <div class="frame rv-scale d2">
-      <img src="img/foto-5.webp" alt="Interiér kadeřnického salonu Modrý slon">
-    </div>
-  </div>
-</section>
-
-<section id="galerie">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow">Galerie</span>
-      <h2>Atmosféra salonu a práce</h2>
     </div>
     <div class="gallery">
-      <figure class="g wide rv"><img src="img/foto-2.webp" alt="Střih vlasů zblízka"><figcaption class="cap">Střih</figcaption></figure>
-      <figure class="g rv d1"><img src="img/foto-3.webp" alt="Barvení a balayage"><figcaption class="cap">Barva</figcaption></figure>
-      <figure class="g tall rv d2"><img src="img/foto-4.webp" alt="Úprava vlasů fénem"><figcaption class="cap">Styling</figcaption></figure>
-      <figure class="g rv d1"><img src="img/foto-6.webp" alt="Fén a kulatý kartáč"><figcaption class="cap">Fénování</figcaption></figure>
-      <figure class="g rv d2"><img src="img/foto-7.webp" alt="Nůžky a hřebeny"><figcaption class="cap">Nástroje</figcaption></figure>
-      <figure class="g wide rv d1"><img src="img/foto-8.webp" alt="Ženy s přirozeným světlem"><figcaption class="cap">Přirozené světlo</figcaption></figure>
-      <figure class="g rv d2"><img src="img/foto-9.webp" alt="Regály s péčí o vlasy"><figcaption class="cap">Péče</figcaption></figure>
+      <figure class="g wide reveal" data-full="img/foto-1.jpg"><img src="img/foto-1.jpg" alt="Interiér kadeřnictví Modrý slon v teplém světle"></figure>
+      <figure class="g reveal d1" data-full="img/foto-2.jpg"><img src="img/foto-2.jpg" alt="Detail střihu tmavých kudrnatých vlasů"></figure>
+      <figure class="g tall reveal d2" data-full="img/foto-3.jpg"><img src="img/foto-3.jpg" alt="Styling dlouhých vlnitých blond vlasů"></figure>
+      <figure class="g reveal d3" data-full="img/foto-4.jpg"><img src="img/foto-4.jpg" alt="Profesionální fén při stylingu"></figure>
+      <figure class="g reveal" data-full="img/foto-5.jpg"><img src="img/foto-5.jpg" alt="Kadeřnická křesla před toaletním stolkem"></figure>
+      <figure class="g wide reveal d1" data-full="img/foto-6.jpg"><img src="img/foto-6.jpg" alt="Kadeřník fénuje vlasy klientce"></figure>
+      <figure class="g reveal d2" data-full="img/foto-7.jpg"><img src="img/foto-7.jpg" alt="Kadeřnické nůžky a hřeben"></figure>
+      <figure class="g reveal d3" data-full="img/foto-9.jpg"><img src="img/foto-9.jpg" alt="Police s přípravky pro péči o vlasy"></figure>
     </div>
   </div>
-  <div class="parallax" id="parallax">
-    <div class="bg" id="pbg" style="background-image:url('img/foto-1.webp')"></div>
-    <div class="quote"><blockquote>Střih, barva a péče na jednom místě v centru Prahy 2.</blockquote></div>
+</section>
+
+<section class="about" id="o-salonu" style="padding-top:0">
+  <div class="wrap about">
+    <div class="about-img reveal-left">
+      <img src="img/foto-10.jpg" alt="Kadeřnická křesla se zrcadly a přípravky" loading="lazy">
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">O salonu</span>
+      <h2>Salon v srdci Nového Města</h2>
+      <p>Modrý slon najdete v Křemencově ulici na Praze 2, kousek od centra. Stříháme dámy i pány a pracujeme s přípravky pro péči o vlasy.</p>
+      <p>Každou službu začínáme krátkou konzultací. Řekneme vám, co je u vašich vlasů realistické, a teprve pak začneme.</p>
+      <div class="facts">
+        <div>
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span>Křemencova 178/10, Praha 2</span>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+          <span>+420 776 197 740</span>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
+
+<div class="parallax" role="img" aria-label="Detail kadeřnického salonu">
+  <div class="parallax-quote"><p class="reveal">Střih, barva a péče na jednom místě v srdci Prahy 2.</p></div>
+</div>
 
 <section class="contact" id="kontakt">
-  <div class="wrap split">
-    <div class="rv-left">
-      <span class="eyebrow">Kontakt</span>
-      <h2>Navštivte nás nebo nám napište</h2>
-      <ul class="info-list">
-        <li><span class="k">Adresa</span><span>Křemencova 178/10, Praha 2</span></li>
-        <li><span class="k">Služby</span><span>Střih, barva, péče, styling</span></li>
-        <li><span class="k">Objednání</span><span>Přes formulář níže</span></li>
-      </ul>
-      <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=K%C5%99emencov%C3%A1+178%2F10+Praha+2" target="_blank" rel="noopener">Otevřít v mapách</a>
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <span class="eyebrow reveal">Kontakt</span>
+      <h2 class="split-lines"><span class="ln"><span>Domluvte si termín</span></span> <span class="ln"><span>během minuty</span></span></h2>
+      <p class="reveal d1">Napište nám, jaká služba vás zajímá a kdy se vám hodí. Ozveme se s potvrzením termínu.</p>
+      <a class="big reveal d2" href="tel:+420776197740">+420 776 197 740</a>
+      <p class="reveal d2">Křemencova 178/10, Praha 2</p>
+      <a class="map reveal d3" href="https://www.google.com/maps/search/?api=1&amp;query=K%C5%99emencova+178%2F10+Praha+2" target="_blank" rel="noopener">
+        <strong>Otevřít v mapách</strong>
+        <span>Křemencova 178/10, Praha 2, Nové Město</span>
+      </a>
     </div>
-    <div id="poptavka" class="rv d1">
-      <span class="eyebrow">Poptávka termínu</span>
-      <form class="poptavka" id="form" novalidate>
-        <div><label for="jmeno">Jméno</label><input id="jmeno" name="jmeno" required autocomplete="name"></div>
-        <div><label for="kontakt">Telefon nebo e-mail</label><input id="kontakt" name="kontakt" required></div>
-        <div class="full"><label for="sluzba">Služba</label>
-          <select id="sluzba" name="sluzba">
-            <option>Střih</option>
-            <option>Barva</option>
-            <option>Péče</option>
-            <option>Styling</option>
-          </select>
+    <div>
+      <form id="poptavka" class="reveal-zoom">
+        <div class="row2">
+          <label>Jméno
+            <input name="jmeno" type="text" autocomplete="name" required>
+          </label>
+          <label>Telefon
+            <input name="telefon" type="tel" autocomplete="tel" required>
+          </label>
         </div>
-        <div class="full"><label for="zprava">Co potřebujete a kdy se vám hodí</label><textarea id="zprava" name="zprava"></textarea></div>
-        <div class="full"><button class="btn btn-primary" type="submit">Odeslat poptávku</button></div>
+        <label>Služba
+          <select name="sluzba" required>
+            <option value="">Vyberte službu</option>
+            <option>Dámský střih</option>
+            <option>Pánský střih</option>
+            <option>Barvení nebo balayage</option>
+            <option>Péče a styling</option>
+            <option>Jiné, napíšu do zprávy</option>
+          </select>
+        </label>
+        <label>Preferovaný termín
+          <input name="termin" type="text" placeholder="Např. úterý dopoledne">
+        </label>
+        <label>Zpráva
+          <textarea name="zprava"></textarea>
+        </label>
+        <button class="btn btn--sand" type="submit">Odeslat poptávku</button>
+        <div class="thanks" id="thanks" role="status">
+          <h3>Děkujeme, ozveme se</h3>
+          <p>Poptávku jsme přijali. Potvrdíme vám termín telefonicky nebo e-mailem.</p>
+        </div>
       </form>
-      <p class="thanks" id="thanks">Děkujeme, ozveme se vám s termínem.</p>
     </div>
   </div>
 </section>
-</main>
 
 <footer>
-  <div class="wrap">
-    <div class="row">
-      <div>
-        <a href="#" class="brand">Modrý <span>slon</span></a>
-        <p style="margin-top:.6rem">Kadeřnictví, Křemencova 178/10, Praha 2</p>
-      </div>
-      <div><a href="#poptavka" style="color:var(--sand);text-decoration:none">Poslat poptávku</a></div>
+  <div class="wrap foot">
+    <div>
+      <div class="logo">Kadeřnictví Modrý slon</div>
+      <p style="margin-top:8px">Křemencova 178/10, Praha 2</p>
     </div>
-    <p class="credit">Fotografie: Unsplash. Autoři: Giorgio Trovato, Liana S, Yovanka Loria Salon, Adam Winger, Guilherme Petri, Arthur Humeau, Fleur Kaan, FS Cut &amp; Color, Benyamin Bohlouli.</p>
+    <div>
+      <p><a href="tel:+420776197740">+420 776 197 740</a></p>
+      <p><a href="#sluzby">Služby</a> · <a href="#galerie">Galerie</a> · <a href="#kontakt">Kontakt</a></p>
+    </div>
   </div>
+  <div class="wrap"><small>Fotografie: Unsplash (autoři v repu, img/credits-unsplash.txt). Ukázkový návrh webu, údaje ke kontrole s klientem.</small></div>
 </footer>
 
-<a class="call-fixed" href="#poptavka">Poptávka termínu</a>
+<div class="sticky-cta" aria-label="Rychlé kontakty">
+  <a href="#kontakt">Poptat termín</a>
+  <a href="tel:+420776197740">Zavolat</a>
+</div>
+
+<button class="to-top" id="toTop" aria-label="Zpět nahoru">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="lightbox" id="lb"><img alt="" id="lbImg"></div>
 
 <script>
 (function(){
+  var hero=document.getElementById('hero');
+  requestAnimationFrame(function(){ setTimeout(function(){ hero.classList.add('loaded'); },120); });
+
+  // slideshow v hero, přepínání po 5 s
+  var slides=document.querySelectorAll('.slide'), dots=document.getElementById('dots'), idx=0, timer;
+  slides.forEach(function(s,i){ var b=document.createElement('button'); b.setAttribute('aria-label','Fotka '+(i+1)); if(i===0) b.className='on'; b.addEventListener('click',function(){ go(i); restart(); }); dots.appendChild(b); });
+  function go(i){ slides[idx].classList.remove('active'); dots.children[idx].classList.remove('on'); idx=i; slides[idx].classList.add('active'); dots.children[idx].classList.add('on'); }
+  function restart(){ clearInterval(timer); if(!matchMedia('(prefers-reduced-motion: reduce)').matches) timer=setInterval(function(){ go((idx+1)%slides.length); },5000); }
+  restart();
+
+  // hlavička po scrollu
   var header=document.getElementById('top');
-  function onScroll(){header.classList.toggle('scrolled',window.scrollY>40);
-    var pb=document.getElementById('pbg');
-    if(pb){var r=pb.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<window.innerHeight){var p=(window.innerHeight-r.top)/(window.innerHeight+r.height);pb.style.transform='translate3d(0,'+((p-.5)*-90).toFixed(1)+'px,0)';}}
+  var toTop=document.getElementById('toTop');
+  function onScroll(){ var y=window.scrollY; header.classList.toggle('scrolled',y>60); toTop.classList.toggle('show',y>900); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  toTop.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  // reveal při scrollu
+  var io=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-zoom,.split-lines').forEach(function(el){ io.observe(el); });
+
+  // parallax u široké fotky (jen na desktopu)
+  var par=document.querySelector('.parallax');
+  if(par && !matchMedia('(max-width:820px)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    window.addEventListener('scroll',function(){ var r=par.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) return; par.style.backgroundPosition='center '+(50+(r.top/innerHeight)*-20)+'%'; },{passive:true});
   }
-  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.rv,.rv-left,.rv-scale').forEach(function(el){io.observe(el);});
+  // lightbox v galerii
+  var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');
+  document.querySelectorAll('.g').forEach(function(g){ g.addEventListener('click',function(){ lbImg.src=g.dataset.full; lbImg.alt=g.querySelector('img').alt; lb.classList.add('show'); }); });
+  lb.addEventListener('click',function(){ lb.classList.remove('show'); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') lb.classList.remove('show'); });
 
-  var slides=document.querySelectorAll('.slide'),dots=document.querySelectorAll('#dots span'),cur=0;
-  setInterval(function(){
-    slides[cur].classList.remove('on');dots[cur].classList.remove('on');
-    cur=(cur+1)%slides.length;
-    slides[cur].classList.add('on');dots[cur].classList.add('on');
-  },5000);
-
-  document.getElementById('form').addEventListener('submit',function(e){
-    e.preventDefault();
-    var f=e.target,ok=true;
-    ['jmeno','kontakt'].forEach(function(id){var el=document.getElementById(id);if(!el.value.trim()){ok=false;el.style.borderColor='#b3261e';}else{el.style.borderColor='';}});
-    if(!ok)return;
-    f.reset();
-    var t=document.getElementById('thanks');t.classList.add('on');
-  });
+  // formulář: po odeslání potvrzení
+  var form=document.getElementById('poptavka');
+  form.addEventListener('submit',function(e){ e.preventDefault(); document.getElementById('thanks').classList.add('show'); form.querySelector('button[type=submit]').disabled=true; document.getElementById('thanks').scrollIntoView({behavior:'smooth',block:'center'}); });
 })();
 </script>
 </body>
