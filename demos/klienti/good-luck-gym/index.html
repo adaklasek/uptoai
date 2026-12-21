@@ -832,8 +832,10 @@
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0.05, rootMargin: '0px 0px -5% 0px' });
     targets.forEach(function (t) { io.observe(t); });
+    // Pojistka: obsah se nesmí ukázat jako prázdný blok, když uživatel nescrolluje (plný snímek stránky, tisk, pomalé načtení).
+    setTimeout(function () { targets.forEach(function (t) { t.classList.add('in'); }); }, 5000);
   } else {
     targets.forEach(function (t) { t.classList.add('in'); });
   }

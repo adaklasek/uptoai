@@ -1,5 +1,9 @@
 # Changelog: Good Luck Gym
 
+## Oprava podle QA (qa_round 3), 2026-12-21 (Web Builder)
+- Obrázky: všech 17 fotek a logo jsou v repu jako WebP a vrací HTTP 200 na živé adrese (stopka z kola 2 byla ze starého stavu).
+- Desktop: prázdné bloky (rozvrh, ceník, trenéři, galerie, recenze, kontakt) se zobrazí i bez scrollu. Reveal observer má nižší práh a pojistku: po 5 s se zbylé bloky odkryjí.
+
 ## Oprava podle QA (qa_round 2), 2026-12-06 (Web Builder)
 - Pavel Hvězda: fotka z jeho profilu na goodluckgym.com (img/pavel-hvezda.webp), karta už není prázdná.
 - Mapová karta v kontaktu: overlay ztmavený na 60 % nahoře, text a tlačítko čitelné.
