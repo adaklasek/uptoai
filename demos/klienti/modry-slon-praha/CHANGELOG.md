@@ -27,3 +27,11 @@
 - Recenze se nevymýšlejí (RECENZE: NENALEZENY). Otevírací doba a ceny nejsou ověřeny, sekce vynechány.
 - Otevřené: Adam ověří telefon; WhatsApp a formulář jsou zatím bez napojení na server (potvrzení v UI).
 - Automatická brána qa_check.py se v tomto běhu nespustila (chybí python playwright). Kontrola proběhla ručně headless Chromium: bez přetečení na mobilu, bez rozbitých obrázků, bez JS chyb.
+
+## Oprava po QA kole 3 (21.12.2026, Web Builder, ClickUp 1ampw4udrcp)
+- Stopka A11: odstraněny všechny WhatsApp odkazy (wa.me není v dossieru, WhatsApp nezjištěn), včetně tlačítka v mobilní liště. Mobilní lišta má jen Zavolat.
+- Hero: silnější tmavý overlay a stín textu, aby byl text čitelný na tmavé fotce.
+- Pás s heslem "Barva | Péče | Styling" odstraněn.
+- Sekce Salon na Praze 2: doplněna věta z ověřených údajů (Křemencova 178/10, Praha 2). Nepodložené "pár kroků od centra" odstraněno.
+- Mezera mezi FAQ a kontaktem/patičkou zmenšena (padding sekcí).
+- Telefon +420 776 197 740 zůstává (zdroj cz.revieweuro.com). Adam ověří číslo proti +420 605 461 014 z Airtable.
