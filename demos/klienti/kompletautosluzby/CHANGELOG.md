@@ -1,0 +1,4 @@
+# Komplet autoslužby, změny
+
+- 2026-12-21, kolo 1 (přestavba mimo Lovable): nový web v repu, hero slideshow z fotek, 6 služeb s kartami, sticky sekce, galerie 8 fotek, parallax banner, WhatsApp tlačítko, sociální sítě, JSON-LD AutoRepair, noindex.
+- Recenze z Google Maps zatím nejsou (dossier: NENALEZENY, profil se bez JS nenačte). Sekce recenzí se doplní, až budou ověřená data.
