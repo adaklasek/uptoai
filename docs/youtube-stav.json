@@ -1,11 +1,11 @@
 {
-  "posledni_beh": "2026-12-20",
+  "posledni_beh": "2026-12-21",
   "poznamka": "zpracovane_poznamky: id Notion stránky videa -> sha256 z textu poznámek (každý řádek strip, bez prázdných řádků a '<p />', spojeno \\n). Hodnota rucne-* = zpracováno, příští běh jen přepíše skutečným hashem.",
   "zpracovane_poznamky": {
     "438e4760024580ad8f03f494a016934d": "5a05d8563211ffdedda30074ec04bc41ccfe0cfbd150c3b2adc6a1d1e951305f",
-    "438e476002458061b57fc5640bb474cf": "rucne-2026-12-20",
-    "438e4760024580b1b702f793190261da": "rucne-2026-12-20",
-    "438e4760024580c09723f844477e1d4d": "rucne-2026-12-20"
+    "438e476002458061b57fc5640bb474cf": "1016fb42e97732d0bf30c38046419f92c0021d30378922cdb6250f9e173da488",
+    "438e4760024580b1b702f793190261da": "1cc1d58024ba50f5e8a31f0a65b5c9c868bf588a668957582ba990380b3e8be0",
+    "438e4760024580c09723f844477e1d4d": "69378a77af332686a2fae138ba06464f563d5c2c9ce4ca4481764af32f342985"
   },
   "posledni_doporuceni": {
     "datum": "2026-12-20",
