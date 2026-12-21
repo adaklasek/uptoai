@@ -1,3 +1,20 @@
+## Plán a fokus (PM)
+
+_Aktualizováno 21.12.2026 (pondělí), Projektový manažer_
+
+**Stav proti plánu:** za týden od 14. 12. 0 oslovení z cíle 50, 0 odpovědí, 0 callů. MRR 2 000 Kč (jen MUDr. Taraba). Cíl na 31. 1. 2027 je 15 000 Kč.
+
+**Pipeline (Airtable, 21. 12.):** revize 184, prepared 48, draft_web 63, draft_automation 44, prázdný Status 77, zavolat 3, active 1. Sent, reminded ani replied je 0, takže se zatím nic neodeslalo. Status `duplicita` má 6 záznamů, ale žádný stav `duplicita` neexistuje. Ověřit a sloučit.
+
+**Úzké hrdlo:** schvalování a odesílání. Nic není ve `schvaleno`, Sender proto nemá co poslat. Mail agent bere revize po 3 leadech, takže fronta 184 je na měsíce. Úkol pro COO je založený v ClickUpu (tag `agent:coo`).
+
+**Dnes musíš ty:**
+1. V Airtable přepni 5 leadů ze `prepared` na `schvaleno` (filtr Status = prepared). Sender posílá max 5 za den.
+2. Zavolej 3 leady ve stavu `zavolat` a podle výsledku nastav `lost`, `replied` nebo `active`.
+3. Pošli do chatu 20 až 30 osobních kontaktů pro oslovení z vlastní sítě. Stačí jeden zápis.
+
+---
+
 ## Pro COO (inbox)
 
 Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) přečte, odpoví níže, roztřídí myšlenky a zadá práci agentům. Co chceš, aby se udělalo hned, napiš začínající `TODO:`.
