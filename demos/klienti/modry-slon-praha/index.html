@@ -21,7 +21,20 @@
     "addressRegion": "Praha",
     "addressCountry": "CZ"
   },
-  "description": "Kadeřnictví v Novém Městě na Praze 2. Střih, barva a péče o vlasy."
+  "description": "Kadeřnictví v Novém Městě na Praze 2. Střih, barva a péče o vlasy.",
+  "sameAs": ["http://www.facebook.com/pages/salon-Modry-slon/123137974436411"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Kde salon najdu?", "acceptedAnswer": {"@type": "Answer", "text": "Křemencova 178/10, Praha 2, Nové Město."}},
+    {"@type": "Question", "name": "Jaké služby nabízíte?", "acceptedAnswer": {"@type": "Answer", "text": "Střih, barvení (barva, melír, balayage), péči o vlasy a styling na společenskou příležitost nebo svatbu."}},
+    {"@type": "Question", "name": "Jak si domluvím termín?", "acceptedAnswer": {"@type": "Answer", "text": "Napište přes formulář na webu, které služby potřebujete a kdy se vám hodí. Ozveme se vám s návrhem termínu."}},
+    {"@type": "Question", "name": "Kolik služby stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Ceník zatím na webu není. Cenu sdělíme při domluvě termínu podle konkrétní služby."}}
+  ]
 }
 </script>
 <style>
@@ -41,7 +54,7 @@ img{display:block;max-width:100%}
 a{color:inherit}
 h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.08;letter-spacing:-.01em}
 .wrap{width:min(1180px,92vw);margin:0 auto}
-.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);font-weight:500;margin-bottom:1rem;display:block}
+.eyebrow{font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);font-weight:500;margin-bottom:1rem;display:block}
 .btn{display:inline-block;padding:.95rem 1.8rem;font-family:'Jost',sans-serif;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--navy);transition:background .4s var(--ease),color .4s var(--ease),transform .4s var(--ease);cursor:pointer;background:none;color:var(--navy)}
 .btn:hover{transform:translateY(-2px)}
 .btn-primary{background:var(--navy);color:var(--cream)}
@@ -131,12 +144,12 @@ section{padding:7rem 0}
 .contact .split{display:grid;grid-template-columns:1fr 1.1fr;gap:5rem}
 .info-list{list-style:none;margin-top:2rem}
 .info-list li{padding:1.2rem 0;border-top:1px solid var(--line);display:flex;gap:1.2rem}
-.info-list li span.k{min-width:110px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);padding-top:.25rem;font-weight:500}
+.info-list li span.k{min-width:110px;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);padding-top:.25rem;font-weight:500}
 .info-list li a{text-decoration:none;border-bottom:1px solid transparent;transition:border-color .4s}
 .info-list li a:hover{border-color:var(--navy)}
 form.poptavka{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
 form.poptavka .full{grid-column:1/-1}
-form.poptavka label{display:block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
+form.poptavka label{display:block;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
 form.poptavka input,form.poptavka select,form.poptavka textarea{width:100%;font:inherit;font-size:1rem;padding:.85rem .95rem;background:#fff;border:1px solid var(--line);color:var(--ink);transition:border-color .4s,box-shadow .4s;border-radius:0}
 form.poptavka input:hover,form.poptavka select:hover,form.poptavka textarea:hover{border-color:rgba(31,58,95,.4)}
 form.poptavka input:focus,form.poptavka select:focus,form.poptavka textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(201,169,122,.25)}
@@ -150,16 +163,16 @@ form.poptavka .btn{justify-self:start}
 footer{background:#152a46;color:rgba(247,243,236,.8);padding:4rem 0 2rem;font-size:.92rem}
 footer .row{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding-bottom:2.5rem;border-bottom:1px solid rgba(247,243,236,.15)}
 footer .brand{color:var(--cream)}
-footer .credit{margin-top:1.6rem;font-size:.78rem;opacity:.65;line-height:1.7}
+footer .credit{margin-top:1.6rem;font-size:.82rem;opacity:.65;line-height:1.7}
 footer .credit a{color:var(--sand)}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(40px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
-.rv.in{opacity:1;transform:none}
-.rv-left{opacity:0;transform:translateX(-60px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
-.rv-left.in{opacity:1;transform:none}
-.rv-scale{opacity:0;transform:scale(.94);transition:opacity 1.2s var(--ease),transform 1.4s var(--ease)}
-.rv-scale.in{opacity:1;transform:none}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal-left{opacity:0;transform:translateX(-60px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.reveal-left.in{opacity:1;transform:none}
+.reveal-scale{opacity:0;transform:scale(.94);transition:opacity 1.2s var(--ease),transform 1.4s var(--ease)}
+.reveal-scale.in{opacity:1;transform:none}
 .d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
 @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 
@@ -180,9 +193,37 @@ footer .credit a{color:var(--sand)}
   .call-fixed{display:flex}
 }
 .call-fixed{display:none;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--navy);color:var(--cream);padding:.85rem 1.2rem;text-decoration:none;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 10px 30px rgba(20,30,48,.25);align-items:center}
+
+/* social, WhatsApp, marquee, sticky, FAQ */
+.social{display:flex;gap:.9rem;margin-top:1.4rem;align-items:center}
+.social a{display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;border:1px solid var(--line);color:var(--navy);transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
+.social a:hover{background:var(--navy);color:var(--cream);transform:translateY(-3px)}
+footer .social a{border-color:rgba(247,243,236,.3);color:var(--cream)}
+footer .social a:hover{background:var(--sand);border-color:var(--sand);color:var(--ink)}
+.social svg{width:18px;height:18px;fill:currentColor}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:55;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(20,30,48,.25);transition:transform .3s var(--ease)}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;opacity:.5;animation:pulse 2.4s var(--ease) infinite;z-index:-1}
+@keyframes pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.7);opacity:0}}
+.marquee{overflow:hidden;background:var(--navy);color:var(--cream);padding:1.3rem 0;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:3rem;animation:marq 26s linear infinite;font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-style:italic}
+.marquee-track span{color:var(--sand)}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.sticky-wrap{position:relative}
+.sticky-pin{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.sticky-pin h2{font-size:clamp(2.4rem,6vw,5rem);text-align:center;color:var(--navy);transition:transform .8s var(--ease)}
+.faq{background:#fff}
+.faq details{border-top:1px solid var(--line);padding:1.3rem 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--navy);list-style:none;transition:color .3s}
+.faq summary:hover{color:var(--sand)}
+.faq summary::-webkit-details-marker{display:none}
+.faq p{margin-top:.8rem;color:var(--muted);max-width:720px}
+@media (prefers-reduced-motion:reduce){.wa-float::before,.marquee-track{animation:none}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .rv,.rv-left,.rv-scale{opacity:1;transform:none}
+  .reveal,.reveal-left,.reveal-scale{opacity:1;transform:none}
   .slide{transition:none}
 }
 </style>
@@ -210,10 +251,10 @@ footer .credit a{color:var(--sand)}
     <div class="slide" style="background-image:url('img/foto-5.webp')"></div>
   </div>
   <div class="wrap hero-inner">
-    <span class="eyebrow rv">Praha 2, Nové Město</span>
-    <h1 class="rv d1">Kadeřnictví <em>Modrý slon</em></h1>
-    <p class="lead rv d2">Střih, barva a péče o vlasy v centru Prahy 2. Napište nám, které služby potřebujete, a my vám navrhneme termín.</p>
-    <div class="btns rv d3">
+    <span class="eyebrow reveal">Praha 2, Nové Město</span>
+    <h1 class="reveal d1">Kadeřnictví <em>Modrý slon</em></h1>
+    <p class="lead reveal d2">Střih, barva a péče o vlasy v centru Prahy 2. Napište nám, které služby potřebujete, a my vám navrhneme termín.</p>
+    <div class="btns reveal d3">
       <a href="#poptavka" class="btn btn-primary">Poslat poptávku termínu</a>
       <a href="#sluzby" class="btn btn-ghost">Služby</a>
     </div>
@@ -223,30 +264,30 @@ footer .credit a{color:var(--sand)}
 
 <section id="sluzby">
   <div class="wrap">
-    <div class="sec-head rv">
+    <div class="sec-head reveal">
       <span class="eyebrow">Co u nás najdete</span>
       <h2>Služby pro vlasy každého typu</h2>
     </div>
     <div class="services">
-      <article class="service rv d1">
+      <article class="service reveal d1">
         <span class="num">01</span>
         <h3>Střih</h3>
         <p>Dámský, pánský i dětský střih podle tvaru obličeje a vašeho životního stylu.</p>
         <span class="arrow">&rarr;</span>
       </article>
-      <article class="service rv d2">
+      <article class="service reveal d2">
         <span class="num">02</span>
         <h3>Barva</h3>
         <p>Barvení, melír a balayage. Poradíme odstín tak, aby seděl k vaší pleti i k údržbě, kterou zvládnete doma.</p>
         <span class="arrow">&rarr;</span>
       </article>
-      <article class="service rv d3">
+      <article class="service reveal d3">
         <span class="num">03</span>
         <h3>Péče</h3>
         <p>Regenerace, hloubková výživa a poradenství k domácí péči o suché a poškozené vlasy.</p>
         <span class="arrow">&rarr;</span>
       </article>
-      <article class="service rv d4">
+      <article class="service reveal d4">
         <span class="num">04</span>
         <h3>Styling</h3>
         <p>Fén, úprava na společenskou příležitost i svatbu. Stačí se domluvit na termínu.</p>
@@ -256,19 +297,21 @@ footer .credit a{color:var(--sand)}
   </div>
 </section>
 
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Střih</span> Barva <span>Péče</span> Styling <span>Praha 2</span> Nové Město <span>Střih</span> Barva <span>Péče</span> Styling <span>Praha 2</span> Nové Město</div></div>
+
 <section class="about" id="salon">
   <div class="wrap split">
-    <div class="rv-left">
+    <div class="reveal-left">
       <span class="eyebrow">O salonu</span>
       <h2>Salon v srdci Nového Města</h2>
       <p>Kadeřnictví Modrý slon najdete na Praze 2, Nové Město, v Křemencově ulici 178/10. Nabízíme střih, barvení, péči a styling pro dámy i pány.</p>
       <p>Termín si domluvíte přes formulář na této stránce. Ozveme se vám s návrhem.</p>
       <div class="features">
-        <div class="rv d1"><strong>Praha 2</strong><span>Nové Město, snadná dostupnost</span></div>
-        <div class="rv d2"><strong>Střih a barva</strong><span>Obojí na jednom místě</span></div>
+        <div class="reveal d1"><strong>Praha 2</strong><span>Nové Město, snadná dostupnost</span></div>
+        <div class="reveal d2"><strong>Střih a barva</strong><span>Obojí na jednom místě</span></div>
       </div>
     </div>
-    <div class="frame rv-scale d2">
+    <div class="frame reveal-scale d2">
       <img src="img/foto-5.webp" alt="Interiér kadeřnického salonu Modrý slon">
     </div>
   </div>
@@ -276,18 +319,18 @@ footer .credit a{color:var(--sand)}
 
 <section id="galerie">
   <div class="wrap">
-    <div class="sec-head rv">
+    <div class="sec-head reveal">
       <span class="eyebrow">Galerie</span>
       <h2>Atmosféra salonu a práce</h2>
     </div>
     <div class="gallery">
-      <figure class="g wide rv"><img src="img/foto-2.webp" alt="Střih vlasů zblízka"><figcaption class="cap">Střih</figcaption></figure>
-      <figure class="g rv d1"><img src="img/foto-3.webp" alt="Barvení a balayage"><figcaption class="cap">Barva</figcaption></figure>
-      <figure class="g tall rv d2"><img src="img/foto-4.webp" alt="Úprava vlasů fénem"><figcaption class="cap">Styling</figcaption></figure>
-      <figure class="g rv d1"><img src="img/foto-6.webp" alt="Fén a kulatý kartáč"><figcaption class="cap">Fénování</figcaption></figure>
-      <figure class="g rv d2"><img src="img/foto-7.webp" alt="Nůžky a hřebeny"><figcaption class="cap">Nástroje</figcaption></figure>
-      <figure class="g wide rv d1"><img src="img/foto-8.webp" alt="Ženy s přirozeným světlem"><figcaption class="cap">Přirozené světlo</figcaption></figure>
-      <figure class="g rv d2"><img src="img/foto-9.webp" alt="Regály s péčí o vlasy"><figcaption class="cap">Péče</figcaption></figure>
+      <figure class="g wide reveal"><img src="img/foto-2.webp" alt="Střih vlasů zblízka"><figcaption class="cap">Střih</figcaption></figure>
+      <figure class="g reveal d1"><img src="img/foto-3.webp" alt="Barvení a balayage"><figcaption class="cap">Barva</figcaption></figure>
+      <figure class="g tall reveal d2"><img src="img/foto-4.webp" alt="Úprava vlasů fénem"><figcaption class="cap">Styling</figcaption></figure>
+      <figure class="g reveal d1"><img src="img/foto-6.webp" alt="Fén a kulatý kartáč"><figcaption class="cap">Fénování</figcaption></figure>
+      <figure class="g reveal d2"><img src="img/foto-7.webp" alt="Nůžky a hřebeny"><figcaption class="cap">Nástroje</figcaption></figure>
+      <figure class="g wide reveal d1"><img src="img/foto-8.webp" alt="Ženy s přirozeným světlem"><figcaption class="cap">Přirozené světlo</figcaption></figure>
+      <figure class="g reveal d2"><img src="img/foto-9.webp" alt="Regály s péčí o vlasy"><figcaption class="cap">Péče</figcaption></figure>
     </div>
   </div>
   <div class="parallax" id="parallax">
@@ -296,9 +339,22 @@ footer .credit a{color:var(--sand)}
   </div>
 </section>
 
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Časté dotazy</span>
+      <h2>Co se nejčastěji ptáte</h2>
+    </div>
+    <details class="reveal"><summary>Kde salon najdu?</summary><p>Křemencova 178/10, Praha 2, Nové Město.</p></details>
+    <details class="reveal"><summary>Jaké služby nabízíte?</summary><p>Střih, barvení (barva, melír, balayage), péči o vlasy a styling na společenskou příležitost nebo svatbu.</p></details>
+    <details class="reveal"><summary>Jak si domluvím termín?</summary><p>Napište přes formulář na této stránce, které služby potřebujete a kdy se vám hodí. Ozveme se vám s návrhem termínu.</p></details>
+    <details class="reveal"><summary>Kolik služby stojí?</summary><p>Ceník zatím na webu nemáme. Cenu vám sdělíme při domluvě termínu podle konkrétní služby.</p></details>
+  </div>
+</section>
+
 <section class="contact" id="kontakt">
   <div class="wrap split">
-    <div class="rv-left">
+    <div class="reveal-left">
       <span class="eyebrow">Kontakt</span>
       <h2>Navštivte nás nebo nám napište</h2>
       <ul class="info-list">
@@ -306,9 +362,14 @@ footer .credit a{color:var(--sand)}
         <li><span class="k">Služby</span><span>Střih, barva, péče, styling</span></li>
         <li><span class="k">Objednání</span><span>Přes formulář níže</span></li>
       </ul>
+      <div class="social" aria-label="Sociální sítě">
+        <a href="http://www.facebook.com/pages/salon-Modry-slon/123137974436411" target="_blank" rel="noopener" aria-label="Facebook salonu Modrý slon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22z"/></svg></a>
+        <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp salonu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8zm-3.1 4.3c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.5 2.6 1 3.1.8 3.7.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5z"/></svg></a>
+        <a href="#poptavka" aria-label="Poslat poptávku termínu">Poptávka</a>
+      </div>
       <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=K%C5%99emencov%C3%A1+178%2F10+Praha+2" target="_blank" rel="noopener">Otevřít v mapách</a>
     </div>
-    <div id="poptavka" class="rv d1">
+    <div id="poptavka" class="reveal d1">
       <span class="eyebrow">Poptávka termínu</span>
       <form class="poptavka" id="form" novalidate>
         <div><label for="jmeno">Jméno</label><input id="jmeno" name="jmeno" required autocomplete="name"></div>
@@ -337,13 +398,15 @@ footer .credit a{color:var(--sand)}
         <a href="#" class="brand">Modrý <span>slon</span></a>
         <p style="margin-top:.6rem">Kadeřnictví, Křemencova 178/10, Praha 2</p>
       </div>
-      <div><a href="#poptavka" style="color:var(--sand);text-decoration:none">Poslat poptávku</a></div>
+      <div><a href="#poptavka" style="color:var(--sand);text-decoration:none">Poslat poptávku</a>
+        <div class="social"><a href="http://www.facebook.com/pages/salon-Modry-slon/123137974436411" target="_blank" rel="noopener" aria-label="Facebook salonu Modrý slon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22z"/></svg></a><a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp salonu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8zm-3.1 4.3c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.5 2.6 1 3.1.8 3.7.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5z"/></svg></a></div></div>
     </div>
     <p class="credit">Fotografie: Unsplash. Autoři: Giorgio Trovato, Liana S, Yovanka Loria Salon, Adam Winger, Guilherme Petri, Arthur Humeau, Fleur Kaan, FS Cut &amp; Color, Benyamin Bohlouli.</p>
   </div>
 </footer>
 
 <a class="call-fixed" href="#poptavka">Poptávka termínu</a>
+<a class="wa-float" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Napsat na WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8zm-3.1 4.3c-.2 0-.5 0-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.5 2.6 1 3.1.8 3.7.8.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5z"/></svg></a>
 
 <script>
 (function(){
@@ -355,7 +418,7 @@ footer .credit a{color:var(--sand)}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.rv,.rv-left,.rv-scale').forEach(function(el){io.observe(el);});
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-scale').forEach(function(el){io.observe(el);});
 
   var slides=document.querySelectorAll('.slide'),dots=document.querySelectorAll('#dots span'),cur=0;
   setInterval(function(){
