@@ -150,7 +150,7 @@ section{padding:96px 0}
 /* parallax band */
 .band{position:relative;min-height:440px;display:flex;align-items:center;color:#fff;overflow:hidden}
 .band-bg{position:absolute;inset:-12% 0;background:url('img/u10.jpg') center/cover;will-change:transform}
-.band::before{content:"";position:absolute;inset:0;background:rgba(15,29,36,.62)}
+.band::before{content:"";position:absolute;inset:0;background:rgba(15,29,36,.8)}
 .band-inner{position:relative;z-index:2;text-align:center;max-width:760px;margin:0 auto;padding:0 22px}
 .band h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:700;margin-bottom:14px}
 .band p{opacity:.9}
@@ -275,6 +275,8 @@ footer ul{list-style:none;display:grid;gap:8px}
   .call-mini{display:inline-flex}
 }
 @media (max-width:600px){
+  .hero-inner{padding-left:20px;padding-right:20px}
+  .wrap{padding-left:20px;padding-right:20px}
   section{padding:70px 0}
   .services{grid-template-columns:1fr}
   .form .row{grid-template-columns:1fr}
@@ -447,15 +449,15 @@ footer ul{list-style:none;display:grid;gap:8px}
   <div class="wrap">
     <span class="eyebrow-dark reveal">Ordinace</span>
     <h2 class="sec-title reveal">Atmosféra</h2>
-    <p class="sec-sub reveal">Ilustrační fotografie ze zubního prostředí. Fotky naší ordinace doplníme po dodání od klienta.</p>
+    <p class="sec-sub reveal">Zubní ošetření v moderním prostředí. Fotky ordinace doplníme po dodání od klienta.</p>
     <div class="gallery">
       <figure class="wide reveal"><img src="img/u1.jpg" alt="Interiér zubní ordinace" loading="lazy"><figcaption>Foto: Benyamin Bohlouli / Unsplash</figcaption></figure>
       <figure class="reveal" style="--d:.05s"><img src="img/u3.jpg" alt="Ošetřovna zubní ordinace" loading="lazy"><figcaption>Foto: Navy Medicine / Unsplash</figcaption></figure>
-      <figure class="tall reveal" style="--d:.1s"><img src="img/u4.jpg" alt="Zubař při práci" loading="lazy"><figcaption>Foto: Lesly Juarez / Unsplash</figcaption></figure>
-      <figure class="reveal" style="--d:.15s"><img src="img/u5.jpg" alt="Zubní ošetření" loading="lazy"><figcaption>Foto: Ozkan Guner / Unsplash</figcaption></figure>
+      <figure class="tall reveal" style="--d:.1s"><img src="img/u4.jpg" alt="Zubař při práci" loading="lazy"><figcaption>Foto: Jose Vazquez / Unsplash</figcaption></figure>
+      <figure class="reveal" style="--d:.15s"><img src="img/u5.jpg" alt="Zubní ošetření" loading="lazy"><figcaption>Foto: Navy Medicine / Unsplash</figcaption></figure>
       <figure class="reveal" style="--d:.2s"><img src="img/u7.jpg" alt="Rodinná návštěva zubaře" loading="lazy"><figcaption>Foto: Caroline LM / Unsplash</figcaption></figure>
       <figure class="reveal" style="--d:.05s"><img src="img/u13.jpg" alt="Zubní ordinace v Olomouci"><figcaption>Foto: Kari Bjorn Photography / Unsplash</figcaption></figure>
-      <figure class="reveal" style="--d:.1s"><img src="img/u9.jpg" alt="Rozhovor zubaře s pacientem" loading="lazy"><figcaption>Foto: National Cancer Institute / Unsplash</figcaption></figure>
+      <figure class="wide reveal" style="--d:.1s"><img src="img/u9.jpg" alt="Rozhovor zubaře s pacientem" loading="lazy"><figcaption>Foto: Benyamin Bohlouli / Unsplash</figcaption></figure>
       <figure class="wide reveal" style="--d:.15s"><img src="img/u10.jpg" alt="Moderní zubařské křeslo" loading="lazy"><figcaption>Foto: Atikah Akhtar / Unsplash</figcaption></figure>
     </div>
   </div>
@@ -469,11 +471,9 @@ footer ul{list-style:none;display:grid;gap:8px}
         <h2 class="sec-title reveal">Lékaři, kteří se věnují pacientům</h2>
         <div style="display:grid;gap:14px;margin-top:24px">
           <div class="person reveal">
-            <div class="avatar">NŠ</div>
             <div><h3>Nela Šírová</h3><p>Lékařka ordinace, zmíněna v recenzích pacientů.</p></div>
           </div>
           <div class="person reveal" style="--d:.1s">
-            <div class="avatar">ZB</div>
             <div><h3>MDDr. Zdeněk Brož</h3><p>Provozovatel ordinace Stomatologická ambulance Komenského s.r.o.</p></div>
           </div>
         </div>
@@ -632,7 +632,7 @@ footer ul{list-style:none;display:grid;gap:8px}
     </div>
     <div class="foot-bottom">
       <span>© 2026 Stomatologická ambulance Komenského s.r.o.</span>
-      <span>Fotografie: Benyamin Bohlouli, Navy Medicine, Lesly Juarez, Ozkan Guner, Angels for Humanity, Caroline LM, Peter Kasprzyk, National Cancer Institute, Atikah Akhtar, Kari Bjorn Photography / Unsplash</span>
+      <span>Fotografie: Benyamin Bohlouli, Navy Medicine, Jose Vazquez, Ozkan Guner, Caroline LM, Kari Bjorn Photography / Unsplash</span>
     </div>
   </div>
 </footer>
