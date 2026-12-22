@@ -27,3 +27,13 @@
 - Recenze se nevymýšlejí (RECENZE: NENALEZENY). Otevírací doba a ceny nejsou ověřeny, sekce vynechány.
 - Otevřené: Adam ověří telefon; WhatsApp a formulář jsou zatím bez napojení na server (potvrzení v UI).
 - Automatická brána qa_check.py se v tomto běhu nespustila (chybí python playwright). Kontrola proběhla ručně headless Chromium: bez přetečení na mobilu, bez rozbitých obrázků, bez JS chyb.
+
+## Kolo 4 (22.12.2026, Web Builder, přestavba od nuly podle dossieru 21.12.)
+- Postaveno znovu v repu, starý index.html nahrazen. Podle dossieru: Status feedback (21.12.), staré demo se nepoužívá.
+- Telefon na web nedán: dossier žádá ověření od Adama (dvě různá čísla v zdrojích). Kontakt je přes formulář a mapu.
+- Formulář je v demu jen s potvrzením "Děkujeme, ozveme se" v prohlížeči. Data se neodesílají na server, dokud Adam nerozhodne o napojení.
+- Recenze a otevírací doba nejsou ověřené, sekce vynechány (RECENZE: NENALEZENY). Ceny vynechány. Instagram nezobrazen (nenalezen).
+- Facebook ikona v hlavičce a patičce s URL z dossieru (ověřeno jen v adresářích, stránka se nenačetla).
+- Fotky: 13 z Unsplash přes API, každá použitá jen jednou, autoři v img/credits-unsplash.txt. Fotky klienta nebyly nalezeny.
+- Efekty: hero fotoslideshow s pomalým přiblížením, rozdělený nadpis, marquee, parallax pás, reveal při scrollu, hover u karet, tlačítek, galerie a menu, sticky CTA na mobilu, prefers-reduced-motion.
+- Titulek, meta description, JSON-LD HairSalon s adresou, noindex.
