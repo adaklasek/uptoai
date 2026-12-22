@@ -146,6 +146,9 @@ Optimální mix: **8 retainerů × 20 000 CZK + 2 implementace × 45 000 CZK / m
 - Mail agent (každých 15 min v pracovní době): bere `draft_automation`, `revize` a `draft_web` s demo webem bez konceptu, píše koncept v Zoho a nastaví `prepared`. Neodesílá.
 - 47 leadů importováno z Google Sheets (30.10.2026)
 
+- **Obchodní přehled (od 22.12.2026):** rozhraní `Obchodní pipeline` (`pbdBIBVTBGvPBFjK3`, stránka `pagd415U8eqFyZrhQ`). Počítaná pole v Leads, agenti do nich nezapisují: `Hodnota (odhad)`, `Pravděpodobnost` (podle Status, předpoklady z `docs/plan-10k.md`), `Vážená hodnota`, `Další krok`. Skutečná cena patří do `Value_CZK`, ručně domluvený krok do `Next_Action`.
+- **Mail agent v2, oprava 22.12.2026:** strop odpovědi zvednut z 1200 na 4000 tokenů. Model ho spotřeboval na přemýšlení, text se usekl a lead zůstal v `revize` bez chyby v logu (běh 6730: 6 z 10 leadů). Po opravě 10 z 10 (běh 6812). Když n8n volá Claude přímo, vždy kontroluj `stop_reason`.
+
 ### Setup potřeba (TODO)
 1. ~~**Adam**: Opravit Status field v Airtable Leads~~ – HOTOVO (27.10.2026)
 2. **Adam**: Nastavit `AIRTABLE_TOKEN` v environment secrets → aktivuje COO Daily Briefing scénář v Make.com
@@ -328,6 +331,22 @@ Prompty agentů jsou v `agenti/<agent>.md` (Obsidian), společná pravidla v `ag
 - Prompt: `agenti/youtube-notion.md`
 - Kontrola: Adam čte stránky v Notionu, nic se nepublikuje ven
 - Stav: aktivní od 20.12.2026
+
+**Rozbor hovoru** (od 22.12.2026)
+- Účel: z přepisu hovoru udělá zápis k leadu, úkoly a zpětnou vazbu pro Adama.
+- Platforma a ID: Vykonavatel `trig_01G8vJBTvyf5qArA2W77uKEK`, prompt `agenti/rozbor-hovoru.md`, skill `prodejni-system`
+- Spouštěč: úkol v ClickUpu s tagem `agent:rozbor-hovoru`
+- Výstup: Airtable Leads (Notes, Next_Action, Next_Action_Date), úkoly pro agenty. Status nemění, klientovi nic neposílá.
+- Limit: 1 hovor za běh
+- Stav: v testu, čeká na první skutečný hovor
+
+**Továrna kreativ** (od 22.12.2026)
+- Účel: z jednoho zadání 3 koncepty, vzorek a po schválení dávka 6 reklam na Metu.
+- Platforma a ID: Vykonavatel `trig_01G8vJBTvyf5qArA2W77uKEK`, prompt `agenti/tovarna-kreativ.md`
+- Spouštěč: úkol v ClickUpu s tagem `agent:tovarna-kreativ`
+- Kontrola: Adam schvaluje vzorek v Canvě a sám spouští reklamu
+- Limit: 1 kampaň za běh
+- Stav: v testu
 
 **Instagram Outreach Agent**
 - Účel: najde 10 IG profilů dle oboru dne a připraví DM.

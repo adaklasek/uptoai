@@ -36,6 +36,7 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | [[ester-email]] | odpovědi z ester@uptoai.cz | Po-Pá 9:00 |
 | [[web-agent]] | úpravy uptoai.cz, schválené články, ukázky práce (řídíš v `obsah/`) | Po-Pá 9:41, 15:41 |
 | [[grafik]] | art director: veškeré vizuály (PDF, posty, reels, web, reklamy, infografiky, identity klientů), zadává ChatGPT přes API, sazba v Canvě, brand `skilly/brand-uptoai` | na úkol `agent:grafik` (hned přes Dispečera) |
+| [[tovarna-kreativ]] | 3 koncepty, vzorek, po schválení dávka reklam (v testu) | úkol `agent:tovarna-kreativ` |
 | [[blog-publisher]] | vypnuto, nahrazen Web agentem | |
 | [[ester-persona]] | kdo je Ester | |
 
@@ -43,6 +44,7 @@ Hunter (Make) → Lead Analyst → ┬→ draft_web → Web Researcher → Web B
 | Agent | Co dělá | Kdy |
 |---|---|---|
 | [[case-study]] | případová studie z hotového projektu, 5 výstupů | na vyžádání |
+| [[rozbor-hovoru]] | z přepisu hovoru zápis k leadu, úkoly a zpětná vazba (v testu) | úkol `agent:rozbor-hovoru` |
 
 ## Řízení
 | Agent | Co dělá | Kdy |

@@ -50,7 +50,7 @@ Jeden 3D objekt, který souvisí s oborem a dělá web živým: tenisový míče
 
 ## E. Premium tier (navíc)
 Cíl: "wow" efekt jako produktové stránky Apple. Vyber jeden hlavní efekt podle oboru, nepřeplácat:
-1. **Scroll image sequence (Apple efekt):** video produktu nebo prostoru (start frame → end frame) rozložené na 60 až 120 snímků WebP, vykreslené na `<canvas>` podle pozice scrollu (GSAP ScrollTrigger, sticky sekce). Zdroj videa: video klienta, nebo vygenerované přes Runware (obrázek start a konec, pak image-to-video). Celková velikost snímků max 4 MB, na mobilu poloviční rozlišení.
+1. **Scroll image sequence (Apple efekt):** video produktu nebo prostoru (start frame → end frame) rozložené na 60 až 120 snímků WebP, vykreslené na `<canvas>` podle pozice scrollu (GSAP ScrollTrigger, sticky sekce). Zdroj videa: video klienta, nebo vygenerované přes Runware (obrázek start a konec, pak image-to-video). Když má úloha konektor Higgsfield, smíš použít i ten: každé generování stojí kredity, proto max 2 klipy na web a jen u tieru premium. Když konektor chybí, není to chyba, použij Runware. Celková velikost snímků max 4 MB, na mobilu poloviční rozlišení.
 2. **3D vrstvy a parallax:** fotky klienta ve vrstvách s hloubkou (CSS `perspective`, GSAP), které se při scrollu rozjíždějí. Vhodné pro salony a interiéry.
 3. **WebGL akcent (Three.js):** jemný 3D objekt nebo shader na pozadí hero (tekutý gradient, částice). Vhodné pro právníky a architekty, kde chybí fotky.
 - Plynulý scroll (Lenis), text reveal po řádcích, sticky storytelling sekce, kurzor efekty jen na desktopu.

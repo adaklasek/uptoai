@@ -18,6 +18,8 @@ Každý skill je složka se souborem `SKILL.md` (ten název vyžaduje Claude), p
 | [[skilly/demo-web-standards/SKILL\|Standardy demo webů]] | Standardy demo webů Uptoai (standard a premium tier) | [[web-builder]] |
 | [[skilly/lead-enrichment/SKILL\|Doplňování dat o leadech]] | Doplňování chybějících dat o leadech agentury Uptoai z webu firmy | [[enrichment]], [[lead-analyst]] |
 | [[skilly/mail-drafting/SKILL\|Psaní e-mailů leadům]] | Psaní konceptů e-mailů pro leady agentury Uptoai s demo webem | [[mail-agent]] |
+| [[skilly/prodejni-system/SKILL\|Prodejní systém]] | Hovor, nabídka, cena, uzavření | Adam, [[rozbor-hovoru]], [[tovarna-kreativ]] |
+| [[skilly/predani-webu/SKILL\|Spuštění a předání webu]] | Kontrola před ostrým spuštěním a předání klientovi | [[web-builder]], COO |
 | [[skilly/social-viral-content/SKILL\|Virální obsah na sítě]] | Tvorba virálních postů pro Instagram a LinkedIn agentury Uptoai (cílovka CZ/SK freelanceři, téma automatizace a AI v jejich nástrojích), lead magnety PDF, render karuselů a zápis draftů do Bufferu | [[social-media]] |
 | [[skilly/uptoai-agent-builder/SKILL\|Stavba agentů]] | Stavba, úprava a správa AI agentů agentury Uptoai (n8n, Make, Claude úlohy, skilly, registr agentů) | COO |
 | [[skilly/web-qa/SKILL\|Kontrola kvality webu]] | Kritické hodnocení demo webu Uptoai, skóre a feedback pro přepracování | [[web-qa]], [[web-builder]] |

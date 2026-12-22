@@ -7,6 +7,15 @@ agent: "[[youtube-notion]]"
 
 Adamovy poznatky z YouTube videí, zhuštěně a jeho slovy. Zdroj jsou jeho poznámky v Notionu (SelfDev, YouTube inspiration). Doplňuje agent YouTube do Notionu každý večer. Agenti Uptoai to čtou jako kontext: jak prodáváme, co stavíme, o čem píšeme.
 
+### Webdesign workshop (Ondřej Dušek)
+[Notion](https://app.notion.com/p/43de4760024580b99afefd6f3f704b76)
+- Klient nekupuje web, kupuje výsledek a roky, které nemusí ztratit. Platí za strategii, rychlost, spolehlivost a návratnost.
+- Web bez strategie je hotový za 5 minut, a proto nemá hodnotu.
+- Pořadí: moodboard, wireframe, vzhled. Když je hotová kostra, barvy, funnel a strategie, agenti zbytek udělají samostatně. Obecné zadání dává průměrný výsledek.
+- Prodej má tři kroky: oslovit, nabídnout, uzavřít. Základ je důvěra. První projekty klidně zadarmo, kvůli referencím i vlastní jistotě.
+- Agent připraví, člověk rozhodne a schválí.
+Kde použít: weby ([[web-research]], [[web-builder]]), prodej ([[prodejni-system]]), obsah.
+
 ### jak si plánuju svůj rok, můj 3denní protokol (Pavel Sedláček)
 [Notion](https://app.notion.com/p/438e476002458061b57fc5640bb474cf) · [video](https://www.youtube.com/watch?v=Ht-COwdwPbo)
 - Na konci roku odjet aspoň na 3 dny: den 1 reflexe z deníků (co se dařilo, co ne, z čeho radost, co se opakovalo), den 2 brainstorm na další rok rovnou do kalendáře, den 3 akční plán.

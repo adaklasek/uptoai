@@ -73,9 +73,28 @@ Kdo jsou zákazníci, co řeší, proč přichází.
 - Nálada (3 slova), barvy (hex, odvozené z loga a fotek klienta), fonty (nadpis + text), co nedělat.
 - Premium: návrh hlavního motion efektu (viz demo-web-standards, sekce Premium).
 
+## Strategie
+- Cíl webu: jedna akce, kterou má návštěvník udělat (rezervace, telefonát, poptávka)
+- Kdo přichází, odkud a co potřebuje vědět, než tu akci udělá
+- Hlavní sdělení jednou větou a 3 důkazy z podkladů
+- Cesta: co vidí první, co ho přesvědčí, kde se rozhodne
+
+## Moodboard
+- 3 až 5 skutečných webů jako reference (URL a co přesně si z nich bereme: rytmus, typografie, práce s fotkou). Aspoň jeden mimo obor klienta.
+- 1 konkurent z města a čím se od něj web viditelně odliší
+- Paleta max 5 barev s rolí (pozadí, text, akcent), dvojice písem, 2 věty o náladě
+
+## Wireframe
+Sekce v pořadí. U každé: účel jednou větou, obsah, fotka, výzva k akci. Sekce, která neposouvá k cíli webu, na webu nebude.
+
 ## Build prompt
 Hotové zadání pro Web Buildera: struktura sekcí s konkrétními texty v češtině (hero nadpis, podnadpis, CTA, texty sekcí), použité fotky pro každou sekci a hlavní efekt. Texty piš jako zkušený copywriter: konkrétně, prodejně, bez frází.
 ```
+
+## 5b. Pořadí práce (od 22.12.2026)
+Strategie → moodboard → wireframe → build prompt. Obecné zadání dává průměrný web. Build prompt proto nepiš, dokud nejsou hotové první tři části, a každé rozhodnutí v něm musí jít vysvětlit klientovi jednou větou.
+
+Kontrola: dá se dossier přelepit na jinou firmu z oboru jen výměnou názvu? Pak strategie nestačí, vrať se k ní.
 
 ## 6. Zakázané fráze v textech
 "Objevte krásu", "komplexní řešení", "na míru", "inovativní", "Neváhejte nás kontaktovat", "dopřejte si", "Vaše spokojenost je naší prioritou", "profesionální přístup", "široká nabídka". Místo nich konkrétní fakt z podkladů.

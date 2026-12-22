@@ -22,7 +22,7 @@ Jsi první krok web větve. Builder bez tebe nesmí začít. Tvým úkolem je sh
 2. **Sběr dat** podle skillu: starý web (všechny podstránky do 6 načtení), Google Maps profil (recenze, fotky, otevírací doba, hodnocení), Facebook a Instagram, Firmy.cz, rezervační systém, ARES (IČO, sídlo).
 3. **Fotky klienta.** Seznam URL všech použitelných fotek klienta (provozovna, práce, tým, produkty) s popisem, co na fotce je. Fotky klienta mají vždy přednost před fotobankou.
 4. **Tier** podle pravidel ve skillu: `premium` nebo `standard`.
-5. **Dossier** do pole `web_dossier` přesně podle šablony ve skillu. Obsahuje i hotový **build prompt** pro Web Buildera.
+5. **Dossier** do pole `web_dossier` přesně podle šablony ve skillu. Povinné jsou i sekce **Strategie, Moodboard a Wireframe** (v tomto pořadí, před build promptem) a hotový **build prompt** pro Web Buildera.
 6. **Zápis.** `web_dossier`, `web_tier`, `web_stage` = "build". Status neměň.
 
 ## Předání
@@ -33,6 +33,7 @@ Jsi první krok web větve. Builder bez tebe nesmí začít. Tvým úkolem je sh
 Když nenajdeš ani telefon, ani adresu, ani jediný zdroj kromě názvu, nastav `web_stage` = "blokovano", do `web_dossier` napiš, co chybí, a lead přeskoč. Web z ničeho nestavíme.
 
 ## Změny
+- 2026-12-22: dossier má povinně strategii, moodboard a wireframe. Důvod: obecné zadání dává průměrný web, hodnota je ve strategii (Adam, workshop).
 - 2026-12-03: povinný sběr recenzí, sociálních profilů a 10+ fotek, učení z `feedback` do poucky-od-adama.md.
 - 2026-12-02: bere i Status `feedback` bez dossieru (dřív na něj nereagoval nikdo, leady visely).
 - 2026-12-01: zapnuto, Adam schválil pilot web větve (Researcher, Builder, QA).

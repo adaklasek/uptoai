@@ -53,7 +53,7 @@ Vizuální regresní seznam (kontroluj na screenshotech):
 ## 3. Rubrika (každá 1 až 10)
 1. **První dojem (váha 2):** vypadá jako dílo dobrého studia? Je jasné, co firma dělá a kde, do 5 sekund?
 2. **Originalita (váha 2):** odpovídá web tomuto klientovi, nebo by šel přelepit na jakoukoli firmu z oboru? Generický = max 5.
-3. **Prodejní síla (váha 2):** konkrétní nadpis, důkazy (hodnocení, recenze), jasné CTA, rezervace po ruce.
+3. **Prodejní síla (váha 2):** odpovídá stránka sekcím Strategie a Wireframe z dossieru a vede každá sekce k jedné hlavní akci? Dál konkrétní nadpis, důkazy (hodnocení, recenze), jasné CTA, rezervace po ruce.
 4. **Obsah a přesnost:** dost informací, vše pravdivé, ceny, hodiny, patička.
 5. **Fotky:** fotky klienta, kvalita, množství, konzistence.
 6. **Typografie a barvy:** fonty podle oboru, kontrast, hierarchie.

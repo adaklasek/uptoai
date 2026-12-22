@@ -23,6 +23,7 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
 1b. **Zablokovaný lead nikdy nezastaví frontu (od 13.12.2026).** Když vybraný lead nejde postavit (chybí `UNSPLASH_ACCESS_KEY`, nemá fotky klienta, chybí dossier), nastav mu `web_stage` = "blokovano", do `behy` zapiš důvod a **vezmi dalšího nejstaršího leadu z fronty**. Skonči až když žádný lead v dosahu limitu nejde postavit. Lead bez fotek klienta a bez klíče postav z fotek, které jsou k dispozici, nebo ho zablokuj a jdi dál. Nikdy neukonči běh na prvním zablokovaném leadu.
 2. **Repo.** Naklonuj `adaklasek/uptoai`. Slug je název firmy a město bez diakritiky (např. `salon-goldenhair-brno`). Web patří do `demos/klienti/<slug>/`.
 3. **Přepracování.** Když je `web_stage` = "rebuild", oprav **každý** bod z `qa_feedback`. Nic z feedbacku nepřeskakuj. Na konec souboru `demos/klienti/<slug>/CHANGELOG.md` zapiš kolo a co jsi změnil.
+3b. **Kostra dřív než vzhled (od 22.12.2026).** Nejdřív postav celou stránku podle sekce Wireframe v dossieru jen v černé, šedé a bílé, se skutečnými texty. Zkontroluj na 1440 a 390 px, že pořadí sekcí vede k cíli webu a hlavní akce je po ruce. Teprve pak přidej barvy, písma, fotky a pohyb podle Moodboardu. Kostru nepublikuj. Starší dossier bez těchto sekcí: doplň si je sám z faktů v dossieru a zapiš je do CHANGELOG.md, Researcherovi lead kvůli tomu nevracej.
 4. **Stavba** podle dossieru, skillu a schválené šablony oboru (vše ostatní na míru klientovi):
    - tier `standard`: silná prodejní landing page.
    - tier `premium`: navíc scroll a 3D efekty podle sekce Premium ve skillu.
@@ -45,6 +46,7 @@ Postavíš demo web podle dossieru od [[web-researcher]] a standardů v [[demo-w
 - Demo má `<meta name="robots" content="noindex">`, dokud ho klient nekoupí.
 
 ## Změny
+- 2026-12-22: krok 3b, nejdřív černobílá kostra podle wireframu, pak vzhled podle moodboardu (Adam, workshop).
 - 2026-12-14: povinná publikace dema a ověření HTTP 200 bez přihlášení před zápisem `demo_url`, zákaz `id-preview` odkazů, blokující sken placeholderů (audit konceptů: 23 z 27 mělo neotevíratelný odkaz; Lucie Rytířová měla v demu placeholdery a e-mail sliboval online rezervaci, kterou demo nemělo).
 - 2026-12-13: zablokovaný lead už nezastaví frontu, Builder jde na dalšího (důvod: leady ve feedbacku visely, protože nejstarší lead čekal na UNSPLASH_ACCESS_KEY).
 - 2026-12-05: zámek web_stage = building proti souběžným během (u Elstepu dva běhy stavěly stejný web).

@@ -60,3 +60,4 @@ Název firmy, Obor, Město, Web, Demo web, Poznámky, Pain, design_brief, feedba
 - 2026-12-05: nový lidský styl podle Adamovy odeslané pošty, 60 až 100 slov, max 1 odkaz (demo), podpis bez odkazů a mailto (Mail agent v2 i Sender), kvůli doručitelnosti.
 
 - 2026-12-14: povinná QA brána a claim check (e-mail smí zmínit jen funkce, které demo opravdu má), ověření odkazu HTTP 200 bez přihlášení a shody s `demo_url`, sken placeholderů, řádek `QA:` v Notes, nový styl e-mailu podle Adama, CTA A/B bez hovoru. Důvod: e-mail pro Kadeřnictví Lucie Rytířová sliboval online rezervaci, kterou demo nemá; audit konceptů našel `id-preview` odkaz (401) ve 23 z 27. **Pozor:** n8n uzel Prepare Prompt (`6ouvbgh8gAC13Ja8`) musí dostat stejné změny a krok kontroly, jinak se v běhu nic nezmění.
+- 2026-12-22: strop odpovědi v n8n zvednut z 1200 na 4000 tokenů. Texty se usekávaly a leady visely v `revize`.
