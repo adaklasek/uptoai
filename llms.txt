@@ -39,6 +39,7 @@ Typicky 2–4 týdny od prvního hovoru do produkce. Jednoduché automatizace zv
 ### Kolik to stojí?
 
 Audit je zdarma (90 minut). Implementace od 45 000 Kč. Měsíční retainer od 18 000 Kč/měs.
+AI školení pro firmy na míru od 100 000 Kč (od 50 hodin, do 15 lidí), s možností příspěvku Úřadu práce, který není nárokový: https://uptoai.cz/skoleni/
 
 ## Nástroje
 
