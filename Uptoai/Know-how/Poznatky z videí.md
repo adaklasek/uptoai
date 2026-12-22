@@ -20,6 +20,7 @@ Kde použít: weby ([[web-research]], [[web-builder]]), prodej ([[prodejni-syste
 [Notion](https://app.notion.com/p/438e476002458061b57fc5640bb474cf) · [video](https://www.youtube.com/watch?v=Ht-COwdwPbo)
 - Na konci roku odjet aspoň na 3 dny: den 1 reflexe z deníků (co se dařilo, co ne, z čeho radost, co se opakovalo), den 2 brainstorm na další rok rovnou do kalendáře, den 3 akční plán.
 - Not to do list: 40 cílů rozptýlí fokus, jedna priorita pomáhá říkat ne všemu ostatnímu.
+- Navazující materiál: [Nový začátek 2.0](https://www.novyzacatek2027.cz/video) (Pavlovo video k roku 2027).
 Kde použít: osobní rozvoj, plán Uptoai na 2027 (jedna hlavní priorita).
 
 ### how I use my notebooks (Daniel Dalen)
