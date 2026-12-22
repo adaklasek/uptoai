@@ -18,3 +18,7 @@
 - Přidáno FAQPage JSON-LD ke čtyřem otázkám z FAQ (cena vyšetření, platba, děti, objednání).
 - Otevírací doba doplněna podle libento.cz/kontakt: Po–Čt 7:30–20:00, Pá 7:30–16:00, so–ne zavřeno. Je v sekci Objednání i v patičce.
 - Dossier v Airtable zatím říká "otevírací doba nenalezena", web už ji má ze zdroje. Dossier doplnit při další úpravě.
+
+## Kolo 3 (oprava po QA skóre 4, 22.12.2026, Web Builder)
+- Recenze: tři citace jsou nově `<blockquote class="quote">` místo `<div>`. QA (qa_check.py, H5) počítal karty jen u blockquote nebo tříd review/recenze/testimonial, takže viděl 1 kartu (sekce `reviews` a `.more`). Texty citací beze změny, Facebook odkaz beze změny.
+- Kolo 3 nevedlo k dalším změnám: nadpis hero a CTA zůstaly.
