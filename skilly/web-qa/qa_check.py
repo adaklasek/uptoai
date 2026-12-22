@@ -8,7 +8,7 @@ Výstup: JSON na stdout + screenshoty (desktop 1440, mobil 390) do --out.
 Každý nález s "stop": true znamená, že web nesmí jít dál (web_stage = rebuild).
 Nová Adamova připomínka = nové pravidlo v CHECKS nebo v PATOS níže (regresní test).
 """
-import json, re, sys, argparse, pathlib
+import json, re, sys, argparse, pathlib, urllib.request
 from playwright.sync_api import sync_playwright
 
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0001F000-\U0001F2FF]")
@@ -24,7 +24,21 @@ PATOS = [
 UNSUPPORTED = ["nejlepší", "rychlý", "stabilní", "prémiov", "luxusní", "profesionální", "moderní"]
 
 def scroll_all(page):
-    page.evaluate("""async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); }""")
+    # loading="lazy" obrázky se pod základním scrollem nenačtou, proto je přepneme na eager a počkáme na ně (22.12.2026: falešné "rozbité obrázky").
+    page.evaluate("""async () => { document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager'); for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); }""")
+    try:
+        page.wait_for_function("() => [...document.images].every(i => i.complete)", timeout=20000)
+    except Exception:
+        pass
+
+def http_ok(url):
+    # Obrázek, který se v prohlížeči nedonačetl, ale server vrací 200 a tělo, není rozbitý (22.12.2026).
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "uptoai-qa/1.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            return r.status == 200 and len(r.read(64)) > 0
+    except Exception:
+        return False
 
 def main():
     ap = argparse.ArgumentParser()
@@ -110,7 +124,8 @@ def main():
     if kinds < 3: add("H3 druhy animací", True, f"Jen {kinds} druhy animací, minimum je 3 (počítadla, marquee, sticky, text reveal, keyframes, canvas).")
     # Výjimka ze skillu H5: když Researcher po aktivním hledání zapsal do dossieru "RECENZE: NENALEZENY", sekce se vynechá.
     # Tolerantní zápis: "RECENZE: NENALEZENY", "RECENZE NENALEZENY", "**RECENZE:** NENALEZENY" (18.12.2026, Petr Pícha: falešná stopka).
-    no_reviews = bool(re.search(r"^\W*RECENZE:?\**:?\s*NENALEZEN", dossier, re.M | re.I))
+    # Tolerantní: i položka seznamu typu "1. Recenze z Google Maps (...): NENALEZENY" (Kompletautosluzby, 21.12.2026).
+    no_reviews = bool(re.search(r"^\W*RECENZE:?\**:?\s*NENALEZEN", dossier, re.M | re.I)) or bool(re.search(r"recenz[^\n]{0,100}NENALEZEN", dossier, re.I))
     if no_reviews: add("H5 recenze", False, "Dossier potvrzuje, že recenze nejsou. Sekce se vynechává.")
     elif info["reviewCards"] < 3 and not re.search(r"recenz|hodnocení", text, re.I): add("H5 recenze", True, "Chybí sekce s recenzemi (minimum 3 doslova z dossieru).")
     elif info["reviewCards"] < 3: add("H5 recenze", True, f"Recenzní karet je {info['reviewCards']}, minimum je 3 (blockquote nebo třída review/recenze).")
@@ -118,7 +133,7 @@ def main():
     no_social = (not re.search(r"instagram|facebook|tiktok|youtube|linkedin", dossier, re.I)) or bool(re.search(r"(sociáln|social)[^\n]{0,80}NENALEZEN|NENALEZEN[^\n]{0,80}(sociáln|social)", dossier, re.I))
     if no_social: add("H6 ikony sítí", False, "Dossier nemá sociální sítě (nebo NENALEZENY), ikony se nevyžadují.")
     elif info["socialIcons"] == 0: add("H6 ikony sítí", True, "Na webu není žádná ikona sociální sítě (odkaz s SVG nebo img na instagram, facebook, tiktok, youtube, linkedin, WhatsApp, Google profil).")
-    bad = [i["src"] for i in info["imgs"] if not i["ok"]]
+    bad = [i["src"] for i in info["imgs"] if not i["ok"] and not http_ok(i["src"])]
     if bad: add("rozbité obrázky", True, f"{len(bad)} se nenačetlo: {bad[:3]}")
     if any("google.com/maps" in s for s in info["iframes"]): add("A7 patička", False, "Mapa jako iframe, použij fotku a tlačítko Otevřít v Mapách.")
     if not info["noindex"]: add("noindex", True, "Chybí meta robots noindex.")
