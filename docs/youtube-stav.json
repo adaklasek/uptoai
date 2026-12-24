@@ -1,5 +1,5 @@
 {
-  "posledni_beh": "2026-12-22",
+  "posledni_beh": "2026-12-24",
   "poznamka": "zpracovane_poznamky: id Notion stránky videa -> sha256 z textu poznámek (každý řádek strip, bez prázdných řádků a '<p />', spojeno \\n). Hodnota rucne-* = zpracováno, příští běh jen přepíše skutečným hashem.",
   "zpracovane_poznamky": {
     "438e4760024580ad8f03f494a016934d": "5a05d8563211ffdedda30074ec04bc41ccfe0cfbd150c3b2adc6a1d1e951305f",
