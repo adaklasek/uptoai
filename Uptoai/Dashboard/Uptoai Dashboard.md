@@ -1,3 +1,24 @@
+## Plán a fokus (PM)
+
+Aktualizováno 24.12.2026 (PM). Plán: `docs/plan-10k.md`.
+
+**Stav proti plánu (týden 21.12. až 27.12.)**
+- MRR skutečné: 2 000 Kč (paušál ordinace MUDr. Taraby). Cíl do 31.12.: 0, takže milník je splněn.
+- Oslovení za týden: 0 z cíle 50. Ve Status `sent` teď nikdo není. Ve `zavolat` jsou 3 leady (poslední odeslání 2.12. a 4.12.) a 1 `active`.
+- Odpovědi: 0. Cally: nezměřeno (Adam měří sám, zatím není zápis).
+- Ve `schvaleno` je 0 leadů. Ve `prepared` 283 leadů čeká na tvoje přepnutí (v součtu s `revize` a `feedback`).
+
+**Úzké hrdlo:** schvalování, ne výroba. Sender odesílá jen leady ve `schvaleno` a denní limit je 1 e-mail. Dokud se nic nepřepne, pipeline stojí i při plném výkonu agentů.
+
+**Dnes musíš udělat sám (max 3):**
+1. Otevřít Airtable Leads, filtr Status = `prepared`, a u 5 konceptů, které se ti líbí, přepnout Status na `schvaleno`. Sender je pošle během pracovních hodin. Ostatní nech být.
+2. Napsat do Airtable (komentář u záznamu) nebo sem 20 až 30 osobních kontaktů z vlastní sítě, na které se dá napsat jménem. Je to nejrychlejší cesta k 1. klientovi.
+3. Napsat jedno číslo: kolik oslovení jsi tento týden udělal mimo systém (telefon, LinkedIn, osobně). Bez něj neumím plán porovnat.
+
+**Co dělají agenti bez tebe:** Mail agent píše koncepty do `prepared`, Ester připravuje LinkedIn návrhy, PM hlídá, aby koncepty nečekaly bez důvodu.
+
+---
+
 ## Pro COO (inbox)
 
 Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) přečte, odpoví níže, roztřídí myšlenky a zadá práci agentům. Co chceš, aby se udělalo hned, napiš začínající `TODO:`.
