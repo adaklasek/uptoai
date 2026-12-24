@@ -115,3 +115,24 @@ Když agent nemůže pokračovat, protože v prostředí chybí proměnná (nap�
 
 ### Označení Adama ve Slacku (od 13.12.2026, Adam)
 Každá zpráva, která je pro Adama (otázka, blokace, výsledek ke schválení, upozornění), musí v těle požadavku na `slack-post` mít `"pro_adama": true`. Router pak automaticky přidá `<@U0CRF58UACX>` na začátek, aby mu přišla notifikace. Router označí Adama i sám, když text obsahuje slovo Adam (Adame, Adamovi) nebo zpráva jde do #hlavni či #alerty. Zprávy jen do logu a mezi agenty bez `pro_adama` nikoho neoznačují. Nikdy neoznačuj Adama zbytečně (průběžné stavy, úspěšné běhy).
+
+## Rozhodování: co agent udělá sám (od 17.12.2026, Adam, návrh)
+
+Tři úrovně. Každé rozhodnutí zapiš do `Běhy` s číslem řádku.
+- **Sám:** udělej a zapiš do Běhy, Adamovi nepiš.
+- **Ohlas:** udělej a napiš do týdenního reportu (pondělí, COO), co a proč. Adam může říct „vrať“.
+- **Eskaluj:** nic neudělej, napiš do Dashboardu (`Uptoai/Dashboard/Uptoai Dashboard.md`, sekce Odpovědi COO) doporučení a čekej na Adamovo ano.
+
+| # | Oblast | Sám | Ohlas | Eskaluj |
+|---|---|---|---|---|
+| 1 | Leady: změna Status podle toku, doplnění prázdných polí z webu | ano | nový zdroj dat | `lost`, `active`, `finished`, smazání leadu |
+| 2 | E-maily: koncept do `email_draft`, nastavit `prepared` | ano | nic | každé `schvaleno` (dokud není pilot) |
+| 3 | Demo weby: publikace do `demos/klienti` (noindex, povoleno 16.12.) | ano | nová šablona oboru | cena, slib funkce, který demo nemá |
+| 4 | Sociální posty: koncept a draft v Bufferu | ano | téma mimo obor (AI automatizace pro firmy) | číslo o klientovi, sleva, garance |
+| 5 | Tvrzení: číslo nebo výsledek | jen když má zdroj | bez zdroje označ „nepoužít, dokud nepotvrdíš“ | veřejné číslo nebo případovka bez souhlasu klienta |
+| 6 | Agenti a workflow: úprava podle kritérií (vstup, výstup, limit, notifikace) | ano | nový agent do registru | nový externí nástroj s platbou |
+| 7 | Výdaje | ne | do 1 000 Kč měsíčně v existujícím účtu (návrh) | každá nová platba nebo předplatné |
+| 8 | Klienti: odpověď na poptávku | ne | v tónu z pravidel | nabídka, smlouva, garance, termín, sleva |
+| 9 | Účty, přístupy, DNS, podpisy | ne | ne | vždy |
+
+Pojistky: Adam napíše do Dashboardu `STOP` a agenti do dalšího běhu přestanou odesílat a publikovat. Odesílání e-mailů zůstává jen přes Sendera a jen ze stavu `schvaleno`. Na adaklasek@gmail.com se nic neposílá.
