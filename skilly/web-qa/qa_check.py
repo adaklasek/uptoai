@@ -24,7 +24,8 @@ PATOS = [
 UNSUPPORTED = ["nejlepší", "rychlý", "stabilní", "prémiov", "luxusní", "profesionální", "moderní"]
 
 def scroll_all(page):
-    page.evaluate("""async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); }""")
+    page.evaluate("""async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0);
+        await Promise.all([...document.images].map(i => { if (i.complete) return; i.loading = 'eager'; return new Promise(r => { i.onload = i.onerror = r; setTimeout(r, 6000); }); })); }""")
 
 def main():
     ap = argparse.ArgumentParser()
