@@ -1,3 +1,25 @@
+## Plán a fokus (PM)
+
+Aktualizace 25.12.2026.
+
+**Stav proti plánu (týden 21.12. až 27.12.)**
+- Oslovení: 0 z cíle 50. Odpovědi 0, nabídky 0, noví klienti 0.
+- MRR: 2 000 Kč (ordinace Taraba) z cíle 230 000 Kč do 30. 6. 2027.
+- Airtable (427 leadů): prepared 275, schvaleno 0, sent 0, revize 4, feedback 4, draft_web 57, zavolat 3, active 1, bez Status 77, duplicita 6.
+- Plánované přepnutí 5 konceptů z 24.12. se neprovedlo (schvaleno 0).
+- Hovory za týden nejsou v Airtable, nezměřeno.
+
+**Úzké hrdlo:** schvalování a odesílání. Konceptů je 275, ale nic se neodešlo. Sender posílá jen leady ve stavu `schvaleno`.
+
+**Návrh změny (dva týdny pod 70 %):** ověřit denní limit v uzlu Daily cap Sender agenta (00-pravidla uvádí 1 za den, warmup dashboard má schválený limit 5 za den od 17.12.). Zvednutí limitu udělám až po kontrole warmupu. Zároveň přidat do Dashboardu denní dávku schvalování.
+
+**Dnes ti (max 3):**
+1. V Airtable filtrovat Status = `prepared`, vybrat 5 konceptů a přepnout je na `schvaleno`.
+2. Dodat 20 až 30 osobních kontaktů pro oslovení z vlastní sítě (jeden zápis).
+3. Zavolat 3 leady ve stavu `zavolat` a 1 ve stavu `active`.
+
+---
+
 ## Pro COO (inbox)
 
 Piš sem nebo kamkoliv do vaultu. COO to jednou denně (pracovní dny ráno) přečte, odpoví níže, roztřídí myšlenky a zadá práci agentům. Co chceš, aby se udělalo hned, napiš začínající `TODO:`.
