@@ -161,8 +161,15 @@
   @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
   .hp { position: absolute; left: -9999px; }
 
+  /* FAQ */
+  .faq-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--line); margin-top: 48px; }
+  .faq-item { background: var(--bg-2); padding: 32px 30px; transition: background .35s ease; }
+  .faq-item:hover { background: #1C262B; }
+  .faq-item h3 { font-size: 24px; margin-bottom: 10px; }
+  .faq-item p { color: var(--muted); font-size: 15px; }
+
   /* Contact */
-  .contact { background: var(--bg); }
+    .contact { background: var(--bg); }
   .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
   .card-line { display: flex; gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--line); transition: padding .3s ease; }
   .card-line:hover { padding-left: 10px; }
@@ -176,7 +183,7 @@
 
   footer { border-top: 1px solid var(--line); padding: 40px 0 120px; color: var(--muted); font-size: 14px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: flex-end; }
-  footer .credit { margin-top: 18px; font-size: 12px; opacity: .8; }
+  footer .credit { margin-top: 18px; font-size: 13px; opacity: .8; }
   footer .credit a { color: var(--muted); }
 
   /* Floating WhatsApp */
@@ -195,6 +202,7 @@
     .nav-links { display: none; }
     .service, .booking-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
     .booking-side { position: static; }
+    .faq-list { grid-template-columns: 1fr; }
     .marquee-track span { font-size: 20px; }
     .service.flip .service-img { order: 0; }
     .facts { grid-template-columns: 1fr; }
@@ -218,6 +226,18 @@
     .slide.on { opacity: 1; }
   }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Kde se nacházíte?", "acceptedAnswer": {"@type": "Answer", "text": "Provozovna je na Těšínské ulici 741/436 v Ostravě-Bartovicích."}},
+    {"@type": "Question", "name": "Jak si domluvím termín?", "acceptedAnswer": {"@type": "Answer", "text": "Vyplňte formulář v sekci Rezervace termínu, napište na WhatsApp, nebo zavolejte na +420 739 046 998."}},
+    {"@type": "Question", "name": "Jaké vozy opravujete?", "acceptedAnswer": {"@type": "Answer", "text": "Opravujeme osobní a dodávkové vozy. Napište značku, model a rok vozu a domluvíme termín."}},
+    {"@type": "Question", "name": "Kolik oprava stojí?", "acceptedAnswer": {"@type": "Answer", "text": "Ceník na webu zatím nemáme. Cenu vám sdělíme telefonicky nebo na WhatsApp podle vozu a závady."}}
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -379,6 +399,19 @@
           <p>Pokud se nic neotevřelo, napište nám přímo na <a href="https://wa.me/420739046998" target="_blank" rel="noopener">WhatsApp</a> nebo zavolejte na +420 739 046 998.</p>
         </div>
       </form>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <span class="eyebrow reveal">Časté dotazy</span>
+    <h2 class="split">Co se nejčastěji ptáte</h2>
+    <div class="faq-list">
+      <div class="faq-item reveal"><h3>Kde se nacházíte?</h3><p>Provozovna je na Těšínské ulici 741/436 v Ostravě-Bartovicích. Adresa je v kontaktech a na mapě.</p></div>
+      <div class="faq-item reveal d1"><h3>Jak si domluvím termín?</h3><p>Vyplňte formulář v sekci Rezervace termínu, napište na WhatsApp, nebo zavolejte na +420 739 046 998.</p></div>
+      <div class="faq-item reveal d2"><h3>Jaké vozy opravujete?</h3><p>Opravujeme osobní a dodávkové vozy. Napište značku, model a rok vozu a domluvíme termín.</p></div>
+      <div class="faq-item reveal d3"><h3>Kolik oprava stojí?</h3><p>Ceník na webu zatím nemáme. Cenu vám sdělíme telefonicky nebo na WhatsApp podle vozu a závady.</p></div>
     </div>
   </div>
 </section>
