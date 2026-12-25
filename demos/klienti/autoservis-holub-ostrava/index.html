@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Autoservis Holub Ostrava | Opravy silničních vozidel, Bartovice</title>
+<meta name="description" content="Autoservis Holub v Ostravě-Bartovicích. Opravy silničních vozidel. Zavolejte, napište na WhatsApp, nebo si rezervujte termín přes formulář.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Autoservis Holub Ostrava",
+  "telephone": "+420739046998",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Těšínská 741/436",
+    "addressLocality": "Ostrava-Bartovice",
+    "postalCode": "719 00",
+    "addressCountry": "CZ"
+  },
+  "description": "Opravy silničních vozidel v Ostravě-Bartovicích.",
+  "foundingDate": "1992"
+}
+</script>
+<style>
+  :root {
+    --bg: #0F1417;
+    --bg-2: #161D21;
+    --text: #F2F4F5;
+    --muted: #8A949C;
+    --accent: #E8762B;
+    --accent-h: #F28A44;
+    --line: rgba(242,244,245,.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; overflow-x: hidden; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  h1, h2, h3, .wordmark { font-family: "Barlow Condensed", Impact, sans-serif; font-weight: 800; letter-spacing: .01em; line-height: 1.05; text-transform: uppercase; }
+  .wrap { width: min(1120px, 92%); margin: 0 auto; }
+  section { padding: 96px 0; position: relative; }
+  .eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 14px; display: block; }
+  h2 { font-size: clamp(34px, 5vw, 56px); margin-bottom: 20px; }
+  .lead { color: var(--muted); max-width: 620px; }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 4px; font-weight: 600; text-decoration: none; border: 2px solid transparent; transition: transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease; cursor: pointer; font-size: 16px; font-family: inherit; }
+  .btn-primary { background: var(--accent); color: #111; }
+  .btn-primary:hover { background: var(--accent-h); transform: translateY(-3px); box-shadow: 0 14px 30px -10px rgba(232,118,43,.6); }
+  .btn-ghost { border-color: var(--text); color: var(--text); background: transparent; }
+  .btn-ghost:hover { background: var(--text); color: var(--bg); transform: translateY(-3px); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+  /* Header */
+  header.top { position: fixed; inset: 0 0 auto 0; z-index: 50; padding: 18px 0; transition: background .3s ease, padding .3s ease, box-shadow .3s ease; }
+  header.top.scrolled { background: rgba(15,20,23,.92); backdrop-filter: blur(10px); padding: 12px 0; box-shadow: 0 1px 0 var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .wordmark { font-size: 26px; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+  .wordmark span { color: var(--accent); }
+  .nav-actions { display: flex; gap: 10px; align-items: center; }
+  .nav-actions .btn { padding: 10px 16px; font-size: 15px; }
+  .nav-links { display: flex; gap: 26px; margin-right: 10px; }
+  .nav-links a { text-decoration: none; font-size: 15px; color: var(--muted); transition: color .2s ease; }
+  .nav-links a:hover { color: var(--text); }
+
+  /* Hero with slideshow */
+  .hero { min-height: 100vh; display: flex; align-items: center; padding: 140px 0 90px; overflow: hidden; }
+  .slides { position: absolute; inset: 0; z-index: -2; }
+  .slide { position: absolute; inset: -6%; background-size: cover; background-position: center; opacity: 0; transition: opacity 1.4s ease; animation: none; }
+  .slide.on { opacity: 1; animation: kenburns 6s ease-out forwards; }
+  .slide.on.alt { animation-name: kenburns-alt; }
+  @keyframes kenburns { from { transform: scale(1.02) translate3d(0,0,0); } to { transform: scale(1.12) translate3d(-1.5%,-1%,0); } }
+  @keyframes kenburns-alt { from { transform: scale(1.12) translate3d(-1.5%,-1%,0); } to { transform: scale(1.03) translate3d(1%,0,0); } }
+  .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(15,20,23,.96) 0%, rgba(15,20,23,.78) 45%, rgba(15,20,23,.35) 100%); }
+  .hero-inner { max-width: 760px; }
+  .hero h1 { font-size: clamp(48px, 8.4vw, 104px); margin-bottom: 22px; }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero p.sub { font-size: clamp(18px, 2vw, 21px); color: #D5DBDF; max-width: 560px; margin-bottom: 36px; }
+  .hero .cta { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero .proof { margin-top: 44px; display: flex; gap: 34px; flex-wrap: wrap; color: var(--muted); font-size: 15px; }
+  .hero .proof strong { display: block; color: var(--text); font-family: "Barlow Condensed", sans-serif; font-size: 30px; font-weight: 700; }
+  .dots { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; z-index: 2; }
+  .dots i { width: 26px; height: 3px; background: rgba(242,244,245,.3); transition: background .4s ease, width .4s ease; }
+  .dots i.on { background: var(--accent); width: 44px; }
+
+  /* Reveal animations: three types */
+  .rv { opacity: 0; transform: translateY(34px); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+  .rv.in { opacity: 1; transform: none; }
+  .rv-left { opacity: 0; transform: translateX(-46px); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+  .rv-left.in { opacity: 1; transform: none; }
+  .rv-zoom { opacity: 0; transform: scale(.94); transition: opacity 1s ease, transform 1.1s cubic-bezier(.2,.7,.2,1); }
+  .rv-zoom.in { opacity: 1; transform: none; }
+  .d1 { transition-delay: .1s; } .d2 { transition-delay: .2s; } .d3 { transition-delay: .3s; }
+
+  /* Services */
+  .services { background: var(--bg-2); }
+  .service { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
+  .service + .service { margin-top: 90px; }
+  .service.flip .service-img { order: 2; }
+  .service-img { overflow: hidden; border-radius: 6px; aspect-ratio: 4/3; }
+  .service-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+  .service-img:hover img { transform: scale(1.07); }
+  .service h3 { font-size: clamp(30px, 3.6vw, 42px); margin-bottom: 14px; }
+  .service p { color: var(--muted); margin-bottom: 22px; }
+  .tag { display: inline-block; border: 1px solid var(--line); padding: 8px 14px; border-radius: 3px; font-size: 14px; color: #D5DBDF; margin: 0 8px 8px 0; transition: border-color .25s ease, color .25s ease, transform .25s ease; }
+  .tag:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  .link-arrow { color: var(--accent); text-decoration: none; font-weight: 600; display: inline-flex; gap: 8px; transition: gap .25s ease; }
+  .link-arrow:hover { gap: 14px; }
+
+  /* Why us */
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--line); margin-top: 56px; }
+  .fact { background: var(--bg); padding: 44px 34px; transition: background .35s ease; }
+  .fact:hover { background: var(--bg-2); }
+  .fact b { display: block; font-family: "Barlow Condensed", sans-serif; font-size: 64px; font-weight: 800; color: var(--accent); line-height: 1; margin-bottom: 14px; }
+  .fact h3 { font-size: 24px; margin-bottom: 10px; }
+  .fact p { color: var(--muted); font-size: 15px; }
+
+  /* Gallery */
+  .gallery { background: var(--bg-2); }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; gap: 14px; margin-top: 48px; }
+  .grid figure { position: relative; overflow: hidden; border-radius: 5px; cursor: zoom-in; }
+  .grid figure:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .grid figure:nth-child(6) { grid-column: span 2; }
+  .grid img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2,.7,.2,1), filter .6s ease; filter: saturate(.85) brightness(.9); }
+  .grid figure:hover img { transform: scale(1.1); filter: saturate(1.1) brightness(1.05); }
+  .grid figure::after { content: ""; position: absolute; inset: 0; border: 2px solid var(--accent); opacity: 0; transition: opacity .35s ease; border-radius: 5px; }
+  .grid figure:hover::after { opacity: 1; }
+
+  /* Booking */
+  .booking-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: start; }
+  .steps { list-style: none; margin-top: 28px; display: grid; gap: 18px; }
+  .steps li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; color: var(--muted); }
+  .steps li b { font-family: "Barlow Condensed", sans-serif; font-size: 30px; color: var(--accent); line-height: 1; }
+  form.book { background: var(--bg-2); border: 1px solid var(--line); padding: 36px; border-radius: 6px; display: grid; gap: 16px; }
+  form.book label { display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
+  form.book input, form.book select, form.book textarea { background: var(--bg); border: 1px solid var(--line); color: var(--text); padding: 13px 14px; border-radius: 4px; font: inherit; font-size: 16px; transition: border-color .2s ease, box-shadow .2s ease; }
+  form.book input:focus, form.book select:focus, form.book textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(232,118,43,.2); }
+  form.book .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  form.book button { margin-top: 6px; }
+  .ok { display: none; text-align: center; padding: 26px 10px; }
+  .ok h3 { font-size: 36px; color: var(--accent); margin-bottom: 10px; }
+  .ok p { color: var(--muted); }
+  .ok.show { display: block; animation: fadeUp .7s ease both; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .hp { position: absolute; left: -9999px; }
+
+  /* Contact */
+  .contact { background: var(--bg); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .card-line { display: flex; gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--line); transition: padding .3s ease; }
+  .card-line:hover { padding-left: 10px; }
+  .card-line span { color: var(--muted); font-size: 14px; display: block; }
+  .card-line a, .card-line strong { font-family: "Barlow Condensed", sans-serif; font-size: 30px; font-weight: 700; text-decoration: none; }
+  .card-line a:hover { color: var(--accent); }
+  .map-card { position: relative; overflow: hidden; border-radius: 6px; aspect-ratio: 4/3; }
+  .map-card img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(.4) brightness(.6); transition: filter .6s ease, transform 1s ease; }
+  .map-card:hover img { filter: grayscale(0) brightness(.8); transform: scale(1.05); }
+  .map-card .btn { position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); white-space: nowrap; }
+
+  footer { border-top: 1px solid var(--line); padding: 40px 0 120px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: flex-end; }
+  footer .credit { margin-top: 18px; font-size: 12px; opacity: .8; }
+  footer .credit a { color: var(--muted); }
+
+  /* Floating WhatsApp */
+  .wa-float { position: fixed; right: 22px; bottom: 22px; z-index: 60; display: flex; align-items: center; gap: 12px; }
+  .wa-btn { width: 60px; height: 60px; border-radius: 50%; background: #25D366; display: grid; place-items: center; box-shadow: 0 10px 24px -8px rgba(0,0,0,.6); animation: pulse 2.4s infinite; transition: transform .25s ease; }
+  .wa-btn:hover { transform: scale(1.08); }
+  .wa-btn svg { width: 32px; height: 32px; fill: #fff; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); } 70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+  .wa-bubble { background: var(--text); color: var(--bg); padding: 12px 16px; border-radius: 12px; font-size: 14px; max-width: 230px; box-shadow: 0 10px 24px -10px rgba(0,0,0,.6); opacity: 0; transform: translateX(14px); pointer-events: none; transition: opacity .5s ease, transform .5s ease; position: relative; }
+  .wa-bubble.show { opacity: 1; transform: none; pointer-events: auto; }
+  .wa-bubble button { position: absolute; top: -8px; right: -8px; width: 22px; height: 22px; border-radius: 50%; border: 0; background: var(--bg); color: var(--text); cursor: pointer; font-size: 13px; line-height: 22px; }
+  .wa-bubble a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+  /* Mobile */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .service, .booking-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+    .service.flip .service-img { order: 0; }
+    .facts { grid-template-columns: 1fr; }
+    .grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
+    .grid figure:nth-child(1), .grid figure:nth-child(6) { grid-column: span 2; grid-row: auto; }
+    .grid figure:nth-child(1) { grid-row: span 2; }
+    form.book .row { grid-template-columns: 1fr; }
+    section { padding: 72px 0; }
+    .hero .cta .btn { flex: 1 1 100%; justify-content: center; }
+    .slide { inset: -2%; }
+    .wa-bubble { display: none; }
+  }
+  @media (max-width: 520px) {
+    .nav-actions .btn-ghost { display: none; }
+    .wordmark { font-size: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .rv, .rv-left, .rv-zoom { opacity: 1; transform: none; }
+    .slide.on { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#" class="wordmark">Autoservis <span>Holub</span></a>
+    <nav class="nav-links" aria-label="Hlavní menu">
+      <a href="#sluzby">Služby</a>
+      <a href="#proc-my">Proč my</a>
+      <a href="#galerie">Dílna</a>
+      <a href="#termin">Termín</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="tel:+420739046998">Zavolat</a>
+      <a class="btn btn-ghost" href="https://wa.me/420739046998" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="slides" aria-hidden="true">
+    <div class="slide on" style="background-image:url('img/hero.webp')"></div>
+    <div class="slide alt" style="background-image:url('img/motor.webp')"></div>
+    <div class="slide" style="background-image:url('img/dilna.webp')"></div>
+  </div>
+  <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="eyebrow rv">Ostrava-Bartovice</span>
+      <h1 class="rv d1">Autoservis <em>Holub</em> Ostrava</h1>
+      <p class="sub rv d2">Opravy silničních vozidel v Bartovicích. Zavolejte, napište na WhatsApp, nebo si rezervujte termín přes formulář.</p>
+      <div class="cta rv d3">
+        <a class="btn btn-primary" href="tel:+420739046998">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Zavolat +420 739 046 998
+        </a>
+        <a class="btn btn-ghost" href="https://wa.me/420739046998?text=Dobr%C3%BD%20den%2C%20pot%C5%99ebuji%20opravu%20vozidla." target="_blank" rel="noopener">Napsat na WhatsApp</a>
+      </div>
+      <div class="proof rv d3">
+        <div><strong>od 1992</strong>podnikání v oboru</div>
+        <div><strong>Bartovice</strong>provozovna v Ostravě</div>
+        <div><strong>Opravy</strong>silničních vozidel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="sluzby">
+  <div class="wrap">
+    <span class="eyebrow rv">Služby</span>
+    <h2 class="rv d1">Opravy silničních vozidel</h2>
+    <p class="lead rv d2">Osobní a dodávkové vozy. Napište, co vozidlo dělá, a domluvíme termín.</p>
+
+    <div class="service" style="margin-top:56px">
+      <div class="service-img rv-left"><img src="img/sluzby.webp" alt="Mechanik při práci pod zvedákem v dílně" loading="lazy"></div>
+      <div class="rv-left d1">
+        <h3>Údržba a opravy podvozku a motoru</h3>
+        <p>Diagnostika, výměna dílů a oprava. Před prací vám řekneme, co vůz potřebuje.</p>
+        <span class="tag">Diagnostika</span><span class="tag">Motor</span>
+        <div style="margin-top:20px"><a class="link-arrow" href="#termin">Poptat termín &rarr;</a></div>
+      </div>
+    </div>
+
+    <div class="service flip">
+      <div class="service-img rv-zoom"><img src="img/pneu.webp" alt="Výměna pneumatiky na kole vozu" loading="lazy"></div>
+      <div class="rv d1">
+        <h3>Pneu a kola</h3>
+        <p>Přezutí, výměna a kontrola pneumatik. Napište nebo zavolejte a domluvíme termín.</p>
+        <span class="tag">Přezutí</span><span class="tag">Výměna pneu</span>
+        <div style="margin-top:20px"><a class="link-arrow" href="#termin">Poptat termín &rarr;</a></div>
+      </div>
+    </div>
+
+    <div class="service">
+      <div class="service-img rv-left"><img src="img/olej.webp" alt="Výměna motorového oleje" loading="lazy"></div>
+      <div class="rv-left d1">
+        <h3>Servis a výměna olejů</h3>
+        <p>Výměna oleje a provozních kapalin. Termín domluvíme telefonicky nebo přes WhatsApp.</p>
+        <span class="tag">Olej</span><span class="tag">Servis</span>
+        <div style="margin-top:20px"><a class="link-arrow" href="#termin">Poptat termín &rarr;</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proc-my">
+  <div class="wrap">
+    <span class="eyebrow rv">Proč my</span>
+    <h2 class="rv d1">Tři věci, které můžete ověřit</h2>
+    <div class="facts">
+      <div class="fact rv d1"><b>1992</b><h3>Podnikáme od roku 1992</h3><p>OSVČ zapsaná v Živnostenském rejstříku od 31. 8. 1992.</p></div>
+      <div class="fact rv d2"><b>Bartovice</b><h3>Provozovna v Ostravě</h3><p>Servis na Těšínské ulici v Ostravě-Bartovicích. Najdete nás na mapě.</p></div>
+      <div class="fact rv d3"><b>Opravy</b><h3>Obor opravy vozidel</h3><p>Oborem je oprava silničních vozidel. Napište, co vůz dělá, a domluvíme termín.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="galerie">
+  <div class="wrap">
+    <span class="eyebrow rv">Dílna</span>
+    <h2 class="rv d1">Jak to u nás vypadá</h2>
+    <div class="grid">
+      <figure class="rv-zoom"><img src="img/hero.webp" alt="Diagnostika vozu v dílně" loading="lazy"></figure>
+      <figure class="rv-zoom d1"><img src="img/galerie1.webp" alt="Dílna s nářadím" loading="lazy"></figure>
+      <figure class="rv-zoom d2"><img src="img/diagnostika.webp" alt="Diagnostika na notebooku" loading="lazy"></figure>
+      <figure class="rv-zoom"><img src="img/dilna.webp" alt="Zvedák v autoservisu" loading="lazy"></figure>
+      <figure class="rv-zoom d1"><img src="img/galerie2.webp" alt="Garáž s nářadím" loading="lazy"></figure>
+      <figure class="rv-zoom d2"><img src="img/recepce.webp" alt="Recepce a prodejní prostor" loading="lazy"></figure>
+      <figure class="rv-zoom"><img src="img/motor.webp" alt="Motor vozu detailně" loading="lazy"></figure>
+      <figure class="rv-zoom d1"><img src="img/onas.webp" alt="Portrét mechanika v dílně" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="termin" class="services">
+  <div class="wrap booking-grid">
+    <div class="rv-left">
+      <span class="eyebrow">Rezervace</span>
+      <h2>Rezervace termínu</h2>
+      <p class="lead">Vyplňte, co s autem potřebujete. Otevře se WhatsApp s vaší poptávkou a termín potvrdíme.</p>
+      <ol class="steps">
+        <li><b>1</b><span>Pošlete údaje z formuláře. Otevře se WhatsApp s předvyplněnou zprávou.</span></li>
+        <li><b>2</b><span>Odešlete ji. Ozveme se s termínem.</span></li>
+        <li><b>3</b><span>Přijedete s vozem v domluvený čas.</span></li>
+      </ol>
+    </div>
+    <div class="rv d1">
+      <form class="book" id="bookForm" novalidate>
+        <div class="hp" aria-hidden="true"><input type="text" name="web" tabindex="-1" autocomplete="off"></div>
+        <div class="row">
+          <label>Jméno<input type="text" name="jmeno" required autocomplete="name"></label>
+          <label>Telefon<input type="tel" name="telefon" required autocomplete="tel" placeholder="+420"></label>
+        </div>
+        <label>Vozidlo (značka, model, rok)<input type="text" name="vozidlo" required></label>
+        <div class="row">
+          <label>Požadovaný termín<input type="date" name="termin"></label>
+          <label>Typ služby
+            <select name="sluzba">
+              <option>Oprava motoru nebo podvozku</option>
+              <option>Pneu a kola</option>
+              <option>Servis a výměna olejů</option>
+              <option>Diagnostika</option>
+              <option>Jiné</option>
+            </select>
+          </label>
+        </div>
+        <label>Popis závady nebo zpráva<textarea name="zprava" rows="3"></textarea></label>
+        <button class="btn btn-primary" type="submit">Odeslat poptávku</button>
+        <div class="ok" id="ok" role="status">
+          <h3>Děkujeme, ozveme se.</h3>
+          <p>Pokud se nic neotevřelo, napište nám přímo na <a href="https://wa.me/420739046998" target="_blank" rel="noopener">WhatsApp</a> nebo zavolejte na +420 739 046 998.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow rv">Kontakt</span>
+      <h2 class="rv d1">Zastavte se nebo zavolejte</h2>
+      <div class="card-line rv d1"><div><span>Telefon</span><a href="tel:+420739046998">+420 739 046 998</a></div></div>
+      <div class="card-line rv d2"><div><span>Adresa</span><strong>Těšínská 741/436, 719 00 Ostrava-Bartovice</strong></div></div>
+      <div class="card-line rv d3"><div><span>WhatsApp</span><a href="https://wa.me/420739046998" target="_blank" rel="noopener">Napsat zprávu</a></div></div>
+    </div>
+    <div class="map-card rv-zoom">
+      <img src="img/recepce.webp" alt="Provozovna autoservisu Holub" loading="lazy">
+      <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=T%C4%9B%C5%A1%C3%ADnsk%C3%A1+741%2F436+Ostrava-Bartovice" target="_blank" rel="noopener">Otevřít v Mapách</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="#" class="wordmark" style="font-size:22px;color:var(--text)">Autoservis <span style="color:var(--accent)">Holub</span></a>
+      <p style="margin-top:10px">Těšínská 741/436, 719 00 Ostrava-Bartovice</p>
+      <p class="credit">Fotografie z Unsplash: <a href="https://unsplash.com/@katoblackmore" target="_blank" rel="noopener">Kato Blackmore</a>, <a href="https://unsplash.com/@mustafasheikhmouss" target="_blank" rel="noopener">Mustafa Sheikhmouss</a>, <a href="https://unsplash.com/@alexmarcwagner" target="_blank" rel="noopener">Alex Marc Wagner</a>, <a href="https://unsplash.com/@talhaonuk" target="_blank" rel="noopener">Mehmet Talha Onuk</a>, <a href="https://unsplash.com/@christianbuehner" target="_blank" rel="noopener">Christian Buehner</a>, <a href="https://unsplash.com/@jimmynilssonmasth" target="_blank" rel="noopener">Jimmy Nilsson Masth</a>, <a href="https://unsplash.com/@timmossholder" target="_blank" rel="noopener">Tim Mossholder</a>, <a href="https://unsplash.com/@fenghua" target="_blank" rel="noopener">Fenghua</a>, <a href="https://unsplash.com/@aarronnorcott" target="_blank" rel="noopener">Aarron Norcott</a>, <a href="https://unsplash.com/@pointe3d" target="_blank" rel="noopener">Point3D Commercial Imaging</a></p>
+    </div>
+    <div style="text-align:right">
+      <p>Otevírací dobu potvrdíme při domluvě termínu</p>
+      <p><a href="tel:+420739046998" style="color:var(--text);text-decoration:none">+420 739 046 998</a></p>
+    </div>
+  </div>
+</footer>
+
+<div class="wa-float">
+  <div class="wa-bubble" id="waBubble">
+    <button type="button" aria-label="Zavřít" id="waClose">&times;</button>
+    Ptáte se na opravu? Napište nám, odpovídáme na WhatsApp.
+  </div>
+  <a class="wa-btn" href="https://wa.me/420739046998?text=Dobr%C3%BD%20den%2C%20pot%C5%99ebuji%20opravu%20vozidla." target="_blank" rel="noopener" aria-label="Napsat na WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 5.2 5.2 0 0 0 3.1.7 2.6 2.6 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+</div>
+
+<script>
+  // Header on scroll
+  const topbar = document.getElementById('top');
+  const onScroll = () => topbar.classList.toggle('scrolled', window.scrollY > 40);
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.rv, .rv-left, .rv-zoom').forEach(el => io.observe(el));
+  document.querySelectorAll('.hero .rv').forEach(el => requestAnimationFrame(() => el.classList.add('in')));
+
+  // Hero slideshow
+  const slides = document.querySelectorAll('.slide');
+  const dots = document.querySelectorAll('.dots i');
+  let cur = 0;
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setInterval(() => {
+      slides[cur].classList.remove('on'); dots[cur].classList.remove('on');
+      cur = (cur + 1) % slides.length;
+      slides[cur].classList.add('on'); dots[cur].classList.add('on');
+    }, 5000);
+  }
+
+  // Hero parallax
+  const hero = document.getElementById('hero');
+  window.addEventListener('scroll', () => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const y = Math.min(window.scrollY, hero.offsetHeight);
+    document.querySelector('.slides').style.transform = `translate3d(0, ${y * 0.25}px, 0)`;
+  }, { passive: true });
+
+  // Booking form: builds a WhatsApp message with the request, then shows confirmation
+  const form = document.getElementById('bookForm');
+  form.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    if (form.web.value) return; // honeypot
+    const f = new FormData(form);
+    if (!f.get('jmeno') || !f.get('telefon') || !f.get('vozidlo')) { alert('Vyplňte jméno, telefon a vozidlo.'); return; }
+    const text = `Poptávka termínu\nJméno: ${f.get('jmeno')}\nTelefon: ${f.get('telefon')}\nVozidlo: ${f.get('vozidlo')}\nTermín: ${f.get('termin') || 'nevybráno'}\nSlužba: ${f.get('sluzba')}\nZpráva: ${f.get('zprava') || '-'}`;
+    window.open('https://wa.me/420739046998?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    document.getElementById('ok').classList.add('show');
+    form.querySelectorAll('input, select, textarea, button').forEach(el => el.disabled = el.type !== 'button' && false);
+  });
+
+  // Floating WhatsApp bubble after 6 s, hidden on mobile by CSS
+  const bubble = document.getElementById('waBubble');
+  setTimeout(() => { if (matchMedia('(min-width: 901px)').matches) bubble.classList.add('show'); }, 6000);
+  document.getElementById('waClose').addEventListener('click', () => bubble.classList.remove('show'));
+</script>
+</body>
+</html>
